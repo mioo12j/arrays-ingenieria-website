@@ -36,7 +36,7 @@ Every page below also has a clean Markdown version: add `index.md` to its URL (f
 - [Solar Civil Works, Fencing & Walls](https://arraysingenieria.com/service-civil/): Solar civil works by Arrays Ingenieria: pre-cast boundary walls, RCC works and chain-link fencing, including the 14.36 MW YIAPL project in Uttar Pradesh.
 - [Solar O&M and Maintenance Services](https://arraysingenieria.com/service-om/): Solar plant operations & maintenance, statutory compliance and lifecycle support from Arrays Ingenieria to keep every plant at peak output.
 - [Solar Power for Tea Estates in Assam](https://arraysingenieria.com/solar-for-tea-estates/): 19 on-grid solar plants built in Assam's tea gardens for Jay Shree Tea and Goodricke: ground-mount solar with DG sync and net-metering.
-- [Solar for Industry, Tea Estates & Homes](https://arraysingenieria.com/industries/): Solar power for every sector in India: factories, tea estates, commercial buildings, institutions, homes and government/PSU projects by Arrays Ingenieria.
+- [Solar for Every Industry in India](https://arraysingenieria.com/industries/): Solar for 30 industries in India, from steel, textile and food plants to hospitals, schools and mines: plant size, site checks, costs and current rules.
 - [How It Works: Your Solar Project](https://arraysingenieria.com/how-it-works/): How a solar project with Arrays Ingenieria works: how solar makes power, CAPEX vs I&C, each step from site survey to commissioning, and who owns what.
 
 ## Projects and case studies
@@ -61,28 +61,30 @@ Every page below also has a clean Markdown version: add `index.md` to its URL (f
 - [SECI 300 MW Koppal Solar Pile Foundation](https://arraysingenieria.com/project-seci-300mw-koppal-pile-foundation/): Case study: construction of pile foundations for the 300 MW SECI solar project at Koppal, Karnataka, under an outline agreement with Tata Power (TPREL).
 - [Photo & Video Gallery](https://arraysingenieria.com/gallery/): Photos and videos of Arrays Ingenieria solar power plants, inaugurations, awards, certifications and news coverage from Assam to Karnataka.
 
-## Solar guides for India (updated 2026-10-11)
-- [Solar Insights India 2026](https://arraysingenieria.com/insights/): India's solar in 2026: 164 GW installed, ALMM List-II, GST cut to 5%, CAPEX vs OPEX, PM Surya Ghar, PM-KUSUM and solar for Assam tea estates.
-- [India Solar Capacity 2026: 171 GW](https://arraysingenieria.com/india-solar-capacity-2026/): India reached 171.05 GW of solar by 30 September 2026. What the growth, the rooftop boom and the 500 GW goal mean for a business planning solar.
+## Solar guides for India (updated 2026-12-22)
+- [Solar Insights India 2026](https://arraysingenieria.com/insights/): India's solar in 2026: 180 GW installed, the December policy changes, ALMM List-II, GST at 5%, CAPEX vs OPEX, net metering, RCO and open access.
+- [Solar Policy Update December 2026](https://arraysingenieria.com/solar-policy-update-december-2026/): India's solar rules in December 2026: ALMM List-II from 1 January, the PM Surya Ghar pause, draft storage rules, PM-KUSUM dates and what to do next.
+- [India Solar Capacity 2026: 180 GW](https://arraysingenieria.com/india-solar-capacity-2026/): India reached 180.54 GW of solar by 30 November 2026. State-wise figures, the rooftop boom, and what the growth means for a business planning solar.
 - [GST on Solar in India 2026: 5% Rate](https://arraysingenieria.com/gst-on-solar-india/): GST on solar modules is 5% since 22 September 2025. How the 70:30 rule puts EPC contracts near 8.9%, input tax credit and a worked example.
-- [ALMM List-II for Solar Cells 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/): Since 1 June 2026, projects under MNRE's ALMM order need List-I modules made with List-II cells. Who it covers, exemptions and how to comply.
+- [ALMM List-II for Solar Cells 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/): ALMM List-II binds net-metering and open-access solar plants commissioned after 31 December 2026. Who is exempt, captive plants, and how to comply.
 - [Solar Import Duty in India 2026](https://arraysingenieria.com/solar-import-duty-india/): Customs duty on imported solar modules and cells in 2026: BCD at 20% plus AIDC, Budget 2026-27 changes, anti-dumping and what buyers should do.
 - [Accelerated Depreciation on Solar 2026](https://arraysingenieria.com/accelerated-depreciation-solar/): A business that owns its solar plant can claim 40% depreciation on written-down value. How it works under the Income-tax Act, 2025, with an example.
 - [CAPEX vs OPEX Solar: Which Pays?](https://arraysingenieria.com/capex-vs-opex-solar/): Own the plant (CAPEX) or pay per unit (OPEX, RESCO, PPA)? Cost, savings, depreciation, risk and contracts compared for Indian businesses in 2026.
-- [Net Metering in India 2026: Rules](https://arraysingenieria.com/net-metering-india/): Net metering, net billing and gross metering in India in 2026: the 500 kW limit, time-of-day tariffs, the draft 2026 rules and the approval steps.
+- [Net Metering in India 2026: Rules](https://arraysingenieria.com/net-metering-india/): Net metering, net billing and gross metering in India: the 500 kW rule, state limits, time-of-day tariffs, the November 2026 draft and approval steps.
 - [Green Energy Open Access India 2026](https://arraysingenieria.com/green-energy-open-access/): Green Energy Open Access lets consumers from 100 kW buy solar from off-site plants. Eligibility, charges, banking, GOAR and the ISTS waiver phase-out.
-- [PM Surya Ghar Subsidy 2026 Guide](https://arraysingenieria.com/pm-surya-ghar-subsidy/): PM Surya Ghar gives homes up to Rs 78,000 for rooftop solar. Subsidy by size, housing-society support, loans, eligibility and how to apply in 2026.
+- [PM Surya Ghar Subsidy 2026 Guide](https://arraysingenieria.com/pm-surya-ghar-subsidy/): PM Surya Ghar gives homes up to Rs 78,000 for rooftop solar, but new applications were paused on 18 December 2026. Rates, status and what to do now.
 - [PM-KUSUM Scheme 2026: Deadlines](https://arraysingenieria.com/pm-kusum-scheme/): PM-KUSUM in 2026: solar plants on farmland, solar pumps and feeder solarisation, the support on offer, the extended deadlines and the proposed 2.0.
 - [Solar for Assam Tea Estates: 2026 Guide](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/): Why Assam's tea estates are going solar: the 2026 policy, the 5% land rule, DG synchronisation, APDCL approvals and lessons from our tea plants.
 - [How to Choose a Solar EPC in India](https://arraysingenieria.com/choose-solar-epc-partner/): 12 questions to ask before hiring a solar EPC or installation partner in India: track record, documents, equipment, safety, approvals and warranties.
 - [Rooftop vs Ground-Mount Solar Guide](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/): Rooftop or ground-mount solar? Cost, space, structure, roof safety, piling, fencing, approvals and maintenance compared, with lessons from our sites.
 - [Solar O&M and Module Cleaning Guide](https://arraysingenieria.com/solar-om-module-cleaning/): Why operation and maintenance decides a solar plant's return: module cleaning systems, inspections, thermography, earthing checks and a schedule.
 - [Solar Standards in India: BIS, CEIG](https://arraysingenieria.com/solar-quality-standards-bis-cea/): Quality and safety norms for solar plants in India in 2026: the BIS Quality Control Order, key IS/IEC standards for each part and CEIG approval.
-- [Battery Storage with Solar in India](https://arraysingenieria.com/battery-storage-with-solar/): Battery storage with solar in India: the 2-hour storage rule in tenders, VGF for BESS, ISTS waiver terms, the draft 500 kW rule and when it pays.
+- [Battery Storage with Solar in India](https://arraysingenieria.com/battery-storage-with-solar/): Battery storage with solar in India: the 2-hour storage rule in tenders, VGF for BESS, ISTS waiver terms, the draft 20% rule for rooftops and when it pays.
 - [Solar Installation & Commissioning Steps](https://arraysingenieria.com/solar-plant-commissioning-checklist/): Step by step through installing and commissioning a solar plant in India: civil works, structures, modules, cabling, earthing, tests and handover.
+- [RCO, CCTS and CBAM for Industry 2026](https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/): Renewable Consumption Obligation, India's carbon market, the green steel rating and EU CBAM: who each rule binds, and where your own solar plant helps.
 
 ## Reference
-- [Government Solar Schemes in India 2026](https://arraysingenieria.com/solar-schemes-india/): Solar schemes in India 2026: PM Surya Ghar, PM-KUSUM deadlines, ALMM List-II, GST at 5%, Assam tea-garden solar, depreciation and net metering.
+- [Government Solar Schemes in India 2026](https://arraysingenieria.com/solar-schemes-india/): Solar schemes in India, checked December 2026: PM Surya Ghar pause, PM-KUSUM dates, ALMM List-II, GST at 5%, depreciation, net metering and RCO.
 - [Solar Glossary: EPC, CAPEX, I&C Terms](https://arraysingenieria.com/solar-glossary/): Plain-English definitions of solar terms: EPC, I&C, CAPEX vs OPEX, net metering, kWp, ALMM, pile foundations, DG synchronisation and more.
 - [Solar EPC FAQs: CAPEX, I&C & Civil Works](https://arraysingenieria.com/faq/): Answers on CAPEX solar, installation & commissioning, civil works, DG synchronisation, net-metering and working with Arrays Ingenieria.
 

@@ -1,0 +1,198 @@
+---
+title: Solar for Dairies and Milk Chilling | Arrays Ingenieria
+description: Solar for milk plants, chilling centres and bulk coolers: ice banks as storage, plant size, ammonia, weak rural feeders and what Indian dairies have saved.
+url: https://arraysingenieria.com/solar-for-dairies/
+last_updated: 2026-12-22
+source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
+---
+
+Industries · Food and Farming
+
+# Solar for Dairies and Milk Chilling
+
+Milk arrives in the morning and the evening and has to be cold within hours. Solar and an ice bank can do much of that work in between.
+
+## Why Solar Suits a Dairy
+
+Refrigeration takes more than 40% of the electricity in a modern milk plant, according to the FAO. It is also the easiest load to move in time.
+
+An ice bank freezes water by day and chills milk in the evening. It is storage most dairies already own. Run it in solar hours and the evening reception draws far less from the grid.
+
+Scale changes the answer. Krishna Milk Union in Andhra Pradesh expects 650 kW to cut its bill by nearly half. At Amul's far larger dairy, 1,000 kWp made 16.4 lakh units in 2021-22, under 2% of what it used.
+
+### At a Glance
+
+Load: **Refrigeration day and night**
+
+Best place: **Process hall, godown, cattle-feed shed**
+
+Watch for: **Ammonia, steam, weak feeders**
+
+Our record: **Closest: tea estates, TCPL Vaishali**
+
+### What Size Suits You?
+
+Answer a few questions about your site. You get a plant size and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=dairies)
+
+On Site
+
+## What We Check Before We Design
+
+### Ammonia and copper
+
+Leaks and vents near the plant room attack copper and brass. Cable routes and joints go the other way round the building.
+
+### Steam and cleaning vapour
+
+Warm, wet air corrodes structures. We use heavier galvanising near the process hall.
+
+### Rural feeders
+
+Village lines often run low by day and high at night. We log the voltage first and set the inverters so they do not trip every afternoon.
+
+### Milk reception
+
+Nothing blocks the tanker bay. Lifting is done between receptions.
+
+### Clean run-off
+
+Panel washing water is kept away from silos and open product areas.
+
+### Chilling centres
+
+A small centre with a DG set can save as much on diesel as on the grid bill.
+
+Worked Example
+
+## A District Milk Plant
+
+It buys 1.5 lakh units a month at Rs 7.80 and runs every day. It has 4,000 square metres of roof and a 450 kW sanctioned load, with net metering capped at 500 kW.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+450 kWp
+
+Limited by the sanctioned load
+
+**31%** of the year's units
+
+Yearly output: **5.7 lakh units**
+
+Cost before GST: **Rs 2.5 to 2.7 crore**
+
+Saving in year one: **Rs 44 lakh**
+
+Simple payback: **About 6.5 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+265 kWp
+
+Limited by the daytime load
+
+**18%** of the year's units
+
+Yearly output: **3.3 lakh units**
+
+Cost before GST: **Rs 1.3 crore**
+
+Saving in year one: **Rs 26 lakh**
+
+Simple payback: **About 5.5 yearsWhat this shows.** Shifting ice-making into the day raises the daytime load, so the no-export plant could be larger than shown. We size that from your compressor log.
+
+How we worked it out
+
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=dairies)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Rules, December 2026
+
+## Rules That Affect You
+
+Cooperatives
+
+A cooperative that pays little or no income tax gains less from depreciation. Work out the return on bill savings alone.
+
+Many small meters
+
+A union with dozens of chilling centres may use group net metering where the state allows it, so one larger plant can serve several meters.
+
+Storage rules
+
+A draft of November 2026 would ask for battery storage with rooftop systems above a threshold. Whether an ice bank could count is not stated.
+
+Our Work
+
+## Our Closest Work So Far
+
+No dairy is in our project list yet. The closest work is on tea estates in Assam, where our plants run on rural feeders beside DG sets, and on a food packing plant for Tata Consumer Products in Bihar.
+
+[Industrial · Rooftop: **TCPL Greenery Agro, Vaishali: 319 kWp Rooftop Solar**319 kWp · Bhagwanpur, Vaishali district, BiharRead the case study](https://arraysingenieria.com/project-tcpl-vaishali-319kwp-rooftop-solar/)[Tea Estate · Ground-Mount: **Borpatra (Barpatra) Tea Estate: 230 kWp On-Grid Solar Plant**230 kWp · Borhat, Sivasagar district, AssamRead the case study](https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
+
+[All Projects](https://arraysingenieria.com/projects/)
+
+Published Examples
+
+## What Others Have Built
+
+These are other companies' projects, taken from published reports. We did not build them.
+
+- Krishna Milk Union, Andhra Pradesh, expects a 650 kW rooftop plant to cut its bill by nearly 50%. [Source](https://mercomindia.com/krishna-milk-union-halve-energy-bills-650-kw-rooftop-solar-system)
+- Milky Mist in Tamil Nadu is relying on a 25 MW solar project for its own supply. [Source](https://mercomindia.com/milky-mist-banks-on-10-mw-solar-project-for-energy-self-sufficiency)
+
+FAQ
+
+## Questions We Are Asked
+
+Ice bank or battery?
+
+For a dairy, usually the ice bank. It costs less, lasts longer and stores exactly what you need: cooling. A battery makes sense for short power cuts and controls.
+
+Can solar run a bulk milk cooler?
+
+Yes, by day. A GIZ case study found that solar chilling lowered the cost from Rs 0.62 to Rs 0.30 a litre. For the evening milk you need the grid, an ice bank or a battery.
+
+How much can a dairy save?
+
+In our example, about Rs 44 lakh a year from a 450 kWp net-metered plant that supplies about 31% of the units.
+
+Read Next
+
+## Guides, Industries and States
+
+### Guides
+
+- [Battery storage with solar](https://arraysingenieria.com/battery-storage-with-solar/)
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+- [Commissioning checklist](https://arraysingenieria.com/solar-plant-commissioning-checklist/)
+
+### Similar industries
+
+- [Cold Storage](https://arraysingenieria.com/solar-for-cold-storage/)
+- [Food, Drinks & FMCG](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)
+- [Farms, Poultry & Livestock](https://arraysingenieria.com/solar-for-farms-agriculture/)
+- [All industries](https://arraysingenieria.com/industries/)
+
+### State by state
+
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### Sources
+
+- [FAO: energy use in milk processing](https://www.fao.org/4/X6541E/X6541E02.htm)
+- [Mercom India: Krishna Milk Union to halve its energy bill with 650 kW](https://mercomindia.com/krishna-milk-union-halve-energy-bills-650-kw-rooftop-solar-system)
+- [Amul Dairy: solar case study (PDF)](https://www.amuldairy.com/assets/img/pdf/Solar%20lighting%20through%20Amul%20Dairy.pdf)
+- [Mercom India: Milky Mist's 25 MW solar project](https://mercomindia.com/milky-mist-banks-on-10-mw-solar-project-for-energy-self-sufficiency)
+- [GIZ: solar milk chilling case study (PDF)](https://www.giz.de/sites/default/files/media/pkb-document/2026-02/giz2023-en-case-study.pdf)
+- [SolarQuarter, 24 Nov 2026: Ministry of Power proposes major changes to the electricity consumer rules](https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/)
+- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
+- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

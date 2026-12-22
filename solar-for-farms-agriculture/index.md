@@ -1,0 +1,201 @@
+---
+title: Solar for Farms, Poultry and Livestock | Arrays Ingenieria
+description: Solar for poultry sheds, livestock farms, hatcheries, polyhouses and pumps: ventilation loads, ammonia, PM-KUSUM dates for December 2026 and farm finance.
+url: https://arraysingenieria.com/solar-for-farms-agriculture/
+last_updated: 2026-12-22
+source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
+---
+
+Industries · Food and Farming
+
+# Solar for Farms, Poultry and Livestock
+
+Fans, pumps, chillers and incubators. On a farm the first question is usually which scheme or connection to use, not which panel.
+
+## Why Solar Suits a Farm
+
+Sheds need the most ventilation when the sun is strongest. Heat stress is a growing cost for livestock and poultry keepers, and fan load and solar output rise together.
+
+Pumps can wait for the sun, and that is why PM-KUSUM is built around them. Grid-connected farm feeders and pumps both come under the scheme.
+
+Check the tariff before anything else. Farm pump supply is subsidised in many states, so solar saves little on it. Hatcheries, feed mills, cold rooms and processing sheds usually pay a commercial or industrial rate, and that is where the saving is.
+
+### At a Glance
+
+Load: **Fans and pumps, strongest by day**
+
+Best place: **Open land beside the sheds**
+
+Watch for: **Ammonia, light sheds, low voltage**
+
+Our record: **19 plants at Assam tea estates**
+
+### What Size Suits You?
+
+Answer a few questions about your site. You get a plant size and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=farms-agriculture)
+
+On Site
+
+## What We Check Before We Design
+
+### Ammonia from litter
+
+It corrodes frames and connectors. We ask for modules tested to the ammonia standard, IEC 62716, near sheds.
+
+### Light sheds
+
+Poultry sheds are built to keep out sun and rain, not to carry panels. Ground-mounted arrays are usually simpler and cheaper.
+
+### Life-support loads
+
+Fans cannot stop. Solar does not replace the standby generator, and the automatic changeover has to be tested with solar running.
+
+### Low voltage
+
+Long rural lines sag by day. We log the voltage before choosing inverter settings.
+
+### Animals and floods
+
+Structures are raised above grazing height and above the known flood level.
+
+### Feathers and dust
+
+Exhaust fans throw both at anything downwind. The array goes on the other side.
+
+Worked Example
+
+## A Broiler Farm with a Small Hatchery
+
+It buys 8,000 units a month at Rs 7.50 and runs every day. It has 1,000 square metres of usable space and a 50 kW sanctioned load.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+50 kWp
+
+Limited by the sanctioned load
+
+**65%** of the year's units
+
+Yearly output: **63,000 units**
+
+Cost before GST: **Rs 30 to 32 lakh**
+
+Saving in year one: **Rs 4.7 lakh**
+
+Simple payback: **About 7 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+14 kWp
+
+Limited by the daytime load
+
+**18%** of the year's units
+
+Yearly output: **18,000 units**
+
+Cost before GST: **Rs 7.3 lakh**
+
+Saving in year one: **Rs 1.3 lakh**
+
+Simple payback: **About 6 yearsWhat this shows.** Without a net meter, only a small plant makes sense, because the load is small at any one moment. With one, solar can cover about two thirds of the year's units.
+
+How we worked it out
+
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=farms-agriculture)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Rules, December 2026
+
+## Rules That Affect You
+
+PM-KUSUM
+
+Financial closure for Components A and C must be reached by 31 December 2026. Projects with an agreement or notice to proceed dated on or before 31 December 2025 must be completed by 31 March 2027. [Read the PM-KUSUM guide](https://arraysingenieria.com/pm-kusum-scheme/).
+
+Agriculture Infrastructure Fund
+
+Solarisation of eligible farm infrastructure can be financed under the fund, with 3% interest support on loans of up to Rs 2 crore. Confirm with your bank that new cases are being accepted.
+
+Crops under panels
+
+Shade-tolerant crops can grow under raised arrays. State rules differ on whether the land keeps its farm status, so ask the revenue office first.
+
+Our Work
+
+## What We Have Built Here
+
+Our farm work is on tea estates: 19 on-grid plants in Assam, most of them ground-mounted on estate land and synchronised with generators. The Chief Minister of Assam inaugurated the 595 kWp plant at Koomber on 1 October 2026.
+
+[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Ground-Mount: **Orangajuli Tea Estate: 450 kWp Ground-Mount Solar Plant**450 kWp · Orangajuli, Panerihaat, Udalguri district, AssamRead the case study](https://arraysingenieria.com/project-orangajuli-tea-estate-450kw-solar/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
+
+[All Projects](https://arraysingenieria.com/projects/)
+
+Published Examples
+
+## What Others Have Built
+
+These are other companies' projects, taken from published reports. We did not build them.
+
+- A hydroponics farm saves about Rs 3 lakh a year on power with solar. [Source](https://www.mercomindia.com/harbar-farmcult-solarized-hydroponics-farm-saves-electricity-bills)
+- A GIZ case study found that solar milk chilling cut the cost from Rs 0.62 to Rs 0.30 a litre. [Source](https://www.giz.de/sites/default/files/media/pkb-document/2026-02/giz2023-en-case-study.pdf)
+
+FAQ
+
+## Questions We Are Asked
+
+Can I still apply under PM-KUSUM?
+
+The dates are close. Financial closure for Components A and C is due by 31 December 2026. Ask your state agency whether new sanctions are open, and what follows after March 2027.
+
+Does poultry-shed ammonia damage solar panels?
+
+It can corrode frames, junction boxes and connectors over time. Distance from the exhaust side, ammonia-tested modules and regular washing keep it in check.
+
+Should panels go on the shed roof or on the ground?
+
+On most farms, the ground. The sheds are light and low, and dust and droppings are worst on the roof.
+
+Can solar run the fans in a power cut?
+
+Not without a battery or a running generator. Keep the standby set, and let solar cut the diesel it burns by day.
+
+Read Next
+
+## Guides, Industries and States
+
+### Guides
+
+- [PM-KUSUM 2026](https://arraysingenieria.com/pm-kusum-scheme/)
+- [Rooftop vs ground-mount](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
+- [Solar for Assam tea estates](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/)
+
+### Similar industries
+
+- [Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)
+- [Dairies & Milk Chilling](https://arraysingenieria.com/solar-for-dairies/)
+- [Cold Storage](https://arraysingenieria.com/solar-for-cold-storage/)
+- [All industries](https://arraysingenieria.com/industries/)
+
+### State by state
+
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### Sources
+
+- [Mongabay India: shed design and heat stress in livestock and poultry](https://india.mongabay.com/2024/04/experimenting-with-shed-design-to-reduce-heat-stress-in-livestock-poultry/amp/)
+- [SolarQuarter, 28 Nov 2026: PM-KUSUM financial closure extended to 31 December 2026](https://solarquarter.com/2026/11/28/mnre-extends-pm-kusum-financial-closure-deadline-to-december-31-2026-sets-final-project-completion-date-for-march-2027/)
+- [Agriculture Infrastructure Fund: eligible projects](https://agriinfra.dac.gov.in/Home/EligibleProjects)
+- [Mercom India: Hydroponics farm saves Rs 3 lakh a year](https://www.mercomindia.com/harbar-farmcult-solarized-hydroponics-farm-saves-electricity-bills)
+- [GIZ: solar milk chilling case study (PDF)](https://www.giz.de/sites/default/files/media/pkb-document/2026-02/giz2023-en-case-study.pdf)
+- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
+- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

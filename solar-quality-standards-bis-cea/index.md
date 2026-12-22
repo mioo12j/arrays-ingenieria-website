@@ -2,7 +2,7 @@
 title: Solar Standards in India: BIS, CEIG | Arrays Ingenieria
 description: Quality and safety norms for solar plants in India in 2026: the BIS Quality Control Order, key IS/IEC standards for each part and CEIG approval.
 url: https://arraysingenieria.com/solar-quality-standards-bis-cea/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -22,12 +22,12 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 11 Oct 2026 · 3 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 3 min read
 
 **Key takeaways**
 
 - The revised **Solar Systems, Devices and Components Goods Order, 2025** (notified 27 January 2025) requires BIS certification for modules, solar inverters and storage batteries
-- Large inverters (above 200 kW) were given extra time to certify, reportedly to the end of 2026
+- Inverters above 200 kW can be supplied on self-certification only until **31 December 2026**; we found no further extension
 - Modules must also meet ALMM where it applies (see our ALMM guide)
 - Plants above the voltage and capacity thresholds need the **Electrical Inspector's (CEIG) approval** before energisation under the CEA safety regulations
 - Earthing, lightning protection, surge protection and documented commissioning tests are what keep a plant safe for 25 years
@@ -42,7 +42,7 @@ By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/)
 
 MNRE notified the revised **Solar Systems, Devices and Components Goods (Requirement for Compulsory Registration) Order, 2025** in the Gazette on **27 January 2025**, effective after a 180-day transition. It covers **solar PV modules, inverters for solar PV applications and storage batteries**. These must conform to the notified Indian Standards and carry the BIS Standard Mark under a BIS licence; products made only for export are exempt.
 
-Inverters above 200 kW were allowed extra time. MNRE extended the self-certification window for them, reportedly to **31 December 2026**, during which makers need valid IEC certificates matching the Indian Standards.
+Inverters above 200 kW were allowed extra time. MNRE's order of 3 July 2026 (S.O. 3706(E)) lets makers self-certify them until **31 December 2026**, backed by valid IEC certificates matching the Indian Standards. When we checked on 22 December 2026 we had found no further extension, so for a plant due in 2027 ask for the BIS licence of the exact inverter model.
 
 ## The standards each component should meet
 
@@ -113,9 +113,10 @@ Insulation resistance, polarity, string open-circuit voltage and short-circuit c
 
 - [PIB: MNRE notifies the revised Quality Control Order for solar photovoltaic products](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097219)
 - [Saur Energy: MNRE extends self-certification for solar inverters above 200 kW](https://www.saurenergy.com/solar-energy-news/mnre-extends-self-certification-for-200-kw-with-solar-inverters-till-dec-31-2026-12151390)
+- [Energetica India: BIS certification deadline for solar inverters above 200 kW extended to December 31](https://www.energetica-india.net/news/mnre-extends-bis-certification-deadline-for-above-200-kw-solar-inverters-till-december-31)
 - [PIB: MNRE amends the ALMM Order 2019 (List-II for solar cells)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082901)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 11 Oct 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -133,6 +134,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What List-I and List-II mean, which projects they bind, the exemptions, and how to stay compliant.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)[Installation & Commissioning: **Solar Plant Installation and Commissioning: The Complete Step-by-Step Checklist**What actually happens between the purchase order and the day a solar plant goes live. Every stage of installation and commissioning, the tests that prove the plant is safe, and the documents you should receive at handover.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-plant-commissioning-checklist/)
+[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)[Installation & Commissioning: **Solar Plant Installation and Commissioning: The Complete Step-by-Step Checklist**What actually happens between the purchase order and the day a solar plant goes live. Every stage of installation and commissioning, the tests that prove the plant is safe, and the documents you should receive at handover.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-plant-commissioning-checklist/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

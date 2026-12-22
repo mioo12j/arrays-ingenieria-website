@@ -1,0 +1,194 @@
+---
+title: Solar for Petrol Pumps and EV Charging | Arrays Ingenieria
+description: Solar on petrol pump canopies and sales rooms: PESO's 2025 safety conditions in plain words, plant size, EV charger loads and our Bharat Petroleum rooftop.
+url: https://arraysingenieria.com/solar-for-petrol-pumps-ev-charging/
+last_updated: 2026-12-22
+source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
+---
+
+Industries · Buildings and Business
+
+# Solar for Petrol Pumps and EV Charging
+
+A canopy in full sun, lights until midnight, and now fast chargers. Fuel stations suit small solar plants, within PESO's safety rules.
+
+## Why Solar Suits a Fuel Station
+
+Dispensers, canopy lights, air and the sales room use most of their power after dark. So the meter matters more than the roof. In our example net metering allows 30 kWp, while a plant that never exports would stop at about 7.
+
+Chargers change the sums. By December 2025 fuel outlets hosted 27,432 EV charging stations. One fast charger can draw more than the rest of the station, and much of that is by day.
+
+Many stations also run a generator through long cuts. Solar working beside it saves diesel in the hours when the sun is up.
+
+### At a Glance
+
+Load: **Mostly evening, until EVs arrive**
+
+Best place: **Sales room roof, canopy, compound**
+
+Watch for: **Hazardous zones and vent pipes**
+
+Our record: **Bharat Petroleum station, Gurugram**
+
+### What Size Suits You?
+
+Answer a few questions about your site. You get a plant size and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=petrol-pumps-ev-charging)
+
+On Site
+
+## What We Check Before We Design
+
+### Outside the hazardous area
+
+PESO's circular of 25 February 2025 allows panels over the canopy and sales room only in the non-hazardous area.
+
+### Vent pipes
+
+Storage-tank vents must be at least 4 metres from the panels, and no vent may end above the canopy that carries them.
+
+### Ventilation
+
+The panels must not block air movement under the canopy or access to equipment.
+
+### Battery and breaker
+
+Any battery sits in the sales room or a separate room outside the hazardous area, with a breaker that cuts it off from the panels.
+
+### Canopy strength
+
+Older canopies were designed for sheets and lights. We check the columns for wind uplift before anything else.
+
+### Drawings
+
+PESO asks for a cross-section of the canopy with the panels. We prepare it with the layout.
+
+Worked Example
+
+## A Highway Petrol Pump Without Chargers
+
+It buys 4,500 units a month at Rs 9.50 and is open every day. It has 250 square metres of safe roof and a 30 kW sanctioned load.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+30 kWp
+
+Limited by the sanctioned load
+
+**70%** of the year's units
+
+Yearly output: **38,000 units**
+
+Cost before GST: **Rs 18 to 19 lakh**
+
+Saving in year one: **Rs 3.6 lakh**
+
+Simple payback: **About 5.5 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+7 kWp
+
+Limited by the daytime load
+
+**16%** of the year's units
+
+Yearly output: **9,000 units**
+
+Cost before GST: **Rs 3.6 lakh**
+
+Saving in year one: **Rs 82,000**
+
+Simple payback: **About 4.5 yearsWhat this shows.** Get the net meter. It turns a very small plant into one that covers about 70% of the year's units.
+
+How we worked it out
+
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=petrol-pumps-ev-charging)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Rules, December 2026
+
+## Rules That Affect You
+
+PESO and the oil company
+
+The station licence and the oil company's own rules both apply. Get their written consent before work starts.
+
+A separate EV meter
+
+EV charging often has its own connection and tariff. Decide early which meter the solar plant feeds, because units saved at the higher rate are worth more.
+
+Cells and modules
+
+Net-metered plants commissioned after 31 December 2026 need List-II cells.
+
+Our Work
+
+## What We Have Built Here
+
+We installed a 10 kWp RCC rooftop plant at a Bharat Petroleum station in Gurugram, as implementing partner of Tata Power Solar. Bharat Petroleum gave us a certificate of appreciation, which you can see on [our achievements page](https://arraysingenieria.com/achievements/).
+
+[Industrial · Rooftop: **TCPL Greenery Agro, Vaishali: 319 kWp Rooftop Solar**319 kWp · Bhagwanpur, Vaishali district, BiharRead the case study](https://arraysingenieria.com/project-tcpl-vaishali-319kwp-rooftop-solar/)[Industrial · Rooftop I&C: **Apar Industries, Jharsuguda: 1.2 MWp Rooftop Solar I&C**1.2 MWp (1203 kWp) · Jharsuguda, OdishaRead the case study](https://arraysingenieria.com/project-apar-industries-jharsuguda-1-2mwp-rooftop-solar/)[Tea Estate · Ground-Mount: **Borpatra (Barpatra) Tea Estate: 230 kWp On-Grid Solar Plant**230 kWp · Borhat, Sivasagar district, AssamRead the case study](https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/)
+
+[All Projects](https://arraysingenieria.com/projects/)
+
+Published Examples
+
+## What Others Have Built
+
+These are other companies' projects, taken from published reports. We did not build them.
+
+- Fuel outlets across India had 27,432 EV charging stations by December 2025. [Source](https://www.domain-b.com/economy/government-policies/india-crosses-27-000-ev-charger-milestone-as-petrol-pumps-morph-into-energy-stations)
+
+FAQ
+
+## Questions We Are Asked
+
+Is solar allowed on a petrol pump canopy?
+
+Yes, outside the hazardous area and under the conditions in PESO's circular of 25 February 2025. Vent pipes must be at least 4 metres away and the canopy must stay ventilated.
+
+Can solar run a DC fast charger?
+
+It can supply part of the energy. A 60 kW charger at full power needs more than a small roof gives at any moment, so the grid makes up the rest. Net metering balances it over the month.
+
+What size suits a petrol pump?
+
+Often 10 to 30 kWp without chargers. With chargers, size from the expected charging units and the space in the compound.
+
+Read Next
+
+## Guides, Industries and States
+
+### Guides
+
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+- [Solar quality standards](https://arraysingenieria.com/solar-quality-standards-bis-cea/)
+- [Battery storage with solar](https://arraysingenieria.com/battery-storage-with-solar/)
+
+### Similar industries
+
+- [Offices, Malls & Showrooms](https://arraysingenieria.com/solar-for-offices-malls-retail/)
+- [Hotels & Resorts](https://arraysingenieria.com/solar-for-hotels-resorts/)
+- [Warehouses & Logistics](https://arraysingenieria.com/solar-for-warehouses-logistics/)
+- [All industries](https://arraysingenieria.com/industries/)
+
+### State by state
+
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### Sources
+
+- [PESO circular, 25 February 2025: solar panels at fuel retail outlets (PDF)](https://peso.gov.in/sites/default/files/2025-02/Installation%20of%20Solar%20panels%20guidelines.PDF)
+- [Domain-b: over 27,000 EV charging stations at fuel outlets](https://www.domain-b.com/economy/government-policies/india-crosses-27-000-ev-charger-milestone-as-petrol-pumps-morph-into-energy-stations)
+- [PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions](https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/)
+- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
+- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

@@ -2,7 +2,7 @@
 title: Solar Glossary: EPC, CAPEX, I&C Terms | Arrays Ingenieria
 description: Plain-English definitions of solar terms: EPC, I&C, CAPEX vs OPEX, net metering, kWp, ALMM, pile foundations, DG synchronisation and more.
 url: https://arraysingenieria.com/solar-glossary/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -24,17 +24,21 @@ AC and DC distribution boards: the enclosures that house the fuses, isolators an
 
 ALMM
 
-Approved List of Models and Manufacturers: the list of solar modules approved by India's Ministry of New and Renewable Energy (MNRE) for use in government-linked projects.
+Approved List of Models and Manufacturers: the register kept by India's Ministry of New and Renewable Energy (MNRE) of the solar modules (List-I) and cells (List-II) that may be used in the projects its order covers, including net-metering and open-access plants.
 
 ALMM List-II
 
-MNRE's approved list of solar PV cell manufacturers. From 1 June 2026, projects covered by the ALMM order must use List-I modules made with List-II cells.
+MNRE's approved list of solar PV cell manufacturers, in force from 1 June 2026. Net-metering and open-access plants commissioned after 31 December 2026 must use List-I modules made with List-II cells.
 
 ## B
 
 Balance of system (BOS)
 
 Everything in a solar plant except the modules: mounting structures, inverters, cables, distribution boards, earthing, lightning protection and monitoring.
+
+Behind-the-meter plant
+
+A solar plant whose power is used entirely on the site and never sent to the grid. Privately owned captive plants of this kind are outside the ALMM lists.
 
 Bifacial module
 
@@ -45,6 +49,18 @@ A solar module that generates power from both sides, using light reflected from 
 CAPEX model
 
 The owner pays for the solar plant upfront and owns it outright, keeping all the savings. Arrays Ingenieria builds plants on this model.
+
+Captive plant
+
+A plant owned by the people who use its power. In law, captive users must hold at least 26% of the ownership and use at least 51% of the output in a year.
+
+Carbon Credit Trading Scheme (CCTS)
+
+India's compliance carbon market. Notified industries get emission-intensity targets; those that do better earn certificates they can sell, and those that fall short must buy them.
+
+CBAM
+
+The European Union's Carbon Border Adjustment Mechanism. Importers of goods such as iron, steel, aluminium, cement and fertiliser must account for the emissions built into them.
 
 Commissioning
 
@@ -82,13 +98,17 @@ A micro, small or medium enterprise run by former members of the armed forces. A
 
 Financial closure
 
-The point at which a project's funding (equity and loans) is fully tied up, so construction can start. PM-KUSUM Component A and C projects must reach it by 30 November 2026.
+The point at which a project's funding (equity and loans) is fully tied up, so construction can start. PM-KUSUM Component A and C projects must reach it by 31 December 2026.
 
 ## G
 
 Grid-connected (on-grid) system
 
 A solar plant connected to the utility grid, which can draw from or export to the grid; the most common type for businesses.
+
+Gross metering
+
+All the plant's power goes to the grid at a feed-in tariff, and the site buys all the power it uses.
 
 Ground-mount solar
 
@@ -97,6 +117,10 @@ Modules installed on structures fixed to the ground, typically on pile foundatio
 Group captive
 
 An arrangement where consumers take an ownership stake in an off-site solar plant and draw its power under captive-generation rules.
+
+Group net metering
+
+Surplus from one solar plant is credited to several connections of the same consumer.
 
 ## I
 
@@ -132,11 +156,19 @@ A pipe network with taps or nozzles across the plant so that modules can be wash
 
 ## N
 
+Net billing
+
+Imported units are charged at your tariff and exported units are credited at a separate, usually lower, rate. Also called net feed-in.
+
 Net metering
 
 A billing arrangement where the power a solar plant exports to the grid is offset against the power drawn from it.
 
 ## O
+
+Open access
+
+The right to buy power from a generator of your choice over the grid, on payment of network charges. Green Energy Open Access starts at 100 kW of load.
 
 OPEX / RESCO model
 
@@ -166,15 +198,27 @@ A traditional prayer held at a new plant, as at the inverters of the Borpatra Te
 
 ## R
 
+Renewable Consumption Obligation (RCO)
+
+The minimum share of renewable energy that designated consumers must use each year under the Energy Conservation Act: 35.95% in 2026-27. It covers industries with captive plants or open-access supply.
+
 Rooftop solar
 
 Modules installed on a building's RCC or metal-sheet roof, turning unused roof space into a power source.
 
 ## S
 
+Sanctioned load / contract demand
+
+The maximum load your DISCOM has agreed to supply. Many states limit the size of a net-metered solar plant to it.
+
 SCADA / remote monitoring
 
 Systems that record a plant's generation and faults in real time and make them visible remotely.
+
+Specific yield
+
+Units generated in a year for each kWp installed. Modelled yields for Indian cities run from about 1,330 kWh in Guwahati to about 1,680 kWh in Srinagar.
 
 ## T
 
@@ -182,8 +226,18 @@ Tier-1 module
 
 A module from a large, bankable manufacturer with an established production and financing track record.
 
+Time-of-day (ToD) tariff
+
+A tariff that changes with the hour: usually lower in solar hours and higher in the evening peak.
+
 TOPCon
 
 Tunnel oxide passivated contact: a high-efficiency solar cell technology now common in new modules.
+
+## V
+
+Virtual net metering
+
+The output of one plant is shared as bill credits among several consumers, such as the flats of a housing society.
 
 [Read the FAQ](https://arraysingenieria.com/faq/)[Solar Guides](https://arraysingenieria.com/insights/)

@@ -1,46 +1,48 @@
 ---
-title: Solar for Industry, Tea Estates & Homes | Arrays Ingenieria
-description: Solar power for every sector in India: factories, tea estates, commercial buildings, institutions, homes and government/PSU projects by Arrays Ingenieria.
+title: Solar for Every Industry in India | Arrays Ingenieria
+description: Solar for 30 industries in India, from steel, textile and food plants to hospitals, schools and mines: plant size, site checks, costs and current rules.
 url: https://arraysingenieria.com/industries/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
 Industries We Serve
 
-# Clean Power for Every Sector
+# Solar for Every Industry in India
 
-From a single rooftop to a 300 MW utility park, Ingenieria tailors solar solutions to the unique needs of every industry across India.
+Thirty sectors, one page each: how the load behaves, what can go wrong on site, the sums behind a sensible plant size, and the rules as they stand in December 2026.
 
 Who We Power
 
-## Six Sectors, One Trusted Partner
+## Find Your Industry
 
-Decades of military discipline applied to the renewable-energy needs of India's homes, businesses and institutions.
+A steel mill, a cold store and a school need three different solar plants. Pick yours. Where we have not yet built in a sector, its page says so.
 
-### Residential
+### Heavy Industry
 
-Rooftop solar for homes & housing societies, lower bills and energy independence, with PM Surya Ghar subsidy support.
+[**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Cement, Tiles & Glass**Kilns and grinding mills that never stop, on land that has already been worked.](https://arraysingenieria.com/solar-for-cement-ceramics-glass/)[**Mines & Minerals**Pumps, crushers and conveyors, fed from reclaimed land close to the pit.](https://arraysingenieria.com/solar-for-mines-minerals/)
 
-#### Commercial
+### Manufacturing
 
-Offices, malls, hotels & fuel stations, slash operating costs and carbon with reliable clean power.
+[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Automotive & Tyres**Shed roofs, vehicle yards and customers who ask how green your power is.](https://arraysingenieria.com/solar-for-automotive-tyre-plants/)[**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**Plastics & Rubber**Moulding and extrusion lines where power is a cost in every part you sell.](https://arraysingenieria.com/solar-for-plastics-rubber/)[**Plywood & Wood Panels**Chippers, sanders and presses, with fire safety designed in from the start.](https://arraysingenieria.com/solar-for-plywood-wood-panels/)[**Pharma & Chemicals**Clean rooms and process plants with steady loads and crowded roofs.](https://arraysingenieria.com/solar-for-pharma-chemicals/)[**Paper & Packaging**Paper mills with their own turbines, and packaging units that buy every unit.](https://arraysingenieria.com/solar-for-paper-printing-packaging/)[**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)
 
-#### Industrial
+### Food and Farming
 
-Factories, smelters & manufacturing units, large rooftop and ground-mount systems built at scale.
+[**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Food, Drinks & FMCG**Packing lines, cold rooms and compressors under clean, wide roofs.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)[**Rice, Flour, Oil & Sugar**Mills that follow the harvest, and what to do with the sun in the off season.](https://arraysingenieria.com/solar-for-rice-flour-oil-sugar-mills/)[**Cold Storage**Compressors work hardest on the hottest days, and so do the panels.](https://arraysingenieria.com/solar-for-cold-storage/)[**Dairies & Milk Chilling**Milk arrives morning and evening. Solar and an ice bank do the work in between.](https://arraysingenieria.com/solar-for-dairies/)[**Farms, Poultry & Livestock**Fans, pumps and chillers, with PM-KUSUM dates that are about to pass.](https://arraysingenieria.com/solar-for-farms-agriculture/)
 
-#### Institutional
+### Buildings and Business
 
-Schools, hospitals & campuses, compliant, dependable solar that funds itself over time.
+[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)[**Offices, Malls & Showrooms**Air conditioning peaks in the afternoon, and so does the roof.](https://arraysingenieria.com/solar-for-offices-malls-retail/)[**Hotels & Resorts**Steady loads day and night, little roof, and guests who should not notice.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Petrol Pumps & EV Charging**Canopies in full sun, PESO's safety rules, and fast chargers that change the sums.](https://arraysingenieria.com/solar-for-petrol-pumps-ev-charging/)[**Data Centres & Telecom**Every roof unit gets used, and the rest has to come from outside.](https://arraysingenieria.com/solar-for-data-centres-telecom/)[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)
 
-#### Agriculture & Tea Estates
+### Public and Institutions
 
-Ground-mount plants for estates & agri-loads, proven across Assam's tea gardens.
+[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Schools & Universities**Long holidays decide the design, and the net meter makes them pay.](https://arraysingenieria.com/solar-for-schools-universities/)[**Government, PSU & Defence**RESCO or outright purchase, stricter module rules, and security at the gate.](https://arraysingenieria.com/solar-for-government-psu-defence/)[**Airports, Railways & Ports**Long roofs and spare land, with aviation, traction and marine rules on top.](https://arraysingenieria.com/solar-for-airports-railways-ports/)[**Temples & Trusts**Kitchens, guest houses and many meters, often paid for by a donor.](https://arraysingenieria.com/solar-for-temples-trusts/)[**Water & Sewage Works**Pumps that can wait for the sun, and reservoirs that store the result.](https://arraysingenieria.com/solar-for-water-utilities/)
 
-#### Government & PSU
+### Developers and EPC Companies
 
-Utility-scale & PSU projects (SECI, Tata Power EPC) executed exactly to specification.
+[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)
+
+[Take the Solar Questionnaire](https://arraysingenieria.com/solar-questionnaire/)[Solar by State](https://arraysingenieria.com/where-we-work/#states)
 
 Our work in the news
 
@@ -77,12 +79,12 @@ Our founder on national TV
 - [TVAaj Tak](https://arraysingenieria.com/recognition/#national-tv)
 - [TVIndia TV](https://arraysingenieria.com/recognition/#national-tv)
 
-### For homes & businesses
+## For factories and businesses
 
-Whether you want to cut a soaring household bill or take an entire factory off the grid in daytime, we right-size the system to your load, roof or land, and budget. Residential clients benefit from the PM Surya Ghar subsidy; commercial and industrial clients gain from accelerated depreciation and rapid 3–5 year paybacks.
+We size the plant to your load, your roof or land and your state's rules, and price it with and without a net meter. On our worked examples most plants pay back in about five to seven years before tax. A business that owns its plant can also claim depreciation at 40% a year on the written-down value.
 
-### For institutions & government
+## For institutions and government
 
-We deliver to the documentation, safety and compliance standards public projects demand, from schools and hospitals to large PSU and utility-scale parks such as the 300 MW SECI project at Koppal. Our ex-servicemen team is built for exactly this kind of disciplined, accountable execution.
+Public projects need documents as much as panels: approved module lists, test records, safety files and passes. We have worked to those standards on the 300 MW SECI project at Koppal and at Noida International Airport. Our site teams are led by ex-servicemen, who are used to exactly this kind of work.
 
-[Discuss Your Requirement](https://arraysingenieria.com/#contact)
+[Get a Free Solar Quote](https://arraysingenieria.com/free-solar-quote/)

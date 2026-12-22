@@ -2,7 +2,7 @@
 title: Accelerated Depreciation on Solar 2026 | Arrays Ingenieria
 description: A business that owns its solar plant can claim 40% depreciation on written-down value. How it works under the Income-tax Act, 2025, with an example.
 url: https://arraysingenieria.com/accelerated-depreciation-solar/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -22,12 +22,12 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 11 Oct 2026 · 3 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 3 min read
 
 **Key takeaways**
 
 - Solar power generating systems sit in the renewable-energy block of the depreciation schedule at **40% on the written-down value (WDV)**
-- The **Income-tax Act, 2025** applies from **1 April 2026**; the 40% rate for qualifying solar assets is reported to continue under it
+- The **Income-tax Act, 2025** applies from **1 April 2026**; the 40% rate for qualifying solar assets continues under section 33 and Appendix I of the Income-tax Rules, 2026
 - Only the **owner** of the plant claims it, which is why it matters for the CAPEX model and not for OPEX or PPA deals
 - An asset used for less than 180 days in its first year gets half the year's depreciation
 - On a Rs 1 crore plant, about Rs 78 lakh is written off in the first three full years
@@ -38,11 +38,11 @@ Depreciation is the deduction a business takes each year for the wear of an asse
 
 ## What changed in April 2026: the Income-tax Act, 2025
 
-India's new **Income-tax Act, 2025** replaced the 1961 Act from **1 April 2026**. It uses the idea of a "tax year" and renumbers the sections: the depreciation provision that was Section 32 now sits elsewhere in the new Act (reported as Section 34). Tax commentators report that the depreciation schedule for renewable-energy devices, including the 40% rate for qualifying solar assets, continues.
+India's new **Income-tax Act, 2025** replaced the 1961 Act from **1 April 2026**. It uses the idea of a "tax year" and renumbers the sections: the depreciation provision that was Section 32 is now **section 33**, and the rates sit in **Appendix I of the Income-tax Rules, 2026**. Renewable-energy devices, including the 40% rate for qualifying solar assets, carry over.
 
 **Confirm with your chartered accountant**
 
-The new Act's schedule, rules and transition provisions decide the exact block, rate and conditions for your assets. Matters for years before 1 April 2026 stay under the 1961 Act. Check your position before you rely on the figures in this guide.
+The new Act, its rules and transition provisions decide the exact block, rate and conditions for your assets. Commentators differ on how the concessional tax regimes and additional depreciation interact with it. Matters for years before 1 April 2026 stay under the 1961 Act. Check your position before you rely on the figures in this guide.
 
 ## Who can claim it
 
@@ -94,7 +94,7 @@ Solar power generating systems are in the renewable-energy block at 40% on the w
 
 Does accelerated depreciation continue under the Income-tax Act, 2025?
 
-The new Act applies from 1 April 2026, and commentators report that the 40% rate for qualifying solar assets continues under its depreciation schedule. Confirm the exact provision and conditions with your chartered accountant.
+Yes. The new Act applies from 1 April 2026: section 33 allows depreciation, and Appendix I of the Income-tax Rules, 2026 lists renewable-energy devices. Confirm the conditions for your company, especially under a concessional tax regime, with your chartered accountant.
 
 Can I claim depreciation on a solar plant under a PPA?
 
@@ -106,10 +106,12 @@ An asset put to use for less than 180 days in the year of acquisition gets only 
 
 ## Sources
 
+- [Income Tax Department: Income-tax Act, 2025, section 33, deduction for depreciation](https://www.incometaxindia.gov.in/w/section-33-187)
+- [Income Tax Department: Appendix I, Income-tax Rules, 2026, depreciation rates](https://www.incometaxindia.gov.in/w/new-appendix-i)
 - [Taxguru: Depreciation under the Income-tax Act, 2025](https://taxguru.in/income-tax/depreciation-income-tax-act-2025-section-34-rates-provisions.html)
 - [pv magazine India, 4 Sep 2025: GST on solar cells, modules cut to 5%](https://www.pv-magazine-india.com/2025/09/04/gst-on-solar-cells-modules-cut-to-5/)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 11 Oct 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -127,6 +129,6 @@ Keep Reading
 
 ## Related Guides
 
-[Tax: **GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 11 Oct 2026](https://arraysingenieria.com/gst-on-solar-india/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)
+[Tax: **GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/gst-on-solar-india/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

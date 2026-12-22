@@ -94,11 +94,11 @@ PAGES = {
         title="Awards, Client Certificates & ISO | Arrays Ingenieria",
         desc="Client appreciation from Jay Shree Tea, Super Smelters & Bharat Petroleum, ISO 9001, 14001 & 45001 certification and other recognition we have earned."),
     "industries.html": dict(path="/industries.html", crumb="Industries",
-        title="Solar for Industry, Tea Estates & Homes | Arrays Ingenieria",
-        desc="Solar power for every sector in India: factories, tea estates, commercial buildings, institutions, homes and government/PSU projects by Arrays Ingenieria."),
+        title="Solar for Every Industry in India | Arrays Ingenieria",
+        desc="Solar for 30 industries in India, from steel, textile and food plants to hospitals, schools and mines: plant size, site checks, costs and current rules."),
     "insights.html": dict(path="/insights.html", crumb="Insights",
         title="Solar Insights India 2026 | Arrays Ingenieria Guides",
-        desc="India's solar in 2026: 164 GW installed, ALMM List-II, GST cut to 5%, CAPEX vs OPEX, PM Surya Ghar, PM-KUSUM and solar for Assam tea estates."),
+        desc="India's solar in 2026: 180 GW installed, the December policy changes, ALMM List-II, GST at 5%, CAPEX vs OPEX, net metering, RCO and open access."),
     "service-ground-mount.html": dict(path="/service-ground-mount.html", crumb="Ground-Mount Solar",
         title="Ground-Mount Solar Power Plants | Arrays Ingenieria",
         desc="Utility and industrial ground-mount solar plants designed, built and commissioned across India by Arrays Ingenieria, from piling to grid connection."),
@@ -130,7 +130,9 @@ PAGES = {
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import (PROJECTS, FAQ, GLOSSARY, CLIENTS, LEADER_QUOTES, NATIONAL_FACTS, SCHEMES, TIMELINE,  # noqa: E402
                      PANCHAMRIT, PANCHAMRIT_URL, STATES, KOOMBER_ALBUM, BORPATRA_ALBUM, INSIGHTS, TRACK_RECORD)
-from articles import ARTICLES  # noqa: E402  long-form guides, one page each
+from articles import ARTICLES, IMG, S as ART_SRC  # noqa: E402  long-form guides, one page each
+import industries as IND  # noqa: E402  one page per industry
+import solar_data as SD  # noqa: E402  installed solar, city yields and the sizing sums
 import profile as PROFILE  # noqa: E402  founder & CEO profile page
 
 PAGES.update({
@@ -157,7 +159,7 @@ PAGES.update({
         desc="Arrays Ingenieria is an ex-servicemen-led MSME founded by Lt. Gen. A.R. Prasad (Retd): Olive Green to Go Green, a second innings of national service."),
     "solar-schemes-india.html": dict(path="/solar-schemes-india.html", crumb="Solar Schemes in India",
         title="Government Solar Schemes in India 2026 | Arrays Ingenieria",
-        desc="Solar schemes in India 2026: PM Surya Ghar, PM-KUSUM deadlines, ALMM List-II, GST at 5%, Assam tea-garden solar, depreciation and net metering."),
+        desc="Solar schemes in India, checked December 2026: PM Surya Ghar pause, PM-KUSUM dates, ALMM List-II, GST at 5%, depreciation, net metering and RCO."),
     "leadership.html": dict(path="/leadership.html", crumb="Message from the Leadership",
         title="Message from the Leadership | Arrays Ingenieria Solar",
         desc="A message from Lt. Gen. A.R. Prasad (Retd), AVSM, VSM, ADC, Ph.D, Chief Executive Officer of Arrays Ingenieria, the ex-servicemen-led solar MSME."),
@@ -184,6 +186,8 @@ for _p in PROJECTS:
 for _a in ARTICLES:
     PAGES[_a["file"]] = dict(path="/" + _a["file"], crumb=_a["short"], parent="insights", title=_a["seo_title"], desc=_a["desc"],
                              kind="article", published=_a["date"], modified=_a["updated"], section=_a["tag"])
+for _e in IND.INDUSTRIES:
+    PAGES[_e["file"]] = dict(path="/" + _e["file"], crumb=_e["short"], parent="industries", title=_e["title"], desc=_e["desc"], kind="industry")
 
 
 def write_page(fname, html_text):
@@ -1197,8 +1201,8 @@ def render_schemes():
     rows = "".join(f'<tr><th scope="row"><a href="#scheme-{art_slug(t)}">{esc(t)}</a></th><td>{esc(who)}</td><td>{esc(status)}</td><td><a href="{guide}">Guide</a></td></tr>'
                    for t, who, _p, _f, _s, _u, guide, status in SCHEMES)
     table = (f'<div class="cmp-wrap reveal" tabindex="0" role="region" aria-label="Schemes at a glance"><table class="cmp-table">'
-             f'<caption class="sr-only">Solar schemes and policies at a glance, October 2026</caption>'
-             f'<thead><tr><th scope="col">Scheme or policy</th><th scope="col">For</th><th scope="col">Status (Oct 2026)</th><th scope="col">In depth</th></tr></thead><tbody>{rows}</tbody></table></div>')
+             f'<caption class="sr-only">Solar schemes and policies at a glance, December 2026</caption>'
+             f'<thead><tr><th scope="col">Scheme or policy</th><th scope="col">For</th><th scope="col">Status (Dec 2026)</th><th scope="col">In depth</th></tr></thead><tbody>{rows}</tbody></table></div>')
     return (f'<nav class="sc-nav reveal" aria-label="Jump to a scheme">{nav}</nav>{table}'
             f'<div class="scheme-grid">' + "".join(cards) + "</div>")
 
@@ -1340,6 +1344,7 @@ BLOCKS = {
     "cm-showcase-home": lambda: render_cm_showcase(videos=False),
     "koomber-videos": render_koomber_videos,
     "press-official": render_official,
+    "industries": lambda: render_industry_grid(),
     "panchamrit": render_panchamrit,
 }
 
@@ -1876,7 +1881,7 @@ def render_insights_page():
     body = page_hero(img, "Industrial rooftop solar array installed by Arrays Ingenieria", "Solar Insights 2026",
                      'Solar Power in India, <span class="text-sun">Explained</span>',
                      f"{len(ARTICLES)} in-depth guides from our ex-servicemen-led engineering team on India's solar policy, taxes, schemes, standards "
-                     "and how to build a plant that pays back. Updated for October 2026, every figure linked to its source.", [("Insights", None)]) + f"""
+                     "and how to build a plant that pays back. Updated for December 2026, every figure linked to its source.", [("Insights", None)]) + f"""
 
 <section class="section" id="guides">
   <div class="container">{anchors}
@@ -2306,6 +2311,245 @@ def render_watch_page(w):
     return page_shell("gallery", body, w["poster"], w["name"], [video_ld(w)])
 
 
+# ------------------------------------------------------ industry pages ----
+SMALL_WORDS = {"a", "an", "the", "and", "or", "of", "for", "to", "in", "on", "with", "at", "by", "is", "than", "it", "not"}
+CHECKED = "2026-12-22"  # when the facts on the industry and state pages were last checked
+
+
+def tcase(s):
+    """Headings on the site use title style: 'Why solar suits a mine' -> 'Why Solar Suits a Mine'."""
+    words = s.split(" ")
+    return " ".join(w if (i and w.lower() in SMALL_WORDS) else w[:1].upper() + w[1:] for i, w in enumerate(words))
+
+
+def two_tone(s):
+    """Heading with its last two words in the brand gradient, like the hand-written pages."""
+    w = tcase(s).split(" ")
+    k = 2 if len(w) > 3 else 1
+    return " ".join(w[:-k]) + ' <span class="text-grad">' + " ".join(w[-k:]) + "</span>"
+
+
+def lakh(v, unit="units"):
+    if v >= 1e7:
+        return f"{v / 1e7:.1f} crore {unit}"
+    if v >= 1e5:
+        return f"{v / 1e5:.1f} lakh {unit}"
+    return f"{round(v, -3):,.0f} {unit}"
+
+
+def rs(lo, hi=None):
+    """Rs 88 lakh, Rs 5.6 to 5.9 crore, Rs 82,000: two figures are plenty for a planning number."""
+    def sig(v, div):
+        x = v / div
+        return f"{x:.0f}" if x >= 10 else f"{x:.1f}".rstrip("0").rstrip(".")
+    top = hi or lo
+    if top >= 1e7:
+        div, unit = 1e7, " crore"
+    elif top >= 1e5:
+        div, unit = 1e5, " lakh"
+    else:
+        return f"Rs {round(lo, -3):,.0f}"
+    a, z = sig(lo, div), sig(top, div)
+    return f"Rs {z}{unit}" if a == z else f"Rs {a} to {z}{unit}"
+
+
+def half(v):
+    """Payback to the nearest half year, as the sums are not better than that."""
+    x = round(v * 2) / 2
+    return f"{x:.0f}" if x == int(x) else f"{x:.1f}"
+
+
+LIMITS = {"cap": "the state's net-metering cap", "load": "the sanctioned load", "area": "the space available",
+          "daytime": "the daytime load", "units": "the units you use"}
+
+
+def example_cards(fit_args):
+    """The two-way worked example: with a net meter, and behind the meter without export. Sums in solar_data.fit()."""
+    r = SD.fit(**fit_args)
+    out = []
+    for key, title, sub in (("nm", "With a Net Meter", "Surplus goes to the grid and earns credit"),
+                            ("btm", "Behind the Meter", "No export: every unit is used on site")):
+        x = r[key]
+        share = round(x["share"] * 100)
+        lo, hi = x["cost_range"]
+        out.append(f"""<div class="ex-card"><h3>{title}</h3><p class="ex-sub">{sub}</p>
+        <p class="ex-size">{x["size"]:,.0f} <span>kWp</span></p><p class="ex-limit">Limited by {LIMITS[x["limit"]]}</p>
+        <p class="ex-share"><b>{share}%</b> of the year's units</p><div class="ex-meter" aria-hidden="true"><span style="width:{max(share, 1)}%"></span></div>
+        <div class="spec"><span>Yearly output</span><b>{lakh(x["gen"])}</b></div>
+        <div class="spec"><span>Cost before GST</span><b>{rs(lo, hi)}</b></div>
+        <div class="spec"><span>Saving in year one</span><b>{rs(x["saving"])}</b></div>
+        <div class="spec"><span>Simple payback</span><b>About {half(x["payback"])} years</b></div></div>""")
+    return '<div class="ex-grid reveal">' + "".join(out) + "</div>"
+
+
+def example_note(fit_args):
+    cost = fit_args.get("cost_per_kwp", 48000)
+    who = "The extra cost applies to both plants here, because a public owner needs listed cells either way." if fit_args.get("public") else \
+          "A private plant that exports nothing does not need them."
+    return (f"We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs {cost:,} per kWp before GST, plus Rs 8,000 to 11,000 "
+            f"per kWp for modules with listed Indian cells. {who} Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday "
+            "output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. "
+            "Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.")
+
+
+def src_list(keys):
+    return [IND.SRC.get(k) or ART_SRC[k] for k in keys]
+
+
+def link_list(files):
+    return "".join(f'<li><a href="{f}">{esc(page_label(f))}</a></li>' for f in files if f in PAGES)
+
+
+def more_block(cols):
+    """Three short lists of links at the foot of an industry or state page."""
+    return '<div class="more-grid">' + "".join(f"<div><h3>{h}</h3><ul>{links}</ul></div>" for h, links in cols if links) + "</div>"
+
+
+def faq_ld(faq):
+    plain = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t))
+    return {"@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in faq]}
+
+
+def faq_list(faq):
+    return '<div class="faq-list reveal">' + "".join(
+        f'<details class="faq"><summary>{esc(q)}</summary><div class="faq-a">{a}</div></details>' for q, a in faq) + "</div>"
+
+
+def rule_list(rules):
+    return '<dl class="rule-list reveal">' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rules) + "</dl>"
+
+
+def state_page(name):
+    return "solar-epc-" + art_slug(name) + ".html"
+
+
+def industry_key(e):
+    return e["file"][len("solar-for-"):-len(".html")]
+
+
+def render_industry_page(e):
+    img, alt = IMG[e["hero"]]
+    group = dict(IND.GROUPS)[e["group"]]
+    spec = "".join(f'<div class="spec"><span>{k}</span><b>{v}</b></div>' for k, v in e["glance"])
+    why_h, paras = e["why"]
+    quiz = f"/solar-questionnaire/?sector={industry_key(e)}"
+    ex = e.get("example")
+    example = ""
+    if ex:
+        example = f"""
+<section class="section" id="example">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Worked Example</span><h2>{two_tone(ex["who"])}</h2><p>{ex["text"]}</p></div>
+    {example_cards(ex["fit"])}
+    <div class="ex-notes reveal"><p class="ex-take"><b>What this shows.</b> {ex["take"]}</p>
+    <details class="ex-how"><summary>How we worked it out</summary><p>{example_note(ex["fit"])}</p></details></div>
+    <div class="section-cta reveal"><a class="btn btn--sun" href="{quiz}">Check Your Own Site {ARROW_SVG}</a><a class="btn btn--outline" href="free-solar-quote.html">Get a Free Quote</a></div>
+  </div>
+</section>"""
+    for i, key in enumerate(("table", "table2")):
+        if e.get(key):
+            head, text, cols, rows = e[key]
+            example += f"""
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head center reveal"><h2>{two_tone(head)}</h2><p>{text}</p></div>{art_block(("table", tcase(head), cols, rows))}
+  </div>
+</section>"""
+    text, files = e["work"]
+    own = not re.match(r"No |Our closest", text)
+    cases = "".join(case_card(next(p for p in PROJECTS if p["file"] == f), i) for i, f in enumerate(files))
+    published = ""
+    if e["published"]:
+        items = "".join(f'<li>{t} <a href="{src_list([k])[0][1]}" target="_blank" rel="noopener">Source</a></li>' for t, k in e["published"])
+        published = f"""
+<section class="section section--soft">
+  <div class="container narrow">
+    <div class="section-head center reveal"><span class="eyebrow">Published Examples</span><h2>What Others <span class="text-grad">Have Built</span></h2><p>These are other companies' projects, taken from published reports. We did not build them.</p></div>
+    <ul class="pub-list reveal">{items}</ul>
+  </div>
+</section>"""
+    sources = list(e["sources"]) + (["ci_price", "dcr_gap"] if ex else [])
+    seen, uniq = set(), []
+    for k in sources:
+        if k not in seen:
+            seen.add(k)
+            uniq.append(k)
+    srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in src_list(uniq))
+    body = page_hero(img, alt, f"Industries · {group}", e["h1"], e["lead"], [("Industries", "industries.html"), (e["short"], None)]) + f"""
+<section class="section">
+  <div class="container detail-grid">
+    <div class="detail-body reveal">
+      <h2>{tcase(why_h)}</h2>
+      {"".join(f"<p>{p}</p>" for p in paras)}
+    </div>
+    <aside class="detail-aside reveal" data-d="1">
+      <div class="aside-card"><h3 class="aside-h">At a Glance</h3>{spec}</div>
+      <div class="aside-card cta"><h3 class="aside-h">What Size Suits You?</h3><p>Answer a few questions about your site. You get a plant size and a list of papers at once.</p><a class="btn btn--sun" href="{quiz}">Start the Questionnaire</a></div>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">On Site</span><h2>{two_tone(e.get("site_heading", "What we check before we design"))}</h2></div>
+    <div class="pd-grid">{"".join(f'<div class="pd-card reveal" data-d="{i % 3}"><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(e["site"]))}</div>
+  </div>
+</section>
+{example}
+
+<section class="section section--soft">
+  <div class="container narrow">
+    <div class="section-head center reveal"><span class="eyebrow">Rules, December 2026</span><h2>Rules That <span class="text-grad">Affect You</span></h2></div>
+    {rule_list(e["rules"])}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Our Work</span><h2>{'What We Have <span class="text-grad">Built Here</span>' if own else 'Our Closest <span class="text-grad">Work So Far</span>'}</h2><p>{text}</p></div>
+    <div class="case-grid">{cases}</div>
+    <div class="section-cta reveal"><a class="btn btn--outline" href="projects.html">All Projects {ARROW_SVG}</a></div>
+  </div>
+</section>
+{published}
+
+<section class="section{"" if e["published"] else " section--soft"}">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>Questions We <span class="text-grad">Are Asked</span></h2></div>
+    {faq_list(e["faq"])}
+  </div>
+</section>
+
+<section class="section{" section--soft" if e["published"] else ""}">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Read Next</span><h2>Guides, Industries <span class="text-grad">and States</span></h2></div>
+    {more_block([("Guides", link_list(e["guides"])), ("Similar industries", link_list(e["related"]) + '<li><a href="industries.html">All industries</a></li>'),
+                 ("State by state", link_list([state_page(s) for s in e["states"]]) + '<li><a href="where-we-work.html#states">Every state and union territory</a></li>')])}
+    <div class="src-block"><h3 id="sources">Sources</h3><ol class="art-sources">{srcs}</ol>
+    <p class="art-disclaimer">For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked {fmt_date(CHECKED)}.</p></div>
+  </div>
+</section>"""
+    name = html.unescape(re.sub(r"<[^>]+>", "", e["h1"]))
+    ld = [{"@context": "https://schema.org", "@type": "Service", "name": name, "serviceType": "Solar EPC, installation and commissioning",
+           "description": e["desc"], "url": SITE_URL + page_url(e["file"]), "image": f"{SITE_URL}/{img}",
+           "areaServed": {"@type": "Country", "name": "India"},
+           "audience": {"@type": "BusinessAudience", "audienceType": e["short"]}},
+          faq_ld(e["faq"])]
+    return page_shell("industries", body, img, alt, ld)
+
+
+def render_industry_grid():
+    """The hub on /industries/: every sector, grouped, each card a link."""
+    icon = lambda k: f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{IND.ICONS[k]}</svg>'
+    out = ['<nav class="sc-nav" aria-label="Industry groups">' + "".join(f'<a href="#{k}">{esc(n)}</a>' for k, n in IND.GROUPS) + "</nav>"]
+    for k, n in IND.GROUPS:
+        items = ([IND.TEA] if k == "food" else []) + [e for e in IND.INDUSTRIES if e["group"] == k]
+        out.append(f'<section class="ind-group" id="{k}"><h3>{esc(n)}</h3><div class="ind-grid">' + "".join(
+            f'<a class="ind-card" href="{e["file"]}"><span class="ic">{icon(e["icon"])}</span><span><b>{esc(e["short"])}</b><span>{e["card"]}</span></span></a>' for e in items) + "</div></section>")
+    return "\n".join(out)
+
+
 def write_generated_pages():
     for w in WATCH:
         write_page(w["file"], render_watch_page(w))
@@ -2313,6 +2557,8 @@ def write_generated_pages():
         write_page(p["file"], render_project_page(p))
     for a in ARTICLES:
         write_page(a["file"], render_article_page(a))
+    for e in IND.INDUSTRIES:
+        write_page(e["file"], render_industry_page(e))
     write_page(PROFILE.FILE, render_profile_page())
     for fname, render in (("free-solar-quote.html", render_quote_page), ("faq.html", render_faq_page), ("solar-glossary.html", render_glossary_page), ("insights.html", render_insights_page),
                           ("clients.html", render_clients_page)):

@@ -2,7 +2,7 @@
 title: PM-KUSUM Scheme 2026: Deadlines | Arrays Ingenieria
 description: PM-KUSUM in 2026: solar plants on farmland, solar pumps and feeder solarisation, the support on offer, the extended deadlines and the proposed 2.0.
 url: https://arraysingenieria.com/pm-kusum-scheme/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -22,14 +22,14 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 11 Oct 2026 · 3 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 3 min read
 
 **Key takeaways**
 
 - **Component A:** grid-connected solar plants of 500 kW to 2 MW on farmers' land, with the power bought by the DISCOM
 - **Component B:** standalone solar pumps for farms off the grid, with central and state support
 - **Component C:** solarising existing grid-connected pumps, individually or by whole agricultural feeders
-- 2026: financial closure for Components A and C extended to **30 November 2026**; completion by **31 March 2027**, with no further extension
+- Financial closure for Components A and C must be done by **31 December 2026**, the latest extension; completion by **31 March 2027**
 - A **PM-KUSUM 2.0** with a dedicated agri-PV component has been announced but not yet launched
 
 ## What PM-KUSUM is
@@ -56,15 +56,15 @@ PM-KUSUM timelines as revised in 2026
 
 | Milestone | Applies to | Date |
 | --- | --- | --- |
-| Financial closure | Components A and C | 30 November 2026 (extended from 30 September 2026) |
+| Financial closure | Components A and C | 31 December 2026 (extended from 30 November by MNRE on 25 November 2026) |
 | Completion (commissioning) | Projects with PPA signed or NTP issued on or before 31 December 2025 | 31 March 2027; no further extension, per MNRE |
 | Commissioning, individual pumps | Component B and Component C (individual pump solarisation) | 30 September 2026 under the March 2026 revision; check for later updates |
 
-The extension of financial closure was granted because developers had trouble getting loans appraised and sanctioned in time. MNRE has said there will be no extension of the completion deadline beyond 31 March 2027, so projects that are not under construction by early 2027 are at real risk.
+The date has moved more than once in 2026 because developers had trouble getting loans appraised and sanctioned in time. The completion date has not moved: 31 March 2027. Projects that are not under construction by early 2027 are at real risk. The November notification also changed how central support is released for feeder-level projects, so read it with your lender.
 
 ## What is next: PM-KUSUM 2.0
 
-The Union Minister for New and Renewable Energy has said a **PM-KUSUM 2.0** will follow, with a dedicated component of about **10 GW for agri-photovoltaics** (solar panels raised above crops so that farming and generation share the same land). When this guide was checked the new scheme had not been formally notified, so its support levels and eligibility are not yet known.
+The Union Minister for New and Renewable Energy has said a **PM-KUSUM 2.0** will follow, with a dedicated component of about **10 GW for agri-photovoltaics** (solar panels raised above crops so that farming and generation share the same land). When we checked on 22 December 2026 we had found no Cabinet approval or notification, so its support levels and eligibility are not yet known.
 
 ## Building a Component A or feeder plant: what matters on site
 
@@ -88,7 +88,7 @@ Grid-connected solar plants of 500 kW to 2 MW on farmers' land, with the power b
 
 What is the last date for PM-KUSUM projects?
 
-Financial closure for Components A and C has been extended to 30 November 2026, and completion is due by 31 March 2027 for projects with PPA or NTP by 31 December 2025, with no further extension.
+Financial closure for Components A and C must be achieved by 31 December 2026, and completion is due by 31 March 2027 for projects with PPA or NTP by 31 December 2025.
 
 How much subsidy is there on a solar pump?
 
@@ -96,15 +96,16 @@ Central support is 30% of the benchmark cost (50% in the North-East, hill states
 
 Has PM-KUSUM 2.0 been launched?
 
-It has been announced, with about 10 GW for agri-photovoltaics, but it had not been formally notified when this guide was checked.
+It has been announced, with about 10 GW for agri-photovoltaics, but we had found no Cabinet approval or notification when we checked on 22 December 2026.
 
 ## Sources
 
 - [PIB, 6 Aug 2024: PM-KUSUM](https://pib.gov.in/PressReleasePage.aspx?PRID=2042069)
 - [Renewable Watch, 31 Mar 2026: MNRE extends timelines for projects under PM-KUSUM](https://renewablewatch.in/2026/03/31/mnre-extends-timelines-for-projects-under-pm-kusum-scheme/)
-- [Energetica India: MNRE extends PM-KUSUM financial closure deadline to 30 November](https://energetica-india.net/news/mnre-extends-pm-kusum-financial-closure-deadline-to-nov-30)
+- [SolarQuarter, 28 Nov 2026: PM-KUSUM financial closure extended to 31 December 2026](https://solarquarter.com/2026/11/28/mnre-extends-pm-kusum-financial-closure-deadline-to-december-31-2026-sets-final-project-completion-date-for-march-2027/)
+- [Energetica India: MNRE extends PM-KUSUM financial closure deadline to December 31](https://www.energetica-india.net/news/mnre-extends-pm-kusum-financial-closure-deadline-to-december-31)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 11 Oct 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -122,6 +123,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What List-I and List-II mean, which projects they bind, the exemptions, and how to stay compliant.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Schemes: **PM Surya Ghar: Muft Bijli Yojana 2026: Subsidy, Eligibility and How to Apply**India's rooftop solar scheme for homes: up to Rs 78,000 central subsidy, support for housing societies, low-cost loans and the national portal. What you get, who qualifies, and the steps from application to subsidy.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
+[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Schemes: **PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply**India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. New applications were paused on 18 December 2026, when active applications reached one crore. What you get, where the scheme stands, and what to do while you wait.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

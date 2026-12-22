@@ -2,7 +2,7 @@
 title: Solar for Assam Tea Estates: 2026 Guide | Arrays Ingenieria
 description: Why Assam's tea estates are going solar: the 2026 policy, the 5% land rule, DG synchronisation, APDCL approvals and lessons from our tea plants.
 url: https://arraysingenieria.com/solar-for-assam-tea-estates-guide/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -22,7 +22,7 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 11 Oct 2026 · 3 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 3 min read
 
 **Key takeaways**
 
@@ -51,11 +51,11 @@ By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/)
 
 In September 2026 the Chief Minister, Dr Himanta Biswa Sarma, wrote that tea garden owners may use up to **5% of their land** for solar generation, as part of the state's goal of **6,000 MW of installed green energy capacity by 2030**. The state's solar promotion policy targets about **3,500 MW of solar by 2030**, with a push for rooftop plants and agri-voltaics, and caps solar on tea-garden land at 5% of the landholding.
 
-Assam's clean-energy policy for industry has also offered tea, coffee and rubber units buying power from APDCL features such as **annual energy banking**, so that surplus solar from the lean months can be drawn in the busy season, with grid-connected rooftop plants capped at 1,000 kW per location under that policy.
+The **Assam Integrated Clean Energy Policy, 2025** gives tea, coffee and rubber consumers of APDCL two useful terms: grid-connected rooftop plants of up to **1,000 kW (AC) per location**, and **annual energy banking**, so that surplus solar from the lean months can be drawn in the busy season.
 
-**Check the current notification**
+**Net metering in Assam is under review**
 
-Several Assam policies and orders apply, and their names and terms have changed over time. Confirm the current banking, capacity and approval rules with APDCL and the Assam Electricity Regulatory Commission before fixing a design.
+APDCL has asked the Assam Electricity Regulatory Commission to limit net metering to homes of up to 10 kW. While that petition is pending, the Commission's interim order of 5 August 2026 tells APDCL to keep processing rooftop applications under the existing net-metering rules. Confirm the position with APDCL before fixing a design, and size the plant so that it still pays if exports earn less.
 
 ## Designing for the plucking season
 
@@ -128,12 +128,14 @@ Most estates we work with install between about 200 kWp and 600 kWp, sized to th
 ## Sources
 
 - [Himanta Biswa Sarma, Rewriting Assam's Energy Future, 22 Sep 2026](https://himantabiswa.substack.com/p/rewriting-assams-energy-future)
+- [APDCL: Assam Integrated Clean Energy Policy, 2025 (PDF)](https://www.apdcl.org/website/docs/acts_and_rules/Assam_%20ICEP_2025.pdf)
+- [SolarQuarter, 11 Aug 2026: AERC directs APDCL to continue rooftop applications under existing net-metering rules](https://solarquarter.com/2026/08/11/aerc-directs-apdcl-to-continue-rooftop-solar-applications-under-existing-net-metering-rules-in-assam/)
 - [Down To Earth: Assam targets 3,500 MW solar surge](https://www.downtoearth.org.in/renewable-energy/assam-targets-3500-mw-solar-surge-with-strong-push-for-rooftop-and-agri-voltaics)
 - [The Statesman: Use of solar power in Assam's tea gardens](https://www.thestatesman.com/supplements/north/use-of-solar-power-in-assams-tea-gardens-1503403895.html)
 - [The Sentinel: Himanta Biswa Sarma inaugurates 595 kWp solar plant at Koomber Tea Estate](https://www.sentinelassam.com/breakingnews/assam-himanta-biswa-sarma-inaugurates-595-kwp-solar-plant-at-koomber-tea-estate)
 - [Hub Network: Assam tea garden gets 450 kWp solar plant](https://hubnetwork.in/assam-tea-garden-gets-450-kwp-solar-plant-as-clean-energy-push-gathers-pace/)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 11 Oct 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -151,6 +153,6 @@ Keep Reading
 
 ## Related Guides
 
-[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Grid & Regulation: **Net Metering in India (2026): Net Billing, Gross Metering, ToD Tariffs and the Draft 2026 Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the draft 2026 amendments, and the step-by-step approval process.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/net-metering-india/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
+[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/net-metering-india/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

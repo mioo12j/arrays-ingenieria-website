@@ -1,8 +1,8 @@
 ---
 title: ALMM List-II for Solar Cells 2026 | Arrays Ingenieria
-description: Since 1 June 2026, projects under MNRE's ALMM order need List-I modules made with List-II cells. Who it covers, exemptions and how to comply.
+description: ALMM List-II binds net-metering and open-access solar plants commissioned after 31 December 2026. Who is exempt, captive plants, and how to comply.
 url: https://arraysingenieria.com/almm-list-ii-solar-cells/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -10,26 +10,29 @@ Guide · Policy
 
 # ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells
 
-MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What List-I and List-II mean, which projects they bind, the exemptions, and how to stay compliant.
+MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.
 
 On this page
 
 - What ALMM is and why it exists
 - List-I and List-II side by side
-- Which projects must comply
+- Does List-II apply to your plant?
+- If your project will miss 31 December 2026
 - What it means for price and supply
 - How to check compliance before you order
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 11 Oct 2026 · 3 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 4 min read
 
 **Key takeaways**
 
 - ALMM List-I covers solar **modules**; List-II, for solar **cells**, applies from **1 June 2026**
 - Covered projects must use List-I modules that are themselves made with List-II cells
-- Projects whose bid deadline fell on or before the amendment are exempt from the cell requirement; net-metering and open-access projects commissioned before 1 June 2026 were exempted too
-- MNRE has signalled a third list, for wafers, later in the decade (reported for June 2028)
+- Net-metering and open-access plants commissioned by **31 December 2026** may use modules with other cells; plants commissioned later need List-II cells. MNRE's memorandum of **16 December 2026** gives no blanket extension
+- Investments already made can be protected case by case: applications close on **15 January 2027**
+- Private **behind-the-meter** plants used only for captive consumption are outside both lists
+- A third list, for ingots and wafers, applies from 1 June 2028
 - Ask for the ALMM listing, the model number and the cell source in writing before you order modules
 
 ## What ALMM is and why it exists
@@ -46,31 +49,46 @@ The ALMM lists in 2026
 | --- | --- | --- | --- |
 | List-I | Solar PV modules (model and factory) | 2021 (original order of 2019) | Use only modules from List-I |
 | List-II | Solar PV cells (manufacturer and factory) | 1 June 2026 | Use List-I modules made with List-II cells |
-| List-III (signalled) | Wafers | Reported for June 2028; not yet in force | Watch for MNRE's notification |
+| List-III | Ingots and wafers | 1 June 2028, per MNRE's March 2026 amendment | Plan for it in projects due for commissioning from mid-2028 |
 
 In practice List-II means that a covered project needs modules whose **cells were also made in an ALMM-listed Indian factory**. A module assembled in India from imported cells stays on List-I but no longer satisfies a project that needs List-II cells.
 
-## Which projects must comply
+## Does List-II apply to your plant?
 
-The order applies to projects set out in it, chiefly:
+MNRE's office memorandum of **16 December 2026** settled the position for the plants most businesses build. The test is the date of **commissioning**, not the date of the order.
 
-- Government and government-assisted projects, including those under central schemes
-- Projects selling power to the government or to DISCOMs, such as plants built under central or state tenders
-- Projects under schemes that require it, such as PM-KUSUM and PM Surya Ghar (which already insist on domestic-content modules)
-- Net-metering and open-access projects, which MNRE has brought within the order's scope, subject to the exemptions below
+ALMM lists by type of plant, after the December 2026 memorandum
 
-### The exemptions
+| Your plant | List-I modules | List-II cells |
+| --- | --- | --- |
+| Net-metering or open-access plant commissioned on or before 31 December 2026 | Yes | No |
+| Net-metering or open-access plant commissioned after 31 December 2026 | Yes | Yes, unless you hold a protection certificate (see below) |
+| Behind-the-meter plant used only for captive consumption, private owner | No | No |
+| Behind-the-meter plant of a government body or public sector enterprise, commissioned after 31 December 2026 | Yes | Yes |
+| PM Surya Ghar and PM-KUSUM systems | Yes | Yes: these schemes ask for Indian cells (DCR) |
+| Projects bid out by government agencies, last bid date on or before 31 August 2025 | Yes | No |
 
-- Projects whose **bid submission deadline was on or before the date of the List-II amendment** are excused from the cell requirement, though they still need List-I modules.
-- Net-metering and open-access projects **commissioned before 1 June 2026** were exempt from sourcing List-II cells.
+**"Net metering" is read widely**
 
-**Purely private captive plants**
+In the memorandum the term includes gross metering, net billing, net feed-in, group net metering and virtual net metering. It does not include behind-the-meter plants, which send nothing to the grid.
 
-Whether a privately funded captive plant must use ALMM modules depends on how it connects and sells power, and on your state's rules. Many clients choose ALMM equipment anyway for quality and future flexibility. Check the position for your project before ordering.
+## If your project will miss 31 December 2026
+
+There is no general extension. MNRE has opened a limited, case-by-case route for owners who had already committed money:
+
+- Projects with **all modules installed** by 31 December 2026 can seek protection.
+- Other **open-access** projects need all modules at the site and two of these three: possession of the land, financial closure, connectivity.
+- Other **net-metering** projects need a metering application on record, with the modules procured and paid for.
+- Applications go through the **NISE portal by 15 January 2027**, with documents.
+- The relief is short: for net-metering projects it cannot run beyond **31 March 2027**. The certificate states the date that applies to you.
+
+**Read the memorandum before you order**
+
+This is our summary of the memorandum and press reports on it, checked on 22 December 2026. The memorandum itself, linked under Sources, decides. If your plant will be commissioned in 2027 on net metering or open access, specify List-II cells now.
 
 ## What it means for price and supply
 
-Indian cell capacity is growing quickly but is smaller than module capacity, so modules with domestic cells (often called DCR modules) carry a premium over modules with imported cells. Lead times can also be longer in peak months.
+Cell capacity on List-II has grown to about 45 GW, but it is still smaller than module capacity, so modules with domestic cells (often called DCR modules) carry a premium over modules with imported cells. Lead times can also be longer in peak months.
 
 Plan for it: fix the module specification at the design stage, get written confirmation of the ALMM listing and cell source from the supplier, and lock delivery dates into the project schedule.
 
@@ -90,11 +108,19 @@ Arrays Ingenieria does not manufacture modules or inverters. On CAPEX projects w
 
 What is ALMM List-II?
 
-The list of approved solar cell manufacturers, added to MNRE's ALMM Order 2019. From 1 June 2026 covered projects must use List-I modules that are made with List-II cells.
+The list of approved solar cell manufacturers, added to MNRE's ALMM Order 2019. From 1 June 2026 covered projects must use List-I modules that are made with List-II cells. Net-metering and open-access plants commissioned on or before 31 December 2026 are exempt from the cell requirement.
 
 Is ALMM mandatory for rooftop solar?
 
-It is mandatory for projects covered by the order, including scheme-backed rooftop solar such as PM Surya Ghar. For other rooftop plants it depends on the connection and the state rules; many owners choose ALMM equipment anyway.
+Yes, if the plant is on net metering, net billing or gross metering, or was built under a scheme such as PM Surya Ghar. A private behind-the-meter plant that uses all its power on site is outside the lists, though many owners choose ALMM equipment anyway.
+
+Has the ALMM List-II deadline been extended beyond 31 December 2026?
+
+No. MNRE's memorandum of 16 December 2026 gives no blanket extension. Owners who had already committed money can apply for case-by-case protection on the NISE portal by 15 January 2027.
+
+Does ALMM apply to a captive solar plant in a factory?
+
+Not if the plant is behind the meter, privately owned and used only for the factory's own consumption. If it is connected under net metering or open access, both lists apply once it is commissioned after 31 December 2026.
 
 What are DCR modules?
 
@@ -102,15 +128,19 @@ Domestic Content Requirement modules: modules made with Indian cells. Schemes su
 
 Will there be an ALMM list for wafers?
 
-MNRE has signalled a List-III for wafers, reported for June 2028. It is not yet in force; watch for the notification.
+Yes. MNRE's March 2026 amendment adds List-III for ingots and wafers, with effect from 1 June 2028.
 
 ## Sources
 
+- [MNRE Office Memorandum No. 283/80/2026-GRID SOLAR, 16 December 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/73b53fd0821e88221b88f0d1e32eb0e8.pdf)
+- [PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions](https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/)
+- [Kalinga TV: India enforces domestic solar cell rules from 1 January 2027](https://kalingatv.com/business/india-enforces-domestic-solar-cell-rules-from-jan-1-2027/)
+- [SolarQuarter, 20 Jul 2026: ALMM List-II relief for net-metering and open-access projects until 31 December 2026](https://solarquarter.com/2026/07/20/mnre-extends-almm-list-ii-relief-for-net-metering-and-open-access-solar-projects-until-december-31-2026/)
 - [PIB: MNRE amends the ALMM Order 2019 (List-II for solar cells)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082901)
-- [China Briefing: An investor's guide to solar manufacturing in India](https://www.china-briefing.com/china-outbound-news/an-investors-guide-to-solar-manufacturing-in-india)
-- [Energetica India: Union Budget 2025-26 cuts duty on solar cells and modules to 20%](https://www.energetica-india.net/news/union-budget-2025-26-solar-cells-and-modules-duty-cut-to-20-percent)
+- [PIB, March 2026: ALMM List-III for ingots and wafers](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241551&reg=48&lang=2)
+- [Mercom India: Cell manufacturing capacity under ALMM List-II grows to 45 GW](https://www.mercomindia.com/solar-cell-manufacturing-capacity-under-almm-ii-grows-to-45-gw)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 11 Oct 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -128,6 +158,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **Solar Import Duty in India (2026): Customs on Modules and Cells, and What Budget 2026-27 Changed**Customs duty on imported solar equipment was restructured in Budget 2025-26 and adjusted again in Budget 2026-27. The rates, the reasoning, and how they shape module prices and your choice of supplier.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-import-duty-india/)[Schemes: **PM Surya Ghar: Muft Bijli Yojana 2026: Subsidy, Eligibility and How to Apply**India's rooftop solar scheme for homes: up to Rs 78,000 central subsidy, support for housing societies, low-cost loans and the national portal. What you get, who qualifies, and the steps from application to subsidy.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)[Standards & Safety: **Solar Quality and Safety Norms in India (2026): BIS, the Quality Control Order, CEA and CEIG**What makes a solar plant compliant in 2026: the BIS Quality Control Order for modules, inverters and batteries, the standards each component should meet, the Electrical Inspector's approval, and site safety.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-quality-standards-bis-cea/)
+[Policy: **Solar Policy Update, December 2026: What Changed and What to Do Before 1 January 2027**ALMM List-II now binds net-metered and open-access plants, PM Surya Ghar has paused new applications, and a revised draft would ask for batteries with rooftop solar. What changed in the last month, who it affects, and what to do at each stage of a project.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-policy-update-december-2026/)[Policy: **Solar Import Duty in India (2026): Customs on Modules and Cells, and What Budget 2026-27 Changed**Customs duty on imported solar equipment was restructured in Budget 2025-26 and adjusted again in Budget 2026-27. The rates, the reasoning, and how they shape module prices and your choice of supplier.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-import-duty-india/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/net-metering-india/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

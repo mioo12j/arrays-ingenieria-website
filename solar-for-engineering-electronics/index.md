@@ -1,0 +1,203 @@
+---
+title: Solar for Engineering & Cable Factories | Arrays Ingenieria
+description: Rooftop solar for machine shops, fabrication, electronics and cable factories: size, power factor, Sundays, skylights and our 1.2 MWp Apar plant.
+url: https://arraysingenieria.com/solar-for-engineering-electronics/
+last_updated: 2026-12-22
+source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
+---
+
+Industries · Manufacturing
+
+# Solar for Engineering, Electronics and Cable Factories
+
+Machine shops, fabrication yards and appliance makers mostly work in daylight. That makes them some of the easiest sites to size well.
+
+## Why Solar Suits an Engineering Unit
+
+A single-shift machine shop uses most of its power between 9 am and 6 pm, which is when the panels work. In our example a net-metered plant covers 73% of the year's units. A mill that runs all night would struggle to pass 20%.
+
+Published results agree. KHS Machinery meets 65% of its needs from its roof. Lohia Corp has 2.7 MW across its plants in Uttar Pradesh and expects to save Rs 2.8 crore a year.
+
+Cable, electronics and appliance makers sit in between. Extruders, ovens and conditioned rooms run longer hours, so more of the output is used on site and less depends on export rules.
+
+### At a Glance
+
+Load: **One or two shifts, strong by day**
+
+Best place: **Sheet roofs over crane bays**
+
+Watch for: **Power factor, Sundays, skylights**
+
+Our record: **Apar Industries, A K Automatics**
+
+### What Size Suits You?
+
+Answer a few questions about your site. You get a plant size and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=engineering-electronics)
+
+On Site
+
+## What We Check Before We Design
+
+### Power factor
+
+Solar supplies active power only, so the grid's share of your load shows a lower power factor. We set the inverters or the capacitor bank to hold it, or a penalty eats into the saving.
+
+### Sundays and shutdowns
+
+Fifty to sixty idle days a year waste output unless you can export it. This one fact often decides the size.
+
+### Skylights
+
+Sheet roofs have translucent strips that will not hold a person. We fit mesh below them and walkways around them before other work begins.
+
+### Overhead cranes
+
+Long-travel cranes load the same columns as the roof. The structure is checked for both together.
+
+### Sensitive machines
+
+CNC and electronics lines dislike high voltage. We set the inverter limits and check the transformer tap.
+
+### Roof traffic
+
+Fans, ducts and lights need servicing. We leave clear paths so your maintenance team never has to step on a module.
+
+Worked Example
+
+## A Machine Shop on a Day Shift
+
+It buys 50,000 units a month at Rs 8.50 and works 26 days. It has 3,000 square metres of usable roof and a 350 kW sanctioned load, with net metering capped at 500 kW.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+350 kWp
+
+Limited by the sanctioned load
+
+**73%** of the year's units
+
+Yearly output: **4.4 lakh units**
+
+Cost before GST: **Rs 2 to 2.1 crore**
+
+Saving in year one: **Rs 37 lakh**
+
+Simple payback: **About 5.5 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+255 kWp
+
+Limited by the daytime load
+
+**46%** of the year's units
+
+Yearly output: **3.2 lakh units**
+
+Cost before GST: **Rs 1.2 crore**
+
+Saving in year one: **Rs 23 lakh**
+
+Simple payback: **About 5.5 yearsWhat this shows.** Here net metering earns its place: it carries Sunday's output into the working week and lifts the solar share from under half to nearly three quarters.
+
+How we worked it out
+
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=engineering-electronics)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Rules, December 2026
+
+## Rules That Affect You
+
+Sanctioned load
+
+In most states a net-metered plant cannot exceed it. Raising the load lets you build more but also raises your fixed charges, so compare the two.
+
+Storage proposal
+
+A draft of November 2026 would ask for storage with rooftop systems above a threshold from April 2027. It is not final. We leave space and cable routes for a battery.
+
+Electrical inspector
+
+Each state sets the size above which its inspector must approve the plant. We prepare the drawings and test reports.
+
+Our Work
+
+## What We Have Built Here
+
+At Apar Industries, Jharsuguda we installed and commissioned 1.2 MWp on the roof, with skylight mesh and electrical inspector approval. At A K Automatics, Rohtak we installed 531 kWp.
+
+[Industrial · Rooftop I&C: **Apar Industries, Jharsuguda: 1.2 MWp Rooftop Solar I&C**1.2 MWp (1203 kWp) · Jharsuguda, OdishaRead the case study](https://arraysingenieria.com/project-apar-industries-jharsuguda-1-2mwp-rooftop-solar/)[Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)[Industrial · Rooftop I&C: **Balaji Action Buildwell, Sitarganj: Solar I&C, BOS and Civil Works**4000.32 kWp project (as described in the BOS order) · Sitarganj, UttarakhandRead the case study](https://arraysingenieria.com/project-balaji-action-sitarganj-4mwp-solar/)
+
+[All Projects](https://arraysingenieria.com/projects/)
+
+Published Examples
+
+## What Others Have Built
+
+These are other companies' projects, taken from published reports. We did not build them.
+
+- Lohia Corp has 2.7 MW on its roofs in Uttar Pradesh and expects to save Rs 2.8 crore a year. [Source](https://www.mercomindia.com/machinery-manufacturer-lohia-to-save-%E2%82%B928-million-a-year-by-going-solar)
+- Canbara Industries in Maharashtra expects 1.5 MW to meet over 28% of its needs. [Source](https://mercomindia.com/electrical-appliance-firm-installs-1-5-mw-rooftop-solar-system-to-cut-power-costs)
+- A Pune engineering firm expects 1.98 lakh units a year from 150 kW, worth Rs 19.8 lakh. [Source](https://mercomindia.com/pune-engineering-firm-eyes-savings-on-power-costs-with-rooftop-solar)
+
+FAQ
+
+## Questions We Are Asked
+
+Why did our power factor drop after solar?
+
+Solar supplies active power while the reactive power still comes from the grid, so the ratio on your bill falls. The cure is to set the inverters to supply some reactive power, or to add capacitors. We design for this.
+
+What happens to solar power on Sundays?
+
+With a net meter it goes to the grid and is credited under your state's rules. Without one, the inverters cut back and the output is lost.
+
+Is 100 kWp too small to bother with?
+
+No. It makes about 1.2 to 1.3 lakh units a year in most of India, which suits a unit that buys around 12,000 units a month.
+
+Can solar go on a roof with cranes below?
+
+Yes. Our plants at Super Smelters and Apar are on working industrial sheds. The roof structure is checked with crane loads included.
+
+Read Next
+
+## Guides, Industries and States
+
+### Guides
+
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+- [Battery storage with solar](https://arraysingenieria.com/battery-storage-with-solar/)
+- [Accelerated depreciation](https://arraysingenieria.com/accelerated-depreciation-solar/)
+
+### Similar industries
+
+- [Automotive & Tyres](https://arraysingenieria.com/solar-for-automotive-tyre-plants/)
+- [MSME Factories](https://arraysingenieria.com/solar-for-msme-factories/)
+- [Plastics & Rubber](https://arraysingenieria.com/solar-for-plastics-rubber/)
+- [All industries](https://arraysingenieria.com/industries/)
+
+### State by state
+
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### Sources
+
+- [Mercom India: KHS Machinery meets 65% of its needs from rooftop solar](https://mercomindia.com/khs-machinery-meets-65-of-power-needs-with-rooftop-solar-project)
+- [Mercom India: Lohia Corp's 2.7 MW of rooftop solar in Uttar Pradesh](https://www.mercomindia.com/machinery-manufacturer-lohia-to-save-%E2%82%B928-million-a-year-by-going-solar)
+- [Mercom India: Electrical appliance maker installs 1.5 MW on its roofs](https://mercomindia.com/electrical-appliance-firm-installs-1-5-mw-rooftop-solar-system-to-cut-power-costs)
+- [Mercom India: Pune engineering firm's 150 kW rooftop plant](https://mercomindia.com/pune-engineering-firm-eyes-savings-on-power-costs-with-rooftop-solar)
+- [SolarQuarter, 24 Nov 2026: Ministry of Power proposes major changes to the electricity consumer rules](https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/)
+- [Heaven Green Energy: who needs electrical inspector approval for rooftop solar](https://www.heavengreenenergy.com/blog/ceig-approval-rooftop-solar-gujarat)
+- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
+- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

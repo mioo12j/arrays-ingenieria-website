@@ -1,8 +1,9 @@
 """
 Long-form solar guides: one page per article (Insights). Imported by build.py.
 
-Every policy figure carries a source in the article's "sources" list. Facts were checked on 11 October 2026;
-where only a draft or a secondary report exists, the text says so. Body blocks:
+Every policy figure carries a source in the article's "sources" list. Guides whose facts were checked again on
+22 December 2026 use updated=RECHECKED; the others were last checked on 11 October 2026 (UPDATED). Move a guide to
+RECHECKED only after its figures have really been looked at again. Where only a draft or a secondary report exists, the text says so. Body blocks:
   "plain string"                      a paragraph (inline HTML allowed, internal links as page.html)
   ("h3", text)                        a sub-heading
   ("ul", [items]) / ("ol", [items])   lists
@@ -16,7 +17,10 @@ where only a draft or a secondary report exists, the text says so. Body blocks:
   ("cta", text)                       a call to action
 """
 
+from solar_data import state_table  # noqa: E402  state-wise MNRE figures, shared with the state pages
+
 UPDATED = "2026-10-11"
+RECHECKED = "2026-12-22"
 
 # ---------------------------------------------------------------- images ----
 K = "assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-"
@@ -48,12 +52,22 @@ IMG = {
     "fencing": (P + "yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg", "Civil works and chain-link fencing for a 14.36 MW solar project in Uttar Pradesh"),
     "appl": (P + "appl-kakajan-tea-estate-solar-assam.jpg", "Solar plant at Kakajan Tea Estate, Assam"),
     "orangajuli": (P + "ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg", "Ribbon-cutting at the 450 kW Orangajuli Tea Estate solar plant, Assam"),
+    "harmutty": ("assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-acdb-inauguration-ribbon.jpg", "400 kWp ground-mounted solar plant at Harmutty Tea Estate, Assam, by Arrays Ingenieria"),
+    "groundbreaking": ("assets/press/arrays-ingenieria-solar-project-ground-breaking-ceremony.jpg", "Ground-breaking ceremony at a solar project site, Arrays Ingenieria"),
+    "noamundi": (P + "tata-steel-noamundi-jharkhand-solar.jpg", "Tata Steel solar project at Noamundi, Jharkhand, by Arrays Ingenieria"),
+    "carport": (P + "tata-motors-pantnagar-solar-carport.jpg", "Solar carport at Tata Motors, Pantnagar, by Arrays Ingenieria"),
+    "madhepura": (P + "madhepura-bihar-solar-pile-foundation-fencing.jpg", "Solar pile foundations and chain-link fencing at Madhepura, Bihar, by Arrays Ingenieria"),
+    "boundary": (P + "tata-motors-jamshedpur-precast-boundary-wall.jpg", "Pre-cast boundary wall at the Tata Motors solar plant, Jamshedpur, by Arrays Ingenieria"),
     "commissioning": ("assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg", "Commissioning ceremony at a solar plant built by Arrays Ingenieria"),
 }
 
 # --------------------------------------------------------------- sources ----
 S = {
-    "mnre_progress": ("MNRE: Physical progress, cumulative as on 30 September 2026", "https://mnre.gov.in/en/physical-progress/"),
+    "mnre_progress": ("MNRE: Physical progress (updated every month)", "https://mnre.gov.in/en/physical-progress/"),
+    "mnre_nov": ("SolarQuarter, 15 Dec 2026, citing MNRE data: solar capacity crosses 180 GW", "https://solarquarter.com/2026/12/15/indias-solar-capacity-crosses-180-gw-in-november-2026-adding-around-44-gw-during-january-november/"),
+    "re_nov": ("Saur Energy via now.solar, 11 Dec 2026: 30 GW of solar added in eight months of FY27", "https://now.solar/2026/12/11/india-adds-30-gw-solar-capacity-in-8-months-of-fy27-re-additions-reach-35-gw-saur-energy/"),
+    "mnre_state": ("MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)", "https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf"),
+    "mnre_state_oct": ("MNRE: State-wise installed renewable capacity as on 31 October 2026 (PDF)", "https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf"),
     "mnre_jan": ("MNRE on X: solar capacity 140.6 GW as of January 2026", "https://x.com/mnreindia/status/2024823382630687102"),
     "pib_re": ("PIB: India ranks third globally in renewable energy installed capacity", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250039"),
     "mnre_jul": ("SolarQuarter, 12 Aug 2026, citing MNRE data", "https://solarquarter.com/2026/08/12/indias-solar-capacity-surpasses-164-gw-as-2026-installations-approach-29-gw-by-july-end/"),
@@ -62,30 +76,78 @@ S = {
     "gst_hsn": ("Tally Solutions: Solar HSN codes and GST rates 2026", "https://tallysolutions.com/gst/solar-hsn-code-gst-rate/"),
     "gst_hc": ("Taxscan: GST on solar EPC contracts at 8.9% under the 70:30 formula (Andhra Pradesh High Court)", "https://www.taxscan.in/top-stories/gst-on-solar-epc-contracts-to-be-levied-at-under-formula-andhra-pradesh-hc-sets-aside-assessment-1440012"),
     "almm": ("PIB: MNRE amends the ALMM Order 2019 (List-II for solar cells)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082901"),
+    "almm_dec": ("MNRE Office Memorandum No. 283/80/2026-GRID SOLAR, 16 December 2026 (PDF)", "https://mnre.gov.in/static/uploads/2026/12/73b53fd0821e88221b88f0d1e32eb0e8.pdf"),
+    "almm_dec_pvt": ("PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions", "https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/"),
+    "almm_dec_ktv": ("Kalinga TV: India enforces domestic solar cell rules from 1 January 2027", "https://kalingatv.com/business/india-enforces-domestic-solar-cell-rules-from-jan-1-2027/"),
+    "almm_jul": ("SolarQuarter, 20 Jul 2026: ALMM List-II relief for net-metering and open-access projects until 31 December 2026", "https://solarquarter.com/2026/07/20/mnre-extends-almm-list-ii-relief-for-net-metering-and-open-access-solar-projects-until-december-31-2026/"),
+    "almm_iii": ("PIB, March 2026: ALMM List-III for ingots and wafers", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241551&reg=48&lang=2"),
+    "almm_45": ("Mercom India: Cell manufacturing capacity under ALMM List-II grows to 45 GW", "https://www.mercomindia.com/solar-cell-manufacturing-capacity-under-almm-ii-grows-to-45-gw"),
+    "add_dgtr": ("Outlook Business: Commerce Ministry recommends anti-dumping duty on solar cells from China for three years", "https://www.outlookbusiness.com/news/comm-min-recommends-anti-dumping-duty-on-solar-cells-from-china-for-3-yrs"),
     "budget25": ("Energetica India: Union Budget 2025-26 cuts duty on solar cells and modules to 20%", "https://www.energetica-india.net/news/union-budget-2025-26-solar-cells-and-modules-duty-cut-to-20-percent"),
     "budget26": ("pv magazine India, 2 Feb 2026: Union Budget 2026-27 and solar inputs", "https://www.pv-magazine-india.com/2026/02/02/indias-union-budget-2026-27-removes-import-duties-on-solar-glass-inputs-lithium-battery-cell-machinery-and-critical-minerals-processing-equipment/"),
     "china_brief": ("China Briefing: An investor's guide to solar manufacturing in India", "https://www.china-briefing.com/china-outbound-news/an-investors-guide-to-solar-manufacturing-in-india"),
+    "dep_s33": ("Income Tax Department: Income-tax Act, 2025, section 33, deduction for depreciation", "https://www.incometaxindia.gov.in/w/section-33-187"),
+    "dep_rates": ("Income Tax Department: Appendix I, Income-tax Rules, 2026, depreciation rates", "https://www.incometaxindia.gov.in/w/new-appendix-i"),
     "dep_2025": ("Taxguru: Depreciation under the Income-tax Act, 2025", "https://taxguru.in/income-tax/depreciation-income-tax-act-2025-section-34-rates-provisions.html"),
     "netmeter_2021": ("Mercom India: Net metering approved for rooftop solar up to 500 kW", "https://www.mercomindia.com/government-approves-net-metering-rooftop-solar"),
+    "draft_nov": ("SolarQuarter, 24 Nov 2026: Ministry of Power proposes major changes to the electricity consumer rules", "https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/"),
+    "draft_nov_bess": ("Energetica India: Power Ministry proposes 20 percent BESS for rooftop solar systems above 10 kW", "https://www.energetica-india.net/news/power-ministry-proposes-20-percent-bess-mandate-for-rooftop-solar-systems-above-10-kw"),
+    "draft_nov_lex": ("Lexology: The revised draft consumer rules, November 2026", "https://www.lexology.com/library/detail.aspx?g=4e57dadf-c0d2-47ff-872d-fb43c0b2ee3a"),
     "draft_rules_2026": ("Mercom India: Government proposes amendments to Electricity (Rights of Consumers) Rules, March 2026", "https://www.mercomindia.com/government-proposes-amendments-to-electricity-consumer-rights-rules"),
     "draft_rules_resi": ("RESI India: Draft Electricity (Rights of Consumers) Amendment Rules, 2026", "https://www.resiindia.org/post/draft-electricity-rights-of-consumers-amendment-rules-2026-enabling-mandated-bess-for-500-kw-so"),
     "goar": ("Green Energy Open Access Registry (GOAR) portal", "https://greenopenaccess.in/"),
     "geoa_ieefa": ("IEEFA: Impact of the Green Energy Open Access Rules, 2022", "https://ieefa.org/resources/impact-green-energy-open-access-rules-2022"),
     "geoa_amend": ("Eco-Business: Amendment to India's electricity rules brings green energy to smaller consumers", "https://www.eco-business.com/news/amendment-to-indias-electricity-rules-seen-to-bring-green-energy-to-more-small-consumers/"),
     "ists": ("T&D India: Waiver of ISTS charges on renewable energy to be phased out", "https://www.tndindia.com/waiver-of-ists-charges-on-renewable-energy-to-be-phased-out/"),
+    "ists_2026": ("India Transmission Portal: ISTS charges waiver", "https://indiatransmission.org/document_details/Policy/ISTS%20Waiver?doc_id=1193"),
+    "ists_step": ("Power Industry Report, 8 Nov 2026: the ISTS waiver phase-out, 2025 to 2028", "https://power.industry-report.net/2026/11/08/insight-ists-charges-waiver-phase-out-2025-2028-renewables/"),
+    "captive_pib": ("PIB: Ministry of Power notifies the Electricity (Amendment) Rules, 2026", "https://pib.gov.in/PressReleasePage.aspx?PRID=2240205"),
+    "captive_pv": ("pv magazine India, 31 Mar 2026: Reforming captive power in India", "https://www.pv-magazine-india.com/2026/03/31/reforming-captive-power-in-india-key-changes-under-the-electricity-amendment-rules-2026"),
+    "nm_ka": ("Karnataka finalises rooftop solar regulations: 1 MW net metering, no storage mandate (Vyqon)", "https://vyqon.in/karnataka-finalizes-rooftop-solar-regulations-1-mw-net-metering-limit-and-storage-mandate-removal/"),
+    "nm_gj": ("Gujarat rooftop solar rules 2026 for factories (SustVest)", "https://sustvest.com/blog/gujarat-rooftop-solar-rules-2026-factories"),
+    "nm_uk": ("SolarQuarter, 9 Jul 2025: Uttarakhand regulator keeps the 1 MW net-metering limit", "https://solarquarter.com/2025/07/09/uttarakhand-regulator-denies-request-to-exceed-1-mw-rooftop-solar-net-metering-limit/"),
+    "nm_br": ("BREDA: Bihar Renewable Energy Policy, 2025 (PDF)", "https://breda.co.in/Uploads/Policies%20_Act%20_%20Regulations/RE%20Policy%202025.pdf"),
+    "nm_hr": ("Mercom India: Haryana regulator rejects plea to raise the net-metering limit", "https://www.mercomindia.com/haryana-regulator-rejects-plea-to-raise-net-metering-limit-for-solar-project"),
+    "nm_tg": ("Saur Energy: Telangana rooftop solar regulation 2025", "https://www.saurenergy.com/solar-energy-news/telangana-unveils-rooftop-solar-regulation-2025-with-flexible-net-metering-models-10791245"),
+    "nm_pb": ("PEDA: Rooftop solar power projects in Punjab", "https://www.peda.gov.in/roof-top-solar-power-projects.php"),
+    "nm_mh": ("MSEDCL: Tariff order, Case No. 75 of 2025, 25 March 2026 (PDF)", "https://www.mahadiscom.in/wp-content/uploads/2026/07/Tariff-Order_Case-No.-75-of-2025-dated-25th-March-2026.pdf"),
+    "cg_bess": ("SolarQuarter, 16 Dec 2026: CSERC introduces a 20% storage mandate and a 30% banking cap", "https://solarquarter.com/2026/12/16/cserc-introduces-20-bess-mandate-30-banking-cap-and-revised-tariffs-under-third-amendment-regulations-2026-in-chhattisgarh/"),
+    "nm_dl": ("Delhi Solar Portal: Delhi Solar Policy, for more information (PDF)", "https://solar.delhi.gov.in/public/assets/solar/for-more-information.pdf"),
+    "merc_draft": ("SolarQuarter, 22 Sep 2026: MERC proposes new rooftop rules with storage and a 70% grid-capacity cap", "https://solarquarter.com/2026/09/22/merc-proposes-new-rooftop-renewable-rules-with-mandatory-ess-and-70-grid-capacity-cap-in-maharashtra/"),
+    "nm_mh5": ("Mercom India: Maharashtra raises the net-metering cap for rooftop solar to 5 MW", "https://mercomindia.com/maharashtra-net-metering-cap-rooftop-5-mw"),
+    "dcr_gap": ("Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026", "https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels"),
+    "dcr_gap2": ("Powermore: ALMM List-II and solar cost", "https://powermore.in/blog/almm-list-2-impact-on-solar-cost-timelines"),
+    "rco_eq": ("EQ: Revised gazette notification on RCO, 27 September 2025", "https://www.eqmagpro.com/revised-gazette-notification-on-rco-under-the-energy-conservation-act-2001-notified-on-27th-september-2025-eq/"),
+    "rco_pl": ("Powerline, 3 Oct 2025: Ministry of Power issues the revised RCO framework", "https://powerline.net.in/2025/10/03/mop-issues-revised-rco-framework-under-electricity-amendment-rules-2025/"),
+    "rco_ksk": ("King Stubb & Kasiva: Revised Renewable Consumption Obligation guidelines, 2025", "https://ksandk.com/newsletter/revised-renewable-consumption-obligation-rco-guidelines-2025/"),
+    "ccts_bee": ("Bureau of Energy Efficiency: Detailed procedure for the compliance mechanism under CCTS (PDF)", "https://beeindia.gov.in/sites/default/files/Detailed%20Procedure%20for%20Compliance%20Mechanism.pdf"),
+    "ccts_490": ("India's carbon credit trading scheme: 490 industrial entities", "https://indianmasterminds.com/news/india-carbon-credit-trading-scheme-490-industrial-entities-260278/"),
+    "ccts_spg": ("S&P Global, 12 Nov 2026: Uneven carbon-market readiness, first trading by March-April 2027", "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/111226-interview-indian-industries-show-uneven-carbon-market-readiness-first-trading-by-march-april-2027"),
+    "ccts_steel": ("Down To Earth: India's iron and steel sector moves closer to CCTS compliance", "https://www.downtoearth.org.in/economy/indias-iron-and-steel-sector-moves-closer-to-ccts-compliance-will-larger-decarbonisation-follow"),
+    "cbam_ec": ("European Commission: Carbon Border Adjustment Mechanism", "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en"),
+    "cbam_indirect": ("Renew Intel: Do indirect emissions count for steel and aluminium under CBAM?", "https://renew-intel.com/insights/cbam-indirect-emissions-steel-aluminium"),
+    "cbam_dates": ("Sourcesquid: CBAM dates and compliance", "https://sourcesquid.co/compliance/cbam/"),
+    "green_steel": ("PIB, 12 Dec 2024: Taxonomy of green steel", "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2083839&reg=48&lang=2"),
+    "surya_pause": ("PIB, 18 Dec 2026: PM Surya Ghar, new applications paused as active applications reach one crore", "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2"),
+    "surya_pause_sq": ("SolarQuarter, 18 Dec 2026: MNRE pauses new PM Surya Ghar applications", "https://solarquarter.com/2026/12/18/mnre-pauses-new-pm-surya-ghar-applications-as-1-crore-household-target-reached/"),
+    "surya_pause_ani": ("ANI, 18 Dec 2026: Government pauses new applications under PM Surya Ghar", "https://www.aninews.in/news/business/govt-pauses-new-applications-under-pm-surya-ghar-scheme20261218171228/"),
     "surya": ("PIB: 75 lakh households targeted for rooftop solar by December 2026", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268992"),
     "surya_cab": ("PIB, 29 Feb 2024: Cabinet approves PM Surya Ghar: Muft Bijli Yojana", "https://pib.gov.in/PressReleasePage.aspx?PRID=2010133"),
     "surya_portal": ("PM Surya Ghar national portal", "https://pmsuryaghar.gov.in/"),
     "kusum_pib": ("PIB, 6 Aug 2024: PM-KUSUM", "https://pib.gov.in/PressReleasePage.aspx?PRID=2042069"),
-    "kusum_fc": ("Energetica India: MNRE extends PM-KUSUM financial closure deadline to 30 November", "https://energetica-india.net/news/mnre-extends-pm-kusum-financial-closure-deadline-to-nov-30"),
+    "kusum_fc": ("SolarQuarter, 28 Nov 2026: PM-KUSUM financial closure extended to 31 December 2026", "https://solarquarter.com/2026/11/28/mnre-extends-pm-kusum-financial-closure-deadline-to-december-31-2026-sets-final-project-completion-date-for-march-2027/"),
+    "kusum_fc2": ("Energetica India: MNRE extends PM-KUSUM financial closure deadline to December 31", "https://www.energetica-india.net/news/mnre-extends-pm-kusum-financial-closure-deadline-to-december-31"),
     "kusum_mar": ("Renewable Watch, 31 Mar 2026: MNRE extends timelines for projects under PM-KUSUM", "https://renewablewatch.in/2026/03/31/mnre-extends-timelines-for-projects-under-pm-kusum-scheme/"),
     "cm_assam": ("Himanta Biswa Sarma, Rewriting Assam's Energy Future, 22 Sep 2026", "https://himantabiswa.substack.com/p/rewriting-assams-energy-future"),
+    "assam_icep": ("APDCL: Assam Integrated Clean Energy Policy, 2025 (PDF)", "https://www.apdcl.org/website/docs/acts_and_rules/Assam_%20ICEP_2025.pdf"),
+    "assam_aerc": ("SolarQuarter, 11 Aug 2026: AERC directs APDCL to continue rooftop applications under existing net-metering rules", "https://solarquarter.com/2026/08/11/aerc-directs-apdcl-to-continue-rooftop-solar-applications-under-existing-net-metering-rules-in-assam/"),
     "assam_dte": ("Down To Earth: Assam targets 3,500 MW solar surge", "https://www.downtoearth.org.in/renewable-energy/assam-targets-3500-mw-solar-surge-with-strong-push-for-rooftop-and-agri-voltaics"),
     "assam_tea": ("The Statesman: Use of solar power in Assam's tea gardens", "https://www.thestatesman.com/supplements/north/use-of-solar-power-in-assams-tea-gardens-1503403895.html"),
     "hub_orangajuli": ("Hub Network: Assam tea garden gets 450 kWp solar plant", "https://hubnetwork.in/assam-tea-garden-gets-450-kwp-solar-plant-as-clean-energy-push-gathers-pace/"),
     "sentinel_koomber": ("The Sentinel: Himanta Biswa Sarma inaugurates 595 kWp solar plant at Koomber Tea Estate", "https://www.sentinelassam.com/breakingnews/assam-himanta-biswa-sarma-inaugurates-595-kwp-solar-plant-at-koomber-tea-estate"),
     "qco": ("PIB: MNRE notifies the revised Quality Control Order for solar photovoltaic products", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097219"),
     "qco_inv": ("Saur Energy: MNRE extends self-certification for solar inverters above 200 kW", "https://www.saurenergy.com/solar-energy-news/mnre-extends-self-certification-for-200-kw-with-solar-inverters-till-dec-31-2026-12151390"),
+    "qco_inv2": ("Energetica India: BIS certification deadline for solar inverters above 200 kW extended to December 31", "https://www.energetica-india.net/news/mnre-extends-bis-certification-deadline-for-above-200-kw-solar-inverters-till-december-31"),
     "ess_mop": ("Mercom India: Government mandates two-hour energy storage in solar tenders", "https://www.mercomindia.com/government-mandates-two-hour-energy-storage-integration-in-solar-tenders"),
     "ess_pv": ("pv magazine India, 20 Feb 2025: Power ministry mandates co-located storage with solar", "https://www.pv-magazine-india.com/2025/02/20/power-ministry-mandates-co-locating-energy-storage-with-solar-projects/"),
     "ess_market": ("Energy-Storage.News: India's energy storage market in 2025", "https://www.energy-storage.news/indias-energy-storage-market-in-2025-from-tenders-to-scaled-deployment/"),
@@ -100,38 +162,130 @@ def src(*keys):
 ARTICLES = []
 A = ARTICLES.append
 
+# ======================================================================== December 2026 policy round-up (first, so it leads the Insights page)
+A(dict(
+    file="solar-policy-update-december-2026.html", short="Policy update, December 2026", tag="Policy", date=RECHECKED, updated=RECHECKED,
+    title="Solar Policy Update, December 2026: What Changed and What to Do Before 1 January 2027",
+    seo_title="Solar Policy Update December 2026 | Arrays Ingenieria",
+    desc="India's solar rules in December 2026: ALMM List-II from 1 January, the PM Surya Ghar pause, draft storage rules, PM-KUSUM dates and what to do next.",
+    summary="ALMM List-II now binds net-metered and open-access plants, PM Surya Ghar has paused new applications, and a revised draft would ask for batteries with rooftop solar. What changed in the last month, who it affects, and what to do at each stage of a project.",
+    hero=IMG["industrial"], keywords=["solar policy December 2026", "ALMM List-II 1 January 2027", "solar rules India 2027", "behind the meter solar India", "rooftop solar storage rule"],
+    takeaways=["Net-metering and open-access plants commissioned after <strong>31 December 2026</strong> need modules made with ALMM List-II cells. There is no blanket extension",
+               "Private <strong>behind-the-meter</strong> plants that use all their power on site are outside the ALMM lists, per the same memorandum",
+               "<strong>PM Surya Ghar</strong> stopped taking new applications on 18 December 2026 after active applications reached one crore",
+               "The <strong>revised draft consumer rules</strong> of 23 November 2026 propose storage with rooftop systems above a threshold. They are not law",
+               "GST at 5% and 40% depreciation for business owners have not changed"],
+    sections=[
+        dict(h="The changes at a glance", blocks=[
+            "Five things moved between late November and mid-December 2026. Most businesses only need to act on the first two.",
+            ("table", "Solar policy changes, November and December 2026",
+             ["What changed", "Date", "Who it affects", "What to do"],
+             [["ALMM List-II for net-metering and open-access plants, with no blanket extension", "MNRE memorandum, 16 December 2026", "Plants commissioned after 31 December 2026", "Specify List-II cells, or apply for protection by 15 January 2027"],
+              ["Private behind-the-meter captive plants confirmed outside ALMM", "Same memorandum", "Sites that use all their solar themselves", "Compare a zero-export design with net metering"],
+              ["PM Surya Ghar: new applications paused", "18 December 2026", "Homes and housing societies", "Finish pending installations; wait for announced slots"],
+              ["Revised draft consumer rules: storage with rooftop solar", "Draft of 23 November 2026, proposed from 1 April 2027", "Rooftop systems above a threshold", "Do not treat it as law; ask for a storage-ready design"],
+              ["PM-KUSUM: last date for financial closure moved", "MNRE notification, 25 November 2026", "Components A and C", "Close finance by 31 December 2026; complete by 31 March 2027"]]),
+        ]),
+        dict(h="Three windows that close on 31 December 2026", blocks=[
+            ("ol", ["<strong>The List-II exemption</strong> for net-metering and open-access plants. The date that counts is the commissioning date, not the purchase order (see <a href=\"almm-list-ii-solar-cells.html\">our ALMM guide</a>).",
+                    "<strong>Financial closure under PM-KUSUM</strong> for Components A and C (see <a href=\"pm-kusum-scheme.html\">PM-KUSUM in 2026</a>).",
+                    "<strong>Self-certification of inverters above 200 kW.</strong> From January, ask for the BIS licence of the exact model (see <a href=\"solar-quality-standards-bis-cea.html\">BIS and CEA standards</a>)."]),
+        ]),
+        dict(h="Net metering or behind the meter? The choice matters more in 2027", blocks=[
+            "Until now most factory owners took net metering without a second thought. From January the two routes differ in what the plant costs, not only in the paperwork.",
+            ("table", "Two ways to connect a factory roof from 1 January 2027",
+             ["", "Net-metered plant", "Behind-the-meter plant"],
+             [["Modules", "ALMM List-I modules with List-II cells", "ALMM not required for a private owner; BIS certification still is"],
+              ["Surplus on Sundays and holidays", "Exported and credited under your state's rules", "Not exported: the inverters cut back and the surplus is lost"],
+              ["Size", "Up to the state's cap, often 500 kW or the sanctioned load", "Set by your daytime load"],
+              ["Approvals", "DISCOM feasibility, agreement, inspection, bidirectional meter", "Electrical Inspector where voltage or capacity requires it; tell your DISCOM, because state rules differ"],
+              ["Suits", "Sites with a weekly off or a seasonal load", "Sites that run every day with a steady daytime load"]]),
+            "The price gap is real. Reports through 2026 put modules with Indian cells about Rs 8 to 11 per watt above others. On a 500 kWp plant that is Rs 40 lakh to Rs 55 lakh. "
+            "Against it, weigh what you would lose by not exporting: a factory that is shut on Sundays gives up about a seventh of its output, or roughly 1 lakh units a year on 500 kWp.",
+            ("note", "The right answer is site by site",
+             "A rolling mill that runs all week can often use every unit it makes. A school or a five-day office cannot. We size both options from your load data and show the difference."),
+        ]),
+        dict(h="State rules that moved in 2026", blocks=[
+            ("table", "Recent state decisions on rooftop and captive solar",
+             ["State", "What changed", "Status"],
+             [["Karnataka", "Net metering up to 1 MW or the sanctioned load; the proposed storage mandate was dropped", "KERC regulations, August 2026"],
+              ["Gujarat", "Five metering options; a 1 MW cap for net metering and net billing", "GERC regulations, 2026"],
+              ["Chhattisgarh", "20% storage for larger projects, a 30% banking cap, monthly banking from 2027", "CSERC Third Amendment; effective once gazetted"],
+              ["Punjab", "Net billing, group, virtual and gross metering and behind-the-meter plants allowed", "Amendments, April 2026"],
+              ["Assam", "APDCL has asked to limit net metering to homes of up to 10 kW; existing rules continue meanwhile", "AERC interim order, 5 August 2026"],
+              ["Maharashtra", "A new framework with storage, and total rooftop capacity capped at 70% of the transformer or feeder rating", "MERC draft, September 2026; we found no final version"]]),
+            "Every state's DISCOMs, regulator and installed capacity are on <a href=\"where-we-work.html#states\">solar by state</a>.",
+        ]),
+        dict(h="What has not changed", blocks=[
+            ("ul", ["<strong>GST:</strong> 5% on solar equipment since 22 September 2025, about 8.9% on a full EPC contract (<a href=\"gst-on-solar-india.html\">GST on solar</a>).",
+                    "<strong>Depreciation:</strong> 40% a year on the written-down value for a business that owns its plant, now under section 33 of the Income-tax Act, 2025 (<a href=\"accelerated-depreciation-solar.html\">depreciation</a>).",
+                    "<strong>Open access:</strong> from 100 kW of load. The ISTS charges waiver is at its 50% step until 30 June 2027 (<a href=\"green-energy-open-access.html\">open access</a>).",
+                    "<strong>Green power obligations:</strong> 35.95% renewable consumption for 2026-27 (<a href=\"renewable-consumption-obligation-carbon-market.html\">RCO, the carbon market and CBAM</a>)."]),
+        ]),
+        dict(h="What to do now, by project stage", blocks=[
+            ("steps", [("Plant almost ready", "Aim for a commissioning certificate dated on or before 31 December 2026. Line up the DISCOM inspection now."),
+                       ("Modules on site, plant not finished", "Apply for protection on the NISE portal by 15 January 2027. Keep invoices, delivery papers and the metering application together."),
+                       ("At the quotation stage", "Ask for two prices: a net-metered plant with List-II cells, and a behind-the-meter plant sized to your daytime load."),
+                       ("Planning for mid-2027", "Ask for space, cable routes and an inverter that can take a battery later, so that a storage rule would not mean rebuilding."),
+                       ("Home or housing society", "If you have applied under PM Surya Ghar, finish the installation. If not, keep your papers ready for the next announced slot.")]),
+            "Our <a href=\"solar-questionnaire.html\">solar questionnaire</a> flags which of these rules apply to your sector and state, and gives an indicative plant size.",
+            ("cta", "Want both options priced for your site? Send us your last 12 power bills."),
+        ]),
+    ],
+    faq=[("What changes for solar in India on 1 January 2027?",
+          "Net-metering and open-access plants commissioned from that date must use ALMM List-I modules made with List-II cells, unless they hold a protection certificate. Self-certification of inverters above 200 kW also ends on 31 December 2026."),
+         ("Can I still use modules with imported cells after 31 December 2026?",
+          "In a private behind-the-meter plant used only for your own consumption, yes: MNRE's memorandum keeps such plants outside the lists. In a net-metered or open-access plant commissioned after that date, no, unless you hold a protection certificate."),
+         ("Is battery storage compulsory with rooftop solar now?",
+          "No national rule requires it. The revised draft consumer rules of 23 November 2026 propose it above a threshold, from 1 April 2027 if they are finalised. Some states act on their own: Chhattisgarh's regulator has set 20% storage for larger projects."),
+         ("Did GST or depreciation on solar change in December 2026?",
+          "No. GST stays at 5% on solar equipment and a business that owns its plant can still claim 40% depreciation on the written-down value.")],
+    sources=src("almm_dec", "almm_dec_pvt", "almm_dec_ktv", "surya_pause", "surya_pause_sq", "draft_nov", "draft_nov_bess", "kusum_fc", "qco_inv2", "dcr_gap", "dcr_gap2", "nm_ka", "nm_gj", "cg_bess", "nm_pb", "assam_aerc", "merc_draft"),
+    related=["almm-list-ii-solar-cells.html", "net-metering-india.html", "renewable-consumption-obligation-carbon-market.html"],
+    cases=["project-super-smelters-1980kwp-rooftop-solar.html", "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-apar-industries-jharsuguda-1-2mwp-rooftop-solar.html"],
+    services=["capex-solar-epc.html", "service-rooftop.html", "solar-installation-commissioning.html", "solar-schemes-india.html"],
+))
+
 # ======================================================================== 1
 A(dict(
-    file="india-solar-capacity-2026.html", short="India solar capacity 2026", tag="Market Update", date="2026-10-02", updated=UPDATED,
+    file="india-solar-capacity-2026.html", short="India solar capacity 2026", tag="Market Update", date="2026-10-02", updated=RECHECKED,
     old_ids=["india-solar-2026"],
-    title="India's Solar Capacity in 2026: 171 GW and What It Means for Your Business",
-    seo_title="India Solar Capacity 2026: 171 GW | Arrays Ingenieria",
-    desc="India reached 171.05 GW of solar by 30 September 2026. What the growth, the rooftop boom and the 500 GW goal mean for a business planning solar.",
-    summary="MNRE data put India's solar fleet at 171.05 GW on 30 September 2026. Where the growth is, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.",
+    title="India's Solar Capacity in 2026: 180 GW and What It Means for Your Business",
+    seo_title="India Solar Capacity 2026: 180 GW | Arrays Ingenieria",
+    desc="India reached 180.54 GW of solar by 30 November 2026. State-wise figures, the rooftop boom, and what the growth means for a business planning solar.",
+    summary="MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.",
     hero=IMG["utility"], keywords=["India solar capacity 2026", "MNRE solar data", "rooftop solar India", "500 GW target", "solar EPC India"],
-    takeaways=["India had <strong>171.05 GW</strong> of solar on 30 September 2026, per MNRE's physical-progress data",
-               "That is about 30 GW more than the 140.6 GW MNRE reported for January 2026",
-               "Grid-connected rooftop solar has reached 33.41 GW; ground-mounted plants make up 125.65 GW",
-               "Renewables including large hydro total about 299 GW (about 247 GW excluding large hydro), on the road to 500 GW of non-fossil capacity by 2030",
+    takeaways=["India had <strong>180.54 GW</strong> of solar on 30 November 2026, per MNRE's physical-progress data",
+               "About 44.7 GW was added in the first eleven months of 2026, and 30.28 GW between April and November",
+               "Grid-connected rooftop solar has reached 38.50 GW; ground-mounted plants make up 129.64 GW",
+               "Rajasthan, Gujarat and Maharashtra hold more than half of the total; eastern states have the most room to grow",
+               "Renewables including large hydro total about 310 GW, on the road to 500 GW of non-fossil capacity by 2030",
                "The scarce resource is now skilled installation and commissioning: book your EPC partner and approvals early"],
     sections=[
         dict(h="The numbers in one place", blocks=[
             "India's solar build-out keeps setting records. The Ministry of New and Renewable Energy (MNRE) publishes cumulative installed "
-            "capacity every month, and its table for <strong>30 September 2026</strong> shows <strong>171.05 GW</strong> of solar. "
-            "That is up from 150.26 GW on 31 March 2026 and 164.59 GW on 31 July 2026, and roughly 30 GW more than the 140.6 GW MNRE "
-            "reported for January 2026.",
-            ("stats", [("171.05 GW", "Solar installed, 30 Sep 2026"), ("125.65 GW", "Ground-mounted plants"), ("33.41 GW", "Grid-connected rooftop"),
-                       ("~299 GW", "Renewable capacity incl. large hydro (MNRE)")]),
-            ("table", "India's solar capacity by segment, cumulative as on 30 September 2026 (MNRE)",
+            "capacity every month, and its table for <strong>30 November 2026</strong> shows <strong>180.54 GW</strong> of solar. "
+            "That is up from 150.26 GW on 31 March 2026 and 171.05 GW on 30 September 2026. November alone added about 6 GW, and about "
+            "44.7 GW was added in the first eleven months of the calendar year.",
+            ("stats", [("180.54 GW", "Solar installed, 30 Nov 2026"), ("129.64 GW", "Ground-mounted plants"), ("38.50 GW", "Grid-connected rooftop"),
+                       ("~310 GW", "Renewable capacity incl. large hydro (MNRE)")]),
+            ("table", "India's solar capacity by segment, cumulative as on 30 November 2026 (MNRE)",
              ["Segment", "Installed capacity", "What it covers"],
-             [["Ground-mounted solar", "125.65 GW", "Utility-scale parks and open-access or captive plants on land"],
-              ["Grid-connected rooftop", "33.41 GW", "Homes, factories, warehouses, institutions and commercial buildings"],
-              ["Hybrid projects (solar part)", "5.36 GW", "Solar in wind-solar hybrid projects"],
+             [["Ground-mounted solar", "129.64 GW", "Utility-scale parks and open-access or captive plants on land"],
+              ["Grid-connected rooftop", "38.50 GW", "Homes, factories, warehouses, institutions and commercial buildings"],
+              ["Hybrid projects (solar part)", "5.77 GW", "Solar in wind-solar hybrid projects"],
               ["Off-grid solar", "6.63 GW", "Solar pumps, mini-grids and standalone systems"],
-              ["<strong>Total solar</strong>", "<strong>171.05 GW</strong>", "All of the above"]]),
+              ["<strong>Total solar</strong>", "<strong>180.54 GW</strong>", "All of the above"]]),
             "Two trends stand out. Rooftop solar, long the laggard, has accelerated sharply thanks to PM Surya Ghar for homes and to "
             "factories and commercial buildings cutting their power bills. And ground-mounted plants keep growing through utility tenders "
             "and through companies building captive and open-access plants for their own use.",
+        ]),
+        dict(h="Solar capacity by state", blocks=[
+            "MNRE's state-wise table shows how uneven the build-out still is. Three states hold more than half of the national total. West Bengal, "
+            "Bihar, Jharkhand and Odisha together have about 3 GW, under 2% of it, although they are home to much of India's heavy industry.",
+            state_table(["Rajasthan", "Gujarat", "Maharashtra", "Tamil Nadu", "Karnataka", "Andhra Pradesh", "Uttar Pradesh", "Madhya Pradesh", "Telangana",
+                         "Kerala", "Haryana", "Chhattisgarh", "Punjab", "Odisha", "Uttarakhand", "Assam", "Bihar", "Delhi", "West Bengal", "Jharkhand"]),
+            "For every state's DISCOMs, regulator and rules, see <a href=\"where-we-work.html#states\">solar by state</a>.",
         ]),
         dict(h="Why India is building so fast", blocks=[
             "The direction is set at the highest level. At COP26 in Glasgow in 2021 the Prime Minister announced the <strong>Panchamrit</strong> "
@@ -180,14 +334,16 @@ A(dict(
         ]),
     ],
     faq=[("How much solar capacity does India have in 2026?",
-          "MNRE's physical-progress data show 171.05 GW of solar installed as on 30 September 2026: 125.65 GW ground-mounted, 33.41 GW grid-connected rooftop, 5.36 GW in hybrid projects and 6.63 GW off-grid."),
+          "MNRE's physical-progress data show 180.54 GW of solar installed as on 30 November 2026: 129.64 GW ground-mounted, 38.50 GW grid-connected rooftop, 5.77 GW in hybrid projects and 6.63 GW off-grid."),
+         ("Which state has the most solar in India?",
+          "Rajasthan, with 46.39 GW on 30 November 2026, followed by Gujarat with 37.11 GW. Maharashtra had 20.65 GW on 31 October 2026. Gujarat leads in grid-connected rooftop solar with 8.95 GW."),
          ("What is India's renewable energy target for 2030?",
           "500 GW of non-fossil fuel electricity capacity by 2030, the first of the Panchamrit commitments the Prime Minister announced at COP26 in 2021."),
          ("Is it a good time for a business to install solar?",
           "For most commercial and industrial consumers, yes: GST on solar equipment is 5%, a business owner can claim accelerated depreciation, and a well-built plant generates for 25 years at a cost per unit below typical C&I tariffs. Book installation crews and approvals early because demand is high."),
          ("Where can I check the latest official solar figures?",
           "MNRE publishes cumulative installed capacity every month on its physical-progress page (mnre.gov.in). PIB press releases summarise the milestones.")],
-    sources=src("mnre_progress", "mnre_jan", "pib_re", "mnre_jul", "cop26"),
+    sources=src("mnre_progress", "mnre_nov", "re_nov", "mnre_state", "mnre_state_oct", "pib_re", "cop26"),
     related=["gst-on-solar-india.html", "capex-vs-opex-solar.html", "choose-solar-epc-partner.html"],
     cases=["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-super-smelters-1980kwp-rooftop-solar.html", "project-seci-300mw-koppal-pile-foundation.html"],
     services=["capex-solar-epc.html", "solar-installation-commissioning.html", "service-ground-mount.html", "service-rooftop.html"],
@@ -195,7 +351,7 @@ A(dict(
 
 # ======================================================================== 2
 A(dict(
-    file="gst-on-solar-india.html", short="GST on solar 2026", tag="Tax", date="2026-10-02", updated=UPDATED,
+    file="gst-on-solar-india.html", short="GST on solar 2026", tag="Tax", date="2026-10-02", updated=RECHECKED,
     old_ids=["gst-on-solar-5-percent"],
     title="GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts",
     seo_title="GST on Solar in India 2026: 5% Rate | Arrays Ingenieria",
@@ -285,17 +441,19 @@ A(dict(
 
 # ======================================================================== 3
 A(dict(
-    file="almm-list-ii-solar-cells.html", short="ALMM List-II (cells)", tag="Policy", date="2026-10-02", updated=UPDATED,
+    file="almm-list-ii-solar-cells.html", short="ALMM List-II (cells)", tag="Policy", date="2026-10-02", updated=RECHECKED,
     old_ids=["almm-list-ii-solar-cells"],
     title="ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells",
     seo_title="ALMM List-II for Solar Cells 2026 | Arrays Ingenieria",
-    desc="Since 1 June 2026, projects under MNRE's ALMM order need List-I modules made with List-II cells. Who it covers, exemptions and how to comply.",
-    summary="MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What List-I and List-II mean, which projects they bind, the exemptions, and how to stay compliant.",
-    hero=IMG["cm_modules"], keywords=["ALMM List-II", "ALMM solar cells", "ALMM order 2019", "DCR solar modules", "MNRE ALMM 2026"],
+    desc="ALMM List-II binds net-metering and open-access solar plants commissioned after 31 December 2026. Who is exempt, captive plants, and how to comply.",
+    summary="MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.",
+    hero=IMG["cm_modules"], keywords=["ALMM List-II", "ALMM solar cells", "ALMM 31 December 2026", "behind the meter solar ALMM", "DCR solar modules", "MNRE ALMM 2026"],
     takeaways=["ALMM List-I covers solar <strong>modules</strong>; List-II, for solar <strong>cells</strong>, applies from <strong>1 June 2026</strong>",
                "Covered projects must use List-I modules that are themselves made with List-II cells",
-               "Projects whose bid deadline fell on or before the amendment are exempt from the cell requirement; net-metering and open-access projects commissioned before 1 June 2026 were exempted too",
-               "MNRE has signalled a third list, for wafers, later in the decade (reported for June 2028)",
+               "Net-metering and open-access plants commissioned by <strong>31 December 2026</strong> may use modules with other cells; plants commissioned later need List-II cells. MNRE's memorandum of <strong>16 December 2026</strong> gives no blanket extension",
+               "Investments already made can be protected case by case: applications close on <strong>15 January 2027</strong>",
+               "Private <strong>behind-the-meter</strong> plants used only for captive consumption are outside both lists",
+               "A third list, for ingots and wafers, applies from 1 June 2028",
                "Ask for the ALMM listing, the model number and the cell source in writing before you order modules"],
     sections=[
         dict(h="What ALMM is and why it exists", blocks=[
@@ -311,27 +469,40 @@ A(dict(
              ["List", "Covers", "In force from", "What a covered project must do"],
              [["List-I", "Solar PV modules (model and factory)", "2021 (original order of 2019)", "Use only modules from List-I"],
               ["List-II", "Solar PV cells (manufacturer and factory)", "1 June 2026", "Use List-I modules made with List-II cells"],
-              ["List-III (signalled)", "Wafers", "Reported for June 2028; not yet in force", "Watch for MNRE's notification"]]),
+              ["List-III", "Ingots and wafers", "1 June 2028, per MNRE's March 2026 amendment", "Plan for it in projects due for commissioning from mid-2028"]]),
             "In practice List-II means that a covered project needs modules whose <strong>cells were also made in an ALMM-listed Indian "
             "factory</strong>. A module assembled in India from imported cells stays on List-I but no longer satisfies a project that needs "
             "List-II cells.",
         ]),
-        dict(h="Which projects must comply", blocks=[
-            "The order applies to projects set out in it, chiefly:",
-            ("ul", ["Government and government-assisted projects, including those under central schemes",
-                    "Projects selling power to the government or to DISCOMs, such as plants built under central or state tenders",
-                    "Projects under schemes that require it, such as PM-KUSUM and PM Surya Ghar (which already insist on domestic-content modules)",
-                    "Net-metering and open-access projects, which MNRE has brought within the order's scope, subject to the exemptions below"]),
-            ("h3", "The exemptions"),
-            ("ul", ["Projects whose <strong>bid submission deadline was on or before the date of the List-II amendment</strong> are excused from the cell requirement, though they still need List-I modules.",
-                    "Net-metering and open-access projects <strong>commissioned before 1 June 2026</strong> were exempt from sourcing List-II cells."]),
-            ("warn", "Purely private captive plants",
-             "Whether a privately funded captive plant must use ALMM modules depends on how it connects and sells power, and on your state's "
-             "rules. Many clients choose ALMM equipment anyway for quality and future flexibility. Check the position for your project before ordering."),
+        dict(h="Does List-II apply to your plant?", blocks=[
+            "MNRE's office memorandum of <strong>16 December 2026</strong> settled the position for the plants most businesses build. The test is the "
+            "date of <strong>commissioning</strong>, not the date of the order.",
+            ("table", "ALMM lists by type of plant, after the December 2026 memorandum",
+             ["Your plant", "List-I modules", "List-II cells"],
+             [["Net-metering or open-access plant commissioned on or before 31 December 2026", "Yes", "No"],
+              ["Net-metering or open-access plant commissioned after 31 December 2026", "Yes", "Yes, unless you hold a protection certificate (see below)"],
+              ["Behind-the-meter plant used only for captive consumption, private owner", "No", "No"],
+              ["Behind-the-meter plant of a government body or public sector enterprise, commissioned after 31 December 2026", "Yes", "Yes"],
+              ["PM Surya Ghar and PM-KUSUM systems", "Yes", "Yes: these schemes ask for Indian cells (DCR)"],
+              ["Projects bid out by government agencies, last bid date on or before 31 August 2025", "Yes", "No"]]),
+            ("note", "\"Net metering\" is read widely",
+             "In the memorandum the term includes gross metering, net billing, net feed-in, group net metering and virtual net metering. It does not "
+             "include behind-the-meter plants, which send nothing to the grid."),
+        ]),
+        dict(h="If your project will miss 31 December 2026", blocks=[
+            "There is no general extension. MNRE has opened a limited, case-by-case route for owners who had already committed money:",
+            ("ul", ["Projects with <strong>all modules installed</strong> by 31 December 2026 can seek protection.",
+                    "Other <strong>open-access</strong> projects need all modules at the site and two of these three: possession of the land, financial closure, connectivity.",
+                    "Other <strong>net-metering</strong> projects need a metering application on record, with the modules procured and paid for.",
+                    "Applications go through the <strong>NISE portal by 15 January 2027</strong>, with documents.",
+                    "The relief is short: for net-metering projects it cannot run beyond <strong>31 March 2027</strong>. The certificate states the date that applies to you."]),
+            ("warn", "Read the memorandum before you order",
+             "This is our summary of the memorandum and press reports on it, checked on 22 December 2026. The memorandum itself, linked under Sources, decides. If your plant "
+             "will be commissioned in 2027 on net metering or open access, specify List-II cells now."),
         ]),
         dict(h="What it means for price and supply", blocks=[
-            "Indian cell capacity is growing quickly but is smaller than module capacity, so modules with domestic cells (often called DCR "
-            "modules) carry a premium over modules with imported cells. Lead times can also be longer in peak months.",
+            "Cell capacity on List-II has grown to about 45 GW, but it is still smaller than module capacity, so modules with domestic cells (often "
+            "called DCR modules) carry a premium over modules with imported cells. Lead times can also be longer in peak months.",
             "Plan for it: fix the module specification at the design stage, get written confirmation of the ALMM listing and cell source from "
             "the supplier, and lock delivery dates into the project schedule.",
         ]),
@@ -347,22 +518,26 @@ A(dict(
         ]),
     ],
     faq=[("What is ALMM List-II?",
-          "The list of approved solar cell manufacturers, added to MNRE's ALMM Order 2019. From 1 June 2026 covered projects must use List-I modules that are made with List-II cells."),
+          "The list of approved solar cell manufacturers, added to MNRE's ALMM Order 2019. From 1 June 2026 covered projects must use List-I modules that are made with List-II cells. Net-metering and open-access plants commissioned on or before 31 December 2026 are exempt from the cell requirement."),
          ("Is ALMM mandatory for rooftop solar?",
-          "It is mandatory for projects covered by the order, including scheme-backed rooftop solar such as PM Surya Ghar. For other rooftop plants it depends on the connection and the state rules; many owners choose ALMM equipment anyway."),
+          "Yes, if the plant is on net metering, net billing or gross metering, or was built under a scheme such as PM Surya Ghar. A private behind-the-meter plant that uses all its power on site is outside the lists, though many owners choose ALMM equipment anyway."),
+         ("Has the ALMM List-II deadline been extended beyond 31 December 2026?",
+          "No. MNRE's memorandum of 16 December 2026 gives no blanket extension. Owners who had already committed money can apply for case-by-case protection on the NISE portal by 15 January 2027."),
+         ("Does ALMM apply to a captive solar plant in a factory?",
+          "Not if the plant is behind the meter, privately owned and used only for the factory's own consumption. If it is connected under net metering or open access, both lists apply once it is commissioned after 31 December 2026."),
          ("What are DCR modules?",
           "Domestic Content Requirement modules: modules made with Indian cells. Schemes such as PM Surya Ghar and PM-KUSUM require them."),
          ("Will there be an ALMM list for wafers?",
-          "MNRE has signalled a List-III for wafers, reported for June 2028. It is not yet in force; watch for the notification.")],
-    sources=src("almm", "china_brief", "budget25"),
-    related=["solar-import-duty-india.html", "solar-quality-standards-bis-cea.html", "pm-surya-ghar-subsidy.html"],
+          "Yes. MNRE's March 2026 amendment adds List-III for ingots and wafers, with effect from 1 June 2028.")],
+    sources=src("almm_dec", "almm_dec_pvt", "almm_dec_ktv", "almm_jul", "almm", "almm_iii", "almm_45"),
+    related=["solar-policy-update-december-2026.html", "solar-import-duty-india.html", "net-metering-india.html"],
     cases=["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-barpatra-tea-estate-230kw-solar.html"],
     services=["capex-solar-epc.html", "service-epc.html"],
 ))
 
 # ======================================================================== 4
 A(dict(
-    file="solar-import-duty-india.html", short="Solar import duty 2026", tag="Policy", date=UPDATED, updated=UPDATED,
+    file="solar-import-duty-india.html", short="Solar import duty 2026", tag="Policy", date=UPDATED, updated=RECHECKED,
     title="Solar Import Duty in India (2026): Customs on Modules and Cells, and What Budget 2026-27 Changed",
     seo_title="Solar Import Duty in India 2026 | Arrays Ingenieria",
     desc="Customs duty on imported solar modules and cells in 2026: BCD at 20% plus AIDC, Budget 2026-27 changes, anti-dumping and what buyers should do.",
@@ -371,7 +546,7 @@ A(dict(
     takeaways=["Budget 2025-26 cut Basic Customs Duty (BCD) on modules from 40% to 20% and on cells from 25% to 20%, and added an Agriculture Infrastructure and Development Cess (AIDC)",
                "With AIDC, the combined duty on imported modules stays around 40% and on cells around 27.5%, so domestic equipment keeps its edge",
                "Budget 2026-27 removed duty on an input for solar glass and let certain wafer-input exemptions lapse from 1 April 2026",
-               "Anti-dumping duty on Chinese-origin cells and modules has been recommended; check the current notification before you import",
+               "Anti-dumping duty on Chinese-origin cells was recommended in September 2025; we had found no notification imposing it when we checked on 22 December 2026",
                "Together with ALMM, the duty structure means most C&I and scheme projects now use Indian-made modules"],
     sections=[
         dict(h="Why import duty matters for a solar plant", blocks=[
@@ -398,17 +573,18 @@ A(dict(
                     "It extended relief on equipment for lithium-ion battery cell manufacturing and critical-mineral processing, which matters for storage."]),
         ]),
         dict(h="Anti-dumping and other trade remedies", blocks=[
-            "Beyond customs duty, India can impose anti-dumping duty when imports are sold below fair value. In September 2025 the Directorate "
-            "General of Trade Remedies (DGTR) recommended anti-dumping duties on solar cells and modules of Chinese origin. Whether, when and at "
-            "what rates they apply depends on the Finance Ministry's notification, so check the current status before you place an import order.",
+            "Beyond customs duty, India can impose anti-dumping duty when imports are sold below fair value. On 30 September 2025 the Directorate "
+            "General of Trade Remedies (DGTR) recommended anti-dumping duty on solar cells of Chinese origin for three years, at <strong>0%, 23% or "
+            "30%</strong> depending on the producer. The duty applies only once the Finance Ministry notifies it. When we checked on 22 December 2026 we "
+            "had not found such a notification, so confirm the current status with your customs broker before you place an import order.",
         ]),
         dict(h="What this means for buyers", blocks=[
             ("table", "Imported versus Indian modules for common project types (2026)",
              ["Project type", "Domestic (ALMM / DCR) modules required?", "Practical choice"],
              [["PM Surya Ghar, PM-KUSUM", "Yes, DCR", "Indian modules with Indian cells"],
               ["Government and DISCOM-linked projects", "Yes, ALMM List-I with List-II cells", "Indian modules with Indian cells"],
-              ["Net-metering and open-access C&I plants", "Within ALMM's scope, subject to exemptions", "Mostly Indian ALMM modules"],
-              ["Private captive plants outside ALMM's scope", "Depends on connection and state rules", "Compare landed cost, warranty and documentation"]]),
+              ["Net-metering and open-access C&I plants", "Yes, ALMM List-I; List-II cells too if commissioned after 31 December 2026", "Indian modules with Indian cells"],
+              ["Private behind-the-meter captive plants", "No, per MNRE's December 2026 memorandum", "Compare landed cost, warranty and documentation"]]),
             "For most commercial and industrial buyers the decision has shifted firmly towards Indian modules: duty and cess close much of the "
             "price gap, ALMM makes them mandatory for many connections, and service and warranty claims are simpler with a manufacturer in India.",
             ("cta", "Not sure which module route suits your project? We will compare options and paperwork before you commit."),
@@ -419,10 +595,10 @@ A(dict(
          ("What is the duty on imported solar cells?",
           "BCD of 20% plus 7.5% AIDC, about 27.5% combined, after Budget 2025-26."),
          ("Is there anti-dumping duty on Chinese solar modules?",
-          "DGTR recommended anti-dumping duties on Chinese-origin cells and modules in September 2025. Check the Finance Ministry's notification for the current status before importing."),
+          "DGTR recommended anti-dumping duty on Chinese-origin cells on 30 September 2025, at 0%, 23% or 30% by producer. We had found no Finance Ministry notification imposing it when we checked on 22 December 2026. Confirm the status before importing."),
          ("Do I have to use Indian modules?",
-          "For scheme-backed and government-linked projects, yes. For other projects it depends on ALMM's scope for your connection and on state rules; compare landed cost, warranty and documentation.")],
-    sources=src("budget25", "budget26", "china_brief", "almm"),
+          "For scheme-backed and government-linked projects, and for net-metering and open-access plants commissioned after 31 December 2026, yes: List-I modules with List-II cells. A private behind-the-meter captive plant is outside the lists; compare landed cost, warranty and documentation.")],
+    sources=src("budget25", "budget26", "china_brief", "add_dgtr", "almm_dec", "almm"),
     related=["almm-list-ii-solar-cells.html", "gst-on-solar-india.html", "india-solar-capacity-2026.html"],
     cases=["project-super-smelters-1980kwp-rooftop-solar.html"],
     services=["capex-solar-epc.html", "service-epc.html"],
@@ -430,14 +606,14 @@ A(dict(
 
 # ======================================================================== 5
 A(dict(
-    file="accelerated-depreciation-solar.html", short="Accelerated depreciation", tag="Tax", date=UPDATED, updated=UPDATED,
+    file="accelerated-depreciation-solar.html", short="Accelerated depreciation", tag="Tax", date=UPDATED, updated=RECHECKED,
     title="Accelerated Depreciation on Solar in India: How a Business Recovers the Cost Faster",
     seo_title="Accelerated Depreciation on Solar 2026 | Arrays Ingenieria",
     desc="A business that owns its solar plant can claim 40% depreciation on written-down value. How it works under the Income-tax Act, 2025, with an example.",
     summary="Owning your solar plant lets you write it off at 40% a year on the written-down value. How accelerated depreciation works from April 2026 under the new Income-tax Act, the half-year rule, and a worked example.",
     hero=IMG["supersmelters"], keywords=["accelerated depreciation solar", "40% depreciation solar India", "Income-tax Act 2025 depreciation", "solar tax benefit business", "CAPEX solar tax"],
     takeaways=["Solar power generating systems sit in the renewable-energy block of the depreciation schedule at <strong>40% on the written-down value (WDV)</strong>",
-               "The <strong>Income-tax Act, 2025</strong> applies from <strong>1 April 2026</strong>; the 40% rate for qualifying solar assets is reported to continue under it",
+               "The <strong>Income-tax Act, 2025</strong> applies from <strong>1 April 2026</strong>; the 40% rate for qualifying solar assets continues under section 33 and Appendix I of the Income-tax Rules, 2026",
                "Only the <strong>owner</strong> of the plant claims it, which is why it matters for the CAPEX model and not for OPEX or PPA deals",
                "An asset used for less than 180 days in its first year gets half the year's depreciation",
                "On a Rs 1 crore plant, about Rs 78 lakh is written off in the first three full years"],
@@ -450,11 +626,12 @@ A(dict(
         ]),
         dict(h="What changed in April 2026: the Income-tax Act, 2025", blocks=[
             "India's new <strong>Income-tax Act, 2025</strong> replaced the 1961 Act from <strong>1 April 2026</strong>. It uses the idea of a "
-            "\"tax year\" and renumbers the sections: the depreciation provision that was Section 32 now sits elsewhere in the new Act (reported "
-            "as Section 34). Tax commentators report that the depreciation schedule for renewable-energy devices, including the 40% rate for "
-            "qualifying solar assets, continues.",
+            "\"tax year\" and renumbers the sections: the depreciation provision that was Section 32 is now <strong>section 33</strong>, and the rates sit in "
+            "<strong>Appendix I of the Income-tax Rules, 2026</strong>. Renewable-energy devices, including the 40% rate for qualifying solar assets, "
+            "carry over.",
             ("warn", "Confirm with your chartered accountant",
-             "The new Act's schedule, rules and transition provisions decide the exact block, rate and conditions for your assets. Matters for "
+             "The new Act, its rules and transition provisions decide the exact block, rate and conditions for your assets. Commentators differ on how the "
+             "concessional tax regimes and additional depreciation interact with it. Matters for "
              "years before 1 April 2026 stay under the 1961 Act. Check your position before you rely on the figures in this guide."),
         ]),
         dict(h="Who can claim it", blocks=[
@@ -493,12 +670,12 @@ A(dict(
     faq=[("What is the depreciation rate on solar panels in India?",
           "Solar power generating systems are in the renewable-energy block at 40% on the written-down value, for business owners."),
          ("Does accelerated depreciation continue under the Income-tax Act, 2025?",
-          "The new Act applies from 1 April 2026, and commentators report that the 40% rate for qualifying solar assets continues under its depreciation schedule. Confirm the exact provision and conditions with your chartered accountant."),
+          "Yes. The new Act applies from 1 April 2026: section 33 allows depreciation, and Appendix I of the Income-tax Rules, 2026 lists renewable-energy devices. Confirm the conditions for your company, especially under a concessional tax regime, with your chartered accountant."),
          ("Can I claim depreciation on a solar plant under a PPA?",
           "No. Under a PPA or OPEX model the developer owns the plant and claims the depreciation. You claim it only if you own the plant (CAPEX)."),
          ("What is the 180-day rule?",
           "An asset put to use for less than 180 days in the year of acquisition gets only half of that year's depreciation. The remainder is claimed in later years.")],
-    sources=src("dep_2025", "gst"),
+    sources=src("dep_s33", "dep_rates", "dep_2025", "gst"),
     related=["capex-vs-opex-solar.html", "gst-on-solar-india.html", "choose-solar-epc-partner.html"],
     cases=["project-super-smelters-1980kwp-rooftop-solar.html", "project-apar-industries-jharsuguda-1-2mwp-rooftop-solar.html", "project-srmb-steel-durgapur-rooftop-solar.html"],
     services=["capex-solar-epc.html"],
@@ -588,17 +765,17 @@ A(dict(
 
 # ======================================================================== 7
 A(dict(
-    file="net-metering-india.html", short="Net metering in India", tag="Grid & Regulation", date="2026-10-02", updated=UPDATED,
+    file="net-metering-india.html", short="Net metering in India", tag="Grid & Regulation", date="2026-10-02", updated=RECHECKED,
     old_ids=["net-metering"],
-    title="Net Metering in India (2026): Net Billing, Gross Metering, ToD Tariffs and the Draft 2026 Rules",
+    title="Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules",
     seo_title="Net Metering in India 2026: Rules | Arrays Ingenieria",
-    desc="Net metering, net billing and gross metering in India in 2026: the 500 kW limit, time-of-day tariffs, the draft 2026 rules and the approval steps.",
-    summary="How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the draft 2026 amendments, and the step-by-step approval process.",
+    desc="Net metering, net billing and gross metering in India: the 500 kW rule, state limits, time-of-day tariffs, the November 2026 draft and approval steps.",
+    summary="How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.",
     hero=IMG["bp_acdb"], keywords=["net metering India", "net metering 500 kW", "net billing gross metering", "ToD tariff solar", "Electricity Rights of Consumers Rules 2026"],
     takeaways=["Under the Electricity (Rights of Consumers) Rules as amended in 2021, net metering is allowed up to <strong>500 kW or the sanctioned load</strong>, whichever is lower; above that, net billing or gross metering applies",
                "Your <strong>state regulator</strong> sets the detailed rules: settlement period, rate for surplus units, banking and charges",
                "Time-of-day tariffs make daytime solar hours cheaper and evening peaks dearer, which favours self-consumption",
-               "A <strong>draft amendment of March 2026</strong> proposes net-metering charges above 5 kW and storage for systems above 500 kW; it was a draft when this guide was checked",
+               "A <strong>revised draft of 23 November 2026</strong> proposes storage for rooftop systems above a threshold (10 kW where the state sets none) and lets states levy net-metering charges; the proposed start is 1 April 2027 and it is not final",
                "Approvals typically run: application, technical feasibility, agreement, installation, inspection, meter, synchronisation"],
     sections=[
         dict(h="Three ways a solar plant can connect", blocks=[
@@ -627,16 +804,33 @@ A(dict(
                     "Shifting flexible loads (pumping, chilling, batch processes, charging) into the solar hours increases savings.",
                     "Storage becomes more attractive where evening peak rates are high (see <a href=\"battery-storage-with-solar.html\">battery storage with solar</a>)."]),
         ]),
-        dict(h="The draft 2026 amendment: what is proposed", blocks=[
-            "On <strong>12 March 2026</strong> the Ministry of Power published a draft amendment to the consumer rules for comment until 11 April "
-            "2026, with a proposed start of 1 October 2026. Among the proposals reported:",
-            ("ul", ["Where a state has no net-metering rules of its own, net metering up to <strong>500 kW or the sanctioned load</strong>, whichever is lower.",
-                    "State commissions may levy <strong>net-metering charges on systems above 5 kW</strong>, reflecting network and storage costs; small residential systems would be spared.",
-                    "Renewable installations above <strong>500 kW</strong> may need energy storage.",
-                    "Demand response, wider ToD tariffs, faster connections and automatic review of abnormal bills."]),
+        dict(h="How the limit differs by state", blocks=[
+            "The national rule is a starting point. State commissions have moved in different directions, and a plant that qualifies for net metering in one "
+            "state may have to use net billing in the next:",
+            ("table", "Net-metering limits for commercial and industrial plants in some states, December 2026",
+             ["State", "Limit reported"],
+             [["Karnataka", "1 MW or the sanctioned load, under KERC's 2026 regulations"],
+              ["Gujarat", "1 MW for net metering and net billing, under GERC's 2026 regulations"],
+              ["Uttarakhand", "1 MW; the regulator declined to relax it in 2025"],
+              ["Bihar", "Up to 1 MW, under the Renewable Energy Policy 2025"],
+              ["Haryana", "500 kW or the sanctioned load, whichever is lower"],
+              ["Telangana", "500 kWp for net metering, 1 MWp for gross metering"],
+              ["Punjab", "500 kWp"],
+              ["Maharashtra", "Up to 5 MW or the contract demand, whichever is lower"]]),
+            "See <a href=\"where-we-work.html#states\">solar by state</a> for each state's DISCOMs and regulator. Limits change, so confirm yours with the DISCOM before you fix the plant size.",
+        ]),
+        dict(h="The revised draft of November 2026: what is proposed", blocks=[
+            "On <strong>23 November 2026</strong> the Ministry of Power published a revised draft amendment to the consumer rules. It replaces the draft of March "
+            "2026. Comments were invited until 23 December 2026 and the proposed start is <strong>1 April 2027</strong>. Among the proposals reported:",
+            ("ul", ["Rooftop systems <strong>larger than the sanctioned load</strong> could be allowed.",
+                    "Systems above a threshold would need <strong>storage of at least 20% of the plant's daily generation</strong>, or another proportion the state commission sets. Where a state sets no threshold, it would be <strong>10 kW</strong>.",
+                    "State commissions could levy <strong>net-metering charges</strong> above a threshold they fix, with small systems spared."]),
+            ("note", "What 20% would mean for a factory",
+             "Our arithmetic, for scale: a 500 kWp roof makes about 2,000 units on an average day, so 20% is a battery of about 400 kWh. That changes the cost of a "
+             "plant, which is why the final wording matters."),
             ("warn", "Draft, not final",
-             "When this guide was checked we had not seen the final notification. If you are planning a plant above 5 kW, and especially above 500 kW, "
-             "check the final rules and your state's regulations before fixing the design."),
+             "When we checked on 22 December 2026 these were proposals. The final rules, and your state's regulations under them, decide what applies and whether plants "
+             "already connected are spared. A plant that sends nothing to the grid is a separate case: ask us to size both options."),
         ]),
         dict(h="Step by step: getting a net-metered connection", blocks=[
             ("steps", [("Application", "Apply to your DISCOM (online in most states) with the plant capacity, sanctioned load and site details."),
@@ -654,10 +848,12 @@ A(dict(
          ("What is the difference between net metering and net billing?",
           "Net metering offsets exported units against imported units one for one. Net billing bills imports at your tariff and credits exports at a separate, usually lower, rate."),
          ("Are there new net-metering rules in 2026?",
-          "The Ministry of Power published a draft amendment in March 2026 proposing, among other things, net-metering charges above 5 kW and storage for systems above 500 kW. Check whether it has been notified in final form."),
+          "Not yet. The Ministry of Power published a revised draft on 23 November 2026, with a proposed start of 1 April 2027. It proposes storage of at least 20% of daily generation above a threshold (10 kW where the state sets none) and lets state commissions levy net-metering charges on larger systems."),
+         ("Do modules for a net-metered plant have to be ALMM-listed?",
+          "Yes. A net-metered plant needs ALMM List-I modules, and if it is commissioned after 31 December 2026 the cells must be on List-II as well."),
          ("How long does net-metering approval take?",
           "It depends on the state and capacity. The national rules set maximum timelines for DISCOMs; in practice allow several weeks, longer where the Electrical Inspector must inspect.")],
-    sources=src("netmeter_2021", "draft_rules_2026", "draft_rules_resi"),
+    sources=src("netmeter_2021", "draft_nov", "draft_nov_bess", "draft_nov_lex", "nm_ka", "nm_gj", "nm_uk", "nm_br", "nm_hr", "nm_tg", "nm_pb", "nm_mh"),
     related=["green-energy-open-access.html", "battery-storage-with-solar.html", "solar-plant-commissioning-checklist.html"],
     cases=["project-barpatra-tea-estate-230kw-solar.html", "project-tcpl-vaishali-319kwp-rooftop-solar.html"],
     services=["capex-solar-epc.html", "service-rooftop.html"],
@@ -665,7 +861,7 @@ A(dict(
 
 # ======================================================================== 8
 A(dict(
-    file="green-energy-open-access.html", short="Green Energy Open Access", tag="Grid & Regulation", date=UPDATED, updated=UPDATED,
+    file="green-energy-open-access.html", short="Green Energy Open Access", tag="Grid & Regulation", date=UPDATED, updated=RECHECKED,
     title="Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW",
     seo_title="Green Energy Open Access India 2026 | Arrays Ingenieria",
     desc="Green Energy Open Access lets consumers from 100 kW buy solar from off-site plants. Eligibility, charges, banking, GOAR and the ISTS waiver phase-out.",
@@ -675,7 +871,8 @@ A(dict(
                "A 2023 amendment lets consumers <strong>aggregate connections</strong> in the same electricity division to reach 100 kW",
                "Applications go through the national <strong>GOAR</strong> portal, with deemed approval if not decided in time",
                "Charges (wheeling, transmission, cross-subsidy and other surcharges) are set by state regulators and decide the economics",
-               "The full <strong>ISTS charges waiver</strong> ended for projects commissioned after 30 June 2025 and is phasing out in steps"],
+               "The <strong>ISTS charges waiver</strong> is phasing out: 50% for projects commissioned between 1 July 2026 and 30 June 2027, 25% in the next year, none after 30 June 2028",
+               "Open-access plants commissioned after <strong>31 December 2026</strong> need modules with ALMM List-II cells"],
     sections=[
         dict(h="What open access is", blocks=[
             "Open access lets an electricity consumer buy power from a generator of its choice and have it delivered through the transmission and "
@@ -704,6 +901,8 @@ A(dict(
              ["Model", "Who owns the plant", "Key condition", "Charges"],
              [["Captive", "You (or a group captive company you hold at least 26% of)", "You consume at least 51% of the plant's output", "Cross-subsidy and additional surcharges generally not payable"],
               ["Third-party", "A developer", "PPA at an agreed tariff", "All applicable open-access charges"]]),
+            "The <strong>Electricity (Amendment) Rules, 2026</strong>, notified on 13 March 2026, keep the 26% ownership and 51% consumption tests but apply them to the "
+            "captive users <strong>taken together</strong>. Each user's captive benefit is capped at its proportionate share, except for a user holding 26% or more.",
             "Captive projects usually give the lowest landed cost because surcharges fall away, but they need equity or a group-captive structure. "
             "The plant itself is an ordinary ground-mount solar plant: piling, structures, modules, inverters, a substation and a transmission line "
             "to the grid.",
@@ -711,9 +910,15 @@ A(dict(
         ]),
         dict(h="ISTS charges: the waiver is phasing out", blocks=[
             "Inter-state transmission (ISTS) charges were fully waived for solar and wind projects commissioned up to <strong>30 June 2025</strong>, "
-            "for 25 years. For projects commissioned after that, the waiver phases out in steps: the Ministry of Power's schedule levies 25% of "
-            "the applicable charges on projects commissioned in the first year after June 2025, then 50%, then 75%, with full charges for projects "
-            "commissioned after June 2028. Co-located battery storage projects have separate, more generous terms.",
+            "for 25 years. For projects commissioned after that, the waiver phases out in steps:",
+            ("table", "ISTS charges waiver for solar and wind projects, by commissioning date",
+             ["Commissioned", "Waiver", "Share of ISTS charges payable"],
+             [["Up to 30 June 2025", "100%", "None"],
+              ["1 July 2025 to 30 June 2026", "75%", "25%"],
+              ["1 July 2026 to 30 June 2027 (now)", "50%", "50%"],
+              ["1 July 2027 to 30 June 2028", "25%", "75%"],
+              ["After 30 June 2028", "Nil", "100%"]]),
+            "Co-located battery storage projects have separate, more generous terms.",
             "For an inter-state open-access deal, this makes commissioning dates matter: a project commissioned earlier keeps a larger waiver for its "
             "whole life.",
         ]),
@@ -732,10 +937,12 @@ A(dict(
          ("Where do I apply for green open access?",
           "Through the national Green Energy Open Access Registry (GOAR) portal, greenopenaccess.in, and your state's nodal agency."),
          ("Is the ISTS charge waiver still available?",
-          "The full waiver applied to projects commissioned up to 30 June 2025. After that it phases out in steps, with full charges for projects commissioned after June 2028."),
+          "In part. Projects commissioned between 1 July 2026 and 30 June 2027 get a 50% waiver, those commissioned in the following year 25%, and those commissioned after 30 June 2028 none. The full waiver applied up to 30 June 2025."),
+         ("Did the rules for captive solar plants change in 2026?",
+          "Yes. The Electricity (Amendment) Rules, 2026, notified on 13 March 2026, keep the 26% ownership and 51% consumption tests but measure them for all captive users together, and cap each user's captive benefit at its proportionate share unless it holds 26% or more."),
          ("Is open access cheaper than rooftop solar?",
           "Not always. Rooftop solar avoids network charges entirely. Open access makes sense when you need more green power than your roof can host; the state's charges decide the economics.")],
-    sources=src("goar", "geoa_ieefa", "geoa_amend", "ists"),
+    sources=src("goar", "geoa_ieefa", "geoa_amend", "captive_pib", "captive_pv", "ists_2026", "ists_step", "ists", "almm_dec"),
     related=["net-metering-india.html", "capex-vs-opex-solar.html", "rooftop-vs-ground-mount-solar.html"],
     cases=["project-dcm-hisar-10mw-solar-civil-works.html", "project-yiapl-14-36mw-solar-civil-fencing.html", "project-seci-300mw-koppal-pile-foundation.html"],
     services=["service-ground-mount.html", "service-piling.html", "service-civil.html"],
@@ -743,30 +950,45 @@ A(dict(
 
 # ======================================================================== 9
 A(dict(
-    file="pm-surya-ghar-subsidy.html", short="PM Surya Ghar 2026", tag="Schemes", date="2026-10-02", updated=UPDATED,
+    file="pm-surya-ghar-subsidy.html", short="PM Surya Ghar 2026", tag="Schemes", date="2026-10-02", updated=RECHECKED,
     old_ids=["pm-surya-ghar-subsidy"],
-    title="PM Surya Ghar: Muft Bijli Yojana 2026: Subsidy, Eligibility and How to Apply",
+    title="PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply",
     seo_title="PM Surya Ghar Subsidy 2026 Guide | Arrays Ingenieria",
-    desc="PM Surya Ghar gives homes up to Rs 78,000 for rooftop solar. Subsidy by size, housing-society support, loans, eligibility and how to apply in 2026.",
-    summary="India's rooftop solar scheme for homes: up to Rs 78,000 central subsidy, support for housing societies, low-cost loans and the national portal. What you get, who qualifies, and the steps from application to subsidy.",
-    hero=IMG["assam_rooftop"], keywords=["PM Surya Ghar subsidy", "Muft Bijli Yojana 2026", "rooftop solar subsidy India", "PM Surya Ghar apply", "solar subsidy 3 kW"],
-    takeaways=["Central subsidy: <strong>Rs 30,000 for 1 kW, Rs 60,000 for 2 kW, Rs 78,000 for 3 kW or more</strong>",
+    desc="PM Surya Ghar gives homes up to Rs 78,000 for rooftop solar, but new applications were paused on 18 December 2026. Rates, status and what to do now.",
+    summary="India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. New applications were paused on 18 December 2026, when active applications reached one crore. What you get, where the scheme stands, and what to do while you wait.",
+    hero=IMG["assam_rooftop"], keywords=["PM Surya Ghar subsidy", "Muft Bijli Yojana 2026", "rooftop solar subsidy India", "PM Surya Ghar paused", "PM Surya Ghar apply", "solar subsidy 3 kW"],
+    takeaways=["<strong>New applications are paused</strong> since 18 December 2026: active applications have reached the one-crore target. Fresh slots open only when MNRE announces them",
+               "Central subsidy: <strong>Rs 30,000 for 1 kW, Rs 60,000 for 2 kW, Rs 78,000 for 3 kW or more</strong>",
                "Housing societies and RWAs get <strong>Rs 18,000 per kW</strong> for common facilities, up to 500 kW",
-               "Approved by the Cabinet on 29 February 2024 with an outlay of <strong>Rs 75,021 crore</strong>; the government's target is 75 lakh households by December 2026, on the way to 1 crore",
+               "In the North-Eastern and other special-category states the rates are higher, up to <strong>Rs 85,800</strong> a home",
+               "Approved by the Cabinet on 29 February 2024 with an outlay of <strong>Rs 75,021 crore</strong>; the scheme period ends on 31 March 2027",
                "Modules must be Indian-made (DCR), installed by a registered vendor, and the application made on the national portal",
                "Many states add their own top-up subsidy; check your DISCOM"],
     sections=[
+        dict(h="Where the scheme stands: applications are paused", blocks=[
+            "On <strong>18 December 2026</strong> the Ministry of New and Renewable Energy said that active applications had reached the scheme's target of "
+            "<strong>one crore homes</strong>, and that no new applications would be taken on the national portal for now. About 72 lakh of them came directly from "
+            "households and 28 lakh through state-led programmes.",
+            ("ul", ["Applications that show no progress are being removed in rounds. The Ministry then announces how many new applications it will take, with the date and time.",
+                    "Slots opened this way on 12 December 2026 and filled quickly.",
+                    "By 17 December 2026 about 73.5 lakh households had been covered through about 62.6 lakh installations.",
+                    "The scheme period runs to <strong>31 March 2027</strong>. We found no announcement of an extension."]),
+            ("note", "What to do now",
+             "If you have applied, finish the installation: applications that stand still are the ones being removed. If you have not, keep your bill, roof photo, bank details and "
+             "a vendor quotation ready, and watch the national portal and your DISCOM. Nobody can sell you a slot. You can also install without the subsidy: "
+             "only the subsidy applications are paused, not rooftop solar or net metering."),
+        ]),
         dict(h="What the scheme offers", blocks=[
             "<strong>PM Surya Ghar: Muft Bijli Yojana</strong> was launched by the Prime Minister on 13 February 2024 and approved by the Union "
             "Cabinet on 29 February 2024 with an outlay of <strong>Rs 75,021 crore</strong>. It aims to put rooftop solar on one crore homes so "
-            "that each can generate up to about 300 units a month, and the government's milestone is <strong>75 lakh households by December 2026</strong>.",
+            "that each can generate up to about 300 units a month.",
             ("table", "Central financial assistance under PM Surya Ghar",
              ["Category", "Support", "Notes"],
              [["Homes, 1 kW", "Rs 30,000", "60% of benchmark cost for the first 2 kW"],
               ["Homes, 2 kW", "Rs 60,000", ""],
               ["Homes, 3 kW or more", "Rs 78,000 (cap)", "40% of the additional cost between 2 and 3 kW; no extra subsidy above 3 kW"],
               ["Housing societies / RWAs (common facilities, EV charging)", "Rs 18,000 per kW", "Up to 500 kW, at 3 kW per house"],
-              ["Special category states and UTs", "Higher benchmark support where notified", "Including the North-Eastern states"]]),
+              ["Homes in special-category states and UTs", "Rs 33,000 for 1 kW, Rs 66,000 for 2 kW, Rs 85,800 for 3 kW or more", "North-Eastern states, Uttarakhand, Himachal Pradesh, Jammu & Kashmir, Ladakh, Andaman & Nicobar and Lakshadweep; Rs 19,800 per kW for housing societies"]]),
             ("stats", [("Rs 78,000", "Maximum central subsidy per home"), ("1 crore", "Homes targeted"), ("Rs 75,021 cr", "Scheme outlay"), ("~300 units", "Free power a month, the aim")]),
         ]),
         dict(h="Who can apply", blocks=[
@@ -775,7 +997,7 @@ A(dict(
                     "No earlier central subsidy for rooftop solar on the same connection",
                     "Housing societies and RWAs for common loads, through the society"]),
         ]),
-        dict(h="How to apply, step by step", blocks=[
+        dict(h="How to apply when slots open, step by step", blocks=[
             ("steps", [("Register", "On the national portal (pmsuryaghar.gov.in) with your state, DISCOM, consumer number and mobile number."),
                        ("Apply", "Fill in the rooftop solar application; the DISCOM checks feasibility."),
                        ("Choose a registered vendor", "Pick a vendor registered with your DISCOM; agree capacity and price."),
@@ -799,15 +1021,19 @@ A(dict(
             ("cta", "Running a business, school, hospital or housing society with a large roof? We can design a plant that pays back fast."),
         ]),
     ],
-    faq=[("How much subsidy do I get under PM Surya Ghar?",
-          "Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more. Housing societies get Rs 18,000 per kW for common facilities up to 500 kW."),
+    faq=[("Is PM Surya Ghar open for new applications?",
+          "Not at the moment. MNRE paused new applications on 18 December 2026 because active applications had reached the one-crore target. Fresh slots open only when the Ministry announces a number, date and time on the national portal."),
+         ("How much subsidy do I get under PM Surya Ghar?",
+          "Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more. In special-category states the cap is Rs 85,800. Housing societies get Rs 18,000 per kW for common facilities up to 500 kW."),
+         ("Can I install rooftop solar while the subsidy is paused?",
+          "Yes. The pause covers subsidy applications, not rooftop solar itself. You can install a system and apply for net metering with your DISCOM at your own cost, but do not assume the subsidy can be claimed later."),
          ("Can a business get the PM Surya Ghar subsidy?",
           "No. The scheme is for residential households and housing societies. Businesses benefit instead from accelerated depreciation, 5% GST and net metering or open access."),
          ("Do I need Indian-made panels?",
           "Yes. Systems under the scheme must use domestically manufactured (DCR) modules and be installed by a vendor registered with your DISCOM."),
          ("How long does the subsidy take?",
           "After installation, inspection and net-meter commissioning, the commissioning certificate is generated on the portal and the subsidy is paid to your bank account, typically within weeks.")],
-    sources=src("surya_cab", "surya", "surya_portal"),
+    sources=src("surya_pause", "surya_pause_sq", "surya_pause_ani", "surya_cab", "surya_portal"),
     related=["net-metering-india.html", "pm-kusum-scheme.html", "almm-list-ii-solar-cells.html"],
     cases=["project-assam-1711kwp-on-grid-solar.html"],
     services=["service-rooftop.html", "capex-solar-epc.html"],
@@ -815,7 +1041,7 @@ A(dict(
 
 # ======================================================================= 10
 A(dict(
-    file="pm-kusum-scheme.html", short="PM-KUSUM 2026", tag="Schemes", date="2026-10-02", updated=UPDATED,
+    file="pm-kusum-scheme.html", short="PM-KUSUM 2026", tag="Schemes", date="2026-10-02", updated=RECHECKED,
     old_ids=["pm-kusum-2026"],
     title="PM-KUSUM in 2026: Components A, B and C, New Deadlines and What Comes Next",
     seo_title="PM-KUSUM Scheme 2026: Deadlines | Arrays Ingenieria",
@@ -825,7 +1051,7 @@ A(dict(
     takeaways=["<strong>Component A:</strong> grid-connected solar plants of 500 kW to 2 MW on farmers' land, with the power bought by the DISCOM",
                "<strong>Component B:</strong> standalone solar pumps for farms off the grid, with central and state support",
                "<strong>Component C:</strong> solarising existing grid-connected pumps, individually or by whole agricultural feeders",
-               "2026: financial closure for Components A and C extended to <strong>30 November 2026</strong>; completion by <strong>31 March 2027</strong>, with no further extension",
+               "Financial closure for Components A and C must be done by <strong>31 December 2026</strong>, the latest extension; completion by <strong>31 March 2027</strong>",
                "A <strong>PM-KUSUM 2.0</strong> with a dedicated agri-PV component has been announced but not yet launched"],
     sections=[
         dict(h="What PM-KUSUM is", blocks=[
@@ -846,17 +1072,17 @@ A(dict(
         dict(h="The 2026 deadlines", blocks=[
             ("table", "PM-KUSUM timelines as revised in 2026",
              ["Milestone", "Applies to", "Date"],
-             [["Financial closure", "Components A and C", "<strong>30 November 2026</strong> (extended from 30 September 2026)"],
+             [["Financial closure", "Components A and C", "<strong>31 December 2026</strong> (extended from 30 November by MNRE on 25 November 2026)"],
               ["Completion (commissioning)", "Projects with PPA signed or NTP issued on or before 31 December 2025", "<strong>31 March 2027</strong>; no further extension, per MNRE"],
               ["Commissioning, individual pumps", "Component B and Component C (individual pump solarisation)", "30 September 2026 under the March 2026 revision; check for later updates"]]),
-            "The extension of financial closure was granted because developers had trouble getting loans appraised and sanctioned in time. MNRE "
-            "has said there will be no extension of the completion deadline beyond 31 March 2027, so projects that are not under construction "
-            "by early 2027 are at real risk.",
+            "The date has moved more than once in 2026 because developers had trouble getting loans appraised and sanctioned in time. The completion "
+            "date has not moved: 31 March 2027. Projects that are not under construction by early 2027 are at real risk. The November notification also "
+            "changed how central support is released for feeder-level projects, so read it with your lender.",
         ]),
         dict(h="What is next: PM-KUSUM 2.0", blocks=[
             "The Union Minister for New and Renewable Energy has said a <strong>PM-KUSUM 2.0</strong> will follow, with a dedicated component of about "
             "<strong>10 GW for agri-photovoltaics</strong> (solar panels raised above crops so that farming and generation share the same land). "
-            "When this guide was checked the new scheme had not been formally notified, so its support levels and eligibility are not yet known.",
+            "When we checked on 22 December 2026 we had found no Cabinet approval or notification, so its support levels and eligibility are not yet known.",
         ]),
         dict(h="Building a Component A or feeder plant: what matters on site", blocks=[
             ("ul", ["<strong>Land and soil:</strong> a soil test decides the pile design; farmland often needs deeper piles than hard ground.",
@@ -871,12 +1097,12 @@ A(dict(
     faq=[("What is PM-KUSUM Component A?",
           "Grid-connected solar plants of 500 kW to 2 MW on farmers' land, with the power bought by the DISCOM at a pre-fixed tariff."),
          ("What is the last date for PM-KUSUM projects?",
-          "Financial closure for Components A and C has been extended to 30 November 2026, and completion is due by 31 March 2027 for projects with PPA or NTP by 31 December 2025, with no further extension."),
+          "Financial closure for Components A and C must be achieved by 31 December 2026, and completion is due by 31 March 2027 for projects with PPA or NTP by 31 December 2025."),
          ("How much subsidy is there on a solar pump?",
           "Central support is 30% of the benchmark cost (50% in the North-East, hill states and islands), with state support on top; the farmer's share varies by state."),
          ("Has PM-KUSUM 2.0 been launched?",
-          "It has been announced, with about 10 GW for agri-photovoltaics, but it had not been formally notified when this guide was checked.")],
-    sources=src("kusum_pib", "kusum_mar", "kusum_fc"),
+          "It has been announced, with about 10 GW for agri-photovoltaics, but we had found no Cabinet approval or notification when we checked on 22 December 2026.")],
+    sources=src("kusum_pib", "kusum_mar", "kusum_fc", "kusum_fc2"),
     related=["pm-surya-ghar-subsidy.html", "rooftop-vs-ground-mount-solar.html", "almm-list-ii-solar-cells.html"],
     cases=["project-yiapl-14-36mw-solar-civil-fencing.html", "project-seci-300mw-koppal-pile-foundation.html", "project-dcm-hisar-10mw-solar-civil-works.html"],
     services=["service-ground-mount.html", "service-piling.html", "service-civil.html"],
@@ -884,7 +1110,7 @@ A(dict(
 
 # ======================================================================= 11
 A(dict(
-    file="solar-for-assam-tea-estates-guide.html", short="Solar for Assam tea estates", tag="Tea Estates", date="2026-10-02", updated=UPDATED,
+    file="solar-for-assam-tea-estates-guide.html", short="Solar for Assam tea estates", tag="Tea Estates", date="2026-10-02", updated=RECHECKED,
     old_ids=["solar-for-assam-tea-estates"],
     title="Solar for Assam's Tea Estates: Policy, Design and Lessons from Our Plants",
     seo_title="Solar for Assam Tea Estates: 2026 Guide | Arrays Ingenieria",
@@ -909,12 +1135,13 @@ A(dict(
             "for solar generation, as part of the state's goal of <strong>6,000 MW of installed green energy capacity by 2030</strong>. The state's "
             "solar promotion policy targets about <strong>3,500 MW of solar by 2030</strong>, with a push for rooftop plants and agri-voltaics, and "
             "caps solar on tea-garden land at 5% of the landholding.",
-            "Assam's clean-energy policy for industry has also offered tea, coffee and rubber units buying power from APDCL features such as "
-            "<strong>annual energy banking</strong>, so that surplus solar from the lean months can be drawn in the busy season, with grid-connected "
-            "rooftop plants capped at 1,000 kW per location under that policy.",
-            ("warn", "Check the current notification",
-             "Several Assam policies and orders apply, and their names and terms have changed over time. Confirm the current banking, capacity and "
-             "approval rules with APDCL and the Assam Electricity Regulatory Commission before fixing a design."),
+            "The <strong>Assam Integrated Clean Energy Policy, 2025</strong> gives tea, coffee and rubber consumers of APDCL two useful terms: grid-connected "
+            "rooftop plants of up to <strong>1,000 kW (AC) per location</strong>, and <strong>annual energy banking</strong>, so that surplus solar from the lean "
+            "months can be drawn in the busy season.",
+            ("warn", "Net metering in Assam is under review",
+             "APDCL has asked the Assam Electricity Regulatory Commission to limit net metering to homes of up to 10 kW. While that petition is pending, the Commission's "
+             "interim order of 5 August 2026 tells APDCL to keep processing rooftop applications under the existing net-metering rules. Confirm the position with APDCL "
+             "before fixing a design, and size the plant so that it still pays if exports earn less."),
         ]),
         dict(h="Designing for the plucking season", blocks=[
             ("table", "Design choices for a tea-estate plant",
@@ -960,7 +1187,7 @@ A(dict(
           "Ground-mount on spare non-plantation land is often better: it avoids old factory roofs and can be sized to the load. Rooftop works where the roof is sound and well oriented."),
          ("What size of plant suits a tea estate?",
           "Most estates we work with install between about 200 kWp and 600 kWp, sized to the factory's daytime load in the plucking season and to grid limits.")],
-    sources=src("cm_assam", "assam_dte", "assam_tea", "sentinel_koomber", "hub_orangajuli"),
+    sources=src("cm_assam", "assam_icep", "assam_aerc", "assam_dte", "assam_tea", "sentinel_koomber", "hub_orangajuli"),
     related=["net-metering-india.html", "rooftop-vs-ground-mount-solar.html", "capex-vs-opex-solar.html"],
     cases=["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-jayshree-tea-1mw-solar-assam.html", "project-harmutty-tea-estate-400kwp-solar.html"],
     services=["solar-for-tea-estates.html", "service-ground-mount.html", "solar-installation-commissioning.html"],
@@ -1172,14 +1399,14 @@ A(dict(
 
 # ======================================================================= 15
 A(dict(
-    file="solar-quality-standards-bis-cea.html", short="Solar quality standards", tag="Standards & Safety", date=UPDATED, updated=UPDATED,
+    file="solar-quality-standards-bis-cea.html", short="Solar quality standards", tag="Standards & Safety", date=UPDATED, updated=RECHECKED,
     title="Solar Quality and Safety Norms in India (2026): BIS, the Quality Control Order, CEA and CEIG",
     seo_title="Solar Standards in India: BIS, CEIG | Arrays Ingenieria",
     desc="Quality and safety norms for solar plants in India in 2026: the BIS Quality Control Order, key IS/IEC standards for each part and CEIG approval.",
     summary="What makes a solar plant compliant in 2026: the BIS Quality Control Order for modules, inverters and batteries, the standards each component should meet, the Electrical Inspector's approval, and site safety.",
     hero=IMG["earthing"], keywords=["solar quality control order", "BIS solar inverter", "IS 16221", "CEIG approval solar", "solar safety standards India"],
     takeaways=["The revised <strong>Solar Systems, Devices and Components Goods Order, 2025</strong> (notified 27 January 2025) requires BIS certification for modules, solar inverters and storage batteries",
-               "Large inverters (above 200 kW) were given extra time to certify, reportedly to the end of 2026",
+               "Inverters above 200 kW can be supplied on self-certification only until <strong>31 December 2026</strong>; we found no further extension",
                "Modules must also meet ALMM where it applies (see our ALMM guide)",
                "Plants above the voltage and capacity thresholds need the <strong>Electrical Inspector's (CEIG) approval</strong> before energisation under the CEA safety regulations",
                "Earthing, lightning protection, surge protection and documented commissioning tests are what keep a plant safe for 25 years"],
@@ -1194,8 +1421,9 @@ A(dict(
             "in the Gazette on <strong>27 January 2025</strong>, effective after a 180-day transition. It covers <strong>solar PV modules, inverters for "
             "solar PV applications and storage batteries</strong>. These must conform to the notified Indian Standards and carry the BIS Standard Mark "
             "under a BIS licence; products made only for export are exempt.",
-            "Inverters above 200 kW were allowed extra time. MNRE extended the self-certification window for them, reportedly to "
-            "<strong>31 December 2026</strong>, during which makers need valid IEC certificates matching the Indian Standards.",
+            "Inverters above 200 kW were allowed extra time. MNRE's order of 3 July 2026 (S.O. 3706(E)) lets makers self-certify them until "
+            "<strong>31 December 2026</strong>, backed by valid IEC certificates matching the Indian Standards. When we checked on 22 December 2026 we had found no "
+            "further extension, so for a plant due in 2027 ask for the BIS licence of the exact inverter model.",
         ]),
         dict(h="The standards each component should meet", blocks=[
             ("table", "Common standards for solar plant components",
@@ -1244,7 +1472,7 @@ A(dict(
           "Approval by the Electrical Inspector that the installation meets the CEA safety regulations, required before energising plants above the specified voltage or, in many states, above a set capacity."),
          ("What tests should be done at commissioning?",
           "Insulation resistance, polarity, string open-circuit voltage and short-circuit current, earth resistance, protection settings and functional checks, documented to IEC 62446-1.")],
-    sources=src("qco", "qco_inv", "almm"),
+    sources=src("qco", "qco_inv", "qco_inv2", "almm"),
     related=["solar-plant-commissioning-checklist.html", "almm-list-ii-solar-cells.html", "choose-solar-epc-partner.html"],
     cases=["project-apar-industries-jharsuguda-1-2mwp-rooftop-solar.html", "project-balaji-action-sitarganj-4mwp-solar.html", "project-dcm-hisar-10mw-solar-civil-works.html"],
     services=["quality-safety.html", "solar-installation-commissioning.html"],
@@ -1252,20 +1480,20 @@ A(dict(
 
 # ======================================================================= 16
 A(dict(
-    file="battery-storage-with-solar.html", short="Battery storage with solar", tag="Storage", date=UPDATED, updated=UPDATED,
+    file="battery-storage-with-solar.html", short="Battery storage with solar", tag="Storage", date=UPDATED, updated=RECHECKED,
     title="Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays",
     seo_title="Battery Storage with Solar in India | Arrays Ingenieria",
-    desc="Battery storage with solar in India: the 2-hour storage rule in tenders, VGF for BESS, ISTS waiver terms, the draft 500 kW rule and when it pays.",
+    desc="Battery storage with solar in India: the 2-hour storage rule in tenders, VGF for BESS, ISTS waiver terms, the draft 20% rule for rooftops and when it pays.",
     summary="Storage is becoming part of India's solar story. The two-hour co-located storage advisory for tenders, the viability gap funding for batteries, transmission waivers, the draft rule for large prosumers, and when a battery makes sense for a business.",
     hero=IMG["manjushree"], keywords=["battery storage solar India", "BESS VGF", "co-located storage solar tender", "solar plus storage", "energy storage India 2026"],
     takeaways=["A February 2025 Power Ministry advisory asks for <strong>two-hour co-located storage equal to 10% of solar capacity</strong> in future solar tenders",
                "Viability gap funding (VGF) supports battery storage; a second tranche of about <strong>Rs 5,400 crore</strong> was announced in 2025",
                "Co-located battery projects commissioned by <strong>30 June 2028</strong> keep an ISTS charges waiver under the 2025 amendment",
-               "The <strong>draft 2026 consumer-rules amendment</strong> proposes storage for renewable installations above 500 kW",
+               "The <strong>revised draft consumer rules of November 2026</strong> propose storage of at least 20% of daily generation for rooftop systems above a threshold, 10 kW where the state sets none",
                "For C&I owners, storage pays where evening tariffs are high, diesel back-up is costly or export is restricted"],
     sections=[
         dict(h="Why storage is arriving now", blocks=[
-            "Solar generates in the middle of the day; demand peaks in the evening. As solar grows past 170 GW, grids need to move cheap daytime "
+            "Solar generates in the middle of the day; demand peaks in the evening. As solar grows past 180 GW, grids need to move cheap daytime "
             "energy into the evening. Battery prices have fallen sharply, so policy is now nudging storage into new solar projects.",
         ]),
         dict(h="The policy picture", blocks=[
@@ -1274,7 +1502,8 @@ A(dict(
              [["Co-located storage in solar tenders", "Two-hour storage equal to 10% of the solar capacity in future tenders by implementing agencies and states", "Ministry of Power advisory, February 2025; applies to future tenders, not existing projects or PM Surya Ghar"],
               ["Viability gap funding for BESS", "Central support to make grid batteries viable", "Second tranche of about Rs 5,400 crore announced in 2025"],
               ["ISTS charges waiver", "Waiver for co-located BESS commissioned by 30 June 2028 (where power is consumed outside the host state), and for pumped storage awarded by that date", "Amended in June 2025"],
-              ["Storage for large prosumers", "Renewable installations above 500 kW may need storage", "Proposed in the March 2026 draft consumer-rules amendment"]]),
+              ["Storage with rooftop solar", "Storage of at least 20% of daily generation, or a proportion the state commission sets, above a threshold (10 kW by default)", "Proposed in the revised draft consumer rules of 23 November 2026; proposed start 1 April 2027; not final"],
+              ["Chhattisgarh", "20% storage for larger projects and a 30% cap on banking", "CSERC's Third Amendment, 2026; takes effect when published in the gazette"]]),
             ("warn", "Advisory, draft and final",
              "Some of these are advisories or drafts. Tender documents and final notifications decide what is binding for a given project."),
         ]),
@@ -1294,12 +1523,14 @@ A(dict(
         ]),
     ],
     faq=[("Is battery storage mandatory with solar in India?",
-          "Not for most existing or private projects. A February 2025 advisory asks for two-hour storage equal to 10% of capacity in future solar tenders, and a 2026 draft proposes storage for installations above 500 kW."),
+          "Not for most existing or private projects. A February 2025 advisory asks for two-hour storage equal to 10% of capacity in future solar tenders, and the revised draft consumer rules of November 2026 propose storage of at least 20% of daily generation for rooftop systems above a threshold. That draft is not final."),
+         ("How big a battery would the draft 20% rule need?",
+          "As a rough guide, a 100 kWp plant makes about 400 units on an average day, so 20% is about 80 kWh of storage. The final rules and your state commission would fix the exact figure."),
          ("What is VGF for battery storage?",
           "Viability gap funding: central support that covers part of the cost of grid battery projects to make them viable. A second tranche of about Rs 5,400 crore was announced in 2025."),
          ("Does a factory need a battery with rooftop solar?",
           "Usually not. A plant sized to daytime load gives the fastest payback. Storage pays where evening tariffs are high, diesel back-up is costly or exports are restricted.")],
-    sources=src("ess_pv", "ess_mop", "ess_market", "bess_2025", "draft_rules_resi", "qco"),
+    sources=src("ess_pv", "ess_mop", "ess_market", "bess_2025", "draft_nov", "draft_nov_bess", "cg_bess", "qco"),
     related=["net-metering-india.html", "green-energy-open-access.html", "india-solar-capacity-2026.html"],
     cases=["project-jayshree-tea-1mw-solar-assam.html"],
     services=["capex-solar-epc.html", "service-ground-mount.html"],
@@ -1380,4 +1611,89 @@ A(dict(
     related=["solar-quality-standards-bis-cea.html", "solar-om-module-cleaning.html", "choose-solar-epc-partner.html"],
     cases=["project-amalgamated-plantations-assam-tea-estates-solar.html", "project-rossell-india-assam-tea-estates-solar.html", "project-srmb-steel-durgapur-rooftop-solar.html"],
     services=["solar-installation-commissioning.html", "service-rooftop.html", "service-ground-mount.html"],
+))
+
+# ======================================================================= 19
+A(dict(
+    file="renewable-consumption-obligation-carbon-market.html", short="RCO, carbon market and CBAM", tag="Carbon & Compliance", date=RECHECKED, updated=RECHECKED,
+    title="RCO, the Carbon Market and CBAM: What Green Power Rules Mean for Indian Industry",
+    seo_title="RCO, CCTS and CBAM for Industry 2026 | Arrays Ingenieria",
+    desc="Renewable Consumption Obligation, India's carbon market, the green steel rating and EU CBAM: who each rule binds, and where your own solar plant helps.",
+    summary="Four sets of rules now ask Indian industry about the power it uses. What the Renewable Consumption Obligation, the carbon market, the green steel rating and the EU's CBAM each measure, and where a solar plant helps and where it does not.",
+    hero=IMG["supersmelters"], keywords=["Renewable Consumption Obligation 2026-27", "RCO captive power plant", "CCTS India", "CBAM steel India", "green steel taxonomy", "solar for industry compliance"],
+    takeaways=["The <strong>Renewable Consumption Obligation (RCO)</strong> is 35.95% for 2026-27. It covers DISCOMs, open-access consumers and industries with captive plants",
+               "The <strong>carbon market (CCTS)</strong> sets emission-intensity targets for about 490 large plants; first trading is expected around March to April 2027",
+               "CCTS counts the emissions of purchased electricity, so units from your own solar plant help. Renewable energy certificates do not count",
+               "Under the EU's <strong>CBAM</strong>, iron, steel and aluminium are charged on <strong>direct</strong> emissions only. Solar does not cut that charge today",
+               "India's <strong>green steel</strong> rating does count purchased power, so solar can help a mill move up a star"],
+    sections=[
+        dict(h="Four rules at a glance", blocks=[
+            ("table", "Green power and carbon rules for Indian industry, December 2026",
+             ["Rule", "Who it binds", "What it measures", "Does your own solar help?", "Status"],
+             [["Renewable Consumption Obligation (RCO)", "DISCOMs, open-access consumers, captive power users", "Share of renewable energy in the electricity used", "Yes, directly", "In force; 35.95% for 2026-27"],
+              ["Carbon Credit Trading Scheme (CCTS)", "About 490 notified plants in aluminium, cement, chlor-alkali, pulp and paper, petrochemicals, refining and textiles", "Greenhouse gas emitted per unit of product, including purchased power", "Yes, by lowering purchased-power emissions", "Targets set; first trading expected March to April 2027"],
+              ["Green steel taxonomy", "Steel makers who want a rating", "Tonnes of CO2 per tonne of finished steel", "Yes, purchased power is counted", "Voluntary; certified by NISST"],
+              ["EU CBAM", "EU importers, and through them their Indian suppliers", "Emissions built into iron, steel, aluminium, cement, fertiliser and other listed goods", "Only for cement and fertiliser at present", "Charged on imports from 1 January 2026; certificates on sale from February 2027"]]),
+        ]),
+        dict(h="RCO: a minimum share of green power", blocks=[
+            "The Ministry of Power's notification of <strong>27 September 2025</strong>, under the Energy Conservation Act, sets the share of renewable energy that DISCOMs, "
+            "open-access consumers and captive users must consume each year. It replaced the notification of October 2023 and folds the states' separate purchase obligations into one framework.",
+            ("stats", [("33.01%", "2025-26"), ("35.95%", "2026-27"), ("43.33%", "2029-30")]),
+            ("table", "What makes up the 35.95% for 2026-27",
+             ["Component", "Share of electricity used"],
+             [["Wind", "1.97%"], ["Hydro", "1.34%"], ["Distributed renewable energy (plants of up to 10 MW)", "2.70%"], ["Other renewable energy, including larger solar", "29.94%"], ["<strong>Total</strong>", "<strong>35.95%</strong>"]]),
+            "There are three ways to comply: <strong>use renewable electricity</strong>, directly or through storage; <strong>buy or generate renewable energy certificates</strong>, "
+            "including through virtual power purchase agreements; or pay the <strong>buyout price</strong> that the central regulator (CERC) notifies.",
+            ("note", "Worked example",
+             "A plant draws 3 crore units a year from its own coal-based captive unit. At 35.95% it needs about 1.08 crore renewable units. A 1 MWp solar plant makes about 13 to 15 lakh "
+             "units a year in most of India, so each megawatt covers about 12% to 14% of that obligation. The rest can come from open access or certificates."),
+        ]),
+        dict(h="The carbon market: units count, certificates do not", blocks=[
+            "The <strong>Carbon Credit Trading Scheme</strong> gives each notified plant a target for greenhouse gas per unit of product. A plant that does better earns certificates it can sell; "
+            "one that falls short must buy them. The boundary is the factory gate, and it includes the emissions of <strong>purchased electricity and heat</strong>.",
+            ("ul", ["Every unit your own solar plant makes replaces a purchased or coal-fired unit, so it lowers your measured intensity.",
+                    "Renewable energy certificates are <strong>not accepted</strong> as a claim under the compliance procedure. Real units are.",
+                    "Final targets cover sectors such as aluminium, cement, chlor-alkali, pulp and paper, petrochemicals, refining and textiles. For <strong>iron and steel</strong>, targets for about 255 units were still at the draft stage in the reports we found.",
+                    "The market portal opened in March 2026. S&amp;P Global reported in November 2026 that first trading is expected by March to April 2027."]),
+        ]),
+        dict(h="CBAM: where solar helps, and where it does not", blocks=[
+            "The EU's Carbon Border Adjustment Mechanism has applied in full since <strong>1 January 2026</strong>. EU importers pay for the emissions built into iron and steel, aluminium, cement, "
+            "fertiliser, hydrogen and electricity. Certificates go on sale in February 2027, and the first declaration is due by 30 September 2027.",
+            ("warn", "A point many solar brochures get wrong",
+             "For iron, steel and aluminium the charge is based on <strong>direct</strong> emissions only: fuel burnt and process gases. The emissions of the electricity used, from the grid or "
+             "from a captive plant, are not charged. So a solar plant does not reduce today's CBAM bill for steel or aluminium. For cement and fertiliser, electricity is counted."),
+            "There are still good reasons to act. The European Commission has studied extending the charge to electricity in more sectors, and buyers increasingly ask for power data in their "
+            "supplier questionnaires. Metered solar units give you a clean answer. Treat solar as preparation, not as a saving on this year's CBAM bill.",
+        ]),
+        dict(h="Green steel: how the star rating works", blocks=[
+            "India's <strong>Taxonomy of Green Steel</strong>, released in December 2024, rates steel by its emission intensity. Purchased power is included, so a mill that replaces grid units with its own "
+            "solar lowers the number that decides its rating.",
+            ("table", "Green steel ratings in India",
+             ["Rating", "Emission intensity, tonnes of CO2 equivalent per tonne of finished steel"],
+             [["Five star", "Below 1.6"], ["Four star", "1.6 to 2.0"], ["Three star", "2.0 to 2.2"], ["Not green steel", "2.2 and above"]]),
+            "The rating matters most for rolling mills and induction-furnace units, where electricity is a large part of the total. See <a href=\"solar-for-steel-plants.html\">solar for steel plants and foundries</a>.",
+        ]),
+        dict(h="How to use solar for compliance: a practical order", blocks=[
+            ("steps", [("Find out which rules name you", "Captive or open-access power brings RCO. A notified plant number brings CCTS. Exports to the EU bring CBAM questions."),
+                       ("Use your own roof and land first", "Behind-the-meter units carry no network charges and count under RCO."),
+                       ("Meter it properly", "Fit a separate generation meter and keep monthly records. Every scheme asks for metered units, not estimates."),
+                       ("Add off-site power", "For the rest of the obligation, look at captive or group-captive <a href=\"green-energy-open-access.html\">open access</a>."),
+                       ("Keep the paper trail", "Commissioning certificate, inverter and meter logs, module documents and yearly energy statements.")]),
+            ("cta", "We build the plant and hand over the meter records and commissioning papers an auditor will ask for."),
+        ]),
+    ],
+    faq=[("What is the RCO percentage for 2026-27?",
+          "35.95% of electricity consumption: 1.97% wind, 1.34% hydro, 2.70% distributed renewable energy and 29.94% other renewable energy. It rises to 43.33% by 2029-30."),
+         ("Does rooftop solar count towards RCO?",
+          "Yes. Using renewable electricity directly is one of the three ways to comply, and plants of up to 10 MW fall under the distributed renewable energy component."),
+         ("Does solar reduce the CBAM charge on steel exports?",
+          "Not at present. For iron, steel and aluminium, CBAM charges direct emissions only, and the electricity used is not counted. For cement and fertiliser it is counted. The EU has studied widening the scope."),
+         ("Can I use renewable energy certificates for the carbon market?",
+          "No. The compliance procedure of the Carbon Credit Trading Scheme does not accept renewable energy certificates as a claim. Electricity you actually generate and use does lower your measured intensity."),
+         ("When does carbon trading start in India?",
+          "S&P Global reported on 12 November 2026 that first trading is expected by March to April 2027. The market portal was launched in March 2026.")],
+    sources=src("rco_eq", "rco_pl", "rco_ksk", "ccts_bee", "ccts_490", "ccts_spg", "ccts_steel", "cbam_ec", "cbam_indirect", "cbam_dates", "green_steel"),
+    related=["green-energy-open-access.html", "solar-policy-update-december-2026.html", "capex-vs-opex-solar.html"],
+    cases=["project-super-smelters-1980kwp-rooftop-solar.html", "project-srmb-steel-durgapur-rooftop-solar.html", "project-dcm-hisar-10mw-solar-civil-works.html"],
+    services=["capex-solar-epc.html", "service-ground-mount.html", "industries.html"],
 ))

@@ -1,40 +1,56 @@
 ---
 title: PM Surya Ghar Subsidy 2026 Guide | Arrays Ingenieria
-description: PM Surya Ghar gives homes up to Rs 78,000 for rooftop solar. Subsidy by size, housing-society support, loans, eligibility and how to apply in 2026.
+description: PM Surya Ghar gives homes up to Rs 78,000 for rooftop solar, but new applications were paused on 18 December 2026. Rates, status and what to do now.
 url: https://arraysingenieria.com/pm-surya-ghar-subsidy/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
 Guide · Schemes
 
-# PM Surya Ghar: Muft Bijli Yojana 2026: Subsidy, Eligibility and How to Apply
+# PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply
 
-India's rooftop solar scheme for homes: up to Rs 78,000 central subsidy, support for housing societies, low-cost loans and the national portal. What you get, who qualifies, and the steps from application to subsidy.
+India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. New applications were paused on 18 December 2026, when active applications reached one crore. What you get, where the scheme stands, and what to do while you wait.
 
 On this page
 
+- Where the scheme stands: applications are paused
 - What the scheme offers
 - Who can apply
-- How to apply, step by step
+- How to apply when slots open, step by step
 - Getting the most from a home system
 - Where Arrays Ingenieria fits
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 11 Oct 2026 · 3 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 4 min read
 
 **Key takeaways**
 
+- **New applications are paused** since 18 December 2026: active applications have reached the one-crore target. Fresh slots open only when MNRE announces them
 - Central subsidy: **Rs 30,000 for 1 kW, Rs 60,000 for 2 kW, Rs 78,000 for 3 kW or more**
 - Housing societies and RWAs get **Rs 18,000 per kW** for common facilities, up to 500 kW
-- Approved by the Cabinet on 29 February 2024 with an outlay of **Rs 75,021 crore**; the government's target is 75 lakh households by December 2026, on the way to 1 crore
+- In the North-Eastern and other special-category states the rates are higher, up to **Rs 85,800** a home
+- Approved by the Cabinet on 29 February 2024 with an outlay of **Rs 75,021 crore**; the scheme period ends on 31 March 2027
 - Modules must be Indian-made (DCR), installed by a registered vendor, and the application made on the national portal
 - Many states add their own top-up subsidy; check your DISCOM
 
+## Where the scheme stands: applications are paused
+
+On **18 December 2026** the Ministry of New and Renewable Energy said that active applications had reached the scheme's target of **one crore homes**, and that no new applications would be taken on the national portal for now. About 72 lakh of them came directly from households and 28 lakh through state-led programmes.
+
+- Applications that show no progress are being removed in rounds. The Ministry then announces how many new applications it will take, with the date and time.
+- Slots opened this way on 12 December 2026 and filled quickly.
+- By 17 December 2026 about 73.5 lakh households had been covered through about 62.6 lakh installations.
+- The scheme period runs to **31 March 2027**. We found no announcement of an extension.
+
+**What to do now**
+
+If you have applied, finish the installation: applications that stand still are the ones being removed. If you have not, keep your bill, roof photo, bank details and a vendor quotation ready, and watch the national portal and your DISCOM. Nobody can sell you a slot. You can also install without the subsidy: only the subsidy applications are paused, not rooftop solar or net metering.
+
 ## What the scheme offers
 
-**PM Surya Ghar: Muft Bijli Yojana** was launched by the Prime Minister on 13 February 2024 and approved by the Union Cabinet on 29 February 2024 with an outlay of **Rs 75,021 crore**. It aims to put rooftop solar on one crore homes so that each can generate up to about 300 units a month, and the government's milestone is **75 lakh households by December 2026**.
+**PM Surya Ghar: Muft Bijli Yojana** was launched by the Prime Minister on 13 February 2024 and approved by the Union Cabinet on 29 February 2024 with an outlay of **Rs 75,021 crore**. It aims to put rooftop solar on one crore homes so that each can generate up to about 300 units a month.
 
 Central financial assistance under PM Surya Ghar
 
@@ -44,7 +60,7 @@ Central financial assistance under PM Surya Ghar
 | Homes, 2 kW | Rs 60,000 |  |
 | Homes, 3 kW or more | Rs 78,000 (cap) | 40% of the additional cost between 2 and 3 kW; no extra subsidy above 3 kW |
 | Housing societies / RWAs (common facilities, EV charging) | Rs 18,000 per kW | Up to 500 kW, at 3 kW per house |
-| Special category states and UTs | Higher benchmark support where notified | Including the North-Eastern states |
+| Homes in special-category states and UTs | Rs 33,000 for 1 kW, Rs 66,000 for 2 kW, Rs 85,800 for 3 kW or more | North-Eastern states, Uttarakhand, Himachal Pradesh, Jammu & Kashmir, Ladakh, Andaman & Nicobar and Lakshadweep; Rs 19,800 per kW for housing societies |
 
 **Rs 78,000**Maximum central subsidy per home
 
@@ -61,7 +77,7 @@ Central financial assistance under PM Surya Ghar
 - No earlier central subsidy for rooftop solar on the same connection
 - Housing societies and RWAs for common loads, through the society
 
-## How to apply, step by step
+## How to apply when slots open, step by step
 
 - **Register**On the national portal (pmsuryaghar.gov.in) with your state, DISCOM, consumer number and mobile number.
 - **Apply**Fill in the rooftop solar application; the DISCOM checks feasibility.
@@ -89,9 +105,17 @@ Running a business, school, hospital or housing society with a large roof? We ca
 
 ## Frequently asked questions
 
+Is PM Surya Ghar open for new applications?
+
+Not at the moment. MNRE paused new applications on 18 December 2026 because active applications had reached the one-crore target. Fresh slots open only when the Ministry announces a number, date and time on the national portal.
+
 How much subsidy do I get under PM Surya Ghar?
 
-Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more. Housing societies get Rs 18,000 per kW for common facilities up to 500 kW.
+Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more. In special-category states the cap is Rs 85,800. Housing societies get Rs 18,000 per kW for common facilities up to 500 kW.
+
+Can I install rooftop solar while the subsidy is paused?
+
+Yes. The pause covers subsidy applications, not rooftop solar itself. You can install a system and apply for net metering with your DISCOM at your own cost, but do not assume the subsidy can be claimed later.
 
 Can a business get the PM Surya Ghar subsidy?
 
@@ -107,11 +131,13 @@ After installation, inspection and net-meter commissioning, the commissioning ce
 
 ## Sources
 
+- [PIB, 18 Dec 2026: PM Surya Ghar, new applications paused as active applications reach one crore](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2)
+- [SolarQuarter, 18 Dec 2026: MNRE pauses new PM Surya Ghar applications](https://solarquarter.com/2026/12/18/mnre-pauses-new-pm-surya-ghar-applications-as-1-crore-household-target-reached/)
+- [ANI, 18 Dec 2026: Government pauses new applications under PM Surya Ghar](https://www.aninews.in/news/business/govt-pauses-new-applications-under-pm-surya-ghar-scheme20261218171228/)
 - [PIB, 29 Feb 2024: Cabinet approves PM Surya Ghar: Muft Bijli Yojana](https://pib.gov.in/PressReleasePage.aspx?PRID=2010133)
-- [PIB: 75 lakh households targeted for rooftop solar by December 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268992)
 - [PM Surya Ghar national portal](https://pmsuryaghar.gov.in/)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 11 Oct 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -129,6 +155,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What List-I and List-II mean, which projects they bind, the exemptions, and how to stay compliant.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Grid & Regulation: **Net Metering in India (2026): Net Billing, Gross Metering, ToD Tariffs and the Draft 2026 Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the draft 2026 amendments, and the step-by-step approval process.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/net-metering-india/)[Schemes: **PM-KUSUM in 2026: Components A, B and C, New Deadlines and What Comes Next**India's farm solar scheme: up to 2 MW plants on farmers' land, standalone solar pumps and solarised feeders. What each component offers, the 2026 deadline extensions, and the proposed PM-KUSUM 2.0.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/pm-kusum-scheme/)
+[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Schemes: **PM-KUSUM in 2026: Components A, B and C, New Deadlines and What Comes Next**India's farm solar scheme: up to 2 MW plants on farmers' land, standalone solar pumps and solarised feeders. What each component offers, the 2026 deadline extensions, and the proposed PM-KUSUM 2.0.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/pm-kusum-scheme/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

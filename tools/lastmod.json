@@ -4,32 +4,32 @@
   "2026-11-14"
  ],
  "accelerated-depreciation-solar.html": [
-  "37874eedd32c60a4",
-  "2026-10-13"
+  "ee9e90ce7e1b8cc6",
+  "2026-12-22"
  ],
  "achievements.html": [
   "22d89dec58bb9073",
   "2026-11-14"
  ],
  "almm-list-ii-solar-cells.html": [
-  "60f94de54cf2650f",
-  "2026-10-13"
+  "10134559d668245a",
+  "2026-12-22"
  ],
  "battery-storage-with-solar.html": [
-  "85db620af97dcc15",
-  "2026-10-13"
+  "04f8618efc00b4bf",
+  "2026-12-22"
  ],
  "capex-solar-epc.html": [
   "b648af5528c2964d",
   "2026-10-13"
  ],
  "capex-vs-opex-solar.html": [
-  "27b88b80230c491c",
-  "2026-10-13"
+  "7a1969da5436cf63",
+  "2026-12-22"
  ],
  "choose-solar-epc-partner.html": [
-  "0dad0530cac076c4",
-  "2026-10-13"
+  "c783b74ae00050dd",
+  "2026-12-22"
  ],
  "clients.html": [
   "1b5d3155ca40a081",
@@ -44,8 +44,8 @@
   "2026-11-14"
  ],
  "faq.html": [
-  "cda453f7c725a20a",
-  "2026-10-13"
+  "b108024fe07fbf28",
+  "2026-12-22"
  ],
  "free-solar-quote.html": [
   "2fce9967ab3c5fd5",
@@ -56,12 +56,12 @@
   "2026-12-22"
  ],
  "green-energy-open-access.html": [
-  "4c48ab8f0ef0f0c8",
-  "2026-10-13"
+  "7021369e74cf3246",
+  "2026-12-22"
  ],
  "gst-on-solar-india.html": [
-  "85f4b75f3d8bdde3",
-  "2026-10-13"
+  "4b71a9fff4ffeccb",
+  "2026-12-22"
  ],
  "how-it-works.html": [
   "ed6f9758daa7b303",
@@ -72,16 +72,16 @@
   "2026-12-22"
  ],
  "india-solar-capacity-2026.html": [
-  "d3275c39aedd7a25",
-  "2026-10-13"
+  "cb6316941abee1b7",
+  "2026-12-22"
  ],
  "industries.html": [
-  "1adcefe8de9d57b4",
-  "2026-10-13"
+  "d4bcb55eaeb43315",
+  "2026-12-22"
  ],
  "insights.html": [
-  "53194057720e7150",
-  "2026-10-13"
+  "3eefbe4f746fb1df",
+  "2026-12-22"
  ],
  "leadership.html": [
   "3470805cf5cc88c0",
@@ -92,16 +92,16 @@
   "2026-11-14"
  ],
  "net-metering-india.html": [
-  "65d9e1b943317f6f",
-  "2026-10-13"
+  "57c268803f811b76",
+  "2026-12-22"
  ],
  "pm-kusum-scheme.html": [
-  "e70ca26b748d267a",
-  "2026-10-13"
+  "ccc6ca7e96ccf703",
+  "2026-12-22"
  ],
  "pm-surya-ghar-subsidy.html": [
-  "fde9a913e22b1241",
-  "2026-10-13"
+  "26d777c572cb9a43",
+  "2026-12-22"
  ],
  "privacy-policy.html": [
   "0f2d1500140e5a7d",
@@ -191,9 +191,13 @@
   "284bc4b38268a886",
   "2026-12-22"
  ],
+ "renewable-consumption-obligation-carbon-market.html": [
+  "a98b66a9dc0bf5cc",
+  "2026-12-22"
+ ],
  "rooftop-vs-ground-mount-solar.html": [
-  "3ca278dc2171723c",
-  "2026-10-13"
+  "63a2aab4666ce368",
+  "2026-12-22"
  ],
  "service-civil.html": [
   "b263492ba530e0d2",
@@ -219,41 +223,161 @@
   "52319208f39e728e",
   "2026-10-11"
  ],
+ "solar-for-airports-railways-ports.html": [
+  "d90eb8a3d07f0a0b",
+  "2026-12-22"
+ ],
  "solar-for-assam-tea-estates-guide.html": [
-  "6d01da775940266e",
-  "2026-10-13"
+  "87805affb42fb346",
+  "2026-12-22"
+ ],
+ "solar-for-automotive-tyre-plants.html": [
+  "4013dd34576930ba",
+  "2026-12-22"
+ ],
+ "solar-for-cement-ceramics-glass.html": [
+  "d43cb5fcd0ccefcc",
+  "2026-12-22"
+ ],
+ "solar-for-cold-storage.html": [
+  "dc96b9b5a65849bb",
+  "2026-12-22"
+ ],
+ "solar-for-dairies.html": [
+  "5752e6b42f950faf",
+  "2026-12-22"
+ ],
+ "solar-for-data-centres-telecom.html": [
+  "1c69cc40c66b67de",
+  "2026-12-22"
+ ],
+ "solar-for-developers-utility-scale.html": [
+  "8cbe13f6ab45d1f4",
+  "2026-12-22"
+ ],
+ "solar-for-engineering-electronics.html": [
+  "37621b005bfc9854",
+  "2026-12-22"
+ ],
+ "solar-for-farms-agriculture.html": [
+  "2864d1431ea715e1",
+  "2026-12-22"
+ ],
+ "solar-for-food-beverage-fmcg.html": [
+  "b9736c56fd727ec8",
+  "2026-12-22"
+ ],
+ "solar-for-government-psu-defence.html": [
+  "2dbbb7d7e46fe3fb",
+  "2026-12-22"
+ ],
+ "solar-for-hospitals.html": [
+  "d3c3e6657f9bbaa5",
+  "2026-12-22"
+ ],
+ "solar-for-hotels-resorts.html": [
+  "120a10c37c3be4a0",
+  "2026-12-22"
+ ],
+ "solar-for-housing-societies.html": [
+  "769459c0a6dc8f29",
+  "2026-12-22"
+ ],
+ "solar-for-mines-minerals.html": [
+  "ef4924a4684f8ccf",
+  "2026-12-22"
+ ],
+ "solar-for-msme-factories.html": [
+  "a4e021e456c0fc75",
+  "2026-12-22"
+ ],
+ "solar-for-offices-malls-retail.html": [
+  "0ffbfd5b56c38493",
+  "2026-12-22"
+ ],
+ "solar-for-paper-printing-packaging.html": [
+  "597e8017c7d54240",
+  "2026-12-22"
+ ],
+ "solar-for-petrol-pumps-ev-charging.html": [
+  "4b07c131ff4ead63",
+  "2026-12-22"
+ ],
+ "solar-for-pharma-chemicals.html": [
+  "3f812ae704f1cf07",
+  "2026-12-22"
+ ],
+ "solar-for-plastics-rubber.html": [
+  "7efdc1ee66ce9749",
+  "2026-12-22"
+ ],
+ "solar-for-plywood-wood-panels.html": [
+  "7eddba7798871b59",
+  "2026-12-22"
+ ],
+ "solar-for-rice-flour-oil-sugar-mills.html": [
+  "ef1a0d0d15ca1887",
+  "2026-12-22"
+ ],
+ "solar-for-schools-universities.html": [
+  "acf90f188ce05b29",
+  "2026-12-22"
+ ],
+ "solar-for-steel-plants.html": [
+  "e3cc28296c4c0c38",
+  "2026-12-22"
  ],
  "solar-for-tea-estates.html": [
   "1807133791ab36c0",
   "2026-11-14"
  ],
+ "solar-for-temples-trusts.html": [
+  "8b48dd2eaf69672e",
+  "2026-12-22"
+ ],
+ "solar-for-textile-mills.html": [
+  "7c558f1c2a342a13",
+  "2026-12-22"
+ ],
+ "solar-for-warehouses-logistics.html": [
+  "34555fdd4e80c7de",
+  "2026-12-22"
+ ],
+ "solar-for-water-utilities.html": [
+  "70d7915400012f37",
+  "2026-12-22"
+ ],
  "solar-glossary.html": [
-  "89284fd6d75ce039",
-  "2026-10-13"
+  "9a9510c388512638",
+  "2026-12-22"
  ],
  "solar-import-duty-india.html": [
-  "efc9a896a678805d",
-  "2026-10-13"
+  "332211a6ece75196",
+  "2026-12-22"
  ],
  "solar-installation-commissioning.html": [
   "8358de66e6b0d015",
   "2026-11-14"
  ],
  "solar-om-module-cleaning.html": [
-  "b00f78f04c6cc84d",
-  "2026-10-13"
+  "90ae86d7ca2d9003",
+  "2026-12-22"
  ],
  "solar-plant-commissioning-checklist.html": [
-  "33fe348c81aadc4f",
-  "2026-10-13"
+  "2802a7395e8a0121",
+  "2026-12-22"
+ ],
+ "solar-policy-update-december-2026.html": [
+  "070f60c39bec8dad",
+  "2026-12-22"
  ],
  "solar-quality-standards-bis-cea.html": [
-  "1611040ba611ea2f",
-  "2026-10-13"
+  "e89aefc1a0456e2e",
+  "2026-12-22"
  ],
  "solar-schemes-india.html": [
-  "35d9be96aaeb2e26",
-  "2026-10-13"
+  "88282cb620ccdc3b",
+  "2026-12-22"
  ],
  "terms.html": [
   "77221c0c6f31e7ed",

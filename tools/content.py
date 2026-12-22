@@ -339,8 +339,13 @@ FAQ = [
      "As reported in September 2026, Arrays Ingenieria has installed 19 on-grid solar plants in Assam's tea gardens, for estates "
      "including those of Jay Shree Tea (BK Birla Group) and Goodricke Group."),
     ("Where in India do you work?",
-     "Across India. Our projects span Assam, West Bengal, Bihar, Jharkhand, Uttar Pradesh, Uttarakhand, Haryana and Karnataka. Our "
-     "corporate office is in Greater Noida, Uttar Pradesh, with a branch office in Madhubani, Bihar."),
+     "Pan-India. Our projects span Assam, Tripura, West Bengal, Bihar, Jharkhand, Odisha, Chhattisgarh, Uttar Pradesh, Uttarakhand, "
+     "Haryana, Rajasthan and Karnataka, and our crews travel to sites in every other state. Our corporate office is in Greater Noida, "
+     "Uttar Pradesh, with a branch office in Madhubani, Bihar."),
+    ("Which industries do you build solar plants for?",
+     "Tea, steel, textiles, automotive and tyres, food and consumer goods, beverages, cables, wood panels, retail, fuel stations, airports, "
+     "institutions and utility-scale solar parks are all in our track record. The same crews and standards suit other sectors too: our "
+     "industries page explains how solar fits each one, and says plainly where we have built and where we have not."),
     ("Who runs Arrays Ingenieria?",
      "The company was founded in 2018 by Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, former Signal Officer-in-Chief of the "
      "Indian Army, and is run by ex-servicemen who bring military discipline, safety and timeliness to every site."),
@@ -356,7 +361,7 @@ FAQ = [
 GLOSSARY = [
     ("ACDB / DCDB", "AC and DC distribution boards: the enclosures that house the fuses, isolators and surge protection between the modules, the inverters and the grid connection."),
     ("Accelerated depreciation", "A tax benefit that lets a business that owns a solar plant write off its cost faster than normal assets, reducing taxable income in the early years. Available under the CAPEX model."),
-    ("ALMM", "Approved List of Models and Manufacturers: the list of solar modules approved by India's Ministry of New and Renewable Energy (MNRE) for use in government-linked projects."),
+    ("ALMM", "Approved List of Models and Manufacturers: the register kept by India's Ministry of New and Renewable Energy (MNRE) of the solar modules (List-I) and cells (List-II) that may be used in the projects its order covers, including net-metering and open-access plants."),
     ("Balance of system (BOS)", "Everything in a solar plant except the modules: mounting structures, inverters, cables, distribution boards, earthing, lightning protection and monitoring."),
     ("Bifacial module", "A solar module that generates power from both sides, using light reflected from the ground onto its rear face."),
     ("CAPEX model", "The owner pays for the solar plant upfront and owns it outright, keeping all the savings. Arrays Ingenieria builds plants on this model."),
@@ -475,44 +480,46 @@ NATIONAL_FACTS = [
          url="https://pib.gov.in/PressReleasePage.aspx?PRID=2250039"),
     dict(num="50", suffix="%", label="Share of India's installed power capacity from non-fossil sources, reached June 2025",
          url="https://pib.gov.in/PressReleasePage.aspx?PRID=2250039"),
-    dict(num="164.59", suffix=" GW", label="Solar capacity installed in India as on 31 July 2026 (MNRE data)",
-         url="https://solarquarter.com/2026/08/12/indias-solar-capacity-surpasses-164-gw-as-2026-installations-approach-29-gw-by-july-end/"),
-    dict(num="75", suffix=" lakh", label="Households targeted for rooftop solar under PM Surya Ghar by December 2026, on the way to 1 crore",
-         url="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268992"),
+    dict(num="180.54", suffix=" GW", label="Solar capacity installed in India as on 30 November 2026 (MNRE data)",
+         url="https://solarquarter.com/2026/12/15/indias-solar-capacity-crosses-180-gw-in-november-2026-adding-around-44-gw-during-january-november/"),
+    dict(num="1", suffix=" crore", label="Active PM Surya Ghar applications by 18 December 2026: the scheme's target, so new applications are paused",
+         url="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2"),
 ]
 
 # -------------------------------------------------------------- schemes ----
 # (title, who it is for, points, how we fit in, source name, source url)
 SCHEMES = [
-    # (title, who, points, where we fit, source name, source url, in-depth guide, status in October 2026)
+    # (title, who, points, where we fit, source name, source url, in-depth guide, status when last checked: 22 December 2026)
     ("PM Surya Ghar: Muft Bijli Yojana", "Homes & housing societies",
      ["Launched on 13 February 2024; approved by the Union Cabinet on 29 February 2024 with an outlay of Rs 75,021 crore",
       "Central subsidy: Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more",
       "Housing societies and RWAs: Rs 18,000 per kW for common facilities, up to 500 kW",
+      "Special-category states, including the North-East: up to Rs 85,800 a home",
       "Collateral-free loans of around 7% for home systems up to 3 kW; Indian-made (DCR) modules and a registered vendor required",
-      "Target: 75 lakh households by December 2026, on the way to 1 crore"],
+      "New applications paused on 18 December 2026, when active applications reached one crore; fresh slots open only when MNRE announces them"],
      "The scheme is aimed at homes. For businesses the equivalent levers are depreciation, 5% GST and net metering, which our CAPEX plants are built around.",
-     "PIB", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268992", "pm-surya-ghar-subsidy.html", "Open; apply on pmsuryaghar.gov.in"),
+     "PIB, 18 Dec 2026", "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2", "pm-surya-ghar-subsidy.html", "New applications paused; scheme runs to 31 Mar 2027"),
     ("PM-KUSUM", "Farmers, cooperatives, panchayats, FPOs",
      ["Component A: grid-connected solar plants of 500 kW to 2 MW on farmers' land, power bought by the DISCOM",
       "Component B: standalone solar pumps, with 30% central support (50% in the North-East, hill states and islands) plus state support",
       "Component C: solarisation of grid-connected pumps, individually or by whole feeders",
-      "Financial closure for Components A and C extended to 30 November 2026; completion by 31 March 2027, with no further extension",
+      "Financial closure for Components A and C by 31 December 2026, the latest extension; completion by 31 March 2027",
       "PM-KUSUM 2.0, with about 10 GW for agri-photovoltaics, announced but not yet notified"],
      "Component A and feeder-level plants are ground-mount plants: the piling, fencing, civil works, installation and commissioning we do every day.",
-     "Energetica India", "https://energetica-india.net/news/mnre-extends-pm-kusum-financial-closure-deadline-to-nov-30", "pm-kusum-scheme.html", "Closing: complete by 31 Mar 2027"),
+     "SolarQuarter, 28 Nov 2026", "https://solarquarter.com/2026/11/28/mnre-extends-pm-kusum-financial-closure-deadline-to-december-31-2026-sets-final-project-completion-date-for-march-2027/", "pm-kusum-scheme.html", "Closing: complete by 31 Mar 2027"),
     ("Solar in Assam's tea gardens", "Tea estates in Assam",
      ["Tea garden owners may use up to 5% of their land for solar generation, as announced by the Chief Minister",
       "Assam's goal: 6,000 MW of installed green energy capacity by 2030; its solar policy targets about 3,500 MW of solar",
-      "Clean-energy incentives for tea, coffee and rubber units buying from APDCL have included annual energy banking"],
+      "Integrated Clean Energy Policy, 2025: rooftop plants up to 1,000 kW per location and annual energy banking for tea, coffee and rubber units",
+      "APDCL's petition to limit net metering to homes is pending; existing rules continue under an interim order of August 2026"],
      "We have built ground-mount plants across Assam's tea gardens, from Koomber (inaugurated by the Chief Minister) to Harmutty, with DG synchronisation and APDCL approvals.",
-     "Himanta Biswa Sarma, 22 Sep 2026", "https://himantabiswa.substack.com/p/rewriting-assams-energy-future", "solar-for-assam-tea-estates-guide.html", "In force; check APDCL for current terms"),
+     "Himanta Biswa Sarma, 22 Sep 2026", "https://himantabiswa.substack.com/p/rewriting-assams-energy-future", "solar-for-assam-tea-estates-guide.html", "In force; net-metering petition pending"),
     ("Accelerated depreciation", "Businesses that own their plant",
      ["Solar power generating systems are depreciated at 40% a year on the written-down value",
-      "The Income-tax Act, 2025 applies from 1 April 2026; the 40% rate for qualifying solar assets is reported to continue",
+      "The Income-tax Act, 2025 applies from 1 April 2026: section 33, with the rates in Appendix I of the Income-tax Rules, 2026",
       "Half the year's depreciation if the plant is used for less than 180 days in its first year"],
      "Every plant we build on the CAPEX model belongs to the client, so the depreciation is theirs. Confirm the position with your chartered accountant.",
-     "Taxguru: Income-tax Act, 2025", "https://taxguru.in/income-tax/depreciation-income-tax-act-2025-section-34-rates-provisions.html", "accelerated-depreciation-solar.html", "Available to business owners"),
+     "Income Tax Department, section 33", "https://www.incometaxindia.gov.in/w/section-33-187", "accelerated-depreciation-solar.html", "Available to business owners"),
     ("GST on solar at 5%", "Everyone buying a solar plant",
      ["The 56th GST Council cut GST on solar cells, modules and specified devices from 12% to 5%, effective 22 September 2025",
       "EPC contracts: 70% goods at 5% and 30% services at 18%, about 8.9% overall",
@@ -523,41 +530,51 @@ SCHEMES = [
      ["Net metering up to 500 kW or the sanctioned load, whichever is lower, under the national consumer rules; states set the details",
       "Above that, net billing or gross metering",
       "Time-of-day tariffs make solar hours cheaper and evening peaks dearer",
-      "Draft amendment of March 2026 proposes charges above 5 kW and storage above 500 kW; check whether it has been notified"],
+      "Revised draft of 23 November 2026: storage of at least 20% of daily generation above a threshold, and room for state net-metering charges; proposed from 1 April 2027, not final"],
      "We handle net-metering applications, inspections and CEIG approvals; at Borpatra Tea Estate we obtained the approvals from APDCL.",
-     "Mercom India", "https://www.mercomindia.com/government-proposes-amendments-to-electricity-consumer-rights-rules", "net-metering-india.html", "In force; 2026 changes in draft"),
+     "SolarQuarter, 24 Nov 2026", "https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/", "net-metering-india.html", "In force; revised draft of Nov 2026 not final"),
     ("Green Energy Open Access", "Consumers of 100 kW and more",
      ["Buy green power from an off-site plant from 100 kW of load (down from 1 MW); captive consumers have no minimum",
       "Connections in the same electricity division can be aggregated (2023 amendment)",
       "Single-window applications on the national GOAR portal, with deemed approval if not decided in time",
-      "The ISTS charges waiver ended for projects commissioned after 30 June 2025 and is phasing out in steps"],
+      "Electricity (Amendment) Rules, 2026: the 26% ownership and 51% consumption tests for captive plants now apply to all captive users together",
+      "ISTS charges waiver: 50% for projects commissioned from 1 July 2026 to 30 June 2027, 25% in the next year, then none"],
      "Captive and open-access plants are ground-mount plants: we do the piling, civil works, fencing and installation & commissioning.",
      "GOAR portal", "https://greenopenaccess.in/", "green-energy-open-access.html", "In force; state charges vary"),
     ("ALMM List-I and List-II", "Projects covered by the ALMM order",
      ["List-I sets which solar modules may be used in covered projects",
       "From 1 June 2026, List-II for solar cells applies: covered projects need List-I modules made with List-II cells",
-      "Exemptions for projects whose bid deadline was before the amendment, and for net-metering and open-access projects commissioned before 1 June 2026",
-      "A List-III for wafers is reported for June 2028"],
+      "Net-metering and open-access plants commissioned after 31 December 2026 need List-II cells; no blanket extension (memorandum of 16 December 2026)",
+      "Case-by-case protection for investments already made: apply on the NISE portal by 15 January 2027",
+      "Private behind-the-meter plants used only for captive consumption are outside both lists",
+      "List-III, for ingots and wafers, from 1 June 2028"],
      "We do not manufacture modules, so we specify the ALMM-listed or client-approved makes each project needs and keep the documents.",
-     "PIB", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082901", "almm-list-ii-solar-cells.html", "In force from 1 June 2026"),
+     "MNRE memorandum, 16 Dec 2026 (PDF)", "https://mnre.gov.in/static/uploads/2026/12/73b53fd0821e88221b88f0d1e32eb0e8.pdf", "almm-list-ii-solar-cells.html", "List-II binds net metering and open access after 31 Dec 2026"),
     ("Customs duty on modules and cells", "Anyone importing equipment",
      ["Budget 2025-26: BCD on modules cut to 20% with a 20% AIDC (about 40% combined); on cells to 20% with 7.5% AIDC",
       "Budget 2026-27 left the headline rates unchanged and removed duty on a solar-glass input",
-      "Anti-dumping duty on Chinese-origin cells and modules recommended in September 2025; check the current notification"],
+      "Anti-dumping duty on Chinese-origin cells recommended in September 2025; we found no notification imposing it by 22 December 2026"],
      "For most C&I and scheme projects the route is now Indian ALMM modules; we compare options and paperwork before you commit.",
      "Energetica India", "https://www.energetica-india.net/news/union-budget-2025-26-solar-cells-and-modules-duty-cut-to-20-percent", "solar-import-duty-india.html", "In force"),
     ("BIS Quality Control Order", "Every plant: modules, inverters, batteries",
      ["Solar Systems, Devices and Components Goods Order, 2025, notified 27 January 2025",
       "Modules, solar inverters and storage batteries must meet Indian Standards and carry the BIS mark",
-      "Inverters above 200 kW given extra time on self-certification, reportedly to the end of 2026"],
+      "Inverters above 200 kW: self-certification allowed only until 31 December 2026"],
      "We check BIS and ALMM documents for every component on site and hand them over with the test reports.",
      "PIB", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097219", "solar-quality-standards-bis-cea.html", "In force"),
     ("Storage with solar", "Utility tenders and large prosumers",
      ["Power Ministry advisory (Feb 2025): two-hour co-located storage equal to 10% of capacity in future solar tenders",
       "Viability gap funding for battery storage; a second tranche of about Rs 5,400 crore announced in 2025",
-      "ISTS waiver for co-located BESS commissioned by 30 June 2028"],
+      "ISTS waiver for co-located BESS commissioned by 30 June 2028",
+      "Revised draft consumer rules (November 2026) would ask for storage with rooftop systems above a threshold, 10 kW by default; not final"],
      "We build the solar side and can plan for storage; for most C&I owners a plant sized to daytime load pays back fastest.",
-     "pv magazine India", "https://www.pv-magazine-india.com/2025/02/20/power-ministry-mandates-co-locating-energy-storage-with-solar-projects/", "battery-storage-with-solar.html", "Advisory for future tenders"),
+     "pv magazine India", "https://www.pv-magazine-india.com/2025/02/20/power-ministry-mandates-co-locating-energy-storage-with-solar-projects/", "battery-storage-with-solar.html", "Advisory for tenders; rooftop rule in draft"),
+    ("Renewable Consumption Obligation", "Large, captive and open-access consumers",
+     ["A minimum share of renewable energy for DISCOMs, and for industries with captive plants or open-access supply",
+      "35.95% of consumption in 2026-27, rising to 43.33% by 2029-30, under the notification of 27 September 2025",
+      "Met by using renewable power, including your own solar, or by other routes the notification allows"],
+     "A captive solar plant counts towards the obligation. We design and build it and hand over the generation records you need.",
+     "EQ, revised RCO notification", "https://www.eqmagpro.com/revised-gazette-notification-on-rco-under-the-energy-conservation-act-2001-notified-on-27th-september-2025-eq/", "renewable-consumption-obligation-carbon-market.html", "In force"),
 ]
 
 # ------------------------------------------------------------- timeline ----
@@ -970,17 +987,44 @@ FAQ[-1:-1] = [
      "5%. The 56th GST Council cut GST on solar cells, modules and other renewable-energy devices from 12% to 5% with effect from "
      "22 September 2025. How GST applies to a full EPC contract depends on the contract, so confirm with your tax adviser."),
     ("What is ALMM List-II and does it affect my solar project?",
-     "ALMM List-II lists approved solar PV cell manufacturers. From 1 June 2026, projects covered by MNRE's ALMM order must use modules "
-     "from List-I that are made with cells from List-II. We specify the listed makes each project needs."),
+     "ALMM List-II lists approved solar PV cell manufacturers. Net-metering and open-access plants commissioned after 31 December 2026 must "
+     "use List-I modules made with List-II cells. Private behind-the-meter plants that use all their power on site are outside the lists, "
+     "per MNRE's memorandum of 16 December 2026. We specify the listed makes each project needs."),
+    ("Is PM Surya Ghar open for new applications?",
+     "Not at the moment. MNRE paused new applications on 18 December 2026, when active applications reached the one-crore target. Fresh "
+     "slots open only when the Ministry announces them on the national portal. The scheme is for homes and housing societies, not businesses."),
+    ("How do I know what size of solar plant my site needs?",
+     "Take our solar questionnaire. It asks about your bill, roof or land, load and approvals, then shows an indicative plant size, what limits "
+     "it, what is ready and what to fix first. Nothing is sent to us unless you choose to send it."),
     ("How do I contact Arrays Ingenieria?",
      "Email arraysingenieria@gmail.com or use the form on the contact page. Tell us the site location, roof or land area and your "
      "monthly electricity use, and an engineer will get back to you."),
 ]
 GLOSSARY += [
-    ("ALMM List-II", "MNRE's approved list of solar PV cell manufacturers. From 1 June 2026, projects covered by the ALMM order must use "
-                     "List-I modules made with List-II cells."),
+    ("ALMM List-II", "MNRE's approved list of solar PV cell manufacturers, in force from 1 June 2026. Net-metering and open-access plants "
+                     "commissioned after 31 December 2026 must use List-I modules made with List-II cells."),
     ("Financial closure", "The point at which a project's funding (equity and loans) is fully tied up, so construction can start. PM-KUSUM "
-                          "Component A and C projects must reach it by 30 November 2026."),
+                          "Component A and C projects must reach it by 31 December 2026."),
+    ("Behind-the-meter plant", "A solar plant whose power is used entirely on the site and never sent to the grid. Privately owned captive plants of "
+                               "this kind are outside the ALMM lists."),
+    ("Captive plant", "A plant owned by the people who use its power. In law, captive users must hold at least 26% of the ownership and use at "
+                      "least 51% of the output in a year."),
+    ("Carbon Credit Trading Scheme (CCTS)", "India's compliance carbon market. Notified industries get emission-intensity targets; those that do better "
+                                            "earn certificates they can sell, and those that fall short must buy them."),
+    ("CBAM", "The European Union's Carbon Border Adjustment Mechanism. Importers of goods such as iron, steel, aluminium, cement and fertiliser must "
+             "account for the emissions built into them."),
+    ("Gross metering", "All the plant's power goes to the grid at a feed-in tariff, and the site buys all the power it uses."),
+    ("Group net metering", "Surplus from one solar plant is credited to several connections of the same consumer."),
+    ("Net billing", "Imported units are charged at your tariff and exported units are credited at a separate, usually lower, rate. Also called net feed-in."),
+    ("Open access", "The right to buy power from a generator of your choice over the grid, on payment of network charges. Green Energy Open Access starts "
+                    "at 100 kW of load."),
+    ("Renewable Consumption Obligation (RCO)", "The minimum share of renewable energy that designated consumers must use each year under the Energy "
+                                               "Conservation Act: 35.95% in 2026-27. It covers industries with captive plants or open-access supply."),
+    ("Sanctioned load / contract demand", "The maximum load your DISCOM has agreed to supply. Many states limit the size of a net-metered solar plant to it."),
+    ("Specific yield", "Units generated in a year for each kWp installed. Modelled yields for Indian cities run from about 1,330 kWh in Guwahati to about "
+                       "1,680 kWh in Srinagar."),
+    ("Time-of-day (ToD) tariff", "A tariff that changes with the hour: usually lower in solar hours and higher in the evening peak."),
+    ("Virtual net metering", "The output of one plant is shared as bill credits among several consumers, such as the flats of a housing society."),
     ("Ex-servicemen-led MSME", "A micro, small or medium enterprise run by former members of the armed forces. Arrays Ingenieria is one, "
                                "founded by Lt. Gen. A.R. Prasad (Retd)."),
     ("Panchamrit", "The five climate commitments India announced at COP26 in 2021, including 500 GW of non-fossil capacity by 2030 and net "

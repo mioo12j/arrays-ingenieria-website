@@ -2,7 +2,7 @@
 title: Solar EPC FAQs: CAPEX, I&C & Civil Works | Arrays Ingenieria
 description: Answers on CAPEX solar, installation & commissioning, civil works, DG synchronisation, net-metering and working with Arrays Ingenieria.
 url: https://arraysingenieria.com/faq/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -70,7 +70,11 @@ As reported in September 2026, Arrays Ingenieria has installed 19 on-grid solar 
 
 Where in India do you work?
 
-Across India. Our projects span Assam, West Bengal, Bihar, Jharkhand, Uttar Pradesh, Uttarakhand, Haryana and Karnataka. Our corporate office is in Greater Noida, Uttar Pradesh, with a branch office in Madhubani, Bihar.
+Pan-India. Our projects span Assam, Tripura, West Bengal, Bihar, Jharkhand, Odisha, Chhattisgarh, Uttar Pradesh, Uttarakhand, Haryana, Rajasthan and Karnataka, and our crews travel to sites in every other state. Our corporate office is in Greater Noida, Uttar Pradesh, with a branch office in Madhubani, Bihar.
+
+Which industries do you build solar plants for?
+
+Tea, steel, textiles, automotive and tyres, food and consumer goods, beverages, cables, wood panels, retail, fuel stations, airports, institutions and utility-scale solar parks are all in our track record. The same crews and standards suit other sectors too: our industries page explains how solar fits each one, and says plainly where we have built and where we have not.
 
 Who runs Arrays Ingenieria?
 
@@ -86,7 +90,15 @@ What is the GST rate on solar panels in 2026?
 
 What is ALMM List-II and does it affect my solar project?
 
-ALMM List-II lists approved solar PV cell manufacturers. From 1 June 2026, projects covered by MNRE's ALMM order must use modules from List-I that are made with cells from List-II. We specify the listed makes each project needs.
+ALMM List-II lists approved solar PV cell manufacturers. Net-metering and open-access plants commissioned after 31 December 2026 must use List-I modules made with List-II cells. Private behind-the-meter plants that use all their power on site are outside the lists, per MNRE's memorandum of 16 December 2026. We specify the listed makes each project needs.
+
+Is PM Surya Ghar open for new applications?
+
+Not at the moment. MNRE paused new applications on 18 December 2026, when active applications reached the one-crore target. Fresh slots open only when the Ministry announces them on the national portal. The scheme is for homes and housing societies, not businesses.
+
+How do I know what size of solar plant my site needs?
+
+Take our solar questionnaire. It asks about your bill, roof or land, load and approvals, then shows an indicative plant size, what limits it, what is ready and what to fix first. Nothing is sent to us unless you choose to send it.
 
 How do I contact Arrays Ingenieria?
 

@@ -1,20 +1,21 @@
 ---
-title: India Solar Capacity 2026: 171 GW | Arrays Ingenieria
-description: India reached 171.05 GW of solar by 30 September 2026. What the growth, the rooftop boom and the 500 GW goal mean for a business planning solar.
+title: India Solar Capacity 2026: 180 GW | Arrays Ingenieria
+description: India reached 180.54 GW of solar by 30 November 2026. State-wise figures, the rooftop boom, and what the growth means for a business planning solar.
 url: https://arraysingenieria.com/india-solar-capacity-2026/
-last_updated: 2026-10-13
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
 Guide · Market Update
 
-# India's Solar Capacity in 2026: 171 GW and What It Means for Your Business
+# India's Solar Capacity in 2026: 180 GW and What It Means for Your Business
 
-MNRE data put India's solar fleet at 171.05 GW on 30 September 2026. Where the growth is, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.
+MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.
 
 On this page
 
 - The numbers in one place
+- Solar capacity by state
 - Why India is building so fast
 - Where the growth is coming from
 - What this means if you are planning a plant
@@ -22,39 +23,71 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 11 Oct 2026 · 4 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 5 min read
 
 **Key takeaways**
 
-- India had **171.05 GW** of solar on 30 September 2026, per MNRE's physical-progress data
-- That is about 30 GW more than the 140.6 GW MNRE reported for January 2026
-- Grid-connected rooftop solar has reached 33.41 GW; ground-mounted plants make up 125.65 GW
-- Renewables including large hydro total about 299 GW (about 247 GW excluding large hydro), on the road to 500 GW of non-fossil capacity by 2030
+- India had **180.54 GW** of solar on 30 November 2026, per MNRE's physical-progress data
+- About 44.7 GW was added in the first eleven months of 2026, and 30.28 GW between April and November
+- Grid-connected rooftop solar has reached 38.50 GW; ground-mounted plants make up 129.64 GW
+- Rajasthan, Gujarat and Maharashtra hold more than half of the total; eastern states have the most room to grow
+- Renewables including large hydro total about 310 GW, on the road to 500 GW of non-fossil capacity by 2030
 - The scarce resource is now skilled installation and commissioning: book your EPC partner and approvals early
 
 ## The numbers in one place
 
-India's solar build-out keeps setting records. The Ministry of New and Renewable Energy (MNRE) publishes cumulative installed capacity every month, and its table for **30 September 2026** shows **171.05 GW** of solar. That is up from 150.26 GW on 31 March 2026 and 164.59 GW on 31 July 2026, and roughly 30 GW more than the 140.6 GW MNRE reported for January 2026.
+India's solar build-out keeps setting records. The Ministry of New and Renewable Energy (MNRE) publishes cumulative installed capacity every month, and its table for **30 November 2026** shows **180.54 GW** of solar. That is up from 150.26 GW on 31 March 2026 and 171.05 GW on 30 September 2026. November alone added about 6 GW, and about 44.7 GW was added in the first eleven months of the calendar year.
 
-**171.05 GW**Solar installed, 30 Sep 2026
+**180.54 GW**Solar installed, 30 Nov 2026
 
-**125.65 GW**Ground-mounted plants
+**129.64 GW**Ground-mounted plants
 
-**33.41 GW**Grid-connected rooftop
+**38.50 GW**Grid-connected rooftop
 
-**~299 GW**Renewable capacity incl. large hydro (MNRE)
+**~310 GW**Renewable capacity incl. large hydro (MNRE)
 
-India's solar capacity by segment, cumulative as on 30 September 2026 (MNRE)
+India's solar capacity by segment, cumulative as on 30 November 2026 (MNRE)
 
 | Segment | Installed capacity | What it covers |
 | --- | --- | --- |
-| Ground-mounted solar | 125.65 GW | Utility-scale parks and open-access or captive plants on land |
-| Grid-connected rooftop | 33.41 GW | Homes, factories, warehouses, institutions and commercial buildings |
-| Hybrid projects (solar part) | 5.36 GW | Solar in wind-solar hybrid projects |
+| Ground-mounted solar | 129.64 GW | Utility-scale parks and open-access or captive plants on land |
+| Grid-connected rooftop | 38.50 GW | Homes, factories, warehouses, institutions and commercial buildings |
+| Hybrid projects (solar part) | 5.77 GW | Solar in wind-solar hybrid projects |
 | Off-grid solar | 6.63 GW | Solar pumps, mini-grids and standalone systems |
-| Total solar | 171.05 GW | All of the above |
+| Total solar | 180.54 GW | All of the above |
 
 Two trends stand out. Rooftop solar, long the laggard, has accelerated sharply thanks to PM Surya Ghar for homes and to factories and commercial buildings cutting their power bills. And ground-mounted plants keep growing through utility tenders and through companies building captive and open-access plants for their own use.
+
+## Solar capacity by state
+
+MNRE's state-wise table shows how uneven the build-out still is. Three states hold more than half of the national total. West Bengal, Bihar, Jharkhand and Odisha together have about 3 GW, under 2% of it, although they are home to much of India's heavy industry.
+
+Solar capacity by state, cumulative as on 30 November 2026 (MNRE); * as on 31 October 2026. Totals include hybrid and off-grid solar
+
+| State | Ground-mounted | Grid-connected rooftop | Total solar |
+| --- | --- | --- | --- |
+| Rajasthan | 40,385 MW | 2,435 MW | 46,394 MW |
+| Gujarat | 26,244 MW | 8,951 MW | 37,108 MW |
+| Maharashtra* | 12,196 MW | 6,202 MW | 20,648 MW |
+| Tamil Nadu | 13,264 MW | 1,991 MW | 15,331 MW |
+| Karnataka | 11,104 MW | 967 MW | 12,978 MW |
+| Andhra Pradesh | 7,667 MW | 1,490 MW | 9,925 MW |
+| Uttar Pradesh | 3,201 MW | 3,752 MW | 7,333 MW |
+| Madhya Pradesh | 5,497 MW | 1,453 MW | 7,148 MW |
+| Telangana | 4,360 MW | 819 MW | 5,188 MW |
+| Kerala | 346 MW | 2,863 MW | 3,234 MW |
+| Haryana | 269 MW | 1,512 MW | 2,996 MW |
+| Chhattisgarh | 1,599 MW | 471 MW | 2,462 MW |
+| Punjab* | 887 MW | 703 MW | 1,707 MW |
+| Odisha | 728 MW | 641 MW | 1,453 MW |
+| Uttarakhand | 541 MW | 453 MW | 1,027 MW |
+| Assam | 221 MW | 702 MW | 936 MW |
+| Bihar | 316 MW | 277 MW | 614 MW |
+| Delhi | 9.8 MW | 481 MW | 492 MW |
+| West Bengal | 281 MW | 161 MW | 455 MW |
+| Jharkhand | 121 MW | 98.7 MW | 447 MW |
+
+For every state's DISCOMs, regulator and rules, see [solar by state](https://arraysingenieria.com/where-we-work/#states).
 
 ## Why India is building so fast
 
@@ -110,7 +143,11 @@ The Chief Minister of Assam inaugurates the 595 kWp Koomber Tea Estate plant on 
 
 How much solar capacity does India have in 2026?
 
-MNRE's physical-progress data show 171.05 GW of solar installed as on 30 September 2026: 125.65 GW ground-mounted, 33.41 GW grid-connected rooftop, 5.36 GW in hybrid projects and 6.63 GW off-grid.
+MNRE's physical-progress data show 180.54 GW of solar installed as on 30 November 2026: 129.64 GW ground-mounted, 38.50 GW grid-connected rooftop, 5.77 GW in hybrid projects and 6.63 GW off-grid.
+
+Which state has the most solar in India?
+
+Rajasthan, with 46.39 GW on 30 November 2026, followed by Gujarat with 37.11 GW. Maharashtra had 20.65 GW on 31 October 2026. Gujarat leads in grid-connected rooftop solar with 8.95 GW.
 
 What is India's renewable energy target for 2030?
 
@@ -126,13 +163,15 @@ MNRE publishes cumulative installed capacity every month on its physical-progres
 
 ## Sources
 
-- [MNRE: Physical progress, cumulative as on 30 September 2026](https://mnre.gov.in/en/physical-progress/)
-- [MNRE on X: solar capacity 140.6 GW as of January 2026](https://x.com/mnreindia/status/2024823382630687102)
+- [MNRE: Physical progress (updated every month)](https://mnre.gov.in/en/physical-progress/)
+- [SolarQuarter, 15 Dec 2026, citing MNRE data: solar capacity crosses 180 GW](https://solarquarter.com/2026/12/15/indias-solar-capacity-crosses-180-gw-in-november-2026-adding-around-44-gw-during-january-november/)
+- [Saur Energy via now.solar, 11 Dec 2026: 30 GW of solar added in eight months of FY27](https://now.solar/2026/12/11/india-adds-30-gw-solar-capacity-in-8-months-of-fy27-re-additions-reach-35-gw-saur-energy/)
+- [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
+- [MNRE: State-wise installed renewable capacity as on 31 October 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf)
 - [PIB: India ranks third globally in renewable energy installed capacity](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250039)
-- [SolarQuarter, 12 Aug 2026, citing MNRE data](https://solarquarter.com/2026/08/12/indias-solar-capacity-surpasses-164-gw-as-2026-installations-approach-29-gw-by-july-end/)
 - [PIB: PM's national statement at COP26, 1 Nov 2021](https://pib.gov.in/PressReleasePage.aspx?PRID=1768712)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 11 Oct 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -150,6 +189,6 @@ Keep Reading
 
 ## Related Guides
 
-[Tax: **GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 11 Oct 2026](https://arraysingenieria.com/gst-on-solar-india/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)
+[Tax: **GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/gst-on-solar-india/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

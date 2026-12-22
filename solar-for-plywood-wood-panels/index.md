@@ -1,0 +1,194 @@
+---
+title: Solar for Plywood and Panel Factories | Arrays Ingenieria
+description: Rooftop solar for plywood, particle board, MDF and laminate factories: wood dust, fire safety, plant size and our work at Balaji Action, Sitarganj.
+url: https://arraysingenieria.com/solar-for-plywood-wood-panels/
+last_updated: 2026-12-22
+source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
+---
+
+Industries · Manufacturing
+
+# Solar for Plywood and Wood Panel Factories
+
+Chippers, refiners, sanders and presses pull heavy current, and the dust they make can burn. Solar works well here when it is designed around both.
+
+## Why Solar Suits a Panel Factory
+
+The electrical load of a panel plant is mostly motors: peelers, chippers, refiners, sanders and dust extraction. Heat for dryers and presses usually comes from burning wood waste. So solar goes straight to work on the power bill.
+
+A plywood factory in Kanpur expects 12.5 to 13.4 lakh units a year from its roof plant, which shows the scale one site can reach.
+
+The factories sit in clusters, such as Yamunanagar in Haryana, Perumbavoor in Kerala and Sitarganj in Uttarakhand. Each state has its own net-metering limit, and that decides the design more than the roof does.
+
+### At a Glance
+
+Load: **Two shifts, mostly motors**
+
+Best place: **Press and storage shed roofs**
+
+Watch for: **Wood dust, resin vapour, fire access**
+
+Our record: **Balaji Action, Sitarganj**
+
+### What Size Suits You?
+
+Answer a few questions about your site. You get a plant size and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=plywood-wood-panels)
+
+On Site
+
+## What We Check Before We Design
+
+### Wood dust
+
+Fine sanding dust films the modules and can ignite. Inverters and joints stay well away from cyclones and extraction outlets.
+
+### Arc protection
+
+Inverters with arc-fault detection and properly crimped connectors matter more here than almost anywhere else.
+
+### Resin vapour
+
+Dryer and press exhaust leaves a sticky film that rain does not wash off. Arrays keep clear of the vents.
+
+### Log yards
+
+An open yard can take a raised structure, but loaders need height and room to turn.
+
+### Loads on the truss
+
+Ducts and cyclones often hang from the same trusses. We check the total, not just the solar.
+
+### Access for the fire crew
+
+Clear walkways, and a marked DC shut-off at ground level.
+
+Worked Example
+
+## A Plywood Factory on Two Shifts
+
+It buys 1.2 lakh units a month at Rs 7.80 and works 26 days. It has 8,000 square metres of roof and a 500 kW sanctioned load, with net metering capped at 500 kW.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+500 kWp
+
+Limited by the sanctioned load
+
+**44%** of the year's units
+
+Yearly output: **6.3 lakh units**
+
+Cost before GST: **Rs 2.8 to 3 crore**
+
+Saving in year one: **Rs 49 lakh**
+
+Simple payback: **About 6.5 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+396 kWp
+
+Limited by the daytime load
+
+**30%** of the year's units
+
+Yearly output: **5.0 lakh units**
+
+Cost before GST: **Rs 1.9 crore**
+
+Saving in year one: **Rs 33 lakh**
+
+Simple payback: **About 6 yearsWhat this shows.** The roof could hold more than twice as much. The sanctioned load, not the space, sets the size of the net-metered plant.
+
+How we worked it out
+
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=plywood-wood-panels)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Rules, December 2026
+
+## Rules That Affect You
+
+Haryana
+
+Net metering stops at 500 kW or the sanctioned load, whichever is lower. The regulator turned down a request to raise it.
+
+Uttarakhand
+
+The limit is 1 MW, and the regulator declined to relax it in 2025. Larger plants are built for own use without export.
+
+Insurance
+
+Tell your fire insurer before work starts and send the single-line diagram and shut-off plan. It avoids an argument after a claim.
+
+Our Work
+
+## What We Have Built Here
+
+At Balaji Action Buildwell, Sitarganj, a wood panel maker, we did installation and commissioning, balance-of-system supply, civil works, piling and inspector approvals on a project described in the order as 4,000.32 kWp.
+
+[Industrial · Rooftop I&C: **Balaji Action Buildwell, Sitarganj: Solar I&C, BOS and Civil Works**4000.32 kWp project (as described in the BOS order) · Sitarganj, UttarakhandRead the case study](https://arraysingenieria.com/project-balaji-action-sitarganj-4mwp-solar/)[Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)[Industrial · Rooftop: **TCPL Greenery Agro, Vaishali: 319 kWp Rooftop Solar**319 kWp · Bhagwanpur, Vaishali district, BiharRead the case study](https://arraysingenieria.com/project-tcpl-vaishali-319kwp-rooftop-solar/)
+
+[All Projects](https://arraysingenieria.com/projects/)
+
+Published Examples
+
+## What Others Have Built
+
+These are other companies' projects, taken from published reports. We did not build them.
+
+- A plywood factory in Kanpur expects 12.5 to 13.4 lakh units a year from its rooftop plant. [Source](https://mercomindia.com/kanpur-plywood-factory-hopes-to-save-big-on-power-bills-with-rooftop-solar)
+
+FAQ
+
+## Questions We Are Asked
+
+Is solar safe on a plywood factory roof?
+
+Yes, with care: arc-fault protection, sound connectors, cables kept off dusty ledges, clear walkways and a shut-off the fire crew can find. Most trouble starts at badly made joints.
+
+Will sawdust block the panels?
+
+It lowers output until it is washed off. Arrays placed away from the extraction outlets stay cleaner, and we set the washing cycle from measured output.
+
+Can solar run a hot press?
+
+It can supply the pumps and motors. The heat usually comes from a boiler or thermic-fluid heater, which solar power does not replace.
+
+Read Next
+
+## Guides, Industries and States
+
+### Guides
+
+- [Solar quality standards](https://arraysingenieria.com/solar-quality-standards-bis-cea/)
+- [Solar O&M and cleaning](https://arraysingenieria.com/solar-om-module-cleaning/)
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+
+### Similar industries
+
+- [Paper & Packaging](https://arraysingenieria.com/solar-for-paper-printing-packaging/)
+- [MSME Factories](https://arraysingenieria.com/solar-for-msme-factories/)
+- [Engineering & Cables](https://arraysingenieria.com/solar-for-engineering-electronics/)
+- [All industries](https://arraysingenieria.com/industries/)
+
+### State by state
+
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### Sources
+
+- [Mercom India: Kanpur plywood factory's rooftop solar plant](https://mercomindia.com/kanpur-plywood-factory-hopes-to-save-big-on-power-bills-with-rooftop-solar)
+- [Mercom India: Haryana regulator rejects plea to raise the net-metering limit](https://www.mercomindia.com/haryana-regulator-rejects-plea-to-raise-net-metering-limit-for-solar-project)
+- [SolarQuarter, 9 Jul 2025: Uttarakhand regulator keeps the 1 MW net-metering limit](https://solarquarter.com/2025/07/09/uttarakhand-regulator-denies-request-to-exceed-1-mw-rooftop-solar-net-metering-limit/)
+- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
+- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.
