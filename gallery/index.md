@@ -2,7 +2,7 @@
 title: Photo & Video Gallery | Arrays Ingenieria Solar Projects
 description: Photos and videos of Arrays Ingenieria solar power plants, inaugurations, awards, certifications and news coverage from Assam to Karnataka.
 url: https://arraysingenieria.com/gallery/
-last_updated: 2026-11-14
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -14,7 +14,7 @@ Solar plants we have built from Assam's tea gardens to Karnataka's solar parks, 
 
 Photos
 
-## 91 Photos from Our Projects & Milestones
+## 95 Photos from Our Projects & Milestones
 
 Filter by category and tap any photo to view it full size.
 
@@ -57,6 +57,8 @@ Gamosa felicitation of the Chief Minister at Koomber
 Inauguration banner: 595 kWp solar plant at Koomber Tea Garden, with Tata Power Solar, Goodricke, Sustvest and Arrays Ingenieria
 
 Harmutty Tea Estate, North Lakhimpur: 400 kWp ground-mounted on-grid solar plant, inaugurated 7 Oct 2026
+
+Harmutty Tea Estate, North Lakhimpur: inauguration banner of the 400 kWp solar plant, 7 October 2026
 
 Harmutty Tea Estate: the plant's AC distribution board ready for the inauguration, 7 Oct 2026
 
@@ -149,6 +151,12 @@ Janambhumi (online): 230 kWp on-grid solar project begins at Borpatra tea garden
 Niyomiya Barta: On-grid solar project begins at Borpatra tea garden
 
 Print edition: Barpatra Tea Estate 230 kW solar plant, Dibrugarh/Sonari, 25 Sep 2026
+
+Dainik Purvoday: 230 kW solar plant starts at Barpatra Tea Estate
+
+Northeast Chronicle: 230 kWp solar plant successfully commissioned at Borpatra tea estate (second image)
+
+Swarajati: Arrays Ingenieria starts a 230 kWp on-grid solar project at Assam's Borpatra tea garden (second image)
 
 Prerna Bharati, 5 Sep 2026: veteran-led Arrays Ingenieria commissions 450 kW solar plant at Orangajuli Tea Estate, Assam
 

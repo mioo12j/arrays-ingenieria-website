@@ -156,7 +156,12 @@ async function formAccepted(res) {
         }
       });
     }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
-    reveals.forEach(el => io.observe(el));
+    // what is already on screen stays exactly as painted; only content further down waits for its entrance.
+    // The hidden state lives on html.anim, so a page whose script never runs shows everything.
+    const fold = window.innerHeight;
+    const seen = reveals.map(el => el.getBoundingClientRect().top < fold);
+    reveals.forEach((el, i) => { if (seen[i]) el.classList.add("in"); else io.observe(el); });
+    document.documentElement.classList.add("anim");
   } else {
     reveals.forEach(el => el.classList.add("in"));
   }

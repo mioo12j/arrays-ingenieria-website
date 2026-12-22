@@ -2,7 +2,7 @@
 title: Arrays Ingenieria | Veteran-Led Solar EPC Company in India
 description: Veteran-led, ISO-certified solar installation & commissioning, EPC and civil works on the CAPEX model, for Tata Power, Jay Shree Tea and more across India.
 url: https://arraysingenieria.com/
-last_updated: 2026-11-14
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -206,6 +206,8 @@ Our Work in Pictures
 ## On Site, Across India
 
 A closer look at our installations, foundations and commissioned plants. Tap any photo to enlarge.
+
+Swipe sideways to see every photo
 
 Inaugurated by the CM of Assam
 
@@ -517,6 +519,8 @@ Achievements
 ## Awarded by Clients, Certified for Quality
 
 A wall of client appreciation from India's biggest names, backed by triple ISO certification.
+
+Swipe sideways to see them all
 
 Client Appreciation · New
 

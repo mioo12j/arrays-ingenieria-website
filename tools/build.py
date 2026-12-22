@@ -295,7 +295,7 @@ GALLERY = [
      "Printed Hindi newspaper page on the Barpatra Tea Estate 230 kW solar plant by Arrays Ingenieria"),
     ("assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg", "media", "Dainik Bhaskar: 319 kWp rooftop solar at TCPL Greenery Agro (Tata Consumer), Vaishali",
      "Dainik Bhaskar report on the 319 kWp rooftop solar plant by Arrays Ingenieria in Vaishali, Bihar"),
-    ("assets/news/arrays-ingenieria-super-smelters-1980kwp-solar-inauguration-newspaper.jpg", "media", "1980.3 kWp solar plant inaugurated at Super Smelters with Tata Power Solar",
+    ("assets/news/arrays-ingenieria-super-smelters-1980kwp-rooftop-inauguration-hindi-daily.jpg", "media", "1980.3 kWp solar plant inaugurated at Super Smelters with Tata Power Solar",
      "Newspaper report on the 1980.3 kWp Super Smelters solar plant inauguration, Arrays Ingenieria"),
     ("assets/news/arrays-ingenieria-super-smelters-jamuria-rooftop-solar-newspaper.jpg", "media", "Jamuria: 1980.3 kWp rooftop solar plant inaugurated at Super Smelters",
      "Newspaper report on the Super Smelters rooftop solar plant in Jamuria by Arrays Ingenieria"),
@@ -323,6 +323,9 @@ GALLERY = [
     ("assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg", "projects events",
      "Harmutty Tea Estate, North Lakhimpur: 400 kWp ground-mounted on-grid solar plant, inaugurated 7 Oct 2026",
      "The 400 kWp ground-mounted solar array at Harmutty Tea Estate, North Lakhimpur, Assam, installed and commissioned by Arrays Ingenieria"),
+    ("assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-inauguration-banner.jpg", "events",
+     "Harmutty Tea Estate, North Lakhimpur: inauguration banner of the 400 kWp solar plant, 7 October 2026",
+     "Inauguration banner of the 400 kWp ground-mounted on-grid solar plant at Harmutty Tea Estate, Laluk, North Lakhimpur, Assam, 7 October 2026: Tata Power Solar, Goodricke, Sustvest and Arrays Ingenieria"),
     ("assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-acdb-inauguration-ribbon.jpg", "events",
      "Harmutty Tea Estate: the plant's AC distribution board ready for the inauguration, 7 Oct 2026",
      "AC distribution board of the 400 kWp Harmutty Tea Estate solar plant decorated for the inauguration"),
@@ -612,7 +615,7 @@ COVERAGE = [
          original="पर्यावरण संरक्षण के लिए लगाया गया 1980.3 केवी का सोलर प्लांट",
          summary="Super Smelters, the largest industrial unit in the area, inaugurates a 1980.3 kWp rooftop solar plant "
                  "built with Tata Power Solar and Arrays Ingenieria (AIPL), about 2 MW of clean power.",
-         img="assets/news/arrays-ingenieria-super-smelters-1980kwp-solar-inauguration-newspaper.jpg",
+         img="assets/news/arrays-ingenieria-super-smelters-1980kwp-rooftop-inauguration-hindi-daily.jpg",
          alt="Sanmarg newspaper report on the 1980.3 kWp Super Smelters solar plant inauguration, Arrays Ingenieria"),
     dict(id="supersmelters-rooftop", kind="print", outlet="Hindi daily, Jamuria", place="Jamuria, West Bengal", lang="hi", date=None,
          headline="1980.3 kWp rooftop solar power plant inaugurated at Super Smelters",
@@ -621,14 +624,6 @@ COVERAGE = [
                  "Prasad (Retd) of Arrays Ingenieria among the guests.",
          img="assets/news/arrays-ingenieria-super-smelters-jamuria-rooftop-solar-newspaper.jpg",
          alt="Newspaper report on the Super Smelters rooftop solar plant in Jamuria built by Arrays Ingenieria"),
-    dict(id="supersmelters-kwp-rooftop", kind="print", outlet="Hindi daily, Jamuria", place="Jamuria, West Bengal", lang="hi",
-         date=None,
-         headline="kWp rooftop solar power plant inaugurated at Super Smelters",
-         original="केडब्ल्यूपी रूफ टॉप सोलर पावर प्लांट का हुआ उद्घाटन",
-         summary="A further report of the 1980.3 kWp rooftop plant inaugurated at Super Smelters with Tata Power Solar and "
-                 "Arrays Ingenieria.",
-         img="assets/news/arrays-ingenieria-super-smelters-1980kwp-rooftop-inauguration-hindi-daily.jpg",
-         alt="Hindi newspaper report on the Super Smelters rooftop solar inauguration, Arrays Ingenieria"),
     dict(id="jayshree-towkok", kind="client", outlet="Jay Shree Tea & Industries Ltd.", place="BK Birla Group",
          date="2025-05-22",
          headline="Jay Shree Tea commissions 1 MW solar plant in Assam",
@@ -2332,6 +2327,10 @@ GALLERY[:0] = [(src, "borpatra events projects" if ("modules" in src or "team" i
     ("assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-team.jpg", "projects events",
      "Orangajuli Tea Garden, Udalguri: inauguration of the 450 kWp ground-mounted on-grid solar plant, Janmashtami, 4 Sep 2026",
      "Inauguration of the 450 kWp solar plant at Orangajuli Tea Garden, Panerihaat, Udalguri, Assam, 4 September 2026, Arrays Ingenieria (ex-servicemen-led MSME), installation partner")]
+_in_gallery = {g[0] for g in GALLERY}
+GALLERY += [(src, "borpatra media" if "borpatra" in src or "barpatra" in src else "media",
+             f'{c["outlet"]}: {c["headline"]}' + (" (second image)" if src == c.get("extra") else ""), c["alt"] + (", second image" if src == c.get("extra") else ""))
+            for c in COVERAGE if c["kind"] == "print" for src in (c.get("img"), c.get("extra")) if src and src not in _in_gallery]
 GALLERY[:0] = [(src, "cm events projects" if "ground-mount" in src or "inaugurates" in src else "cm events", alt, alt)
                for src, alt in KOOMBER_ALBUM]
 

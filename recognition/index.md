@@ -2,7 +2,7 @@
 title: Arrays Ingenieria in the News | CM Inauguration, TV & Press
 description: Koomber solar plant inaugurated by Assam CM Dr Himanta Biswa Sarma; coverage on CMO Assam, The Sentinel, NE Reports, Prerna Bharati and Dainik Bhaskar.
 url: https://arraysingenieria.com/recognition/
-last_updated: 2026-11-14
+last_updated: 2026-12-22
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -319,18 +319,6 @@ Newspaper: **Hindi daily, Jamuria**Jamuria, West Bengal
 जामुड़िया : सुपर स्मेलटर्स कारखाना में 1980.3 केडब्ल्यूपी रूफटॉप सोलर पावर प्लांट का हुआ उद्घाटन
 
 The inauguration ceremony of the 1980.3 kWp rooftop plant at Super Smelters, with Lt. Gen. Ashish Ranjan Prasad (Retd) of Arrays Ingenieria among the guests.
-
-Read the clipping
-
-View clipping
-
-Newspaper: **Hindi daily, Jamuria**Jamuria, West Bengal
-
-### kWp rooftop solar power plant inaugurated at Super Smelters
-
-केडब्ल्यूपी रूफ टॉप सोलर पावर प्लांट का हुआ उद्घाटन
-
-A further report of the 1980.3 kWp rooftop plant inaugurated at Super Smelters with Tata Power Solar and Arrays Ingenieria.
 
 Read the clipping
 

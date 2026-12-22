@@ -1,6 +1,6 @@
 # Arrays Ingenieria Pvt. Ltd.: full site text
 
-> Every page of https://arraysingenieria.com as Markdown, generated 2026-11-14. Page index: https://arraysingenieria.com/llms.txt
+> Every page of https://arraysingenieria.com as Markdown, generated 2026-12-22. Page index: https://arraysingenieria.com/llms.txt
 
 
 ---
@@ -207,6 +207,8 @@ Our Work in Pictures
 ## On Site, Across India
 
 A closer look at our installations, foundations and commissioned plants. Tap any photo to enlarge.
+
+Swipe sideways to see every photo
 
 Inaugurated by the CM of Assam
 
@@ -518,6 +520,8 @@ Achievements
 ## Awarded by Clients, Certified for Quality
 
 A wall of client appreciation from India's biggest names, backed by triple ISO certification.
+
+Swipe sideways to see them all
 
 Client Appreciation · New
 
@@ -1061,7 +1065,7 @@ Solar plants we have built from Assam's tea gardens to Karnataka's solar parks, 
 
 Photos
 
-## 91 Photos from Our Projects & Milestones
+## 95 Photos from Our Projects & Milestones
 
 Filter by category and tap any photo to view it full size.
 
@@ -1104,6 +1108,8 @@ Gamosa felicitation of the Chief Minister at Koomber
 Inauguration banner: 595 kWp solar plant at Koomber Tea Garden, with Tata Power Solar, Goodricke, Sustvest and Arrays Ingenieria
 
 Harmutty Tea Estate, North Lakhimpur: 400 kWp ground-mounted on-grid solar plant, inaugurated 7 Oct 2026
+
+Harmutty Tea Estate, North Lakhimpur: inauguration banner of the 400 kWp solar plant, 7 October 2026
 
 Harmutty Tea Estate: the plant's AC distribution board ready for the inauguration, 7 Oct 2026
 
@@ -1196,6 +1202,12 @@ Janambhumi (online): 230 kWp on-grid solar project begins at Borpatra tea garden
 Niyomiya Barta: On-grid solar project begins at Borpatra tea garden
 
 Print edition: Barpatra Tea Estate 230 kW solar plant, Dibrugarh/Sonari, 25 Sep 2026
+
+Dainik Purvoday: 230 kW solar plant starts at Barpatra Tea Estate
+
+Northeast Chronicle: 230 kWp solar plant successfully commissioned at Borpatra tea estate (second image)
+
+Swarajati: Arrays Ingenieria starts a 230 kWp on-grid solar project at Assam's Borpatra tea garden (second image)
 
 Prerna Bharati, 5 Sep 2026: veteran-led Arrays Ingenieria commissions 450 kW solar plant at Orangajuli Tea Estate, Assam
 
@@ -1605,18 +1617,6 @@ Newspaper: **Hindi daily, Jamuria**Jamuria, West Bengal
 जामुड़िया : सुपर स्मेलटर्स कारखाना में 1980.3 केडब्ल्यूपी रूफटॉप सोलर पावर प्लांट का हुआ उद्घाटन
 
 The inauguration ceremony of the 1980.3 kWp rooftop plant at Super Smelters, with Lt. Gen. Ashish Ranjan Prasad (Retd) of Arrays Ingenieria among the guests.
-
-Read the clipping
-
-View clipping
-
-Newspaper: **Hindi daily, Jamuria**Jamuria, West Bengal
-
-### kWp rooftop solar power plant inaugurated at Super Smelters
-
-केडब्ल्यूपी रूफ टॉप सोलर पावर प्लांट का हुआ उद्घाटन
-
-A further report of the 1980.3 kWp rooftop plant inaugurated at Super Smelters with Tata Power Solar and Arrays Ingenieria.
 
 Read the clipping
 

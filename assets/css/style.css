@@ -500,8 +500,12 @@ h1, h2, h3, h4 { font-family: var(--head); color: var(--ink); line-height: 1.15;
 /* ===========================================================
    SCROLL REVEAL ANIMATION
    =========================================================== */
-.reveal { opacity: 0; transform: translateY(34px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
-.reveal.in { opacity: 1; transform: none; }
+/* Everything is visible by default. main.js adds html.anim once it is running, and only then does content below the
+   fold wait hidden for its entrance: if the script is blocked, slow or fails, nothing on the page is ever invisible. */
+.reveal { transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+.anim .reveal { opacity: 0; transform: translateY(34px); }
+.anim .reveal.in { opacity: 1; transform: none; }
+@media print { .anim .reveal, .anim .reveal .lq-photo { opacity: 1 !important; transform: none !important; } }
 .reveal[data-d="1"] { transition-delay: .08s; }
 .reveal[data-d="2"] { transition-delay: .16s; }
 .reveal[data-d="3"] { transition-delay: .24s; }
@@ -1405,14 +1409,14 @@ span.sc-src { color: var(--muted); }
 .tl-card h3 { font-size: 17px; margin: 4px 0 6px; }
 .tl-card p { margin: 0 0 6px; font-size: 14px; color: var(--body); }
 .tl-card a { font-family: var(--head); font-weight: 600; font-size: 13px; color: var(--green-600); text-decoration: none; }
-.tl-l.reveal { transform: translateX(-40px); }
-.tl-r.reveal { transform: translateX(40px); }
-.tl-item.reveal.in { transform: none; }
+.anim .tl-l.reveal { transform: translateX(-40px); }
+.anim .tl-r.reveal { transform: translateX(40px); }
+.anim .tl-item.reveal.in { transform: none; }
 @media (max-width: 760px) {
   .timeline::before, .timeline::after { left: 12px; }
   .tl-item, .tl-item.tl-r { width: auto; margin-left: 0; padding: 0 0 26px 40px; }
   .tl-dot, .tl-r .tl-dot { left: 3px; right: auto; }
-  .tl-l.reveal, .tl-r.reveal { transform: translateX(30px); }
+  .anim .tl-l.reveal, .anim .tl-r.reveal { transform: translateX(30px); }
 }
 
 /* ===========================================================
@@ -1436,14 +1440,15 @@ span.sc-src { color: var(--muted); }
 @keyframes kenburns { from { transform: scale(1.14); } to { transform: scale(1); } }
 
 /* eyebrow rule draws in when its section reveals */
-.reveal .eyebrow::before, .reveal.eyebrow::before { transform: scaleX(0); transform-origin: left; transition: transform .7s .25s cubic-bezier(.2,.7,.2,1); }
-.reveal.in .eyebrow::before, .reveal.in.eyebrow::before { transform: scaleX(1); }
+.reveal .eyebrow::before, .reveal.eyebrow::before { transform-origin: left; transition: transform .7s .25s cubic-bezier(.2,.7,.2,1); }
+.anim .reveal .eyebrow::before, .anim .reveal.eyebrow::before { transform: scaleX(0); }
+.anim .reveal.in .eyebrow::before, .anim .reveal.in.eyebrow::before { transform: scaleX(1); }
 
 /* reveal variants */
-.detail-aside.reveal, .leader__content.reveal { transform: translateX(40px); }
-.leader__photo.reveal { transform: translateX(-40px) scale(.97); }
-.case-card.reveal, .tv-card.reveal, .nf-card.reveal, .value-card.reveal, .scheme-card.reveal, .client-card.reveal, .quote-card.reveal { transform: translateY(34px) scale(.97); }
-.reveal.in { transform: none; }
+.anim .detail-aside.reveal, .anim .leader__content.reveal { transform: translateX(40px); }
+.anim .leader__photo.reveal { transform: translateX(-40px) scale(.97); }
+.anim .case-card.reveal, .anim .tv-card.reveal, .anim .nf-card.reveal, .anim .value-card.reveal, .anim .scheme-card.reveal, .anim .client-card.reveal, .anim .quote-card.reveal { transform: translateY(34px) scale(.97); }
+.anim .reveal.in { transform: none; }
 
 /* light sweep across cards on hover */
 .case-card, .tv-card, .quote-card, .client-card, .value-card, .nf-card, .svc, .scheme-card { position: relative; }
@@ -1466,8 +1471,8 @@ span.sc-src { color: var(--muted); }
 /* entrance offsets must never create sideways scrolling */
 html, body { overflow-x: clip; }
 @media (max-width: 760px) {
-  .detail-aside.reveal, .leader__content.reveal, .leader__photo.reveal, .tl-l.reveal, .tl-r.reveal { transform: translateY(30px); }
-  .reveal.in, .tl-item.reveal.in { transform: none; }
+  .anim .detail-aside.reveal, .anim .leader__content.reveal, .anim .leader__photo.reveal, .anim .tl-l.reveal, .anim .tl-r.reveal { transform: translateY(30px); }
+  .anim .reveal.in, .anim .tl-item.reveal.in { transform: none; }
 }
 
 /* Panchamrit + "why it matters" band */
@@ -1498,8 +1503,9 @@ html, body { overflow-x: clip; }
 .lq-credit { font-size: 11px; color: var(--muted); }
 .lq-credit a { display: inline; margin: 0; font-weight: 500; font-size: 11px; color: var(--muted); text-decoration: underline; }
 /* portrait pops in when its card appears */
-.lq-card.reveal .lq-photo, .lq-slide .lq-photo { transform: scale(.6); opacity: 0; transition: transform .7s cubic-bezier(.3,1.5,.5,1) .2s, opacity .5s .2s; }
-.lq-card.reveal.in .lq-photo, .lq-slide.active .lq-photo { transform: none; opacity: 1; }
+.lq-card.reveal .lq-photo, .lq-slide .lq-photo { transition: transform .7s cubic-bezier(.3,1.5,.5,1) .2s, opacity .5s .2s; }
+.anim .lq-card.reveal .lq-photo, .anim .lq-slide .lq-photo { transform: scale(.6); opacity: 0; }
+.anim .lq-card.reveal.in .lq-photo, .anim .lq-slide.active .lq-photo { transform: none; opacity: 1; }
 .lq-card--wide { grid-template-columns: 140px 1fr; }
 .lq-card--wide .lq-photo { width: 140px; height: 140px; }
 @media (max-width: 560px) {
@@ -1509,7 +1515,7 @@ html, body { overflow-x: clip; }
 }
 @media (prefers-reduced-motion: reduce) {
   .lq-photo::before { animation: none; }
-  .lq-card.reveal .lq-photo, .lq-slide .lq-photo { transform: none; opacity: 1; }
+  .anim .lq-card.reveal .lq-photo, .anim .lq-slide .lq-photo { transform: none; opacity: 1; }
 }
 .lq-card figcaption > span.lq-credit { font-weight: 400; font-size: 11px; color: var(--muted); }
 .lq-card figcaption .lq-credit a { display: inline; margin: 0; font-family: inherit; font-weight: 400; font-size: 11px; color: var(--muted); text-decoration: underline; }
@@ -1593,8 +1599,8 @@ html, body { overflow-x: clip; }
 .jr-body h3 { font-size: 18px; margin: 0 0 6px; }
 .jr-body p { margin: 0 0 10px; font-size: 14.5px; color: var(--body); line-height: 1.6; }
 .jr-out { display: inline-block; padding: 6px 12px; border-radius: 10px; background: #f3fbf7; font-size: 13.5px; color: var(--green-700); }
-.jr-step.reveal { transform: translateX(26px); }
-.jr-step.reveal.in { transform: none; }
+.anim .jr-step.reveal { transform: translateX(26px); }
+.anim .jr-step.reveal.in { transform: none; }
 
 /* ownership / needs cards */
 .own-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; max-width: 980px; margin: 0 auto; }
@@ -1657,12 +1663,11 @@ html, body { overflow-x: clip; }
    CM inauguration showcase (Koomber)
    =========================================================== */
 .cm-show { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; }
-.cm-mosaic { position: relative; display: grid; grid-template-columns: 1.4fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; height: 460px; }
+.cm-mosaic { position: relative; display: grid; grid-template-columns: 1.6fr 1fr; grid-template-rows: repeat(3, 1fr); gap: 10px; height: 480px; }
 .cm-pic { overflow: hidden; border-radius: 16px; cursor: zoom-in; box-shadow: 0 16px 40px rgba(0,0,0,.25); }
 .cm-pic img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
 .cm-pic:hover img { transform: scale(1.05); }
-.cm-pic--0 { grid-row: span 2; }
-.cm-pic--3 { display: none; }
+.cm-pic--0 { grid-row: span 3; }
 .cm-badge { position: absolute; left: 14px; bottom: 14px; display: flex; flex-direction: column; padding: 10px 14px; border-radius: 12px; background: var(--grad-sun); color: #3d2c00; font-size: 12.5px; box-shadow: 0 10px 24px rgba(245,158,11,.4); }
 .cm-badge b { font-family: var(--head); font-size: 16px; }
 .cm-kicker { display: inline-block; padding: 6px 12px; border-radius: 50px; background: rgba(251,191,36,.15); border: 1px solid rgba(251,191,36,.5); color: var(--gold-400); font-family: var(--head); font-weight: 700; font-size: 12px; letter-spacing: .5px; text-transform: uppercase; }
@@ -1686,7 +1691,7 @@ html, body { overflow-x: clip; }
 .official-post .cp-mono { background: var(--grad-sun); color: #3d2c00; }
 .people-list { max-width: 760px; margin: 0 auto; }
 @media (max-width: 900px) { .cm-show { grid-template-columns: 1fr; } .cm-mosaic { height: 360px; } }
-@media (max-width: 520px) { .cm-mosaic { height: 280px; grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .cm-mosaic { height: 280px; grid-template-columns: 1fr 1fr; } .cm-badge { left: 10px; bottom: 10px; max-width: calc(50% - 25px); padding: 8px 10px; font-size: 11px; line-height: 1.35; } .cm-badge b { font-size: 14px; } }
 .cp-x { background: #000; }
 
 /* Official social posts: platform embeds, with a post-style card until they load */
@@ -1840,17 +1845,23 @@ figure.testi { margin: 0; } .testi blockquote { margin: 0; }
 .mv-values { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 26px; }
 .mv-values span { padding: 8px 16px; border-radius: 999px; background: rgba(16,185,129,.10); color: var(--green-700); font-weight: 600; font-size: 14px; }
 @media (max-width: 760px) { .mv-grid { grid-template-columns: 1fr; } .mv-card { padding: 26px 22px; } }
-/* ---- Phones: fewer, smaller photos on the home page ---- */
+/* ---- Phones: the home page keeps every photo and certificate, in strips you swipe sideways (short page, nothing hidden) ---- */
+.swipe-hint { display: none; }
 @media (max-width: 700px) {
-  #work-gallery .gallery-grid { columns: 2; column-gap: 10px; }
-  #work-gallery .gallery-grid .g-item { margin-bottom: 10px; border-radius: 10px; }
-  #work-gallery .gallery-grid .g-item:nth-child(n+7) { display: none; }
+  #work-gallery .gallery-grid, .achievements-home .cert-grid {
+    display: grid; grid-auto-flow: column; columns: auto; gap: 10px; overflow-x: auto; overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity; scroll-padding-inline: 16px; margin-inline: -16px; padding: 4px 16px 14px; scrollbar-width: thin;
+  }
+  #work-gallery .gallery-grid { grid-template-rows: repeat(2, 150px); grid-auto-columns: 58vw; }
+  #work-gallery .gallery-grid .g-item { margin: 0; border-radius: 12px; scroll-snap-align: start; }
+  #work-gallery .gallery-grid .g-item img { height: 100%; object-fit: cover; }
   #work-gallery .gallery-grid .g-item .g-cap { display: none; }
-  .achievements-home .cert-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
-  .achievements-home .cert-card:nth-child(n+5) { display: none; }
-  .achievements-home .cert-card h4, .achievements-home .cert-card .hs { font-size: 13.5px; }
-  .achievements-home .cert-card p { font-size: 12.5px; }
-  .cm-mosaic { height: 240px; }
+  .achievements-home .cert-grid { grid-auto-columns: 68vw; gap: 12px; }
+  .achievements-home .cert-card { scroll-snap-align: start; }
+  .achievements-home .cert-card h4, .achievements-home .cert-card .hs { font-size: 14px; }
+  .achievements-home .cert-card p { font-size: 13px; }
+  .swipe-hint { display: block; text-align: center; font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+  .cm-mosaic { height: 300px; }
   .slideshow.ratio { aspect-ratio: 4 / 3; }
 }
 /* ---- Phones: key-number cards fit their content ---- */
@@ -2212,7 +2223,7 @@ input[aria-invalid="true"] { border-color: #d92d20 !important; }
 /* guide body: fill the grid column instead of sizing to its widest content (phones) */
 .art-grid > .art-body { margin-inline: 0; width: auto; justify-self: stretch; }
 .jr-body { min-width: 0; overflow-wrap: anywhere; }
-@media (max-width: 560px) { .jr-step { gap: 12px; } .jr-body { padding: 14px 16px; } .jr-step.reveal { transform: translateY(18px); } }
+@media (max-width: 560px) { .jr-step { gap: 12px; } .jr-body { padding: 14px 16px; } .anim .jr-step.reveal { transform: translateY(18px); } }
 .ins-keys ul { list-style: disc; padding-left: 22px; } .ins-keys li::marker { color: var(--green-600); }
 
 /* ---- performance: GPU-only animations, and skip rendering off-screen sections until needed ---- */
@@ -2245,7 +2256,8 @@ input[aria-invalid="true"] { border-color: #d92d20 !important; }
 }
 
 /* Response: no artificial delays. Content arrives on a spring, staggers stay under ~0.15s */
-.reveal { transform: translateY(18px); transition: opacity .45s ease-out, transform var(--spring-t) var(--spring); }
+.reveal { transition: opacity .45s ease-out, transform var(--spring-t) var(--spring); }
+.anim .reveal { transform: translateY(18px); }
 .reveal[data-d="1"] { transition-delay: .04s; }
 .reveal[data-d="2"] { transition-delay: .08s; }
 .reveal[data-d="3"] { transition-delay: .12s; }
