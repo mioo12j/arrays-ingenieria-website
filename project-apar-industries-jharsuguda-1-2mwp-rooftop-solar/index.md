@@ -2,7 +2,7 @@
 title: 1.2 MWp Rooftop Solar, Apar Industries | Arrays Ingenieria
 description: Case study: installation & commissioning, BOS, skylight safety mesh and CEIG approval for the 1.2 MWp Apar Industries sheet-roof solar plant, Jharsuguda.
 url: https://arraysingenieria.com/project-apar-industries-jharsuguda-1-2mwp-rooftop-solar/
-last_updated: 2026-10-13
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

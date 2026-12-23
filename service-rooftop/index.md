@@ -2,7 +2,7 @@
 title: Rooftop Solar EPC for Industry in India | Arrays Ingenieria
 description: On-grid RCC and metal-sheet rooftop solar for factories, institutions and businesses across India, installed and commissioned by Arrays Ingenieria.
 url: https://arraysingenieria.com/service-rooftop/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

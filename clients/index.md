@@ -2,7 +2,7 @@
 title: Clients & Partners | Arrays Ingenieria Solar EPC India
 description: Arrays Ingenieria's clients and partners: Tata Power, Jay Shree Tea (BK Birla Group), Goodricke, Sustvest, Super Smelters, Tata Motors and more.
 url: https://arraysingenieria.com/clients/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

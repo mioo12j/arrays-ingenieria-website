@@ -2,7 +2,7 @@
 title: Accelerated Depreciation on Solar 2026 | Arrays Ingenieria
 description: A business that owns its solar plant can claim 40% depreciation on written-down value. How it works under the Income-tax Act, 2025, with an example.
 url: https://arraysingenieria.com/accelerated-depreciation-solar/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

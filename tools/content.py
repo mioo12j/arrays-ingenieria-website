@@ -219,8 +219,9 @@ PROJECTS = [
             "Motors, Jamshedpur. The scope included a pre-cast boundary wall around the plant.",
         ],
         scope=["Pile foundations for the module mounting structures", "Civil works", "Pre-cast boundary wall"],
-        photos=[("assets/photos/arrays-ingenieria-tata-motors-jamshedpur-5-5mw-solar-piling.jpg", "Tata Motors 5.5 MW solar piling and civil works in Jamshedpur by Arrays Ingenieria"),
-                ("assets/photos/arrays-ingenieria-tata-motors-jamshedpur-precast-boundary-wall.jpg", "Pre-cast boundary wall for the Tata Motors solar plant, Jamshedpur, by Arrays Ingenieria")],
+        # the wall comes first: it is the picture on the project card, and the piling photo is the same as the one filed under SECI Koppal
+        photos=[("assets/photos/arrays-ingenieria-tata-motors-jamshedpur-precast-boundary-wall.jpg", "Pre-cast boundary wall for the Tata Motors solar plant, Jamshedpur, by Arrays Ingenieria"),
+                ("assets/photos/arrays-ingenieria-tata-motors-jamshedpur-5-5mw-solar-piling.jpg", "Tata Motors 5.5 MW solar piling and civil works in Jamshedpur by Arrays Ingenieria")],
         docs=[],
         coverage=[],
         services=["service-piling.html", "service-civil.html"],
@@ -258,7 +259,7 @@ PROJECTS = [
         role="Plant construction", year="2024",
         cat="rooftop", tag="Industrial · Rooftop",
         hero="assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg",
-        hero_alt="Rooftop solar installation by Arrays Ingenieria",
+        hero_alt="Rooftop solar installation by Arrays Ingenieria (representative photo)",
         intro="A 319 kWp rooftop solar plant for TCPL Greenery Agro, a Tata Consumer Products unit, at Bhagwanpur in Vaishali "
               "district, Bihar.",
         body=[
@@ -1190,8 +1191,8 @@ PROJECTS += [
         client="Apar Industries Ltd.", partner=f"{TPSSL} (EPC)",
         role="Installation & commissioning, BOS, safety mesh and CEIG approval", year="2023",
         cat="rooftop", tag="Industrial · Rooftop I&C",
-        hero="assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg",
-        hero_alt="Rooftop solar installation by Arrays Ingenieria (representative photo)",
+        hero="assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg",
+        hero_alt="Solar array on an industrial sheet roof by Arrays Ingenieria (representative photo)",
         intro="A 1.2 MWp solar plant on the sheet roofs of Apar Industries at Jharsuguda, Odisha, installed and commissioned by "
               "Arrays Ingenieria for Tata Power Solar.",
         body=["Tata Power Solar's 2023 orders covered the installation & commissioning of the 1.2 MWp sheet-roof plant, its rooftop "

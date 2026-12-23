@@ -2,7 +2,7 @@
 title: Solar Pile Foundation & Piling | Arrays Ingenieria
 description: Specialist solar pile-foundation and piling works by Arrays Ingenieria, proven on the 300 MW SECI park at Koppal and 5.5 MW Tata Motors, Jamshedpur.
 url: https://arraysingenieria.com/service-piling/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

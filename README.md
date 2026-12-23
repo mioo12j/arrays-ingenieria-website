@@ -1,6 +1,6 @@
 # Arrays Ingenieria, company website
 
-Source for https://arraysingenieria.netlify.app/ (planned domain: www.arraysingenieria.com).
+Source for https://arraysingenieria.com.
 
 Built and maintained by Siddhant Kumar for Arrays Ingenieria Pvt. Ltd. It is plain static
 HTML/CSS/JS, so the files here are what gets served.
@@ -13,8 +13,18 @@ addresses (`/about.html`, `/privacy.html`) 301 to the new ones.
 - Core: `/` (`index.html`), `about/`, `projects/`, `gallery/`, `recognition/` (News & Media), `achievements/`,
   `industries/`, `insights/`, `contact/`, `privacy-policy/`, `terms/`, and `404.html` (served with a real 404 status)
 - Services: `capex-solar-epc/`, `solar-installation-commissioning/`, `service-*/`, `solar-for-tea-estates/`
-- Generated on every build (edit `tools/content.py`, not the HTML): the `project-*/` case studies,
-  `faq/`, `clients/`, `solar-glossary/`, `insights/` and `gallery/`
+- Generated on every build (edit the file in `tools/`, not the HTML):
+
+| Pages | Edit |
+|---|---|
+| `project-*/` case studies, `faq/`, `clients/`, `solar-glossary/` | `tools/content.py` |
+| Solar guides and `insights/` | `tools/articles.py` |
+| `solar-for-*/`, one page per industry | `tools/industries.py` |
+| `solar-epc-*/`, one page per state, and the all-India table on `where-we-work/` | `tools/states.py` |
+| `solar-questionnaire/` | `tools/questionnaire.py`, `assets/js/questionnaire.js` |
+| `gallery/` | `GALLERY` in `tools/build.py` |
+
+Solar capacity by state, city yields and the sizing sums are in `tools/solar_data.py`.
 
 ## What the build enforces (it fails if any of these break)
 Clean internal links and anchors, one `<h1>` per page, no skipped heading levels, a `<main>` landmark,
@@ -54,6 +64,26 @@ It needs only Python 3 and rewrites the pages in place. It:
 ### Adding an insight (essay)
 Add an entry to `INSIGHTS` in `tools/content.py` (title, summary, takeaways, paragraphs, sources with links).
 The build regenerates `insights/` with BlogPosting structured data. Every number needs a source.
+
+### Adding an industry or a state page
+Copy an entry in `INDUSTRIES` (`tools/industries.py`) or `STATES` (`tools/states.py`) and change it. The page joins the hub page,
+the sitemap, `llms.txt` and the questionnaire on the next build. Rules for these pages: every rule, price or policy needs a source
+listed in `SRC`; the text must be about that industry or state, not a copy with the name changed; and a page may only claim
+projects that are in `TRACK_RECORD` or `PROJECTS` in `tools/content.py`. Where there is none, the page says so.
+
+### When a rule changes
+- A state's net-metering limit: change it in `NET_METERING` (the words) and `NM_CAP` (the numbers for the questionnaire) in
+  `tools/states.py`. The net-metering guide, the state pages and the questionnaire all read from there.
+- Monthly MNRE capacity figures: `tools/solar_data.py`.
+- Plant cost, output and module price: `MODEL` and the constants next to it in `tools/solar_data.py`. `SolarModel` in
+  `assets/js/components.js` must hold the same figures; the build fails if it does not.
+- The date the questionnaire shows as "Rules checked": `CHECKED` in `tools/questionnaire.py`.
+
+### The solar questionnaire
+The result is worked out in the visitor's browser by `assets/js/questionnaire.js`; its sums follow `fit()` in
+`tools/solar_data.py` line for line, so change both together. Nothing is sent until the visitor presses Send. Then the answers
+and the result go through FormSubmit like the other forms. Links can fill in the first step:
+`/solar-questionnaire/?sector=steel-plants&state=gujarat`.
 
 ### Search engines and AI assistants
 The build writes `sitemap.xml` (pages, images and videos), `robots.txt` (welcomes every search engine and AI
@@ -97,7 +127,7 @@ After publishing changes, run `python3 tools/indexnow.py` to tell Bing and other
   click the link in it, or enquiries will not arrive.
 
 ## Google Search Console
-1. Add the property (`https://arraysingenieria.netlify.app/`, or the custom domain once live).
+1. Add the property `https://arraysingenieria.com/`.
 2. Verify by DNS, or paste the `content` value of the `google-site-verification` tag into
    `GSC_VERIFICATION` in `tools/build.py` and run the build.
 3. Under Sitemaps, submit `sitemap.xml`.

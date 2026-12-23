@@ -130,6 +130,7 @@ S = {
     "cbam_indirect": ("Renew Intel: Do indirect emissions count for steel and aluminium under CBAM?", "https://renew-intel.com/insights/cbam-indirect-emissions-steel-aluminium"),
     "cbam_dates": ("Sourcesquid: CBAM dates and compliance", "https://sourcesquid.co/compliance/cbam/"),
     "green_steel": ("PIB, 12 Dec 2024: Taxonomy of green steel", "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2083839&reg=48&lang=2"),
+    "mha_border": ("Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)", "https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf"),
     "surya_pause": ("PIB, 18 Dec 2026: PM Surya Ghar, new applications paused as active applications reach one crore", "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2"),
     "surya_pause_sq": ("SolarQuarter, 18 Dec 2026: MNRE pauses new PM Surya Ghar applications", "https://solarquarter.com/2026/12/18/mnre-pauses-new-pm-surya-ghar-applications-as-1-crore-household-target-reached/"),
     "surya_pause_ani": ("ANI, 18 Dec 2026: Government pauses new applications under PM Surya Ghar", "https://www.aninews.in/news/business/govt-pauses-new-applications-under-pm-surya-ghar-scheme20261218171228/"),
@@ -227,6 +228,8 @@ A(dict(
               ["Punjab", "Net billing, group, virtual and gross metering and behind-the-meter plants allowed", "Amendments, April 2026"],
               ["Assam", "APDCL has asked to limit net metering to homes of up to 10 kW; existing rules continue meanwhile", "AERC interim order, 5 August 2026"],
               ["Maharashtra", "A new framework with storage, and total rooftop capacity capped at 70% of the transformer or feeder rating", "MERC draft, September 2026; we found no final version"]]),
+            "Land near a border has a rule of its own. Under the Home Ministry's 2026 guidelines, no new renewable project may stand within 1 km of the international border, "
+            "and one within 50 km needs the ministry's security clearance. The guidelines as reported do not say how this applies to rooftops, so ask first.",
             "Every state's DISCOMs, regulator and installed capacity are on <a href=\"where-we-work.html#states\">solar by state</a>.",
         ]),
         dict(h="What has not changed", blocks=[
@@ -253,7 +256,7 @@ A(dict(
           "No national rule requires it. The revised draft consumer rules of 23 November 2026 propose it above a threshold, from 1 April 2027 if they are finalised. Some states act on their own: Chhattisgarh's regulator has set 20% storage for larger projects."),
          ("Did GST or depreciation on solar change in December 2026?",
           "No. GST stays at 5% on solar equipment and a business that owns its plant can still claim 40% depreciation on the written-down value.")],
-    sources=src("almm_dec", "almm_dec_pvt", "almm_dec_ktv", "surya_pause", "surya_pause_sq", "draft_nov", "draft_nov_bess", "kusum_fc", "qco_inv2", "dcr_gap", "dcr_gap2", "nm_ka", "nm_gj", "cg_bess", "nm_pb", "assam_aerc", "merc_draft"),
+    sources=src("almm_dec", "almm_dec_pvt", "almm_dec_ktv", "surya_pause", "surya_pause_sq", "draft_nov", "draft_nov_bess", "kusum_fc", "qco_inv2", "dcr_gap", "dcr_gap2", "nm_ka", "nm_gj", "cg_bess", "nm_pb", "assam_aerc", "merc_draft", "mha_border"),
     related=["almm-list-ii-solar-cells.html", "net-metering-india.html", "renewable-consumption-obligation-carbon-market.html"],
     cases=["project-super-smelters-1980kwp-rooftop-solar.html", "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-apar-industries-jharsuguda-1-2mwp-rooftop-solar.html"],
     services=["capex-solar-epc.html", "service-rooftop.html", "solar-installation-commissioning.html", "solar-schemes-india.html"],

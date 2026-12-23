@@ -2,7 +2,7 @@
 title: 319 kWp Rooftop Solar, TCPL Vaishali | Arrays Ingenieria
 description: Case study: 319 kWp rooftop solar plant for TCPL Greenery Agro (Tata Consumer Products) at Bhagwanpur, Vaishali, Bihar, reported by Dainik Bhaskar.
 url: https://arraysingenieria.com/project-tcpl-vaishali-319kwp-rooftop-solar/
-last_updated: 2026-10-13
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

@@ -2,7 +2,7 @@
 title: Solar I&C and Civil Works, Balaji Action | Arrays Ingenieria
 description: Case study: installation & commissioning, BOS, civil works and CEIG approvals for the 4000.32 kWp Balaji Action Buildwell solar project, Sitarganj.
 url: https://arraysingenieria.com/project-balaji-action-sitarganj-4mwp-solar/
-last_updated: 2026-10-13
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

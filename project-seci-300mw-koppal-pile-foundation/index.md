@@ -2,7 +2,7 @@
 title: SECI 300 MW Koppal Solar Pile Foundation | Arrays Ingenieria
 description: Case study: construction of pile foundations for the 300 MW SECI solar project at Koppal, Karnataka, under an outline agreement with Tata Power (TPREL).
 url: https://arraysingenieria.com/project-seci-300mw-koppal-pile-foundation/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

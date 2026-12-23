@@ -2,7 +2,7 @@
 title: 14.36 MW Solar at Noida Airport (YIAPL) | Arrays Ingenieria
 description: Case study: pile foundations and chain-link fencing by Arrays Ingenieria for the 14.36 MW YIAPL solar project at Noida International Airport, Tata Power.
 url: https://arraysingenieria.com/project-yiapl-14-36mw-solar-civil-fencing/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

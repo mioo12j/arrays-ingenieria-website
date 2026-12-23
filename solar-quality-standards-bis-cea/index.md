@@ -2,7 +2,7 @@
 title: Solar Standards in India: BIS, CEIG | Arrays Ingenieria
 description: Quality and safety norms for solar plants in India in 2026: the BIS Quality Control Order, key IS/IEC standards for each part and CEIG approval.
 url: https://arraysingenieria.com/solar-quality-standards-bis-cea/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

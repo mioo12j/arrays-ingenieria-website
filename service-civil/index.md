@@ -2,7 +2,7 @@
 title: Solar Civil Works, Fencing & Walls | Arrays Ingenieria
 description: Solar civil works by Arrays Ingenieria: pre-cast boundary walls, RCC works and chain-link fencing, including the 14.36 MW YIAPL project in Uttar Pradesh.
 url: https://arraysingenieria.com/service-civil/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

@@ -86,6 +86,8 @@ Recent state decisions on rooftop and captive solar
 | Assam | APDCL has asked to limit net metering to homes of up to 10 kW; existing rules continue meanwhile | AERC interim order, 5 August 2026 |
 | Maharashtra | A new framework with storage, and total rooftop capacity capped at 70% of the transformer or feeder rating | MERC draft, September 2026; we found no final version |
 
+Land near a border has a rule of its own. Under the Home Ministry's 2026 guidelines, no new renewable project may stand within 1 km of the international border, and one within 50 km needs the ministry's security clearance. The guidelines as reported do not say how this applies to rooftops, so ask first.
+
 Every state's DISCOMs, regulator and installed capacity are on [solar by state](https://arraysingenieria.com/where-we-work/#states).
 
 ## What has not changed
@@ -146,6 +148,7 @@ No. GST stays at 5% on solar equipment and a business that owns its plant can st
 - [PEDA: Rooftop solar power projects in Punjab](https://www.peda.gov.in/roof-top-solar-power-projects.php)
 - [SolarQuarter, 11 Aug 2026: AERC directs APDCL to continue rooftop applications under existing net-metering rules](https://solarquarter.com/2026/08/11/aerc-directs-apdcl-to-continue-rooftop-solar-applications-under-existing-net-metering-rules-in-assam/)
 - [SolarQuarter, 22 Sep 2026: MERC proposes new rooftop rules with storage and a 70% grid-capacity cap](https://solarquarter.com/2026/09/22/merc-proposes-new-rooftop-renewable-rules-with-mandatory-ess-and-70-grid-capacity-cap-in-maharashtra/)
+- [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
 
 This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 

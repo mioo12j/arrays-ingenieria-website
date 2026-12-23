@@ -2,7 +2,7 @@
 title: SRMB Steel Durgapur Rooftop Solar I&C | Arrays Ingenieria
 description: Case study: installation & commissioning and BOS works for SRMB Steel's 1895.4 kWp, 1060 kWp and 1.69 MWp sheet-roof solar plants at Durgapur, West Bengal.
 url: https://arraysingenieria.com/project-srmb-steel-durgapur-rooftop-solar/
-last_updated: 2026-10-13
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

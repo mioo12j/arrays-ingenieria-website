@@ -2,7 +2,7 @@
 title: DCM Hisar Solar Civil Works & I&C | Arrays Ingenieria
 description: Case study: civil works for the 10 MW plant, I&C of the 2.1 MW rooftop plant and piling and I&C of a 500 kWp ground-mount plant at DCM Textile, Hisar.
 url: https://arraysingenieria.com/project-dcm-hisar-10mw-solar-civil-works/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

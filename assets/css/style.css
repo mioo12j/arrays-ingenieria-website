@@ -2439,7 +2439,7 @@ main > .section--dark + .section--dark { padding-top: 0; }
 .ex-how { margin-top: 14px; font-size: 14.5px; line-height: 1.65; color: var(--muted); }
 .ex-how summary { cursor: pointer; padding: 8px 0; gap: 8px; font-weight: 600; color: var(--green-700); list-style: none; }
 .ex-how summary::-webkit-details-marker { display: none; }
-.ex-how summary::after { content: "+"; font-size: 22px; font-weight: 400; line-height: 1; transition: transform .3s; }
+.ex-how summary::after { content: "+"; margin-top: -4px; font-size: 22px; font-weight: 400; line-height: 1; transition: transform .3s; }
 .ex-how[open] summary::after { transform: rotate(45deg); }
 .content-cols h2.hs { font-size: 22px; margin: 0 0 10px; }
 .rule-list { display: grid; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); }

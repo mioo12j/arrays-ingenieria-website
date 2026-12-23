@@ -2,7 +2,7 @@
 title: Rooftop vs Ground-Mount Solar Guide | Arrays Ingenieria
 description: Rooftop or ground-mount solar? Cost, space, structure, roof safety, piling, fencing, approvals and maintenance compared, with lessons from our sites.
 url: https://arraysingenieria.com/rooftop-vs-ground-mount-solar/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

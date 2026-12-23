@@ -2,7 +2,7 @@
 title: 5.5 MW Solar Piling & I&C, Tata Motors | Arrays Ingenieria
 description: Case study: piling, civil works, installation & commissioning and a pre-cast boundary wall for the 5.5 MW Tata Motors solar plant at Jojobera, Jamshedpur.
 url: https://arraysingenieria.com/project-tata-motors-jamshedpur-5-5mw-solar-piling/
-last_updated: 2026-10-13
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

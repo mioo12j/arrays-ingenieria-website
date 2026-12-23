@@ -2,7 +2,7 @@
 title: Solar O&M and Module Cleaning Guide | Arrays Ingenieria
 description: Why operation and maintenance decides a solar plant's return: module cleaning systems, inspections, thermography, earthing checks and a schedule.
 url: https://arraysingenieria.com/solar-om-module-cleaning/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
