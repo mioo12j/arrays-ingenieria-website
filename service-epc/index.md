@@ -69,7 +69,7 @@ Who We Serve
 
 ## Turnkey Solar EPC, by Industry
 
-Each page explains what that kind of site needs and how we would build it.
+Each page has a worked example and the rules as they stand in December 2026.
 
 [**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)[**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**Pharma & Chemicals**Clean rooms and process plants with steady loads and crowded roofs.](https://arraysingenieria.com/solar-for-pharma-chemicals/)[**Cold Storage**Compressors work hardest on the hottest days, and so do the panels.](https://arraysingenieria.com/solar-for-cold-storage/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Offices, Malls & Showrooms**Air conditioning peaks in the afternoon, and so does the roof.](https://arraysingenieria.com/solar-for-offices-malls-retail/)
 
@@ -91,4 +91,4 @@ Explore More
 
 ## Our Other Services
 
-[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/) [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/) [Ground-Mount](https://arraysingenieria.com/service-ground-mount/) [Rooftop](https://arraysingenieria.com/service-rooftop/) [Piling](https://arraysingenieria.com/service-piling/) [Civil & Fencing](https://arraysingenieria.com/service-civil/) [O&M](https://arraysingenieria.com/service-om/) [All Projects →](https://arraysingenieria.com/projects/)
+[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/) [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/) [Ground-Mount](https://arraysingenieria.com/service-ground-mount/) [Rooftop](https://arraysingenieria.com/service-rooftop/) [Piling](https://arraysingenieria.com/service-piling/) [Civil & Fencing](https://arraysingenieria.com/service-civil/) [O&M](https://arraysingenieria.com/service-om/) [How It Works](https://arraysingenieria.com/how-it-works/)[Quality & Safety](https://arraysingenieria.com/quality-safety/)[Our Clients](https://arraysingenieria.com/clients/)[All Projects →](https://arraysingenieria.com/projects/)

@@ -2,7 +2,7 @@
 title: Lt Gen Ashish Ranjan Prasad (Retd), CEO | Arrays Ingenieria
 description: Profile of Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC: former Signal Officer-in-Chief of the Indian Army, founder and CEO of Arrays Ingenieria.
 url: https://arraysingenieria.com/lt-gen-ashish-ranjan-prasad/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -76,7 +76,7 @@ The Corps of Signals provides the Indian Army's communications: radio, line, sat
 
 As a Major General, Lt. Gen. Prasad commanded the Indian Army's 23 Infantry Division at Ranchi, Jharkhand ([Jharkhand State News](https://jharkhandstatenews.com/article/top-stories/964/major-general-ashish-ranjan-prasad-becomes-lt-general)). Command of an infantry division, a formation of several brigades and thousands of troops, is a demanding field command, responsible for the operational readiness, training and welfare of the soldiers under it.
 
-On Republic Day 2016, while still a Major General, he was awarded the **Vishisht Seva Medal (VSM)** for distinguished service; he is listed at serial 24 of the VSM awards as "Maj Gen Ashish Ranjan Prasad, Signals" ([Republic Day 2016 honours list](http://indianmilitaryveterans.blogspot.com/2016/01/list-of-personnel-being-awarded.html)).
+On Republic Day 2016, while still a Major General, he was awarded the **Vishisht Seva Medal (VSM)** for distinguished service; he is listed at serial 24 of the VSM awards as "Maj Gen Ashish Ranjan Prasad, Signals" ([Republic Day 2016 honours list](https://indianmilitaryveterans.blogspot.com/2016/01/list-of-personnel-being-awarded.html)).
 
 ## Promotion to Lieutenant General
 
@@ -286,7 +286,7 @@ Olive green is the colour of the Indian Army's uniform. The motto describes vete
 - [Press Information Bureau via IndraStra: Increasing Infrastructure for Digital Army (DEFCOM INDIA 2017), 24 March 2017](https://www.indrastra.com/2017/03/NEWS-Increasing-Infrastructure-for-Digital-Army-003-03-2017-0079.html)
 - [National Defence Bureau: Lt Gen Ashish Ranjan Prasad laid out the outline of smart battlefields at DEFCOM INDIA 2017](https://www.youtube.com/watch?v=-8CUv9HKaI0)
 - [Republic Day 2017 list of honours and awards (Ati Vishisht Seva Medal)](https://www.sanjhamorcha.com/list-of-honours-and-awards-republic-day-2017/)
-- [Republic Day 2016 list of distinguished service awards (Vishisht Seva Medal)](http://indianmilitaryveterans.blogspot.com/2016/01/list-of-personnel-being-awarded.html)
+- [Republic Day 2016 list of distinguished service awards (Vishisht Seva Medal)](https://indianmilitaryveterans.blogspot.com/2016/01/list-of-personnel-being-awarded.html)
 - [IANS via Business Standard: Army's Signals chief retires, 31 July 2018](https://www.business-standard.com/article/news-ians/army-s-signals-chief-retires-118073101468_1.html)
 - [Company records (MCA, via ZaubaCorp): Electronics Corporation of India Ltd., board of directors](https://www.zaubacorp.com/ELECTRONICS-CORPORATION-OF-INDIA-LIMITED-U32100TG1967GOI001149)
 - [Company records (MCA, via ZaubaCorp): ITI Ltd., board of directors](https://www.zaubacorp.com/ITI-LIMITED-L32202KA1950GOI000640)

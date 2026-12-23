@@ -189,7 +189,7 @@ By Industry and State
 
 ## Who This Matters To
 
-The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+The same rule plays out differently on each site. Each page has a worked example and the rules as they stand in December 2026.
 
 [**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)[**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)
 

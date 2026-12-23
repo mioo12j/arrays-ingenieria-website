@@ -120,7 +120,7 @@ By Industry and State
 
 ## Who This Matters To
 
-The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+The same rule plays out differently on each site. Each page has a worked example and the rules as they stand in December 2026.
 
 [**Plywood & Wood Panels**Chippers, sanders and presses, with fire safety designed in from the start.](https://arraysingenieria.com/solar-for-plywood-wood-panels/)[**Temples & Trusts**Kitchens, guest houses and many meters, often paid for by a donor.](https://arraysingenieria.com/solar-for-temples-trusts/)[**Cement, Tiles & Glass**Kilns and grinding mills that never stop, on land that has already been worked.](https://arraysingenieria.com/solar-for-cement-ceramics-glass/)[**Mines & Minerals**Pumps, crushers and conveyors, fed from reclaimed land close to the pit.](https://arraysingenieria.com/solar-for-mines-minerals/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Food, Drinks & FMCG**Packing lines, cold rooms and compressors under clean, wide roofs.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)
 

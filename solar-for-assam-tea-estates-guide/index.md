@@ -22,7 +22,7 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 3 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 23 Dec 2026 · 4 min read
 
 **Key takeaways**
 
@@ -51,7 +51,11 @@ By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/)
 
 In September 2026 the Chief Minister, Dr Himanta Biswa Sarma, wrote that tea garden owners may use up to **5% of their land** for solar generation, as part of the state's goal of **6,000 MW of installed green energy capacity by 2030**. The state's solar promotion policy targets about **3,500 MW of solar by 2030**, with a push for rooftop plants and agri-voltaics, and caps solar on tea-garden land at 5% of the landholding.
 
+A bill brought to the Assembly on 27 July 2026 would also let estates **lease that land to others**, so that a developer could build and run the plant. We could not confirm that it is in force. Ask the Revenue Department before you sign a lease.
+
 The **Assam Integrated Clean Energy Policy, 2025** gives tea, coffee and rubber consumers of APDCL two useful terms: grid-connected rooftop plants of up to **1,000 kW (AC) per location**, and **annual energy banking**, so that surplus solar from the lean months can be drawn in the busy season.
+
+Tea, coffee and rubber also have their own high-tension tariff: **Rs 8.04 a unit** and Rs 310 a month for each kVA from 1 April 2026, the same as the year before. See [what a plant saves an average tea factory](https://arraysingenieria.com/solar-for-tea-estates/#example) at that rate.
 
 **Net metering in Assam is under review**
 
@@ -111,7 +115,7 @@ Running a tea estate in Assam or the Dooars? Let us look at your factory load an
 
 Can tea gardens in Assam use their land for solar?
 
-Yes. The Chief Minister has announced that tea garden owners may use up to 5% of their land for solar generation, and the state's solar policy caps solar on tea-garden land at 5% of the landholding.
+Yes. The Chief Minister has announced that tea garden owners may use up to 5% of their land for solar generation, and the state's solar policy caps solar on tea-garden land at 5% of the landholding. A bill of July 2026 would also allow that land to be leased to others; check whether it is in force.
 
 Can solar work with a tea estate's diesel generators?
 
@@ -131,11 +135,13 @@ Most estates we work with install between about 200 kWp and 600 kWp, sized to th
 - [APDCL: Assam Integrated Clean Energy Policy, 2025 (PDF)](https://www.apdcl.org/website/docs/acts_and_rules/Assam_%20ICEP_2025.pdf)
 - [SolarQuarter, 11 Aug 2026: AERC directs APDCL to continue rooftop applications under existing net-metering rules](https://solarquarter.com/2026/08/11/aerc-directs-apdcl-to-continue-rooftop-solar-applications-under-existing-net-metering-rules-in-assam/)
 - [Down To Earth: Assam targets 3,500 MW solar surge](https://www.downtoearth.org.in/renewable-energy/assam-targets-3500-mw-solar-surge-with-strong-push-for-rooftop-and-agri-voltaics)
+- [The Sentinel: Assam introduces bill to allow tea estates to lease 5% of garden land](https://www.sentinelassam.com/topheadlines/assam-introduces-bill-to-allow-tea-estates-to-lease-5-of-garden-land)
+- [APDCL: schedule of tariff from 1 April 2026 (PDF)](https://www.apdcl.org/website/docs/acts_and_rules/TariffnoticeforFY2026-27.pdf)
 - [The Statesman: Use of solar power in Assam's tea gardens](https://www.thestatesman.com/supplements/north/use-of-solar-power-in-assams-tea-gardens-1503403895.html)
 - [The Sentinel: Himanta Biswa Sarma inaugurates 595 kWp solar plant at Koomber Tea Estate](https://www.sentinelassam.com/breakingnews/assam-himanta-biswa-sarma-inaugurates-595-kwp-solar-plant-at-koomber-tea-estate)
 - [Hub Network: Assam tea garden gets 450 kWp solar plant](https://hubnetwork.in/assam-tea-garden-gets-450-kwp-solar-plant-as-clean-energy-push-gathers-pace/)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 23 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -153,7 +159,7 @@ By Industry and State
 
 ## Who This Matters To
 
-The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+The same rule plays out differently on each site. Each page has a worked example and the rules as they stand in December 2026.
 
 [**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Plywood & Wood Panels**Chippers, sanders and presses, with fire safety designed in from the start.](https://arraysingenieria.com/solar-for-plywood-wood-panels/)[**Farms, Poultry & Livestock**Fans, pumps and chillers, with PM-KUSUM dates that are about to pass.](https://arraysingenieria.com/solar-for-farms-agriculture/)
 

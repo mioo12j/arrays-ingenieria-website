@@ -122,7 +122,7 @@ By Industry and State
 
 ## Who This Matters To
 
-The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+The same rule plays out differently on each site. Each page has a worked example and the rules as they stand in December 2026.
 
 [**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)[**Temples & Trusts**Kitchens, guest houses and many meters, often paid for by a donor.](https://arraysingenieria.com/solar-for-temples-trusts/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Schools & Universities**Long holidays decide the design, and the net meter makes them pay.](https://arraysingenieria.com/solar-for-schools-universities/)[**Government, PSU & Defence**RESCO or outright purchase, stricter module rules, and security at the gate.](https://arraysingenieria.com/solar-for-government-psu-defence/)
 

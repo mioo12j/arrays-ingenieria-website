@@ -38,7 +38,7 @@ Every page below also has a clean Markdown version: add `index.md` to its URL (f
 
 ## Solar by industry
 - [Solar for Every Industry in India](https://arraysingenieria.com/industries/): Solar for 30 industries in India, from steel, textile and food plants to hospitals, schools and mines: plant size, site checks, costs and current rules.
-- [Solar Power for Tea Estates in Assam](https://arraysingenieria.com/solar-for-tea-estates/): 19 on-grid solar plants built in Assam's tea gardens for Jay Shree Tea and Goodricke: ground-mount solar with DG sync and net-metering.
+- [Solar Power for Tea Estates in Assam](https://arraysingenieria.com/solar-for-tea-estates/): Solar for tea estates: 19 plants built in Assam for Jay Shree Tea and Goodricke, a worked example, garden-land rules, banking and generators.
 - [Solar for Steel Plants and Foundries](https://arraysingenieria.com/solar-for-steel-plants/): Rooftop and ground-mounted solar for rolling mills, induction furnaces and foundries: plant size, dust, harmonics, green steel rules and our Bengal work.
 - [Solar for Cement, Tile and Glass Works](https://arraysingenieria.com/solar-for-cement-ceramics-glass/): Ground-mounted and rooftop solar for cement, tile, sanitaryware and glass works: land needed, cement dust, quarry ground, CBAM and carbon market rules.
 - [Solar Power for Mines and Mineral Sites](https://arraysingenieria.com/solar-for-mines-minerals/): Solar for coal, iron-ore, limestone and stone-crushing sites: building on reclaimed land, pumping by day, saving diesel, safety rules and real examples.
@@ -115,7 +115,7 @@ Every page below also has a clean Markdown version: add `index.md` to its URL (f
 - [SECI 300 MW Koppal Solar Pile Foundation](https://arraysingenieria.com/project-seci-300mw-koppal-pile-foundation/): Case study: construction of pile foundations for the 300 MW SECI solar project at Koppal, Karnataka, under an outline agreement with Tata Power (TPREL).
 - [Photo & Video Gallery](https://arraysingenieria.com/gallery/): Photos and videos of Arrays Ingenieria solar power plants, inaugurations, awards, certifications and news coverage from Assam to Karnataka.
 
-## Solar guides for India (updated 2026-12-22)
+## Solar guides for India (updated 2026-12-23)
 - [Solar Insights India 2026](https://arraysingenieria.com/insights/): India's solar in 2026: 180 GW installed, the December policy changes, ALMM List-II, GST at 5%, CAPEX vs OPEX, net metering, RCO and open access.
 - [Solar Policy Update December 2026](https://arraysingenieria.com/solar-policy-update-december-2026/): India's solar rules in December 2026: ALMM List-II from 1 January, the PM Surya Ghar pause, draft storage rules, PM-KUSUM dates and what to do next.
 - [India Solar Capacity 2026: 180 GW](https://arraysingenieria.com/india-solar-capacity-2026/): India reached 180.54 GW of solar by 30 November 2026. State-wise figures, the rooftop boom, and what the growth means for a business planning solar.

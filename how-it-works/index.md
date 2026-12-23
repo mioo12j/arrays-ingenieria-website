@@ -163,7 +163,7 @@ Who We Serve
 
 ## Find Your Industry and State
 
-Each page explains what that kind of site needs and how we would build it.
+Each page has a worked example and the rules as they stand in December 2026.
 
 [**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Food, Drinks & FMCG**Packing lines, cold rooms and compressors under clean, wide roofs.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)
 

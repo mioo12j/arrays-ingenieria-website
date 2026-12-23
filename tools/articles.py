@@ -23,6 +23,7 @@ import states as ST  # noqa: E402  net-metering limits by state, shared with the
 
 UPDATED = "2026-10-11"
 RECHECKED = "2026-12-22"
+REVISED = "2026-12-23"  # guides whose text changed again the day after
 
 # ---------------------------------------------------------------- images ----
 K = "assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-"
@@ -145,6 +146,9 @@ S = {
     "assam_icep": ("APDCL: Assam Integrated Clean Energy Policy, 2025 (PDF)", "https://www.apdcl.org/website/docs/acts_and_rules/Assam_%20ICEP_2025.pdf"),
     "assam_aerc": ("SolarQuarter, 11 Aug 2026: AERC directs APDCL to continue rooftop applications under existing net-metering rules", "https://solarquarter.com/2026/08/11/aerc-directs-apdcl-to-continue-rooftop-solar-applications-under-existing-net-metering-rules-in-assam/"),
     "assam_dte": ("Down To Earth: Assam targets 3,500 MW solar surge", "https://www.downtoearth.org.in/renewable-energy/assam-targets-3500-mw-solar-surge-with-strong-push-for-rooftop-and-agri-voltaics"),
+    "ap_tariff": ("APDCL: schedule of tariff from 1 April 2026 (PDF)", "https://www.apdcl.org/website/docs/acts_and_rules/TariffnoticeforFY2026-27.pdf"),
+    "as_tea_bill": ("The Sentinel: Assam introduces bill to allow tea estates to lease 5% of garden land", "https://www.sentinelassam.com/topheadlines/assam-introduces-bill-to-allow-tea-estates-to-lease-5-of-garden-land"),
+    "tea_tax": ("CSM & Co LLP: agricultural income and Rule 271 of the Income-tax Rules, 2026", "https://csmllp.in/agricultural-income-exemption-partial-integration-and-tax-calculation/"),
     "assam_tea": ("The Statesman: Use of solar power in Assam's tea gardens", "https://www.thestatesman.com/supplements/north/use-of-solar-power-in-assams-tea-gardens-1503403895.html"),
     "hub_orangajuli": ("Hub Network: Assam tea garden gets 450 kWp solar plant", "https://hubnetwork.in/assam-tea-garden-gets-450-kwp-solar-plant-as-clean-energy-push-gathers-pace/"),
     "sentinel_koomber": ("The Sentinel: Himanta Biswa Sarma inaugurates 595 kWp solar plant at Koomber Tea Estate", "https://www.sentinelassam.com/breakingnews/assam-himanta-biswa-sarma-inaugurates-595-kwp-solar-plant-at-koomber-tea-estate"),
@@ -178,7 +182,7 @@ A = ARTICLES.append
 
 # ======================================================================== December 2026 policy round-up (first, so it leads the Insights page)
 A(dict(
-    file="solar-policy-update-december-2026.html", short="Policy update, December 2026", tag="Policy", date=RECHECKED, updated=RECHECKED,
+    file="solar-policy-update-december-2026.html", short="Policy update, December 2026", tag="Policy", date=RECHECKED, updated=REVISED,
     title="Solar Policy Update, December 2026: What Changed and What to Do Before 1 January 2027",
     seo_title="Solar Policy Update December 2026 | Arrays Ingenieria",
     desc="India's solar rules in December 2026: ALMM List-II from 1 January, the PM Surya Ghar pause, draft storage rules, PM-KUSUM dates and what to do next.",
@@ -622,7 +626,7 @@ A(dict(
 
 # ======================================================================== 5
 A(dict(
-    file="accelerated-depreciation-solar.html", short="Accelerated depreciation", tag="Tax", date=UPDATED, updated=RECHECKED,
+    file="accelerated-depreciation-solar.html", short="Accelerated depreciation", tag="Tax", date=UPDATED, updated=REVISED,
     title="Accelerated Depreciation on Solar in India: How a Business Recovers the Cost Faster",
     seo_title="Accelerated Depreciation on Solar 2026 | Arrays Ingenieria",
     desc="A business that owns its solar plant can claim 40% depreciation on written-down value. How it works under the Income-tax Act, 2025, with an example.",
@@ -689,9 +693,12 @@ A(dict(
           "Yes. The new Act applies from 1 April 2026: section 33 allows depreciation, and Appendix I of the Income-tax Rules, 2026 lists renewable-energy devices. Confirm the conditions for your company, especially under a concessional tax regime, with your chartered accountant."),
          ("Can I claim depreciation on a solar plant under a PPA?",
           "No. Under a PPA or OPEX model the developer owns the plant and claims the depreciation. You claim it only if you own the plant (CAPEX)."),
+         ("Does a tea company get the full tax benefit?",
+          "No. When a company grows and makes its own tea, 40% of that income is taxed as business income and 60% counts as farm income. Each rupee of depreciation therefore saves less central tax. "
+          "Coffee and rubber have shares of their own. Ask your tax adviser for the sum."),
          ("What is the 180-day rule?",
           "An asset put to use for less than 180 days in the year of acquisition gets only half of that year's depreciation. The remainder is claimed in later years.")],
-    sources=src("dep_s33", "dep_rates", "dep_2025", "gst"),
+    sources=src("dep_s33", "dep_rates", "dep_2025", "gst", "tea_tax"),
     related=["capex-vs-opex-solar.html", "gst-on-solar-india.html", "choose-solar-epc-partner.html"],
     cases=["project-super-smelters-1980kwp-rooftop-solar.html", "project-apar-industries-jharsuguda-1-2mwp-rooftop-solar.html", "project-srmb-steel-durgapur-rooftop-solar.html"],
     services=["capex-solar-epc.html"],
@@ -969,7 +976,7 @@ A(dict(
 
 # ======================================================================== 9
 A(dict(
-    file="pm-surya-ghar-subsidy.html", short="PM Surya Ghar 2026", tag="Schemes", date="2026-10-02", updated=RECHECKED,
+    file="pm-surya-ghar-subsidy.html", short="PM Surya Ghar 2026", tag="Schemes", date="2026-10-02", updated=REVISED,
     old_ids=["pm-surya-ghar-subsidy"],
     title="PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply",
     seo_title="PM Surya Ghar Subsidy 2026 Guide | Arrays Ingenieria",
@@ -1138,7 +1145,7 @@ A(dict(
 
 # ======================================================================= 11
 A(dict(
-    file="solar-for-assam-tea-estates-guide.html", short="Solar for Assam tea estates", tag="Tea Estates", date="2026-10-02", updated=RECHECKED,
+    file="solar-for-assam-tea-estates-guide.html", short="Solar for Assam tea estates", tag="Tea Estates", date="2026-10-02", updated=REVISED,
     old_ids=["solar-for-assam-tea-estates"],
     title="Solar for Assam's Tea Estates: Policy, Design and Lessons from Our Plants",
     seo_title="Solar for Assam Tea Estates: 2026 Guide | Arrays Ingenieria",
@@ -1163,9 +1170,13 @@ A(dict(
             "for solar generation, as part of the state's goal of <strong>6,000 MW of installed green energy capacity by 2030</strong>. The state's "
             "solar promotion policy targets about <strong>3,500 MW of solar by 2030</strong>, with a push for rooftop plants and agri-voltaics, and "
             "caps solar on tea-garden land at 5% of the landholding.",
+            "A bill brought to the Assembly on 27 July 2026 would also let estates <strong>lease that land to others</strong>, so that a developer could build and run the plant. We could not confirm "
+            "that it is in force. Ask the Revenue Department before you sign a lease.",
             "The <strong>Assam Integrated Clean Energy Policy, 2025</strong> gives tea, coffee and rubber consumers of APDCL two useful terms: grid-connected "
             "rooftop plants of up to <strong>1,000 kW (AC) per location</strong>, and <strong>annual energy banking</strong>, so that surplus solar from the lean "
             "months can be drawn in the busy season.",
+            "Tea, coffee and rubber also have their own high-tension tariff: <strong>Rs 8.04 a unit</strong> and Rs 310 a month for each kVA from 1 April 2026, the same as the year before. "
+            "See <a href='solar-for-tea-estates.html#example'>what a plant saves an average tea factory</a> at that rate.",
             ("warn", "Net metering in Assam is under review",
              "APDCL has asked the Assam Electricity Regulatory Commission to limit net metering to homes of up to 10 kW. While that petition is pending, the Commission's "
              "interim order of 5 August 2026 tells APDCL to keep processing rooftop applications under the existing net-metering rules. Confirm the position with APDCL "
@@ -1208,14 +1219,14 @@ A(dict(
         ]),
     ],
     faq=[("Can tea gardens in Assam use their land for solar?",
-          "Yes. The Chief Minister has announced that tea garden owners may use up to 5% of their land for solar generation, and the state's solar policy caps solar on tea-garden land at 5% of the landholding."),
+          "Yes. The Chief Minister has announced that tea garden owners may use up to 5% of their land for solar generation, and the state's solar policy caps solar on tea-garden land at 5% of the landholding. A bill of July 2026 would also allow that land to be leased to others; check whether it is in force."),
          ("Can solar work with a tea estate's diesel generators?",
           "Yes. With a DG synchronisation controller the solar plant keeps running during grid outages alongside the generators, cutting diesel use."),
          ("Rooftop or ground-mount for a tea factory?",
           "Ground-mount on spare non-plantation land is often better: it avoids old factory roofs and can be sized to the load. Rooftop works where the roof is sound and well oriented."),
          ("What size of plant suits a tea estate?",
           "Most estates we work with install between about 200 kWp and 600 kWp, sized to the factory's daytime load in the plucking season and to grid limits.")],
-    sources=src("cm_assam", "assam_icep", "assam_aerc", "assam_dte", "assam_tea", "sentinel_koomber", "hub_orangajuli"),
+    sources=src("cm_assam", "assam_icep", "assam_aerc", "assam_dte", "as_tea_bill", "ap_tariff", "assam_tea", "sentinel_koomber", "hub_orangajuli"),
     related=["net-metering-india.html", "rooftop-vs-ground-mount-solar.html", "capex-vs-opex-solar.html"],
     cases=["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-jayshree-tea-1mw-solar-assam.html", "project-harmutty-tea-estate-400kwp-solar.html"],
     services=["solar-for-tea-estates.html", "service-ground-mount.html", "solar-installation-commissioning.html"],

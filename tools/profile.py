@@ -23,7 +23,7 @@ SUMMARY = ("Thirty-seven years in the Indian Army's Corps of Signals, rising to 
 J = "https://jharkhandstatenews.com/article/top-stories/964/major-general-ashish-ranjan-prasad-becomes-lt-general"
 PIB = "https://www.indrastra.com/2017/03/NEWS-Increasing-Infrastructure-for-Digital-Army-003-03-2017-0079.html"
 AVSM = "https://www.sanjhamorcha.com/list-of-honours-and-awards-republic-day-2017/"
-VSM = "http://indianmilitaryveterans.blogspot.com/2016/01/list-of-personnel-being-awarded.html"
+VSM = "https://indianmilitaryveterans.blogspot.com/2016/01/list-of-personnel-being-awarded.html"
 IANS = "https://www.business-standard.com/article/news-ians/army-s-signals-chief-retires-118073101468_1.html"
 YT = "https://www.youtube.com/watch?v=-8CUv9HKaI0"
 ECIL = "https://www.zaubacorp.com/ELECTRONICS-CORPORATION-OF-INDIA-LIMITED-U32100TG1967GOI001149"

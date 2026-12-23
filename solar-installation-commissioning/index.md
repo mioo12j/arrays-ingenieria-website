@@ -104,13 +104,13 @@ Explore More
 
 ## Our Services
 
-[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[Pile Foundations](https://arraysingenieria.com/service-piling/)[Civil & Fencing](https://arraysingenieria.com/service-civil/)[Ground-Mount](https://arraysingenieria.com/service-ground-mount/)[Rooftop](https://arraysingenieria.com/service-rooftop/)[O&M](https://arraysingenieria.com/service-om/)[All Projects →](https://arraysingenieria.com/projects/)
+[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[Pile Foundations](https://arraysingenieria.com/service-piling/)[Civil & Fencing](https://arraysingenieria.com/service-civil/)[Ground-Mount](https://arraysingenieria.com/service-ground-mount/)[Rooftop](https://arraysingenieria.com/service-rooftop/)[O&M](https://arraysingenieria.com/service-om/)[How It Works](https://arraysingenieria.com/how-it-works/)[Quality & Safety](https://arraysingenieria.com/quality-safety/)[Our Clients](https://arraysingenieria.com/clients/)[All Projects →](https://arraysingenieria.com/projects/)
 
 Who We Serve
 
 ## Solar I&C, by Industry
 
-Each page explains what that kind of site needs and how we would build it.
+Each page has a worked example and the rules as they stand in December 2026.
 
 [**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)[**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**Government, PSU & Defence**RESCO or outright purchase, stricter module rules, and security at the gate.](https://arraysingenieria.com/solar-for-government-psu-defence/)[**Schools & Universities**Long holidays decide the design, and the net meter makes them pay.](https://arraysingenieria.com/solar-for-schools-universities/)
 

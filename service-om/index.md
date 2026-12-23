@@ -69,7 +69,7 @@ Who We Serve
 
 ## Solar O&M, by Industry
 
-Each page explains what that kind of site needs and how we would build it.
+Each page has a worked example and the rules as they stand in December 2026.
 
 [**Plywood & Wood Panels**Chippers, sanders and presses, with fire safety designed in from the start.](https://arraysingenieria.com/solar-for-plywood-wood-panels/)[**Paper & Packaging**Paper mills with their own turbines, and packaging units that buy every unit.](https://arraysingenieria.com/solar-for-paper-printing-packaging/)[**Dairies & Milk Chilling**Milk arrives morning and evening. Solar and an ice bank do the work in between.](https://arraysingenieria.com/solar-for-dairies/)[**Hotels & Resorts**Steady loads day and night, little roof, and guests who should not notice.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Temples & Trusts**Kitchens, guest houses and many meters, often paid for by a donor.](https://arraysingenieria.com/solar-for-temples-trusts/)[**Petrol Pumps & EV Charging**Canopies in full sun, PESO's safety rules, and fast chargers that change the sums.](https://arraysingenieria.com/solar-for-petrol-pumps-ev-charging/)
 
@@ -85,4 +85,4 @@ Explore More
 
 ## Our Other Services
 
-[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/) [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/) [Ground-Mount](https://arraysingenieria.com/service-ground-mount/) [Rooftop](https://arraysingenieria.com/service-rooftop/) [EPC Turnkey](https://arraysingenieria.com/service-epc/) [Piling](https://arraysingenieria.com/service-piling/) [Civil & Fencing](https://arraysingenieria.com/service-civil/) [All Projects →](https://arraysingenieria.com/projects/)
+[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/) [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/) [Ground-Mount](https://arraysingenieria.com/service-ground-mount/) [Rooftop](https://arraysingenieria.com/service-rooftop/) [EPC Turnkey](https://arraysingenieria.com/service-epc/) [Piling](https://arraysingenieria.com/service-piling/) [Civil & Fencing](https://arraysingenieria.com/service-civil/) [How It Works](https://arraysingenieria.com/how-it-works/)[Quality & Safety](https://arraysingenieria.com/quality-safety/)[Our Clients](https://arraysingenieria.com/clients/)[All Projects →](https://arraysingenieria.com/projects/)

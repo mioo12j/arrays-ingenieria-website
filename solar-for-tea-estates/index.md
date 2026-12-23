@@ -1,8 +1,8 @@
 ---
 title: Solar Power for Tea Estates in Assam | Arrays Ingenieria
-description: 19 on-grid solar plants built in Assam's tea gardens for Jay Shree Tea and Goodricke: ground-mount solar with DG sync and net-metering.
+description: Solar for tea estates: 19 plants built in Assam for Jay Shree Tea and Goodricke, a worked example, garden-land rules, banking and generators.
 url: https://arraysingenieria.com/solar-for-tea-estates/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -19,6 +19,8 @@ Tea-Estate Solar
 Tea estates draw heavy power in the processing season, much of it in daylight hours, and many rely on diesel generators when the grid fails. A ground-mount solar plant on estate land cuts both grid bills and diesel.
 
 Arrays Ingenieria has become one of the most active solar builders in Assam's tea gardens. As reported in September 2026, the company has installed **19 on-grid solar plants** in the state's tea estates, from Jay Shree Tea's first-ever renewable project at Towkok and Manjushree to the Goodricke estates at Orangajuli and Barpatra.
+
+Further down: what a plant saves an average tea factory, the rules on garden land, banking and tariff, and answers to common questions.
 
 ### What tea estates need, and what we handle
 
@@ -112,6 +114,192 @@ Case Studies
 ## Tea-Estate Projects
 
 [Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/) [Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/) [Tea Estates · Ground-Mount I&C: **Dewan Group of Tea Estates: 1940 kWp Ground-Mount Solar**1940 kWp (735 + 620 + 585 kWp) · Dewan, Burtoll and Labac Tea Estates, P.O. Dewan, Cachar district, Assam 788102Read the case study](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/) [Tea Estate · Ground-Mount: **Orangajuli Tea Estate: 450 kWp Ground-Mount Solar Plant**450 kWp · Orangajuli, Panerihaat, Udalguri district, AssamRead the case study](https://arraysingenieria.com/project-orangajuli-tea-estate-450kw-solar/) [Tea Estate · Ground-Mount: **Borpatra (Barpatra) Tea Estate: 230 kWp On-Grid Solar Plant**230 kWp · Borhat, Sivasagar district, AssamRead the case study](https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/) [Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/) [Tea Estates · Multi-Site I&C: **Amalgamated Plantations, Assam: Solar Across Tea Estates**About 5 MW across tea estates (3.8 MWp piled at 11 sites) · Chubwa, Kakajan, Powai, Nonoi, Diffloo, Nahortoli, Naharkatia, Namrup, Borhat and other estates, AssamRead the case study](https://arraysingenieria.com/project-amalgamated-plantations-assam-tea-estates-solar/) [Tea Estates · Ground-Mount I&C: **Rossell India Tea Estates, Assam: Ground-Mount Solar I&C**302 kW, 493.24 kWp, 170.51 kWp and 367 kW · Kharikatia, Nagrijuli, Romai and Dikom Tea Estates, AssamRead the case study](https://arraysingenieria.com/project-rossell-india-assam-tea-estates-solar/)
+
+On Site
+
+## What We Check Before We Design
+
+### Open ground
+
+Tea needs its shade trees and panels do not. The plant goes on open ground close to the factory, never among the bushes, and we map the shadows first.
+
+### The building season
+
+Leaf comes in from about March to early December. The best months to pile and build are the ones in between, so that the plant is ready for the first flush.
+
+### Dryer chimneys
+
+Dryers burn gas or coal, and coal leaves soot. The rows go upwind of the stack, and we bring water to the plant for washing.
+
+### Generators
+
+With a controller, solar runs beside your sets in a power cut and keeps them above their minimum load. At Towkok and Manjushree we tied in two sets on each estate.
+
+### Soft ground and floods
+
+River soil holds less than it looks. We pull test posts before fixing the pile depth, and keep inverters and boards above the highest water mark.
+
+### Several meters
+
+The factory, the pumps, the hospital and the staff lines often have meters of their own. We check which one the plant should feed, because that decides its size.
+
+Worked Example
+
+## An Average Assam Tea Factory
+
+A government study of the Jorhat tea cluster put the average factory at 1,002 tonnes of tea and 4.98 lakh units of electricity a year. We took that factory, this year's tariff of Rs 8.04 a unit, two shifts, nine working months and two acres of open ground.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+396 kWp
+
+Limited by the units you use
+
+**90%** of the year's units
+
+Yearly output: **4.5 lakh units**
+
+Cost before GST: **Rs 2.4 to 2.5 crore**
+
+Saving in year one: **Rs 36 lakh**
+
+Simple payback: **About 7.5 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+182 kWp
+
+Limited by the daytime load
+
+**26%** of the year's units
+
+Yearly output: **2.1 lakh units**
+
+Cost before GST: **Rs 95 lakh**
+
+Saving in year one: **Rs 11 lakh**
+
+Simple payback: **About 10 yearsWhat this shows.** Credit for exported units matters more to a tea factory than to most, because it is shut for about three months. With a net meter or yearly banking, a plant of about 400 kWp covers most of the year's units. Without credit, less than half that size makes sense, and the winter sun goes to pumps and staff lines, which we have not counted.
+
+How we worked it out
+
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=tea-estates)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Rules, December 2026
+
+## Rules That Affect You
+
+The closed season
+
+A tea factory is shut for about three months. Most in Assam stopped on 5 December this year and start again around March. Units made in between have to be banked, sold, or used by pumps, offices and staff lines. Our sums count nine working months.
+
+Assam: garden land
+
+An estate may use up to 5% of its land for green energy and a few other purposes, and the 2025 solar policy sets the same limit. A bill brought to the Assembly on 27 July 2026 would also let owners lease this land to others. We could not confirm that it is in force, so ask the Revenue Department before you sign a lease.
+
+Assam: size and banking
+
+The Integrated Clean Energy Policy 2025 allows tea, coffee and rubber estates up to 1,000 kW AC at each location and lets them bank units for the year. The detailed terms come from the state regulator, so ask APDCL for the current ones.
+
+Assam: net metering
+
+APDCL asked to keep net metering for homes only. On 5 August 2026 the regulator told it to go on taking applications under the existing rules while the matter is studied.
+
+Assam: tariff
+
+Tea, coffee and rubber have their own high-tension tariff: Rs 8.04 a unit and Rs 310 a month for each kVA from 1 April 2026, the same as last year. Solar cuts the first part. The second stays.
+
+West Bengal: garden land
+
+A 2019 state policy lets gardens use unused and fallow land for other business, and it names non-conventional energy. The limit is 15% of the grant, at most 150 acres, with no loss of tea area or jobs. Reports in 2025 disagree on a higher limit, so check with the land office.
+
+Income tax
+
+When a company grows and makes its own tea, 40% of the income is taxed as business income and 60% counts as farm income. Depreciation on a solar plant therefore saves it less central tax than it saves a factory. Ask your tax adviser for the sum.
+
+Land near a border
+
+New solar projects need Home Ministry clearance within 50 km of the international border and are barred within 1 km. That reaches gardens in the Barak valley, the Dooars and the Terai.
+
+FAQ
+
+## Questions We Are Asked
+
+How much land does a tea estate need for solar?
+
+About 4.5 acres for 1 MW on the ground, so a 400 kWp plant stands on less than two. In Assam a 1,000-acre estate may use up to 50 acres for solar and the other permitted purposes together.
+
+Can solar dry the tea?
+
+Not with panels. Withering and drying need heat, and in the average Jorhat factory about nine tenths of all energy is gas. Panels run the fans, rollers, sorting machines, pumps and lights.
+
+What happens to the units in winter?
+
+Under Assam's 2025 policy they can be banked for the year, so the winter surplus is set against the season. Irrigation pumps and staff lines use some at once. Where you get no credit, we design a smaller plant.
+
+Does the plant run in a power cut?
+
+Yes, beside your generators. It saves diesel by day, and the controller keeps each set above its minimum load. With no generator and no battery, solar stops with the grid, for safety.
+
+What size do tea estates build?
+
+Most of ours are between 200 and 600 kWp on one estate. Dewan, in Cachar, has 735 kWp.
+
+Do you work in the Dooars, the Terai and Darjeeling?
+
+Yes. In 2023 we built the pile foundations and civil works for a 400 kW plant at Singhania Tea Estate, Jalpaiguri. West Bengal has its own metering rules: [see our West Bengal page](https://arraysingenieria.com/solar-epc-west-bengal/).
+
+Read Next
+
+## Guides, Industries and States
+
+### Guides
+
+- [Solar for Assam tea estates](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/)
+- [Battery storage with solar](https://arraysingenieria.com/battery-storage-with-solar/)
+- [Rooftop vs ground-mount](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+
+### Similar industries
+
+- [Plywood & Wood Panels](https://arraysingenieria.com/solar-for-plywood-wood-panels/)
+- [Farms, Poultry & Livestock](https://arraysingenieria.com/solar-for-farms-agriculture/)
+- [Food, Drinks & FMCG](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)
+- [All industries](https://arraysingenieria.com/industries/)
+
+### State by state
+
+- [Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [North-East India](https://arraysingenieria.com/solar-epc-north-east-india/)
+- [West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)
+- [Kerala](https://arraysingenieria.com/solar-epc-kerala/)
+- [Tamil Nadu](https://arraysingenieria.com/solar-epc-tamil-nadu/)
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### Sources
+
+- [Bureau of Energy Efficiency, 2010: Jorhat tea cluster, project report with the cluster's average output, power and gas use (PDF)](https://sameeeksha.org/pdf/dpr/Jorhat_tea_cluster/13_Solar_aero_generator_hybrid_power_system_Jorhat.pdf)
+- [APDCL: schedule of tariff from 1 April 2026 (PDF)](https://www.apdcl.org/website/docs/acts_and_rules/TariffnoticeforFY2026-27.pdf)
+- [APDCL: Assam Integrated Clean Energy Policy, 2025 (PDF)](https://www.apdcl.org/website/docs/acts_and_rules/Assam_%20ICEP_2025.pdf)
+- [NE News: Tea industry can reap benefits from Assam's clean energy policy, says NETA](https://nenews.in/assam/tea-industry-can-reap-benefits-from-assam-integrated-clean-energy-policy-neta/20975/)
+- [SolarQuarter, 11 Aug 2026: AERC directs APDCL to continue rooftop applications under existing net-metering rules](https://solarquarter.com/2026/08/11/aerc-directs-apdcl-to-continue-rooftop-solar-applications-under-existing-net-metering-rules-in-assam/)
+- [Down To Earth: Assam targets 3,500 MW solar surge](https://www.downtoearth.org.in/renewable-energy/assam-targets-3500-mw-solar-surge-with-strong-push-for-rooftop-and-agri-voltaics)
+- [The Sentinel: Assam introduces bill to allow tea estates to lease 5% of garden land](https://www.sentinelassam.com/topheadlines/assam-introduces-bill-to-allow-tea-estates-to-lease-5-of-garden-land)
+- [The Sentinel, December 2026: Assam tea factories halt operations](https://www.sentinelassam.com/topheadlines/assam-tea-factories-halt-operations-amid-climate-challenges-and-irrigation-woes)
+- [West Bengal: Tea Tourism and Allied Business Policy, 2019](https://wbxpress.com/tea-tourism-allied-business-policy-2019/)
+- [The Statesman: West Bengal amends its tea tourism policy](https://www.thestatesman.com/bengal/tea-turmoil-state-govt-amends-tea-tourism-policy-in-response-to-protests-brewing-over-land-rights-1503409973.html)
+- [CSM & Co LLP: agricultural income and Rule 271 of the Income-tax Rules, 2026](https://csmllp.in/agricultural-income-exemption-partial-integration-and-tax-calculation/)
+- [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
+- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
+- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.
 
 Our work in the news
 

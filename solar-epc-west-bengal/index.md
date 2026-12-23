@@ -74,6 +74,10 @@ The size limit
 
 Published reports disagree on the net-metering limit for factories. Get the figure in writing from your supplier before you fix the plant size.
 
+Tea garden land
+
+A 2019 policy lets gardens use unused and fallow land for other business, and it names non-conventional energy. The limit is 15% of the grant, at most 150 acres. [The rules for tea estates](https://arraysingenieria.com/solar-for-tea-estates/#rules).
+
 Near the border
 
 The Home Ministry's 2026 guidelines ask for clearance within 50 km of the international border. Much of north Bengal and the eastern districts fall inside that. How it applies to rooftops is not stated.
@@ -208,6 +212,7 @@ Read Next
 - [SolarQuarter, 3 Sep 2025: West Bengal's rooftop rules for prosumers, in force from 31 July 2025](https://solarquarter.com/2025/09/03/west-bengal-issues-new-rules-to-boost-rooftop-solar-for-prosumers-from-july-31-2025/)
 - [Energetica India: WBERC issues the grid-interactive rooftop solar regulations, 2025](https://www.energetica-india.net/news/wberc-issues-grid-interactive-rooftop-solar-pv-regulations-2025)
 - [Mercom India: WBERC sets net-billing and gross-metering feed-in tariffs](https://mercomindia.com/wberc-sets-net-billing-and-gross-metering-feed-in-tariffs-for-rooftop-solar)
+- [West Bengal: Tea Tourism and Allied Business Policy, 2019](https://wbxpress.com/tea-tourism-allied-business-policy-2019/)
 - [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
 - [The Tribune: MHA and defence clearance for renewable projects near borders](https://www.tribuneindia.com/news/india/mha-defence-nod-mandatory-for-renewable-projects-near-borders/)
 - [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)

@@ -102,7 +102,8 @@
       owner: chosen("owner") || "private", isPublic: chosen("owner") === "public",
       surface: chosen("surface"), roofAge: chosen("roof_age"), defects: ticked("roof_condition"), land: chosen("land"), property: chosen("property"),
       units: number("units") || (bill ? (bill * D.model.ENERGY_SHARE) / tariff : null),
-      pattern: chosen("hours"), days: +chosen("days_a_week") || 26, cuts: chosen("power_cuts"), onSite: ticked("on_site"),
+      pattern: chosen("hours"), days: (+chosen("days_a_week") || 26) * (sector.season || 1), // tea factories shut for part of the year
+      cuts: chosen("power_cuts"), onSite: ticked("on_site"),
       goals: ticked("goals"), funding: chosen("funding"), start: chosen("start"), papers: ticked("papers"),
       loadCap: load && st.load ? load * st.load : null, sun: st.sun || D.sun, cost: st.hill ? Math.max(D.hill, sector.cost) : sector.cost,
       dev: developer(),

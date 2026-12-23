@@ -147,7 +147,7 @@ PAGES.update({
         desc="Solar I&C for EPC companies, developers and plant owners: structures, modules, cabling, earthing, testing and commissioning by veteran-led crews."),
     "solar-for-tea-estates.html": dict(path="/solar-for-tea-estates.html", crumb="Solar for Tea Estates", parent="industries",
         title="Solar Power for Tea Estates in Assam | Arrays Ingenieria",
-        desc="19 on-grid solar plants built in Assam's tea gardens for Jay Shree Tea and Goodricke: ground-mount solar with DG sync and net-metering."),
+        desc="Solar for tea estates: 19 plants built in Assam for Jay Shree Tea and Goodricke, a worked example, garden-land rules, banking and generators."),
     "faq.html": dict(path="/faq.html", crumb="FAQ",
         title="Solar EPC FAQs: CAPEX, I&C & Civil Works | Arrays Ingenieria",
         desc="Answers on CAPEX solar, installation & commissioning, civil works, DG synchronisation, net-metering and working with Arrays Ingenieria."),
@@ -1373,6 +1373,7 @@ BLOCKS = {
     "koomber-videos": render_koomber_videos,
     "press-official": render_official,
     "industries": lambda: render_industry_grid(),
+    "tea-detail": lambda: render_tea_detail(),
     "states": lambda: render_state_grid(),
     "state-table": lambda: render_state_table(),
     "panchamrit": render_panchamrit,
@@ -2732,25 +2733,76 @@ def industry_key(e):
     return e["file"][len("solar-for-"):-len(".html")]
 
 
+def industry_site(e):
+    return f"""<section class="section section--soft">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">On Site</span><h2>{two_tone(e.get("site_heading", "What we check before we design"))}</h2></div>
+    <div class="pd-grid">{"".join(f'<div class="pd-card reveal" data-d="{i % 3}"><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(e["site"]))}</div>
+  </div>
+</section>"""
+
+
+def industry_example(e):
+    """The worked example. An entry may name a "city": the sums then use that city's yield, as on the state pages."""
+    ex = e["example"]
+    fit, note = (ST.example_args(e), state_example_note(e)) if ex.get("city") else (ex["fit"], example_note(ex["fit"]))
+    return f"""
+<section class="section" id="example">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Worked Example</span><h2>{two_tone(ex["who"])}</h2><p>{ex["text"]}</p></div>
+    {example_cards(fit)}
+    <div class="ex-notes reveal"><p class="ex-take"><b>What this shows.</b> {ex["take"]}</p>
+    <details class="ex-how"><summary>How we worked it out</summary><p>{note}</p></details></div>
+    <div class="section-cta reveal"><a class="btn btn--sun" href="/solar-questionnaire/?sector={industry_key(e)}">Check Your Own Site {ARROW_SVG}</a><a class="btn btn--outline" href="free-solar-quote.html">Get a Free Quote</a></div>
+  </div>
+</section>"""
+
+
+def industry_rules(e, attrs=""):
+    return f"""<section class="section section--soft"{attrs}>
+  <div class="container narrow">
+    <div class="section-head center reveal"><span class="eyebrow">Rules, December 2026</span><h2>Rules That <span class="text-grad">Affect You</span></h2></div>
+    {rule_list(e["rules"])}
+  </div>
+</section>"""
+
+
+def industry_faq(e, soft, attrs=""):
+    return f"""<section class="section{" section--soft" if soft else ""}"{attrs}>
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>Questions We <span class="text-grad">Are Asked</span></h2></div>
+    {faq_list(e["faq"])}
+  </div>
+</section>"""
+
+
+def industry_more(e, soft, checked=CHECKED):
+    sources = list(e["sources"]) + (["ci_price", "dcr_gap"] if e.get("example") else [])
+    return f"""<section class="section{" section--soft" if soft else ""}">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Read Next</span><h2>Guides, Industries <span class="text-grad">and States</span></h2></div>
+    {more_block([("Guides", link_list(e["guides"])), ("Similar industries", link_list(e["related"]) + '<li><a href="industries.html">All industries</a></li>'),
+                 ("State by state", link_list([state_page(s) for s in e["states"]]) + '<li><a href="where-we-work.html#states">Every state and union territory</a></li>')])}
+    {source_block(sources, checked)}
+  </div>
+</section>"""
+
+
+def render_tea_detail():
+    """The practical half of the hand-written tea-estate page, from IND.TEA."""
+    e = IND.TEA
+    ld = json.dumps(faq_ld(e["faq"]), ensure_ascii=False, indent=2)
+    return "\n\n".join([industry_site(e), industry_example(e).strip(), industry_rules(e, ' id="rules"'), industry_faq(e, False, ' id="faq"'),
+                        industry_more(e, True, STATES_CHECKED), f'<script type="application/ld+json">\n{ld}\n</script>'])
+
+
 def render_industry_page(e):
     img, alt = IMG[e["hero"]]
     group = dict(IND.GROUPS)[e["group"]]
     spec = "".join(f'<div class="spec"><span>{k}</span><b>{v}</b></div>' for k, v in e["glance"])
     why_h, paras = e["why"]
     quiz = f"/solar-questionnaire/?sector={industry_key(e)}"
-    ex = e.get("example")
-    example = ""
-    if ex:
-        example = f"""
-<section class="section" id="example">
-  <div class="container">
-    <div class="section-head center reveal"><span class="eyebrow">Worked Example</span><h2>{two_tone(ex["who"])}</h2><p>{ex["text"]}</p></div>
-    {example_cards(ex["fit"])}
-    <div class="ex-notes reveal"><p class="ex-take"><b>What this shows.</b> {ex["take"]}</p>
-    <details class="ex-how"><summary>How we worked it out</summary><p>{example_note(ex["fit"])}</p></details></div>
-    <div class="section-cta reveal"><a class="btn btn--sun" href="{quiz}">Check Your Own Site {ARROW_SVG}</a><a class="btn btn--outline" href="free-solar-quote.html">Get a Free Quote</a></div>
-  </div>
-</section>"""
+    example = industry_example(e) if e.get("example") else ""
     for i, key in enumerate(("table", "table2")):
         if e.get(key):
             head, text, cols, rows = e[key]
@@ -2773,7 +2825,6 @@ def render_industry_page(e):
     <ul class="pub-list reveal">{items}</ul>
   </div>
 </section>"""
-    sources = list(e["sources"]) + (["ci_price", "dcr_gap"] if ex else [])
     body = page_hero(img, alt, f"Industries · {group}", e["h1"], e["lead"], [("Industries", "industries.html"), (e["short"], None)]) + f"""
 <section class="section">
   <div class="container detail-grid">
@@ -2788,20 +2839,10 @@ def render_industry_page(e):
   </div>
 </section>
 
-<section class="section section--soft">
-  <div class="container">
-    <div class="section-head center reveal"><span class="eyebrow">On Site</span><h2>{two_tone(e.get("site_heading", "What we check before we design"))}</h2></div>
-    <div class="pd-grid">{"".join(f'<div class="pd-card reveal" data-d="{i % 3}"><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(e["site"]))}</div>
-  </div>
-</section>
+{industry_site(e)}
 {example}
 
-<section class="section section--soft">
-  <div class="container narrow">
-    <div class="section-head center reveal"><span class="eyebrow">Rules, December 2026</span><h2>Rules That <span class="text-grad">Affect You</span></h2></div>
-    {rule_list(e["rules"])}
-  </div>
-</section>
+{industry_rules(e)}
 
 <section class="section">
   <div class="container">
@@ -2812,21 +2853,9 @@ def render_industry_page(e):
 </section>
 {published}
 
-<section class="section{"" if e["published"] else " section--soft"}">
-  <div class="container">
-    <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>Questions We <span class="text-grad">Are Asked</span></h2></div>
-    {faq_list(e["faq"])}
-  </div>
-</section>
+{industry_faq(e, not e["published"])}
 
-<section class="section{" section--soft" if e["published"] else ""}">
-  <div class="container">
-    <div class="section-head center reveal"><span class="eyebrow">Read Next</span><h2>Guides, Industries <span class="text-grad">and States</span></h2></div>
-    {more_block([("Guides", link_list(e["guides"])), ("Similar industries", link_list(e["related"]) + '<li><a href="industries.html">All industries</a></li>'),
-                 ("State by state", link_list([state_page(s) for s in e["states"]]) + '<li><a href="where-we-work.html#states">Every state and union territory</a></li>')])}
-    {source_block(sources, CHECKED)}
-  </div>
-</section>"""
+{industry_more(e, bool(e["published"]))}"""
     name = html.unescape(re.sub(r"<[^>]+>", "", e["h1"]))
     ld = [{"@context": "https://schema.org", "@type": "Service", "name": name, "serviceType": "Solar EPC, installation and commissioning",
            "description": e["desc"], "url": SITE_URL + page_url(e["file"]), "image": f"{SITE_URL}/{img}",
@@ -2860,7 +2889,7 @@ def explore_section(head, text, inds, states, cls="section section--soft", eyebr
 </section>"""
 
 
-PAGE_TEXT = "Each page explains what that kind of site needs and how we would build it."
+PAGE_TEXT = "Each page has a worked example and the rules as they stand in December 2026."
 
 
 def render_explore(fname):

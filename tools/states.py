@@ -185,7 +185,8 @@ dict(
     rules=[
         ("Net metering", "APDCL asked to keep net metering for homes of up to 10 kWp only. On 5 August 2026 the regulator said no for now: applications go on under the existing rules while the cost is studied."),
         ("Where policy is heading", "The state's 2025 policy describes net billing for plants above 10 kW, which pays less for exports. A plant that pays without export credit is safe either way."),
-        ("Tea, coffee and rubber", "The Integrated Clean Energy Policy 2025 allows up to 1,000 kW AC at each location, with surplus units banked for the year. <a href='solar-for-assam-tea-estates-guide.html'>Read our guide for estates</a>."),
+        ("Tea, coffee and rubber", "The Integrated Clean Energy Policy 2025 allows up to 1,000 kW AC at each location, with surplus units banked for the year. Their tariff is Rs 8.04 a unit from 1 April 2026. <a href='solar-for-assam-tea-estates-guide.html'>Read our guide for estates</a>."),
+        ("Tea garden land", "An estate may use up to 5% of its land for green energy and a few other purposes. A bill of July 2026 would also let owners lease it to others. <a href='solar-for-tea-estates.html#rules'>The rules for tea estates</a>."),
         ("Near the border", "New solar projects are barred within 1 km of the international border and need Home Ministry clearance up to 50 km. That reaches parts of the Barak valley and lower Assam. Reports do not say how it applies to rooftops, so ask first.")],
     site=[
         ("Flood level", "Ask the oldest hand on the estate how high the water came. Foundations, inverters and the distribution board all go above that mark."),
@@ -210,7 +211,7 @@ dict(
          ("Do you have people in Assam?", "Our offices are in Greater Noida and in Madhubani, Bihar. Our site teams have worked across Assam's tea districts since 2022.")],
     guides=["solar-for-assam-tea-estates-guide.html", "net-metering-india.html", "rooftop-vs-ground-mount-solar.html"],
     near=["North-East India", "West Bengal", "Bihar"],
-    sources=["assam_aerc", "as_mercom", "assam_dte", "assam_icep", "as_neta", "as_roofs", "mha_border", "mha_tribune", "wind"]),
+    sources=["assam_aerc", "as_mercom", "assam_dte", "assam_icep", "as_neta", "ap_tariff", "as_tea_bill", "as_roofs", "mha_border", "mha_tribune", "wind"]),
 
 dict(
     name="West Bengal", region="east", hero="supersmelters", city="Kolkata", wind="Kolkata, 50 m/s",
@@ -233,6 +234,7 @@ dict(
         ("Three ways to connect", "Since 31 July 2025 you can choose net metering, net billing or gross metering. Net metering sets exports against imports and clears the balance once a year. Net billing pays a fixed rate for exports."),
         ("The export rate", "The regulator sets the rates for net billing and gross metering in a separate order. Ask for the one in force before you compare options."),
         ("The size limit", "Published reports disagree on the net-metering limit for factories. Get the figure in writing from your supplier before you fix the plant size."),
+        ("Tea garden land", "A 2019 policy lets gardens use unused and fallow land for other business, and it names non-conventional energy. The limit is 15% of the grant, at most 150 acres. <a href='solar-for-tea-estates.html#rules'>The rules for tea estates</a>."),
         ("Near the border", "The Home Ministry's 2026 guidelines ask for clearance within 50 km of the international border. Much of north Bengal and the eastern districts fall inside that. How it applies to rooftops is not stated.")],
     site=[
         ("Cyclones", "Kolkata is a 50 m/s city in the wind code, and storms from the Bay reach well inland. Clamps sit closer together at the corners and edges of a roof than in the middle."),
@@ -256,7 +258,7 @@ dict(
          ("Do Assam's rules for tea gardens apply in the Dooars?", "No. Assam's policy stops at the state line. The engineering is the same, though: we did the piling and civil works for a 400 kW plant at Singhania Tea Estate, Jalpaiguri.")],
     guides=["net-metering-india.html", "renewable-consumption-obligation-carbon-market.html", "solar-om-module-cleaning.html"],
     near=["Bihar", "Jharkhand", "Odisha", "Assam"],
-    sources=["wb_rules", "wb_en", "wb_fit", "mha_border", "mha_tribune", "wind"]),
+    sources=["wb_rules", "wb_en", "wb_fit", "wb_tea_2019", "mha_border", "mha_tribune", "wind"]),
 
 dict(
     name="Bihar", region="east", hero="madhepura", city="Patna", wind="Patna 47, Darbhanga 55 m/s",

@@ -78,7 +78,11 @@ The state's 2025 policy describes net billing for plants above 10 kW, which pays
 
 Tea, coffee and rubber
 
-The Integrated Clean Energy Policy 2025 allows up to 1,000 kW AC at each location, with surplus units banked for the year. [Read our guide for estates](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/).
+The Integrated Clean Energy Policy 2025 allows up to 1,000 kW AC at each location, with surplus units banked for the year. Their tariff is Rs 8.04 a unit from 1 April 2026. [Read our guide for estates](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/).
+
+Tea garden land
+
+An estate may use up to 5% of its land for green energy and a few other purposes. A bill of July 2026 would also let owners lease it to others. [The rules for tea estates](https://arraysingenieria.com/solar-for-tea-estates/#rules).
 
 Near the border
 
@@ -219,6 +223,8 @@ Read Next
 - [Down To Earth: Assam targets 3,500 MW solar surge](https://www.downtoearth.org.in/renewable-energy/assam-targets-3500-mw-solar-surge-with-strong-push-for-rooftop-and-agri-voltaics)
 - [APDCL: Assam Integrated Clean Energy Policy, 2025 (PDF)](https://www.apdcl.org/website/docs/acts_and_rules/Assam_%20ICEP_2025.pdf)
 - [NE News: Tea industry can reap benefits from Assam's clean energy policy, says NETA](https://nenews.in/assam/tea-industry-can-reap-benefits-from-assam-integrated-clean-energy-policy-neta/20975/)
+- [APDCL: schedule of tariff from 1 April 2026 (PDF)](https://www.apdcl.org/website/docs/acts_and_rules/TariffnoticeforFY2026-27.pdf)
+- [The Sentinel: Assam introduces bill to allow tea estates to lease 5% of garden land](https://www.sentinelassam.com/topheadlines/assam-introduces-bill-to-allow-tea-estates-to-lease-5-of-garden-land)
 - [The Sentinel: Assam ranks eighth in India for rooftop solar installations](https://www.sentinelassam.com/topheadlines/assam-ranks-8th-in-india-for-rooftop-solar-installations-eyes-6th-spot-with-80000-units-completed)
 - [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
 - [The Tribune: MHA and defence clearance for renewable projects near borders](https://www.tribuneindia.com/news/india/mha-defence-nod-mandatory-for-renewable-projects-near-borders/)

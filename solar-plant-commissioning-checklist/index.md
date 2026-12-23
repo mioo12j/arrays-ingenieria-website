@@ -132,7 +132,7 @@ By Industry and State
 
 ## Who This Matters To
 
-The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+The same rule plays out differently on each site. Each page has a worked example and the rules as they stand in December 2026.
 
 [**Dairies & Milk Chilling**Milk arrives morning and evening. Solar and an ice bank do the work in between.](https://arraysingenieria.com/solar-for-dairies/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)
 

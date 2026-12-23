@@ -193,7 +193,7 @@ By Industry and State
 
 ## Who This Matters To
 
-The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+The same rule plays out differently on each site. Each page has a worked example and the rules as they stand in December 2026.
 
 [**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**Plastics & Rubber**Moulding and extrusion lines where power is a cost in every part you sell.](https://arraysingenieria.com/solar-for-plastics-rubber/)[**Rice, Flour, Oil & Sugar**Mills that follow the harvest, and what to do with the sun in the off season.](https://arraysingenieria.com/solar-for-rice-flour-oil-sugar-mills/)[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)[**Offices, Malls & Showrooms**Air conditioning peaks in the afternoon, and so does the roof.](https://arraysingenieria.com/solar-for-offices-malls-retail/)[**Petrol Pumps & EV Charging**Canopies in full sun, PESO's safety rules, and fast chargers that change the sums.](https://arraysingenieria.com/solar-for-petrol-pumps-ev-charging/)
 

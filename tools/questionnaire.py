@@ -58,7 +58,8 @@ FAQ = [
 # Rules on the sector pages that the result covers in its own words, or that need a figure the questionnaire does not ask for
 _SKIP = {"Cells and modules", "Approved modules and cells", "Land near a border", "Behind the meter", "Behind the meter above the cap", "Public or private owner",
          "Government hospitals", "Public ownership", "State caps decide the route", "Depreciation", "No central subsidy", "Storage proposal", "Storage rules",
-         "Sanctioned load", "Papers a bank asks for", "PM Surya Ghar", "Many small meters", "Haryana", "Uttarakhand"}
+         "Sanctioned load", "Papers a bank asks for", "PM Surya Ghar", "Many small meters", "Haryana", "Uttarakhand",
+         "Assam: size and banking", "Assam: net metering"}  # already said in the state's own line
 _OWNER = {"government-psu-defence": "public", "water-utilities": "public", "housing-societies": "trust", "temples-trusts": "trust", "schools-universities": "trust"}
 
 
@@ -76,7 +77,10 @@ def _sector(e, page_url):
     fit = (e.get("example") or {}).get("fit") or {}
     out = dict(n=e["short"], p=page_url(e["file"]), cost=fit.get("cost_per_kwp", 48000))
     if fit.get("pattern"):
-        out.update(pat=fit["pattern"], days=fit["days"])
+        season = e.get("season", 1)  # below 1 where the factory shuts for part of the year; the example's days are averaged over the year
+        out.update(pat=fit["pattern"], days=round(fit["days"] / season))
+        if season < 1:
+            out["season"] = season
     if key(e["file"]) in _OWNER:
         out["own"] = _OWNER[key(e["file"])]
     rules = []

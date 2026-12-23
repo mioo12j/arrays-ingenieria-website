@@ -22,7 +22,7 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 3 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 23 Dec 2026 · 4 min read
 
 **Key takeaways**
 
@@ -100,6 +100,10 @@ Can I claim depreciation on a solar plant under a PPA?
 
 No. Under a PPA or OPEX model the developer owns the plant and claims the depreciation. You claim it only if you own the plant (CAPEX).
 
+Does a tea company get the full tax benefit?
+
+No. When a company grows and makes its own tea, 40% of that income is taxed as business income and 60% counts as farm income. Each rupee of depreciation therefore saves less central tax. Coffee and rubber have shares of their own. Ask your tax adviser for the sum.
+
 What is the 180-day rule?
 
 An asset put to use for less than 180 days in the year of acquisition gets only half of that year's depreciation. The remainder is claimed in later years.
@@ -110,8 +114,9 @@ An asset put to use for less than 180 days in the year of acquisition gets only 
 - [Income Tax Department: Appendix I, Income-tax Rules, 2026, depreciation rates](https://www.incometaxindia.gov.in/w/new-appendix-i)
 - [Taxguru: Depreciation under the Income-tax Act, 2025](https://taxguru.in/income-tax/depreciation-income-tax-act-2025-section-34-rates-provisions.html)
 - [pv magazine India, 4 Sep 2025: GST on solar cells, modules cut to 5%](https://www.pv-magazine-india.com/2025/09/04/gst-on-solar-cells-modules-cut-to-5/)
+- [CSM & Co LLP: agricultural income and Rule 271 of the Income-tax Rules, 2026](https://csmllp.in/agricultural-income-exemption-partial-integration-and-tax-calculation/)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 23 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -129,7 +134,7 @@ By Industry and State
 
 ## Who This Matters To
 
-The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+The same rule plays out differently on each site. Each page has a worked example and the rules as they stand in December 2026.
 
 [**Automotive & Tyres**Shed roofs, vehicle yards and customers who ask how green your power is.](https://arraysingenieria.com/solar-for-automotive-tyre-plants/)[**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)[**Offices, Malls & Showrooms**Air conditioning peaks in the afternoon, and so does the roof.](https://arraysingenieria.com/solar-for-offices-malls-retail/)[**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**Plastics & Rubber**Moulding and extrusion lines where power is a cost in every part you sell.](https://arraysingenieria.com/solar-for-plastics-rubber/)
 

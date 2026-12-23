@@ -26,6 +26,11 @@ SRC = {
     "shyam_sel": ("pv magazine India: Shyam Sel and Power commissions 8.90 MWp at Jamuria", "https://www.pv-magazine-india.com/press-releases/shyam-sel-and-power-limited-commissions-8-90-mwp-captive-solar-power-project-at-jamuria/"),
     "mangalam": ("pv magazine India, 14 Jul 2026: Mangalam Worldwide commissions 10.4 MW for steel making", "https://www.pv-magazine-india.com/2026/07/14/mangalam-worldwide-commissions-10-4-mw-solar-project-to-power-steel-manufacturing/"),
     "roof_load": ("Secured Engineers: solar roof load calculator (weight per square metre by roof type)", "https://www.securedengineers.com/solar-roof-load-calculator/"),
+    # tea
+    "bee_jorhat": ("Bureau of Energy Efficiency, 2010: Jorhat tea cluster, project report with the cluster's average output, power and gas use (PDF)", "https://sameeeksha.org/pdf/dpr/Jorhat_tea_cluster/13_Solar_aero_generator_hybrid_power_system_Jorhat.pdf"),
+    "as_tea_close": ("The Sentinel, December 2026: Assam tea factories halt operations", "https://www.sentinelassam.com/topheadlines/assam-tea-factories-halt-operations-amid-climate-challenges-and-irrigation-woes"),
+    "wb_tea_2019": ("West Bengal: Tea Tourism and Allied Business Policy, 2019", "https://wbxpress.com/tea-tourism-allied-business-policy-2019/"),
+    "wb_tea_2025": ("The Statesman: West Bengal amends its tea tourism policy", "https://www.thestatesman.com/bengal/tea-turmoil-state-govt-amends-tea-tourism-policy-in-response-to-protests-brewing-over-land-rights-1503409973.html"),
     # cement, ceramics
     "cement_kwh": ("CII Green Business Centre: energy benchmarks for the cement industry (PDF)", "https://www.greenbusinesscentre.com/doc/resources/publicationsbl/13.pdf"),
     "icra_cement": ("Construction World, citing ICRA: cement makers step up green energy", "https://www.constructionworld.in/amp/energy-infrastructure/power-and-renewable-energy/cement-makers-step-up-green-energy-investments-to-cut-costs-emissions/98513"),
@@ -398,7 +403,7 @@ dict(
     desc="Rooftop solar for injection moulding, extrusion, pipe and rubber units: units per kilo, plant size, fire safety, time-of-day tariffs and real examples.",
     h1="Solar for <span class='text-sun'>Plastics and Rubber Units</span>",
     lead="Moulding and extrusion use a lot of power per kilo, day and night. A roof plant takes the daytime part, when your chillers work hardest.",
-    hero="rooftop",
+    hero="supersmelters",
     glance=[("Load", "Two or three shifts, chillers peak by day"), ("Best place", "Moulding shed and godown roofs"), ("Watch for", "Fire load, silos, machine trips"), ("Our record", "Goodyear, 1,000.845 kWp BOS work")],
     why=("Why solar suits a moulding unit", [
         "Injection moulding typically takes 0.9 to 1.6 units per kilo of plastic. An energy audit published by the Bureau of Energy Efficiency found 1.48 at one unit. At that rate, power is a cost you can see in every part you sell.",
@@ -891,7 +896,7 @@ dict(
     desc="Solar on petrol pump canopies and sales rooms: PESO's 2025 safety conditions in plain words, plant size, EV charger loads and our Bharat Petroleum rooftop.",
     h1="Solar for <span class='text-sun'>Petrol Pumps and EV Charging</span>",
     lead="A canopy in full sun, lights until midnight, and now fast chargers. Fuel stations suit small solar plants, within PESO's safety rules.",
-    hero="rooftop",
+    hero="carport",
     glance=[("Load", "Mostly evening, until EVs arrive"), ("Best place", "Sales room roof, canopy, compound"), ("Watch for", "Hazardous zones and vent pipes"), ("Our record", "Bharat Petroleum station, Gurugram")],
     why=("Why solar suits a fuel station", [
         "Dispensers, canopy lights, air and the sales room use most of their power after dark. So the meter matters more than the roof. In our example net metering allows 30 kWp, while a plant that never exports would stop at about 7.",
@@ -927,7 +932,7 @@ dict(
     desc="Solar for data centres and telecom sites: what a roof can really supply, off-site green power, ISTS charges, safe connection and state rules for 2026.",
     h1="Solar for <span class='text-sun'>Data Centres and Telecom Sites</span>",
     lead="A data centre can use every unit its roof makes and still need thirty times more. The honest plan is on-site solar first, then green power from outside.",
-    hero="industrial",
+    hero="earthing",
     glance=[("Load", "Flat, day and night, all year"), ("Best place", "Roof and car park; off-site for the rest"), ("Watch for", "Live-site work, connection point"), ("Our record", "300 MW SECI: piling and DC work")],
     why=("What solar can and cannot do for a data centre", [
         "In our example a 600 kWp roof supplies about 3% of the site. That is still worth having, because every unit is used and nothing is exported. But no roof will make a data centre green.",
@@ -1275,11 +1280,50 @@ dict(
     sources=["mnre_nov", "ists_step", "almm_dec", "ess_pv", "mha_border", "mha_tribune"]),
 ]
 
-# The hub's groups, in order, with the existing tea-estate page placed under food and farming.
+# The hub's groups, in order. The tea-estate page is written by hand; the sections below fill its <!-- build:tea-detail --> block
+# and it stands under food and farming.
 GROUPS = [("heavy", "Heavy Industry"), ("making", "Manufacturing"), ("food", "Food and Farming"),
           ("building", "Buildings and Business"), ("public", "Public and Institutions"), ("developers", "Developers and EPC Companies")]
-TEA = dict(file="solar-for-tea-estates.html", short="Tea Estates", group="food", icon="leaf",
-           card="Our home ground: ground-mounted plants beside factories and generators.")
+TEA = dict(
+    file="solar-for-tea-estates.html", short="Tea Estates", group="food", icon="leaf",
+    card="Our home ground: ground-mounted plants beside factories and generators.",
+    site=[("Open ground", "Tea needs its shade trees and panels do not. The plant goes on open ground close to the factory, never among the bushes, and we map the shadows first."),
+          ("The building season", "Leaf comes in from about March to early December. The best months to pile and build are the ones in between, so that the plant is ready for the first flush."),
+          ("Dryer chimneys", "Dryers burn gas or coal, and coal leaves soot. The rows go upwind of the stack, and we bring water to the plant for washing."),
+          ("Generators", "With a controller, solar runs beside your sets in a power cut and keeps them above their minimum load. At Towkok and Manjushree we tied in two sets on each estate."),
+          ("Soft ground and floods", "River soil holds less than it looks. We pull test posts before fixing the pile depth, and keep inverters and boards above the highest water mark."),
+          ("Several meters", "The factory, the pumps, the hospital and the staff lines often have meters of their own. We check which one the plant should feed, because that decides its size.")],
+    example=dict(who="An average Assam tea factory",
+                 text="A government study of the Jorhat tea cluster put the average factory at 1,002 tonnes of tea and 4.98 lakh units of electricity a year. We took that factory, this year's tariff of Rs 8.04 a unit, "
+                      "two shifts, nine working months and two acres of open ground.",
+                 fit=dict(units_month=41500, tariff=8.04, pattern="two", days=19.5, area_m2=8094, surface="ground", load_kw=500, cap_kw=1000, cost_per_kwp=52000), city="Guwahati",
+                 take="Credit for exported units matters more to a tea factory than to most, because it is shut for about three months. With a net meter or yearly banking, a plant of about 400 kWp covers most of the year's "
+                      "units. Without credit, less than half that size makes sense, and the winter sun goes to pumps and staff lines, which we have not counted."),
+    season=0.75,  # the share of the year a factory works: 26 days a month in season, 19.5 over the year
+    rules=[("The closed season", "A tea factory is shut for about three months. Most in Assam stopped on 5 December this year and start again around March. Units made in between have to be banked, sold, or used by pumps, "
+                                 "offices and staff lines. Our sums count nine working months."),
+           ("Assam: garden land", "An estate may use up to 5% of its land for green energy and a few other purposes, and the 2025 solar policy sets the same limit. A bill brought to the Assembly on 27 July 2026 would also let "
+                                  "owners lease this land to others. We could not confirm that it is in force, so ask the Revenue Department before you sign a lease."),
+           ("Assam: size and banking", "The Integrated Clean Energy Policy 2025 allows tea, coffee and rubber estates up to 1,000 kW AC at each location and lets them bank units for the year. The detailed terms come from the "
+                                       "state regulator, so ask APDCL for the current ones."),
+           ("Assam: net metering", "APDCL asked to keep net metering for homes only. On 5 August 2026 the regulator told it to go on taking applications under the existing rules while the matter is studied."),
+           ("Assam: tariff", "Tea, coffee and rubber have their own high-tension tariff: Rs 8.04 a unit and Rs 310 a month for each kVA from 1 April 2026, the same as last year. Solar cuts the first part. The second stays."),
+           ("West Bengal: garden land", "A 2019 state policy lets gardens use unused and fallow land for other business, and it names non-conventional energy. The limit is 15% of the grant, at most 150 acres, with no loss of tea area "
+                                        "or jobs. Reports in 2025 disagree on a higher limit, so check with the land office."),
+           ("Income tax", "When a company grows and makes its own tea, 40% of the income is taxed as business income and 60% counts as farm income. Depreciation on a solar plant therefore saves it less central tax than it saves "
+                          "a factory. Ask your tax adviser for the sum."),
+           ("Land near a border", "New solar projects need Home Ministry clearance within 50 km of the international border and are barred within 1 km. That reaches gardens in the Barak valley, the Dooars and the Terai.")],
+    faq=[("How much land does a tea estate need for solar?", "About 4.5 acres for 1 MW on the ground, so a 400 kWp plant stands on less than two. In Assam a 1,000-acre estate may use up to 50 acres for solar and the other permitted purposes together."),
+         ("Can solar dry the tea?", "Not with panels. Withering and drying need heat, and in the average Jorhat factory about nine tenths of all energy is gas. Panels run the fans, rollers, sorting machines, pumps and lights."),
+         ("What happens to the units in winter?", "Under Assam's 2025 policy they can be banked for the year, so the winter surplus is set against the season. Irrigation pumps and staff lines use some at once. Where you get no credit, we design a smaller plant."),
+         ("Does the plant run in a power cut?", "Yes, beside your generators. It saves diesel by day, and the controller keeps each set above its minimum load. With no generator and no battery, solar stops with the grid, for safety."),
+         ("What size do tea estates build?", "Most of ours are between 200 and 600 kWp on one estate. Dewan, in Cachar, has 735 kWp."),
+         ("Do you work in the Dooars, the Terai and Darjeeling?", "Yes. In 2023 we built the pile foundations and civil works for a 400 kW plant at Singhania Tea Estate, Jalpaiguri. West Bengal has its own metering rules: "
+                                                                  + A.format("solar-epc-west-bengal.html", "see our West Bengal page") + ".")],
+    related=["solar-for-plywood-wood-panels.html", "solar-for-farms-agriculture.html", "solar-for-food-beverage-fmcg.html"],
+    guides=["solar-for-assam-tea-estates-guide.html", "battery-storage-with-solar.html", "rooftop-vs-ground-mount-solar.html", "net-metering-india.html"],
+    states=["Assam", "North-East India", "West Bengal", "Kerala", "Tamil Nadu"],
+    sources=["bee_jorhat", "ap_tariff", "assam_icep", "as_neta", "assam_aerc", "assam_dte", "as_tea_bill", "as_tea_close", "wb_tea_2019", "wb_tea_2025", "tea_tax", "mha_border"])
 BY_FILE = {e["file"]: e for e in INDUSTRIES}
 
 # One line icon per sector (24 x 24, drawn with the page's text colour).

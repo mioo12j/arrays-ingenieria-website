@@ -154,7 +154,7 @@ Who We Serve
 
 ## CAPEX Solar, by Industry
 
-Each page explains what that kind of site needs and how we would build it.
+Each page has a worked example and the rules as they stand in December 2026.
 
 [**Plastics & Rubber**Moulding and extrusion lines where power is a cost in every part you sell.](https://arraysingenieria.com/solar-for-plastics-rubber/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)[**Rice, Flour, Oil & Sugar**Mills that follow the harvest, and what to do with the sun in the off season.](https://arraysingenieria.com/solar-for-rice-flour-oil-sugar-mills/)[**Petrol Pumps & EV Charging**Canopies in full sun, PESO's safety rules, and fast chargers that change the sums.](https://arraysingenieria.com/solar-for-petrol-pumps-ev-charging/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)
 
@@ -164,4 +164,4 @@ Explore More
 
 ## Our Services
 
-[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[Pile Foundations](https://arraysingenieria.com/service-piling/)[Civil & Fencing](https://arraysingenieria.com/service-civil/)[Ground-Mount](https://arraysingenieria.com/service-ground-mount/)[Rooftop](https://arraysingenieria.com/service-rooftop/)[O&M](https://arraysingenieria.com/service-om/)[All Projects →](https://arraysingenieria.com/projects/)
+[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[Pile Foundations](https://arraysingenieria.com/service-piling/)[Civil & Fencing](https://arraysingenieria.com/service-civil/)[Ground-Mount](https://arraysingenieria.com/service-ground-mount/)[Rooftop](https://arraysingenieria.com/service-rooftop/)[O&M](https://arraysingenieria.com/service-om/)[How It Works](https://arraysingenieria.com/how-it-works/)[Quality & Safety](https://arraysingenieria.com/quality-safety/)[Our Clients](https://arraysingenieria.com/clients/)[All Projects →](https://arraysingenieria.com/projects/)
