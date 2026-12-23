@@ -1191,8 +1191,8 @@ PROJECTS += [
         client="Apar Industries Ltd.", partner=f"{TPSSL} (EPC)",
         role="Installation & commissioning, BOS, safety mesh and CEIG approval", year="2023",
         cat="rooftop", tag="Industrial · Rooftop I&C",
-        hero="assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg",
-        hero_alt="Solar array on an industrial sheet roof by Arrays Ingenieria (representative photo)",
+        hero="assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg",
+        hero_alt="Earthing and electrical safety works on a solar plant by Arrays Ingenieria (representative photo)",
         intro="A 1.2 MWp solar plant on the sheet roofs of Apar Industries at Jharsuguda, Odisha, installed and commissioned by "
               "Arrays Ingenieria for Tata Power Solar.",
         body=["Tata Power Solar's 2023 orders covered the installation & commissioning of the 1.2 MWp sheet-roof plant, its rooftop "
