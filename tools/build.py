@@ -19,6 +19,7 @@ What it does to every page:
 Edit PAGES for titles/descriptions, GALLERY for gallery photos, COVERAGE for
 news, video and client-post coverage. Change SITE_URL once the custom domain is live.
 """
+import glob
 import hashlib
 import html
 import html.parser
@@ -177,7 +178,7 @@ PAGES.update({
         desc="Solar EPC across India: our projects by state, a page of rules, sunshine and costs for each main state, and the DISCOM and regulator for all 36."),
     "free-solar-quote.html": dict(path="/free-solar-quote.html", crumb="Free Solar Quote",
         title="Get a Free Solar Quote | Arrays Ingenieria Solar EPC",
-        desc="Free, no-obligation solar quote from Arrays Ingenieria: CAPEX solar EPC, installation & commissioning and civil works. Three quick questions, one engineer."),
+        desc="Free, no-obligation solar quote from Arrays Ingenieria: CAPEX solar EPC, installation & commissioning and civil works. Tell us your bill and we call you."),
     "solar-questionnaire.html": dict(path="/solar-questionnaire.html", crumb="Solar Questionnaire",
         title="Solar Questionnaire: Is Your Site Ready? | Arrays Ingenieria",
         desc="Answer six short steps and see the solar plant your factory, farm or building could take, what limits it, which rules apply and what to fix first."),
@@ -1796,8 +1797,8 @@ def art_block(b):
         for e in (by_file[f] for f in b[2]):
             ex = e["example"]
             x = SD.fit(**(ST.example_args(e) if ex.get("city") else ex["fit"]))["nm"]
-            rows.append([f'<a href="{e["file"]}#example">{ex["who"]}</a><br>{x["size"]:,} kWp', rs(x["cost"]), rs(x["saving"]), f'{half(x["payback"])} years'])
-        return art_block(("table", b[1], ["Site and plant", "Price", "Saves in year one", "Payback"], rows, "fit"))
+            rows.append([f'<a href="{e["file"]}#example">{ex["who"]}</a><br>{x["size"]:,} kWp', rs(x["saving"]), f'{half(x["payback"])} years'])
+        return art_block(("table", b[1], ["Site and plant", "Saves in year one", "Payback"], rows, "fit"))
     if kind == "cta":  # ("cta", text) or ("cta", text, button label, link)
         label, href = b[2:] or ("Get a Free Solar Quote", "free-solar-quote.html")
         return f'\n        <div class="art-cta"><p>{b[1]}</p><a class="btn btn--sun" href="{href}">{label} {ARROW_SVG}</a></div>'
@@ -2158,6 +2159,7 @@ def render_quote_page():
       <input type="hidden" name="lead_score" value="" />
       <input type="hidden" name="estimate_kwp" value="" />
       <input type="hidden" name="estimate_monthly_savings" value="" />
+      <input type="hidden" name="estimate_cost" value="" />
       <input type="hidden" name="source" value="" />
       <input type="hidden" name="industry" value="" />
       {seg_keys}
@@ -2225,12 +2227,12 @@ def render_quote_page():
           <p class="q-est__kicker">Your instant estimate</p>
           <div class="q-est__grid">
             <div><b data-est="size">-</b><span>Plant size</span></div>
+            <div><b data-est="gen">-</b><span>Units made a year</span></div>
             <div><b data-est="save">-</b><span>Savings per month</span></div>
-            <div><b data-est="payback">-</b><span>Payback</span></div>
             <div><b data-est="co2">-</b><span>CO2 avoided a year</span></div>
           </div>
           <p class="q-est__loss" data-est="loss"></p>
-          <p class="q-est__note"><span data-est="assume"></span> Your free proposal will be based on your actual site.</p>
+          <p class="q-est__note"><span data-est="assume"></span> Every site is different, so we study yours before we send a price.</p>
         </div>
         <div class="q-nav"><button type="button" class="btn btn--outline" data-back>Back</button><button type="button" class="btn btn--sun" data-next>Continue {ARROW_SVG}</button></div>
       </fieldset>
@@ -2330,8 +2332,8 @@ def render_questionnaire_page():
     sectors = '<option value="">Select…</option>' + "".join(
         f'<optgroup label="{esc(label)}">' + "".join(f'<option data-key="{QZ.key(e["file"])}">{esc(e["short"])}</option>' for e in [IND.TEA] + IND.INDUSTRIES if e["group"] == g) + "</optgroup>"
         for g, label in IND.GROUPS) + '<option data-key="other">Something else</option>'
-    data = QZ.data(page_url, page_label, state_sun_text, example_note("{SUN}"))
-    card = ex_card("", "", *([""] * 7))
+    data = QZ.data(page_url, page_label, state_sun_text, example_note("{SUN}", priced=False))
+    card = ex_card("", "", *([""] * 7), priced=False)
     block = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
     m2 = SD.M2_PER_KWP
@@ -2439,7 +2441,7 @@ def render_questionnaire_page():
         <div class="qz-head"><p class="eyebrow">Your Result</p><h2 id="qzTitle" tabindex="-1">Your Result</h2><p class="qz-basis" data-r="basis"></p><ul class="qz-count" data-r="count"></ul>
           <p class="qz-print">Arrays Ingenieria Pvt. Ltd. · arraysingenieria.com/solar-questionnaire/ · arraysingenieria@gmail.com</p></div>
         <div data-r="plants"><div class="ex-grid" data-r="cards"></div>
-          {PRICE_LINE}
+          <p class="ex-price">Every site is different, so we study yours before we send a price.</p>
           <div class="ex-notes"><p class="ex-take"><b>What this means.</b> <span data-r="take"></span></p>
           <details class="ex-how"><summary>How we worked it out</summary><p data-r="how"></p></details></div></div>
         <h3>Is the Site Ready?</h3>
@@ -2451,7 +2453,7 @@ def render_questionnaire_page():
         <h3>Read Next</h3>
         <ul class="qz-links" data-r="links"></ul>
         <div class="qz-tools"><button type="button" class="btn btn--outline" data-print>Print</button><button type="button" class="btn btn--outline" data-copy>Copy as Text</button><button type="button" class="btn btn--outline" data-edit>Change My Answers</button><button type="button" class="btn btn--outline" data-restart>Start Again</button></div>
-        <p class="art-disclaimer qz-note">For planning only. Rules, tariffs and prices change: confirm them with your DISCOM and your tax adviser before you commit. Rules checked {fmt_date(QZ.CHECKED)}.</p>
+        <p class="art-disclaimer qz-note">For planning only. Rules and tariffs change: confirm them with your DISCOM and your tax adviser before you commit. Rules checked {fmt_date(QZ.CHECKED)}.</p>
       </div>
 
       <fieldset class="qz-send" id="qzSend">
@@ -2467,6 +2469,7 @@ def render_questionnaire_page():
         </div>
         <div class="field"><label for="z-message">Anything else? (optional)</label><textarea id="z-message" name="message" maxlength="2000" placeholder="City, deadlines, existing plant…"></textarea></div>
         <input type="hidden" name="result" value="" />
+        <input type="hidden" name="estimate_cost" value="" />
         <input type="hidden" name="source" value="" />
         <p class="form-consent">By sending this form, you agree to our <a href="/privacy-policy/">Privacy Policy</a>. We use your details only to answer you and never add you to a mailing list.</p>
         <button type="submit" class="btn btn--sun">Send My Answers {ARROW_SVG}</button>
@@ -2701,15 +2704,14 @@ NET_METER = ("With a Net Meter", "Surplus goes to the grid and earns credit")
 BEHIND_METER = ("Behind the Meter", "No export: every unit is used on site")
 
 
-def ex_card(title, sub, size, limit, share, output, cost, saving, payback, meter=0):
-    """One plant of a worked example. The questionnaire uses the same card as a template that its script fills in."""
+def ex_card(title, sub, size, limit, share, output, cost, saving, payback, meter=0, priced=True):
+    """One plant of a worked example. The questionnaire uses the same card, without cost and payback, as a template that its script fills in."""
+    cost, payback = (f'\n        <div class="spec"><span>{k}</span><b>{v}</b></div>' if priced else "" for k, v in (("Estimated cost", cost), ("Simple payback", payback)))
     return f"""<div class="ex-card"><h3>{title}</h3><p class="ex-sub">{sub}</p>
         <p class="ex-size">{size} <span>kWp</span></p><p class="ex-limit">Limited by {limit}</p>
         <p class="ex-share"><b>{share}</b> of the year's units</p><div class="ex-meter" aria-hidden="true"><span style="width:{meter}%"></span></div>
-        <div class="spec"><span>Yearly output</span><b>{output}</b></div>
-        <div class="spec"><span>Cost before GST</span><b>{cost}</b></div>
-        <div class="spec"><span>Saving in year one</span><b>{saving}</b></div>
-        <div class="spec"><span>Simple payback</span><b>{payback}</b></div></div>"""
+        <div class="spec"><span>Yearly output</span><b>{output}</b></div>{cost}
+        <div class="spec"><span>Saving in year one</span><b>{saving}</b></div>{payback}</div>"""
 
 
 def example_cards(fit_args, labels=NET_METER):
@@ -2724,28 +2726,30 @@ def example_cards(fit_args, labels=NET_METER):
     return '<div class="ex-grid reveal">' + "".join(out) + "</div>"
 
 
-def example_note(sun_text="We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year."):
-    return (f"{sun_text} The plant costs Rs {SD.COST_PER_KW:,} per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, "
-            "which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. "
+def example_note(sun_text="We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year.", priced=True):
+    """How an example was worked out. priced=False: the questionnaire's version, which shows no cost."""
+    money = ("The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a "
+             "public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. ") if priced else ""
+    return (f"{sun_text} {money}"
             "The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. "
-            "Fixed charges, finance and tax benefits are left out.")
+            + ("Fixed charges, finance and tax benefits are left out." if priced else "Fixed charges are left out."))
 
 
-# Under every estimate, in plain sight
-PRICE_LINE = (f'<p class="ex-price">Our estimate is <b>{SD.PRICE}</b> before GST. The final price depends on rooftop or ground mount, location, distance and your site. '
+# Under every worked example. The price per watt behind the lump sum is never shown (owner's decision, 23 December 2026).
+PRICE_LINE = ('<p class="ex-price">The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. '
               '<a href="solar-plant-cost-india.html">See what changes the price</a>.</p>')
 
 
 def render_price_text():
     """The price in the running text of the service pages."""
-    return (f"<p>We plan at <b>{SD.PRICE}</b> before GST: {SD.inr(100 * SD.COST_PER_KW)} for 100 kWp and {SD.inr(1000 * SD.COST_PER_KW)} for 1 MWp. "
-            "The final price depends on rooftop or ground mount, location, distance and your site. "
+    return ("<p>Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. "
+            "We study your power bills and visit first, then send one written price for the whole job. "
             '<a href="solar-plant-cost-india.html">See what changes the price</a>.</p>')
 
 
 def render_payback_text():
     """One sentence for the industries page, from the worked examples."""
-    return (f"At {SD.PRICE}, a net-metered plant in our worked examples pays back in about {RETURNS[1]} to {RETURNS[2]} years before tax. "
+    return (f"In our worked examples, a net-metered plant pays back in about {RETURNS[1]} to {RETURNS[2]} years before tax. "
             '<a href="solar-plant-cost-india.html">See what changes the price</a>.')
 
 
@@ -3849,7 +3853,7 @@ def write_llms():
            "(pile foundations, RCC, roads, drainage, boundary walls and fencing), for ground-mount and rooftop plants.",
            "- Our team: the entire team is ex-army. The company was founded in 2018 and is led by Lt. Gen. Ashish Ranjan Prasad (Retd), former Signal "
            "Officer-in-Chief of the Indian Army. Every job has a named site lead, a written programme and a site safety plan.",
-           f"- Price: our estimate is {SD.PRICE} before GST. The final price depends on rooftop or ground mount, location, distance and the site.",
+           "- Price: every project is quoted separately after a site study. It depends on rooftop or ground mount, location, distance and the site. The calculator on the home page gives a rough estimate.",
            "- What we do not do: we do not manufacture solar modules or inverters, and we do not run OPEX/RESCO or PPA models. "
            "We build plants the client owns (CAPEX) and work as installation partner to developers and EPC companies such as "
            "Tata Power Renewable Energy and Sustvest.",
@@ -4102,7 +4106,7 @@ def write_redirects():
     # Only 301 rules: they work the same on Cloudflare Pages and Netlify (Cloudflare ignores 404/forced rules).
     lines += ["/index.html  /  301", "/index  /  301",
               "/privacy.html  /privacy-policy/  301", "/privacy  /privacy-policy/  301", "/privacy/  /privacy-policy/  301",
-              "/tools/*  /  301"] + [f"/assets/certs/{n}.jpg  /assets/certs/{n}-signed.jpg  301" for n in ('goodricke-appreciation-koomber-595kwp-arrays-ingenieria', 'goodricke-appreciation-borpatra-230kwp-arrays-ingenieria', 'arrays-ingenieria-jay-shree-tea-towkok-535kwp-certificate-of-appreciation', 'arrays-ingenieria-jay-shree-tea-500kwp-certificate-of-appreciation', 'arrays-ingenieria-super-smelters-certificate-of-appreciation')] + [f"/assets/press/{n}.jpg  /assets/press/{n}-hd.jpg  301" for n in ('arrays-ingenieria-ceo-lt-gen-ar-prasad-armed-forces-ceremony', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-felicitated', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-honoured-by-president-of-india', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-national-ceremonial-event', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-rashtrapati-bhavan', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-with-fellow-officers', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-with-pm-narendra-modi', 'arrays-ingenieria-founder-ceo-lt-gen-ashish-ranjan-prasad-retd', 'arrays-ingenieria-leadership-milestone-celebration', 'arrays-ingenieria-leadership-national-celebration', 'arrays-ingenieria-lt-gen-ar-prasad-aaj-tak-breaking-news', 'arrays-ingenieria-lt-gen-ar-prasad-aaj-tak-panel')]
+              "/tools/*  /  301", "/README.md  /  301"] + [f"/assets/certs/{n}.jpg  /assets/certs/{n}-signed.jpg  301" for n in ('goodricke-appreciation-koomber-595kwp-arrays-ingenieria', 'goodricke-appreciation-borpatra-230kwp-arrays-ingenieria', 'arrays-ingenieria-jay-shree-tea-towkok-535kwp-certificate-of-appreciation', 'arrays-ingenieria-jay-shree-tea-500kwp-certificate-of-appreciation', 'arrays-ingenieria-super-smelters-certificate-of-appreciation')] + [f"/assets/press/{n}.jpg  /assets/press/{n}-hd.jpg  301" for n in ('arrays-ingenieria-ceo-lt-gen-ar-prasad-armed-forces-ceremony', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-felicitated', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-honoured-by-president-of-india', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-national-ceremonial-event', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-rashtrapati-bhavan', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-with-fellow-officers', 'arrays-ingenieria-ceo-lt-gen-ar-prasad-with-pm-narendra-modi', 'arrays-ingenieria-founder-ceo-lt-gen-ashish-ranjan-prasad-retd', 'arrays-ingenieria-leadership-milestone-celebration', 'arrays-ingenieria-leadership-national-celebration', 'arrays-ingenieria-lt-gen-ar-prasad-aaj-tak-breaking-news', 'arrays-ingenieria-lt-gen-ar-prasad-aaj-tak-panel')]
     open(os.path.join(ROOT, "_redirects"), "w", encoding="utf8").write("\n".join(lines) + "\n")
 
 
@@ -4179,6 +4183,27 @@ def check_model():
     return [] if figures == SD.MODEL else [f"components.js: SolarModel {figures} differs from solar_data.MODEL {SD.MODEL}"]
 
 
+# The price per watt behind the lump sums must not appear on the site, and the two enquiry forms must not show a cost or a payback.
+# Both are the owner's decisions of 23 December 2026: every commercial project is studied before it is priced.
+_RATE = re.compile(rf"(?:Rs|₹|INR)\s*(?:{SD.COST_PER_KW // 1000}\s*(?:/|per |a )\s*(?:watt|Wp?\b)|{SD.COST_PER_KW:,}\s*(?:/|per |a )\s*kWp)", re.I)
+_COST = re.compile(r'data-est="(?:cost|payback)"|Estimated cost|Est\. Investment|Simple payback|Cost before GST')
+
+
+def check_no_rate():
+    problems = []
+    pages = [os.path.join(ROOT, p.strip("/"), "index.html") for p in map(page_url, PAGES)]
+    for path in pages + sorted(glob.glob(os.path.join(ROOT, "**", "*.md"), recursive=True)) + [os.path.join(ROOT, f) for f in ("llms.txt", "llms-full.txt", "feed.xml")]:
+        name = os.path.relpath(path, ROOT)
+        if name == "README.md" or not os.path.exists(path):
+            continue
+        text = html.unescape(re.sub(r"\s+", " ", re.sub(r"</?(?:b|strong|em|span|a)\b[^>]*>|\*\*", "", open(path, encoding="utf8").read())))
+        problems += [f"{name}: shows the price per watt ({m.group(0)})" for m in _RATE.finditer(text)][:1]
+        if name.split(os.sep)[0] in ("free-solar-quote", "solar-questionnaire") and name.endswith(".html"):
+            form = re.search(r"<form\b.*?</form>", text, re.S)
+            problems += [f"{name}: the enquiry form shows a cost ({m.group(0)})" for m in _COST.finditer(form.group(0) if form else "")][:1]
+    return problems
+
+
 def main():
     write_min_assets()
     write_page("gallery.html", render_gallery_page())
@@ -4194,7 +4219,7 @@ def main():
     write_robots()
     write_redirects()
     write_headers()
-    problems = check_links() + check_model() + check_explore()
+    problems = check_links() + check_model() + check_explore() + check_no_rate()
     for p in problems:
         print("PROBLEM:", p)
     print(f"Built {len(PAGES)} pages for {SITE_URL}, {len(problems)} problem(s).")

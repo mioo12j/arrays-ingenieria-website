@@ -86,7 +86,11 @@ No. The result is worked out in your browser. We see nothing unless you fill in 
 
 How accurate is the plant size?
 
-It is a planning figure. It rests on city sunshine data, 2026 price reports and your own answers. A site survey, shade and your DISCOM's feasibility check can all change it.
+It is a planning figure. It rests on city sunshine data, your state's rules and your own answers. A site survey, shade and your DISCOM's feasibility check can all change it.
+
+Why does the result not show a price?
+
+Because every site is different. The roof or land, the location, the distance and the grid connection all change the price. We study your site first, then send a written quotation.
 
 What if I do not know my sanctioned load?
 

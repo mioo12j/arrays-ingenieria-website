@@ -96,7 +96,7 @@ Our founder on national TV
 
 ## For factories and businesses
 
-We size the plant to your load, your roof or land and your state's rules, and price it with and without a net meter.  At Rs 30 per watt, a net-metered plant in our worked examples pays back in about 2 to 4.5 years before tax. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).  A business that owns its plant can also claim depreciation at 40% a year on the written-down value.
+We size the plant to your load, your roof or land and your state's rules, and price it with and without a net meter.  In our worked examples, a net-metered plant pays back in about 2 to 4.5 years before tax. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).  A business that owns its plant can also claim depreciation at 40% a year on the written-down value.
 
 ## For institutions and government
 

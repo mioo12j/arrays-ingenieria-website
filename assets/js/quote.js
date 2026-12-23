@@ -123,27 +123,29 @@
     return true;
   }
 
-  /* instant estimate: the same shared model as the home-page calculator (components.js, window.SolarModel) */
+  /* instant estimate: the same shared model as the home-page calculator (components.js, window.SolarModel). Enquiries never see a cost
+     or a payback: every project is studied before it is priced. The lump sum goes only into the email to the company. */
   function calc() {
     const bill = +$("#q-bill").value || 0;
     if (bill < 1000 || serviceOnly() || !window.SolarModel) return null;
     const tariff = Math.max(1, +$("#q-tariff").value || 8);
     const r = window.SolarModel.estimate({ bill, tariff, sun: SUN });
-    return { size: r.size, monthly: r.monthly, payback: r.payback, co2: r.co2 };
+    return { size: r.size, gen: r.gen1, monthly: r.monthly, cost: r.cost, co2: r.co2 };
   }
   function estimate() {
     const box = document.getElementById("qEstimate");
     const r = calc();
     $('input[name="estimate_kwp"]').value = r ? r.size + " kWp" : "";
     $('input[name="estimate_monthly_savings"]').value = r ? inr(r.monthly) : "";
+    $('input[name="estimate_cost"]').value = r ? "About " + inrShort(r.cost) + " before GST (for us only: the customer was not shown a cost)" : "";
     if (!r) { box.hidden = true; return; }
     $('[data-est="size"]').textContent = r.size.toLocaleString("en-IN") + " kWp";
     $('[data-est="save"]').textContent = inrShort(r.monthly);
-    $('[data-est="payback"]').textContent = r.payback === null ? "over 25 years" : r.payback.toFixed(1) + " years";
+    $('[data-est="gen"]').textContent = r.gen >= 1e5 ? (r.gen / 1e5).toFixed(1) + " lakh" : (Math.round(r.gen / 10) * 10).toLocaleString("en-IN");
     $('[data-est="co2"]').textContent = r.co2.toFixed(1) + " t";
     $('[data-est="loss"]').textContent = "Every month without solar could be costing you about " + inrShort(r.monthly) + ".";
     const a = $('[data-est="assume"]');
-    if (a && window.SolarModel) a.textContent = window.SolarModel.priceNote(isHome()) + " " + window.SolarModel.assumptions;
+    if (a && window.SolarModel) a.textContent = window.SolarModel.sizing;
     box.hidden = false;
   }
   ["#q-bill", "#q-tariff"].forEach((s) => $(s).addEventListener("input", estimate));

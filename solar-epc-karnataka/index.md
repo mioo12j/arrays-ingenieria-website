@@ -74,10 +74,6 @@ What exports earn
 
 Tariffs are fixed from 25 August 2026 to 30 June 2029. For plants without listed Indian cells the published rate is Rs 2.34 a unit. Group and virtual net metering earn 75% of the rate.
 
-Cost check
-
-The regulator worked with Rs 27,090 per kW for ordinary modules and Rs 36,015 for modules with listed Indian cells. A quotation well above that should explain itself.
-
 On Site
 
 ## What We Plan For in Karnataka
@@ -137,7 +133,7 @@ Limited by the space available
 
 Yearly output: **3.2 lakh units**
 
-Cost before GST: **Rs 75 lakh**
+Estimated cost: **Rs 75 lakh**
 
 Saving in year one: **Rs 26 lakh**
 
@@ -155,19 +151,19 @@ Limited by the daytime load
 
 Yearly output: **2.7 lakh units**
 
-Cost before GST: **Rs 64 lakh**
+Estimated cost: **Rs 64 lakh**
 
 Saving in year one: **Rs 18 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** A small shop with one shift and a clear roof is close to the ideal case. With a net meter the roof supplies two thirds of the year's units.
 
 How we worked it out
 
-The yield model gives Bengaluru 1,519 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,291 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Bengaluru 1,519 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,291 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=karnataka)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

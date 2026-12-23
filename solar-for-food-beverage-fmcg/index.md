@@ -99,7 +99,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.3 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 49 lakh**
 
@@ -117,19 +117,19 @@ Limited by the daytime load
 
 Yearly output: **10.4 lakh units**
 
-Cost before GST: **Rs 2.5 crore**
+Estimated cost: **Rs 2.5 crore**
 
 Saving in year one: **Rs 69 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The cap makes the choice here. Without export the plant can be about 65% larger and save roughly Rs 20 lakh more a year.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=food-beverage-fmcg)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

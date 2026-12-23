@@ -699,7 +699,7 @@ We are an ISO 9001/14001/45001-certified **solar EPC company** with an all ex-ar
 
 How much does a solar power system cost in India?
 
-We estimate **₹30 per watt before GST**: ₹3 lakh for 10 kWp, ₹30 lakh for 100 kWp and ₹3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/), or use our free Solar Savings Calculator for your own estimate and payback.
+It depends on the site. Rooftop or ground mount, location, distance and the grid connection all change the price. For a rough figure, use our free Solar Savings Calculator. For a firm price, we study your project and visit the site first, then quote in writing. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 Is there a government subsidy for solar?
 

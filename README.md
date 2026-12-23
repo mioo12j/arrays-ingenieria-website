@@ -76,10 +76,12 @@ projects that are in `TRACK_RECORD` or `PROJECTS` in `tools/content.py`. Where t
 - A state's net-metering limit: change it in `NET_METERING` (the words) and `NM_CAP` (the numbers for the questionnaire) in
   `tools/states.py`. The net-metering guide, the state pages and the questionnaire all read from there.
 - Monthly MNRE capacity figures: `tools/solar_data.py`.
-- The price per watt (Rs 30, set by the owner on 23 December 2026): `COST_PER_KW` in `MODEL` and `PRICE` in `tools/solar_data.py`, and
-  `COST_PER_KW` in `assets/js/components.js`; the build fails if the two files differ. Every example, table, calculator and form follows.
-  Two places are typed by hand: the cost question on the home page (`index.html`, once in the text and once in the JSON-LD). Then
-  read the "take" lines in `tools/industries.py` and the cost guide again, because a new price can change their conclusion.
+- The cost behind the lump sums (set by the owner on 23 December 2026): `COST_PER_KW` in `MODEL` in `tools/solar_data.py` and in
+  `assets/js/components.js`; the build fails if the two files differ. It works out the cost in the calculator, in the worked examples and in
+  the enquiry emails to the company. Never print the rate itself on the site, in a FAQ or in a guide, and never show a cost or a payback in
+  the quote form or the questionnaire: every commercial project is studied before it is priced. `check_no_rate()` in `tools/build.py` fails
+  the build if either happens. After a change, read the "take" lines in `tools/industries.py` and `tools/states.py` again, because a new
+  cost can change their conclusion.
 - Plant output, tariffs and module price: the other figures in `MODEL` and the constants next to it, in the same two files.
 - The date the questionnaire shows as "Rules checked": `CHECKED` in `tools/questionnaire.py`.
 
@@ -92,7 +94,8 @@ projects that are in `TRACK_RECORD` or `PROJECTS` in `tools/content.py`. Where t
 page picks the first answer, a state page picks the state, and the industry is written into the email. Links can do the same, for
 WhatsApp messages and adverts: `/free-solar-quote/?industry=hospitals&state=assam`. Homes see fewer questions. The link
 `/free-solar-quote/?segment=home&scheme=pm-surya-ghar` opens it as a PM Surya Ghar entry. Email subjects start with `[HOT]`,
-`[WARM]` or `[COLD]` for businesses and `[HOME]` for homes and housing societies.
+`[WARM]` or `[COLD]` for businesses and `[HOME]` for homes and housing societies. The customer sees a plant size and savings, no cost;
+the email has a line `estimate_cost` with a rough lump sum for the company. The questionnaire's email has the same line.
 
 ### The solar questionnaire
 The result is worked out in the visitor's browser by `assets/js/questionnaire.js`; its sums follow `fit()` in

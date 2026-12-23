@@ -21,7 +21,7 @@ RECHECKED only after its figures have really been looked at again. Where only a 
 """
 
 import industries as IND  # noqa: E402  the worked examples, for the cost guide
-import solar_data as SD  # noqa: E402  the price per watt and the sizing sums
+import solar_data as SD  # noqa: E402  the sizing sums
 from solar_data import state_table  # noqa: E402  state-wise MNRE figures, shared with the state pages
 import states as ST  # noqa: E402  net-metering limits by state, shared with the state pages
 
@@ -124,10 +124,6 @@ S = {
     "nm_dl": ("Delhi Solar Portal: Delhi Solar Policy, for more information (PDF)", "https://solar.delhi.gov.in/public/assets/solar/for-more-information.pdf"),
     "merc_draft": ("SolarQuarter, 22 Sep 2026: MERC proposes new rooftop rules with storage and a 70% grid-capacity cap", "https://solarquarter.com/2026/09/22/merc-proposes-new-rooftop-renewable-rules-with-mandatory-ess-and-70-grid-capacity-cap-in-maharashtra/"),
     "nm_mh5": ("Mercom India: Maharashtra raises the net-metering cap for rooftop solar to 5 MW", "https://mercomindia.com/maharashtra-net-metering-cap-rooftop-5-mw"),
-    "kerc_cost": ("Power Peak Digest: KERC's 2026 order, benchmark costs with and without listed Indian cells", "https://powerpeakdigest.com/karnataka-solar-dspv-tariffs-2029/"),
-    "kerc_order": ("KERC: tariff order for distributed solar from 25 August 2026 (PDF, BESCOM)", "https://srtpv.bescom.org/document/KERC%20Tariff%20Order%20from%2025.08.2026.pdf"),
-    "mercom_roof": ("pv magazine India, 26 Nov 2026, citing Mercom: rooftop solar and average system costs", "https://www.pv-magazine-india.com/2026/11/26/india-adds-11-2-gw-of-rooftop-solar-capacity-in-first-nine-months-of-2026/"),
-    "mercom_pune": ("Mercom India: a Pune bearings maker's 2 MW rooftop plant", "https://www.mercomindia.com/rooftop-solar-helps-pune-bearings-maker-lower-electricity-costs"),
     "dcr_gap": ("Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026", "https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels"),
     "dcr_gap2": ("Powermore: ALMM List-II and solar cost", "https://powermore.in/blog/almm-list-2-impact-on-solar-cost-timelines"),
     "rco_eq": ("EQ: Revised gazette notification on RCO, 27 September 2025", "https://www.eqmagpro.com/revised-gazette-notification-on-rco-under-the-energy-conservation-act-2001-notified-on-27th-september-2025-eq/"),
@@ -276,29 +272,7 @@ A(dict(
     services=["capex-solar-epc.html", "service-rooftop.html", "solar-installation-commissioning.html", "solar-schemes-india.html"],
 ))
 
-# ======================================================================== cost: every price comes from solar_data.COST_PER_KW
-GST_EPC = 0.089  # effective GST on a full contract; explained in the GST guide
-
-
-def _price(kwp):
-    return SD.inr(kwp * SD.COST_PER_KW)
-
-
-def _with_gst(kwp):
-    return SD.inr(kwp * SD.COST_PER_KW * (1 + GST_EPC))
-
-
-def _price_rows():
-    rows = []
-    for kwp in (10, 25, 50, 100, 250, 500, 1000, 5000):
-        units = kwp * 4.3 * 365 * SD.MODEL["PR"]
-        made = f"{units / 1e5:.3g} lakh" if units >= 1e5 else f"{round(units, -2):,.0f}"
-        acres = kwp * SD.M2_PER_KWP["ground"] / 4047
-        rows.append([f"{kwp // 1000} MWp" if kwp >= 1000 else f"{kwp} kWp", f"<strong>{_price(kwp)}</strong>", _with_gst(kwp), made,
-                     f"{kwp * SD.M2_PER_KWP['sheet']:,} sq m", f"{acres:.2g} acres" if kwp >= 100 else "-"])
-    return rows
-
-
+# ======================================================================== cost: no price per watt and no price list here (owner's decision, 23 December 2026)
 def _returns():
     """The net-metered plant of every worked example: how many there are, and the shortest and longest payback to the half year."""
     fits = [ST.example_args(e) if e["example"].get("city") else e["example"]["fit"] for e in [IND.TEA] + IND.INDUSTRIES if e.get("example")]
@@ -307,72 +281,41 @@ def _returns():
 
 
 RETURNS = _COUNT, _FAST, _SLOW = _returns()
-_WATT = SD.COST_PER_KW // 1000
 
 A(dict(
     file="solar-plant-cost-india.html", short="Solar plant cost in India", tag="Cost", date=REVISED, updated=REVISED,
-    title=f"Solar Plant Cost in India: Rs {_WATT} per Watt, and What Changes It",
-    seo_title=f"Solar Plant Cost in India: Rs {_WATT}/Watt | Arrays Ingenieria",
-    desc=f"What a solar plant costs in India: our estimate of {SD.PRICE} before GST, prices from 10 kWp to 5 MWp, what changes the final figure and payback.",
-    summary=f"Our estimate is {SD.PRICE} before GST. That is {_price(100)} for 100 kWp and {_price(1000)} for 1 MWp. Prices by size, what moves the final figure, how it compares with published costs, and what plants earn back.",
-    hero=IMG["supersmelters"], keywords=["solar plant cost in India", "1 MW solar plant cost", "100 kW solar plant price", "solar cost per watt", "solar EPC price"],
-    takeaways=[f"Our estimate for a solar plant is <strong>{SD.PRICE} before GST</strong>: {_price(100)} for 100 kWp, {_price(500)} for 500 kWp, {_price(1000)} for 1 MWp",
-               "The final price depends on <strong>rooftop or ground mount, location, distance and your site</strong>. We fix it after a survey",
-               "GST adds about 8.9% on a full contract, and a business can usually claim it back",
+    title="Solar Plant Cost in India: What Decides the Price",
+    seo_title="Solar Plant Cost in India, Explained | Arrays Ingenieria",
+    desc="What decides the cost of a solar plant in India: roof or ground, location, distance, soil, modules and grid connection, and what a quotation should list.",
+    summary="No two solar plants cost the same. What moves the price, what a written quotation should list, how GST and tax work, and what plants earn back.",
+    hero=IMG["supersmelters"], keywords=["solar plant cost in India", "solar project cost factors", "solar EPC price", "solar quotation checklist"],
+    takeaways=["The price depends on <strong>rooftop or ground mount, location, distance and your site</strong>. We fix it after a survey",
                "Modules with listed Indian cells cost more. Net-metered plants and public sites need them",
-               f"In our {_COUNT} worked examples, a net-metered plant pays back in about {_FAST} to {_SLOW} years"],
+               "GST adds about 8.9% on a full contract, and a business can usually claim it back",
+               f"In our {_COUNT} worked examples, a net-metered plant pays back in about {_FAST} to {_SLOW} years",
+               "Ask every company for the same list of items. Then you are comparing the same plant"],
     sections=[
-        dict(h="What a plant costs at each size", blocks=[
-            f"We plan every project at <strong>{SD.PRICE}</strong> before GST, or Rs {SD.COST_PER_KW:,} per kWp. Use it to judge whether solar makes sense for you. "
-            "It is an estimate, not a quotation: that comes after we have seen the site.",
-            ("table", f"Estimated price of a solar plant at {SD.PRICE}",
-             ["Size", "Before GST", "With GST at 8.9%", "Units a year", "Sheet roof", "Or land"], _price_rows(), "num"),
-            "The units are for average Indian sun: 4.3 hours a day at 80% performance. A flat concrete roof needs more space than a sheet roof, "
-            "because the tilted rows must not shade each other.",
-            ("cta", "Want the figure for your own site? Answer a few questions and see the size, the price and the saving.", "Check Your Own Site", "/solar-questionnaire/"),
+        dict(h="Why there is no single price", blocks=[
+            "Two plants of the same size rarely cost the same. One stands on a strong metal roof next to the main panel. Another needs piling, a long cable and a fence. "
+            "A price given without seeing the site is only a guess.",
+            "So we study your power bills, your roof or land and your grid connection first. Then we send one written price for the whole job.",
+            ("cta", "Want a rough figure first? Our calculator works out a plant size, an investment and the savings from your bill.", "Open the Calculator", "index.html#calculator"),
         ]),
         dict(h="What changes the price", blocks=[
-            "Two plants of the same size rarely cost the same. These are the things we look at before we give a firm price.",
+            "These are the things we look at before we give a firm price.",
             ("table", "What moves the price of a solar plant", ["What", "How it changes the price"],
              [["Rooftop or ground mount", "Usually dearer on the ground. A roof needs no land, fence or piling. On the ground you also pay for levelling, foundations, roads, drains and fencing."],
               ["Location", "Dearer in the hills, on the coast and in cyclone areas. Strong wind needs heavier steel, salt air needs better coating, and hill roads slow every delivery."],
               ["Distance", "Dearer when the road or the cable is long. Modules, steel and crews have to reach you, and the power has to reach your main panel."],
-              ["Size", "Dearer per watt on a small plant. The survey, the drawings and the approvals are nearly as much work as for a large one."],
+              ["Size", "A small plant costs more for its size. The survey, the drawings and the approvals are nearly as much work as for a large one."],
               ["Type of roof", "Dearer on a flat roof. A metal sheet takes panels on short rails. A flat roof needs tilted frames, and a raised frame that keeps the terrace free needs more steel."],
               ["Soil", "Known only after a soil test. Rock has to be drilled, black cotton soil needs deeper foundations and flood land needs taller ones."],
-              ["Modules", "Dearer with listed Indian cells, by about Rs 8 to 11 a watt in 2026 reports. Net-metered plants and public sites need them."],
+              ["Modules", "Dearer with listed Indian cells. Net-metered plants and public sites need them."],
               ["Grid connection", "Dearer at high voltage. A small plant joins your own panel. A large one can need a transformer, switchgear and an inspection."],
-              ["Battery", "Not in our estimate. Some states ask for one above a certain size, and we price it separately."]], "fit"),
+              ["Battery", "Priced separately. Some states ask for one above a certain size."]], "fit"),
             "Our guides go deeper: <a href=\"rooftop-vs-ground-mount-solar.html\">rooftop or ground mount</a>, <a href=\"almm-list-ii-solar-cells.html\">which plants need listed cells</a> "
             "and <a href=\"battery-storage-with-solar.html\">when a battery pays</a>.",
             ("fig",) + IMG["jayshree"] + ("Ground mount at Jay Shree Tea, Assam: the foundations, the earthwork and the cable route are part of the price.",),
-        ]),
-        dict(h="How our price compares", blocks=[
-            "You should not have to take our word for it. These are published figures from 2026.",
-            ("table", "Published solar plant costs in 2026", ["Source", "Rs per watt"],
-             [["Our estimate, before GST", f"<strong>{_WATT}</strong>"],
-              ["Karnataka's regulator, August 2026: ordinary modules, Rs 27,090 per kW", "27.1"],
-              ["Karnataka's regulator, August 2026: listed Indian cells, Rs 36,015 per kW", "36.0"],
-              ["Mercom, July to September 2026: average rooftop system with Chinese modules, Rs 2.97 crore per MW", "29.7"],
-              ["Mercom, July to September 2026: average rooftop system with Indian cells, Rs 4.44 crore per MW", "44.4"],
-              ["Mercom: a 2 MW factory roof in Pune, about Rs 3 crore per MWp", "30"]], "fit num-2"),
-            "Our estimate sits close to the figures for ordinary modules. With listed Indian cells, expect the final price to be higher. The regulator's figures "
-            "include GST and leave out land.",
-            ("warn", "If a price looks too low", "Ask what is missing. Thin cable, light steel, no lightning protection or missing approvals make a quotation look cheap, and cost you more later."),
-        ]),
-        dict(h="What the plant earns back", blocks=[
-            "The price is half the answer. The other half is the power you stop buying. These sites come from our industry pages, each worked out at the same price per watt.",
-            ("examples", "Worked examples with a net meter, before GST and tax",
-             ["solar-for-textile-mills.html", "solar-for-automotive-tyre-plants.html", "solar-for-plastics-rubber.html", "solar-for-paper-printing-packaging.html", "solar-for-tea-estates.html",
-              "solar-for-cold-storage.html", "solar-for-offices-malls-retail.html", "solar-for-hospitals.html", "solar-for-hotels-resorts.html", "solar-for-warehouses-logistics.html",
-              "solar-for-schools-universities.html", "solar-for-msme-factories.html"]),
-            "Your tariff, your working days and your daytime load decide the result. <a href=\"industries.html\">Find your industry</a> or <a href=\"where-we-work.html\">your state</a> to see the full sums.",
-        ]),
-        dict(h="GST and tax", blocks=[
-            ("ul", ["<strong>GST:</strong> 5% on solar equipment and 18% on services, which comes to about 8.9% on a full contract. A business can usually claim it back. <a href=\"gst-on-solar-india.html\">How GST on solar works</a>.",
-                    "<strong>Depreciation:</strong> a business that owns the plant can write off 40% a year, which cuts its income tax. <a href=\"accelerated-depreciation-solar.html\">See the depreciation guide</a>.",
-                    "<strong>Paying per unit instead:</strong> under OPEX a developer pays for the plant and sells you the power. We build plants that you own. <a href=\"capex-vs-opex-solar.html\">Compare the two</a>."]),
-            "None of this is in our price or in the payback figures above.",
         ]),
         dict(h="What a firm quotation should list", blocks=[
             "Ask every company for the same list. Then you are comparing the same plant.",
@@ -386,31 +329,42 @@ A(dict(
                     "Testing, commissioning and handover papers",
                     "Expected units in the first year, and the warranties",
                     "GST, shown on its own line"]),
+            ("warn", "If a price looks too low", "Ask what is missing. Thin cable, light steel, no lightning protection or missing approvals make a quotation look cheap, and cost you more later."),
             "Our <a href=\"choose-solar-epc-partner.html\">12 questions for a solar company</a> cover the rest.",
         ]),
+        dict(h="What the plant earns back", blocks=[
+            "The price is half the answer. The other half is the power you stop buying. These sites come from our industry pages.",
+            ("examples", "Worked examples with a net meter, before tax",
+             ["solar-for-textile-mills.html", "solar-for-automotive-tyre-plants.html", "solar-for-plastics-rubber.html", "solar-for-paper-printing-packaging.html", "solar-for-tea-estates.html",
+              "solar-for-cold-storage.html", "solar-for-offices-malls-retail.html", "solar-for-hospitals.html", "solar-for-hotels-resorts.html", "solar-for-warehouses-logistics.html",
+              "solar-for-schools-universities.html", "solar-for-msme-factories.html"]),
+            "Your tariff, your working days and your daytime load decide the result. <a href=\"industries.html\">Find your industry</a> or <a href=\"where-we-work.html\">your state</a> to see the full sums.",
+        ]),
+        dict(h="GST and tax", blocks=[
+            ("ul", ["<strong>GST:</strong> 5% on solar equipment and 18% on services, which comes to about 8.9% on a full contract. A business can usually claim it back. <a href=\"gst-on-solar-india.html\">How GST on solar works</a>.",
+                    "<strong>Depreciation:</strong> a business that owns the plant can write off 40% a year, which cuts its income tax. <a href=\"accelerated-depreciation-solar.html\">See the depreciation guide</a>.",
+                    "<strong>Paying per unit instead:</strong> under OPEX a developer pays for the plant and sells you the power. We build plants that you own. <a href=\"capex-vs-opex-solar.html\">Compare the two</a>."]),
+            "None of this is in the payback figures above.",
+        ]),
         dict(h="Solar for a house", blocks=[
-            f"A home plant is small, so each watt costs more. Karnataka's regulator used Rs 45,000 per kW for homes of 1 to 10 kW in August 2026, against Rs 27,090 for larger plants. "
-            f"Treat {SD.PRICE} as a starting point and ask us for a firm figure.",
+            "A home plant is small, so it costs more for its size. We look at your roof and your bill before we give you a price.",
             "The central subsidy for homes, PM Surya Ghar, stopped taking new applications on 18 December 2026. We still take entries and will call you. "
             "<a href=\"pm-surya-ghar-subsidy.html\">Read how the subsidy works</a>.",
             ("cta", "Planning solar for your home? Leave your details and we will call you.", "Leave Your Details", "/free-solar-quote/?segment=home&amp;scheme=pm-surya-ghar"),
         ]),
     ],
-    faq=[("What does a 1 MW solar plant cost in India?",
-          f"About {_price(1000)} before GST at our estimate of {SD.PRICE}, or {_with_gst(1000)} with GST at 8.9%. The final price depends on rooftop or ground mount, location, distance and the site."),
-         ("What does a 100 kW solar plant cost?",
-          f"About {_price(100)} before GST, or {_with_gst(100)} with GST. It needs roughly 600 square metres of clear sheet roof and makes about 1.26 lakh units a year in average sun."),
-         ("What does a 500 kW solar plant cost?",
-          f"About {_price(500)} before GST, or {_with_gst(500)} with GST. It makes about 6.28 lakh units a year in average sun."),
+    faq=[("How much does a solar plant cost in India?",
+          "It depends on rooftop or ground mount, the location, the distance, the soil and the grid connection. The <a href=\"index.html#calculator\">calculator</a> on our home page gives a rough "
+          "figure from your bill. For a firm price we study the site first, then quote in writing."),
          ("Is ground mount dearer than rooftop?",
           "Usually, at the same size, because you also pay for levelling, foundations, roads, drains and fencing. On large plants the scale can close the gap."),
          ("Why does the final price need a survey?",
           "Because the roof, the soil, the cable route, the distance and the wind all change it. We visit and measure first, then quote in writing."),
-         ("Does the estimate include GST, land or a battery?",
-          "No. It is before GST and leaves out land, batteries, finance and tax benefits."),
-         ("Does a solar plant for a house cost the same per watt?",
-          "Usually more, because the plant is small. Ask us for a firm figure for your roof.")],
-    sources=src("kerc_cost", "kerc_order", "mercom_roof", "mercom_pune", "dcr_gap", "gst", "gst_hc"),
+         ("Do the estimates on this site include GST, land or a battery?",
+          "No. The calculator and the worked examples are before GST. They leave out land, batteries, finance and tax benefits."),
+         ("Does a solar plant for a house cost more for its size?",
+          "Usually, because the plant is small. Leave your details and we will look at your roof.")],
+    sources=src("dcr_gap", "almm_dec", "gst", "gst_hc"),
     related=["capex-vs-opex-solar.html", "gst-on-solar-india.html", "rooftop-vs-ground-mount-solar.html"],
     cases=["project-super-smelters-1980kwp-rooftop-solar.html", "project-jayshree-tea-1mw-solar-assam.html", "project-tcpl-vaishali-319kwp-rooftop-solar.html"],
     services=["capex-solar-epc.html", "service-epc.html", "solar-questionnaire.html"],

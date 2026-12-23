@@ -700,7 +700,7 @@ We are an ISO 9001/14001/45001-certified **solar EPC company** with an all ex-ar
 
 How much does a solar power system cost in India?
 
-We estimate **₹30 per watt before GST**: ₹3 lakh for 10 kWp, ₹30 lakh for 100 kWp and ₹3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/), or use our free Solar Savings Calculator for your own estimate and payback.
+It depends on the site. Rooftop or ground mount, location, distance and the grid connection all change the price. For a rough figure, use our free Solar Savings Calculator. For a firm price, we study your project and visit the site first, then quote in writing. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 Is there a government subsidy for solar?
 
@@ -1973,7 +1973,7 @@ Our founder on national TV
 
 ## For factories and businesses
 
-We size the plant to your load, your roof or land and your state's rules, and price it with and without a net meter.  At Rs 30 per watt, a net-metered plant in our worked examples pays back in about 2 to 4.5 years before tax. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).  A business that owns its plant can also claim depreciation at 40% a year on the written-down value.
+We size the plant to your load, your roof or land and your state's rules, and price it with and without a net meter.  In our worked examples, a net-metered plant pays back in about 2 to 4.5 years before tax. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).  A business that owns its plant can also claim depreciation at 40% a year on the written-down value.
 
 ## For institutions and government
 
@@ -1994,7 +1994,7 @@ Solar Insights 2026
 
 [Latest · Policy: **Solar Policy Update, December 2026: What Changed and What to Do Before 1 January 2027**ALMM List-II now binds net-metered and open-access plants, PM Surya Ghar has paused new applications, and a revised draft would ask for batteries with rooftop solar. What changed in the last month, who it affects, and what to do at each stage of a project.Read the Guide](https://arraysingenieria.com/solar-policy-update-december-2026/)
 
-[Cost: **Solar Plant Cost in India: Rs 30 per Watt, and What Changes It**Our estimate is Rs 30 per watt before GST. That is Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. Prices by size, what moves the final figure, how it compares with published costs, and what plants earn back.5 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-plant-cost-india/)[Market Update: **India's Solar Capacity in 2026: 180 GW and What It Means for Your Business**MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.5 min read · Updated 22 Dec 2026](https://arraysingenieria.com/india-solar-capacity-2026/)[Tax: **GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/gst-on-solar-india/)[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Policy: **Solar Import Duty in India (2026): Customs on Modules and Cells, and What Budget 2026-27 Changed**Customs duty on imported solar equipment was restructured in Budget 2025-26 and adjusted again in Budget 2026-27. The rates, the reasoning, and how they shape module prices and your choice of supplier.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-import-duty-india/)[Tax: **Accelerated Depreciation on Solar in India: How a Business Recovers the Cost Faster**Owning your solar plant lets you write it off at 40% a year on the written-down value. How accelerated depreciation works from April 2026 under the new Income-tax Act, the half-year rule, and a worked example.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/accelerated-depreciation-solar/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)[Schemes: **PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply**India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. The government paused new applications on 18 December 2026, when active applications reached one crore. We are still taking entries, so that your papers are ready when slots open.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)[Schemes: **PM-KUSUM in 2026: Components A, B and C, New Deadlines and What Comes Next**India's farm solar scheme: up to 2 MW plants on farmers' land, standalone solar pumps and solarised feeders. What each component offers, the 2026 deadline extensions, and the proposed PM-KUSUM 2.0.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/pm-kusum-scheme/)[Tea Estates: **Solar for Assam's Tea Estates: Policy, Design and Lessons from Our Plants**Tea estates are among the best solar sites in India: daytime factory load, diesel back-up to cut and land to spare. Assam's policy, how to design for the plucking season, and what we have learnt building plants from Koomber to Harmutty.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)[O&M: **Solar O&M and Module Cleaning: Protecting 25 Years of Returns**A solar plant has no moving parts, but it still needs care. Module cleaning, inspections, thermography, inverter and earthing checks, and a practical maintenance schedule that keeps generation where it should be.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-om-module-cleaning/)[Standards & Safety: **Solar Quality and Safety Norms in India (2026): BIS, the Quality Control Order, CEA and CEIG**What makes a solar plant compliant in 2026: the BIS Quality Control Order for modules, inverters and batteries, the standards each component should meet, the Electrical Inspector's approval, and site safety.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-quality-standards-bis-cea/)[Storage: **Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays**Storage is becoming part of India's solar story. The two-hour co-located storage advisory for tenders, the viability gap funding for batteries, transmission waivers, the draft rule for large prosumers, and when a battery makes sense for a business.3 min read · Updated 23 Dec 2026](https://arraysingenieria.com/battery-storage-with-solar/)[Installation & Commissioning: **Solar Plant Installation and Commissioning: The Complete Step-by-Step Checklist**What actually happens between the purchase order and the day a solar plant goes live. Every stage of installation and commissioning, the tests that prove the plant is safe, and the documents you should receive at handover.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-plant-commissioning-checklist/)[Carbon & Compliance: **RCO, the Carbon Market and CBAM: What Green Power Rules Mean for Indian Industry**Four sets of rules now ask Indian industry about the power it uses. What the Renewable Consumption Obligation, the carbon market, the green steel rating and the EU's CBAM each measure, and where a solar plant helps and where it does not.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/)
+[Cost: **Solar Plant Cost in India: What Decides the Price**No two solar plants cost the same. What moves the price, what a written quotation should list, how GST and tax work, and what plants earn back.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-plant-cost-india/)[Market Update: **India's Solar Capacity in 2026: 180 GW and What It Means for Your Business**MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.5 min read · Updated 22 Dec 2026](https://arraysingenieria.com/india-solar-capacity-2026/)[Tax: **GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/gst-on-solar-india/)[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Policy: **Solar Import Duty in India (2026): Customs on Modules and Cells, and What Budget 2026-27 Changed**Customs duty on imported solar equipment was restructured in Budget 2025-26 and adjusted again in Budget 2026-27. The rates, the reasoning, and how they shape module prices and your choice of supplier.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-import-duty-india/)[Tax: **Accelerated Depreciation on Solar in India: How a Business Recovers the Cost Faster**Owning your solar plant lets you write it off at 40% a year on the written-down value. How accelerated depreciation works from April 2026 under the new Income-tax Act, the half-year rule, and a worked example.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/accelerated-depreciation-solar/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)[Schemes: **PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply**India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. The government paused new applications on 18 December 2026, when active applications reached one crore. We are still taking entries, so that your papers are ready when slots open.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)[Schemes: **PM-KUSUM in 2026: Components A, B and C, New Deadlines and What Comes Next**India's farm solar scheme: up to 2 MW plants on farmers' land, standalone solar pumps and solarised feeders. What each component offers, the 2026 deadline extensions, and the proposed PM-KUSUM 2.0.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/pm-kusum-scheme/)[Tea Estates: **Solar for Assam's Tea Estates: Policy, Design and Lessons from Our Plants**Tea estates are among the best solar sites in India: daytime factory load, diesel back-up to cut and land to spare. Assam's policy, how to design for the plucking season, and what we have learnt building plants from Koomber to Harmutty.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)[O&M: **Solar O&M and Module Cleaning: Protecting 25 Years of Returns**A solar plant has no moving parts, but it still needs care. Module cleaning, inspections, thermography, inverter and earthing checks, and a practical maintenance schedule that keeps generation where it should be.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-om-module-cleaning/)[Standards & Safety: **Solar Quality and Safety Norms in India (2026): BIS, the Quality Control Order, CEA and CEIG**What makes a solar plant compliant in 2026: the BIS Quality Control Order for modules, inverters and batteries, the standards each component should meet, the Electrical Inspector's approval, and site safety.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-quality-standards-bis-cea/)[Storage: **Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays**Storage is becoming part of India's solar story. The two-hour co-located storage advisory for tenders, the viability gap funding for batteries, transmission waivers, the draft rule for large prosumers, and when a battery makes sense for a business.3 min read · Updated 23 Dec 2026](https://arraysingenieria.com/battery-storage-with-solar/)[Installation & Commissioning: **Solar Plant Installation and Commissioning: The Complete Step-by-Step Checklist**What actually happens between the purchase order and the day a solar plant goes live. Every stage of installation and commissioning, the tests that prove the plant is safe, and the documents you should receive at handover.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-plant-commissioning-checklist/)[Carbon & Compliance: **RCO, the Carbon Market and CBAM: What Green Power Rules Mean for Indian Industry**Four sets of rules now ask Indian industry about the power it uses. What the Renewable Consumption Obligation, the carbon market, the green steel rating and the EU's CBAM each measure, and where a solar plant helps and where it does not.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/)
 
 Keep Learning
 
@@ -2036,7 +2036,7 @@ Because our teams are drawn entirely from the armed forces, every site runs with
 
 ### What It Costs
 
-We plan at **Rs 30 per watt** before GST: Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. We study your power bills and visit first, then send one written price for the whole job. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 ### Proven Experience
 
@@ -2149,7 +2149,7 @@ Every installation is executed with rigorous safety standards and statutory comp
 
 ### What It Costs
 
-We plan at **Rs 30 per watt** before GST: Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. We study your power bills and visit first, then send one written price for the whole job. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 ### Proven Experience
 
@@ -2262,7 +2262,7 @@ As a trusted implementing partner for **Tata Power Solar**, we have executed EPC
 
 ### What It Costs
 
-We plan at **Rs 30 per watt** before GST: Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. We study your power bills and visit first, then send one written price for the whole job. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 ### Proven Experience
 
@@ -2689,9 +2689,9 @@ We collect personal data only when you choose to contact us. Our contact form as
 - **Project type** and **location** (optional), so we can understand your site;
 - **Message** (optional): whatever you choose to tell us about your requirement.
 
-Our [free solar quote](https://arraysingenieria.com/free-solar-quote/) form also asks about your project, so we can prepare a proposal: who the plant is for, the services you need, how you would like to pay for it, the site's state, city, type and area, your monthly electricity bill and tariff, grid connection, sanctioned load and diesel generators, when you want to start, how it will be funded, your role, your company, how and when you prefer to be contacted, and how you heard about us. If you ask to be on our PM Surya Ghar list, we note that too; it is a request for our call, not an application to the government. The form also records how you reached it (for example a Google search, a campaign link, or one of our industry or state pages), and an indicative plant size and savings estimate worked out in your browser from your bill. On the quote form the required answers are: who the plant is for; at least one service; the state and city or district of the site; when you want to start; and your name, phone and email. For a new solar plant we also require your monthly electricity bill and, for a business, how you would like to pay for the plant, because we cannot size a plant or estimate savings without them. For operation and maintenance, piling, civil or installation-only requests we do not ask for your bill or payment choice; we ask instead for a short description of the plant and the work. Everything else on the form is optional.
+Our [free solar quote](https://arraysingenieria.com/free-solar-quote/) form also asks about your project, so we can prepare a proposal: who the plant is for, the services you need, how you would like to pay for it, the site's state, city, type and area, your monthly electricity bill and tariff, grid connection, sanctioned load and diesel generators, when you want to start, how it will be funded, your role, your company, how and when you prefer to be contacted, and how you heard about us. If you ask to be on our PM Surya Ghar list, we note that too; it is a request for our call, not an application to the government. The form also records how you reached it (for example a Google search, a campaign link, or one of our industry or state pages), and an indicative plant size, savings and rough cost worked out in your browser from your bill. On the quote form the required answers are: who the plant is for; at least one service; the state and city or district of the site; when you want to start; and your name, phone and email. For a new solar plant we also require your monthly electricity bill and, for a business, how you would like to pay for the plant, because we cannot size a plant or estimate savings without them. For operation and maintenance, piling, civil or installation-only requests we do not ask for your bill or payment choice; we ask instead for a short description of the plant and the work. Everything else on the form is optional.
 
-Our [solar questionnaire](https://arraysingenieria.com/solar-questionnaire/) asks about a site: the kind of business, the state, who owns the site, the roof or land and its condition, the units, bill, tariff and sanctioned load, the working hours, what is already installed, your aims, funding and start date, and which papers you have. The result is worked out in your browser, and we receive nothing while you answer. If you then fill in the form under the result and press **Send My Answers**, we receive your answers, the result, your name, mobile number and email address (required), your company and message (optional), and which website or campaign link brought you to the page.
+Our [solar questionnaire](https://arraysingenieria.com/solar-questionnaire/) asks about a site: the kind of business, the state, who owns the site, the roof or land and its condition, the units, bill, tariff and sanctioned load, the working hours, what is already installed, your aims, funding and start date, and which papers you have. The result is worked out in your browser, and we receive nothing while you answer. If you then fill in the form under the result and press **Send My Answers**, we receive your answers, the result, a rough cost worked out from it, your name, mobile number and email address (required), your company and message (optional), and which website or campaign link brought you to the page.
 
 If you email us directly, we receive your email address and whatever your email contains. We do not run user accounts, advertising or tracking of individuals. We use Cloudflare Web Analytics to count page visits in aggregate; it sets no cookies and does not identify you. Like every website host, our host keeps short-lived technical server logs (such as IP address, browser type and the page requested) to deliver the site and keep it secure.
 
@@ -2845,7 +2845,7 @@ Arrays Ingenieria delivers CAPEX plants end to end. We are an **installation, EP
 
 ### What it costs
 
-We plan at **Rs 30 per watt** before GST: Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. We study your power bills and visit first, then send one written price for the whole job. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 ### Why businesses choose CAPEX
 
@@ -3306,7 +3306,7 @@ Limited by the units you use
 
 Yearly output: **4.5 lakh units**
 
-Cost before GST: **Rs 1.2 crore**
+Estimated cost: **Rs 1.2 crore**
 
 Saving in year one: **Rs 36 lakh**
 
@@ -3324,19 +3324,19 @@ Limited by the daytime load
 
 Yearly output: **2.1 lakh units**
 
-Cost before GST: **Rs 55 lakh**
+Estimated cost: **Rs 55 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
 Simple payback: **About 5.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Credit for exported units matters more to a tea factory than to most, because it is shut for about three months. With a net meter or yearly banking, a plant of about 400 kWp covers most of the year's units. Without credit, less than half that size makes sense, and the winter sun goes to pumps and staff lines, which we have not counted.
 
 How we worked it out
 
-The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=tea-estates)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -3516,7 +3516,7 @@ You deal with one named site lead, who has direct access to our leadership. Work
 
 How much does a solar plant cost?
 
-Our estimate is Rs 30 per watt before GST. That is Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site, so we survey first and then quote in writing.
+Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. Send us a recent power bill: we study your project, visit the site and then send a written quotation. For a rough figure first, use the <a href="index.html#calculator">savings calculator</a> on our home page.
 
 Did Arrays Ingenieria build the Koomber Tea Estate solar plant inaugurated by the Chief Minister of Assam?
 
@@ -4552,7 +4552,7 @@ In-Depth Guides
 
 Long-form guides with tables, worked examples, FAQs and linked sources, written by our engineering team.
 
-[Policy: **Solar Policy Update, December 2026: What Changed and What to Do Before 1 January 2027**ALMM List-II now binds net-metered and open-access plants, PM Surya Ghar has paused new applications, and a revised draft would ask for batteries with rooftop solar. What changed in the last month, who it affects, and what to do at each stage of a project.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-policy-update-december-2026/)[Cost: **Solar Plant Cost in India: Rs 30 per Watt, and What Changes It**Our estimate is Rs 30 per watt before GST. That is Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. Prices by size, what moves the final figure, how it compares with published costs, and what plants earn back.5 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-plant-cost-india/)[Market Update: **India's Solar Capacity in 2026: 180 GW and What It Means for Your Business**MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.5 min read · Updated 22 Dec 2026](https://arraysingenieria.com/india-solar-capacity-2026/)[Tax: **GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/gst-on-solar-india/)[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Policy: **Solar Import Duty in India (2026): Customs on Modules and Cells, and What Budget 2026-27 Changed**Customs duty on imported solar equipment was restructured in Budget 2025-26 and adjusted again in Budget 2026-27. The rates, the reasoning, and how they shape module prices and your choice of supplier.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-import-duty-india/)[Tax: **Accelerated Depreciation on Solar in India: How a Business Recovers the Cost Faster**Owning your solar plant lets you write it off at 40% a year on the written-down value. How accelerated depreciation works from April 2026 under the new Income-tax Act, the half-year rule, and a worked example.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/accelerated-depreciation-solar/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)[Schemes: **PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply**India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. The government paused new applications on 18 December 2026, when active applications reached one crore. We are still taking entries, so that your papers are ready when slots open.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)[Schemes: **PM-KUSUM in 2026: Components A, B and C, New Deadlines and What Comes Next**India's farm solar scheme: up to 2 MW plants on farmers' land, standalone solar pumps and solarised feeders. What each component offers, the 2026 deadline extensions, and the proposed PM-KUSUM 2.0.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/pm-kusum-scheme/)[Tea Estates: **Solar for Assam's Tea Estates: Policy, Design and Lessons from Our Plants**Tea estates are among the best solar sites in India: daytime factory load, diesel back-up to cut and land to spare. Assam's policy, how to design for the plucking season, and what we have learnt building plants from Koomber to Harmutty.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)[O&M: **Solar O&M and Module Cleaning: Protecting 25 Years of Returns**A solar plant has no moving parts, but it still needs care. Module cleaning, inspections, thermography, inverter and earthing checks, and a practical maintenance schedule that keeps generation where it should be.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-om-module-cleaning/)[Standards & Safety: **Solar Quality and Safety Norms in India (2026): BIS, the Quality Control Order, CEA and CEIG**What makes a solar plant compliant in 2026: the BIS Quality Control Order for modules, inverters and batteries, the standards each component should meet, the Electrical Inspector's approval, and site safety.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-quality-standards-bis-cea/)[Storage: **Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays**Storage is becoming part of India's solar story. The two-hour co-located storage advisory for tenders, the viability gap funding for batteries, transmission waivers, the draft rule for large prosumers, and when a battery makes sense for a business.3 min read · Updated 23 Dec 2026](https://arraysingenieria.com/battery-storage-with-solar/)[Installation & Commissioning: **Solar Plant Installation and Commissioning: The Complete Step-by-Step Checklist**What actually happens between the purchase order and the day a solar plant goes live. Every stage of installation and commissioning, the tests that prove the plant is safe, and the documents you should receive at handover.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-plant-commissioning-checklist/)[Carbon & Compliance: **RCO, the Carbon Market and CBAM: What Green Power Rules Mean for Indian Industry**Four sets of rules now ask Indian industry about the power it uses. What the Renewable Consumption Obligation, the carbon market, the green steel rating and the EU's CBAM each measure, and where a solar plant helps and where it does not.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/)
+[Policy: **Solar Policy Update, December 2026: What Changed and What to Do Before 1 January 2027**ALMM List-II now binds net-metered and open-access plants, PM Surya Ghar has paused new applications, and a revised draft would ask for batteries with rooftop solar. What changed in the last month, who it affects, and what to do at each stage of a project.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-policy-update-december-2026/)[Cost: **Solar Plant Cost in India: What Decides the Price**No two solar plants cost the same. What moves the price, what a written quotation should list, how GST and tax work, and what plants earn back.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-plant-cost-india/)[Market Update: **India's Solar Capacity in 2026: 180 GW and What It Means for Your Business**MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.5 min read · Updated 22 Dec 2026](https://arraysingenieria.com/india-solar-capacity-2026/)[Tax: **GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/gst-on-solar-india/)[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Policy: **Solar Import Duty in India (2026): Customs on Modules and Cells, and What Budget 2026-27 Changed**Customs duty on imported solar equipment was restructured in Budget 2025-26 and adjusted again in Budget 2026-27. The rates, the reasoning, and how they shape module prices and your choice of supplier.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-import-duty-india/)[Tax: **Accelerated Depreciation on Solar in India: How a Business Recovers the Cost Faster**Owning your solar plant lets you write it off at 40% a year on the written-down value. How accelerated depreciation works from April 2026 under the new Income-tax Act, the half-year rule, and a worked example.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/accelerated-depreciation-solar/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)[Schemes: **PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply**India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. The government paused new applications on 18 December 2026, when active applications reached one crore. We are still taking entries, so that your papers are ready when slots open.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)[Schemes: **PM-KUSUM in 2026: Components A, B and C, New Deadlines and What Comes Next**India's farm solar scheme: up to 2 MW plants on farmers' land, standalone solar pumps and solarised feeders. What each component offers, the 2026 deadline extensions, and the proposed PM-KUSUM 2.0.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/pm-kusum-scheme/)[Tea Estates: **Solar for Assam's Tea Estates: Policy, Design and Lessons from Our Plants**Tea estates are among the best solar sites in India: daytime factory load, diesel back-up to cut and land to spare. Assam's policy, how to design for the plucking season, and what we have learnt building plants from Koomber to Harmutty.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/)[Buyer's Guide: **How to Choose a Solar EPC and Installation Partner in India: 12 Questions to Ask**The partner you choose decides how your plant performs for 25 years. Twelve questions to ask any solar EPC or installation contractor, what good answers look like, and the red flags to walk away from.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/choose-solar-epc-partner/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)[O&M: **Solar O&M and Module Cleaning: Protecting 25 Years of Returns**A solar plant has no moving parts, but it still needs care. Module cleaning, inspections, thermography, inverter and earthing checks, and a practical maintenance schedule that keeps generation where it should be.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-om-module-cleaning/)[Standards & Safety: **Solar Quality and Safety Norms in India (2026): BIS, the Quality Control Order, CEA and CEIG**What makes a solar plant compliant in 2026: the BIS Quality Control Order for modules, inverters and batteries, the standards each component should meet, the Electrical Inspector's approval, and site safety.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-quality-standards-bis-cea/)[Storage: **Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays**Storage is becoming part of India's solar story. The two-hour co-located storage advisory for tenders, the viability gap funding for batteries, transmission waivers, the draft rule for large prosumers, and when a battery makes sense for a business.3 min read · Updated 23 Dec 2026](https://arraysingenieria.com/battery-storage-with-solar/)[Installation & Commissioning: **Solar Plant Installation and Commissioning: The Complete Step-by-Step Checklist**What actually happens between the purchase order and the day a solar plant goes live. Every stage of installation and commissioning, the tests that prove the plant is safe, and the documents you should receive at handover.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-plant-commissioning-checklist/)[Carbon & Compliance: **RCO, the Carbon Market and CBAM: What Green Power Rules Mean for Indian Industry**Four sets of rules now ask Indian industry about the power it uses. What the Renewable Consumption Obligation, the carbon market, the green steel rating and the EU's CBAM each measure, and where a solar plant helps and where it does not.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/)
 
 Quick Guide
 
@@ -5223,7 +5223,11 @@ No. The result is worked out in your browser. We see nothing unless you fill in 
 
 How accurate is the plant size?
 
-It is a planning figure. It rests on city sunshine data, 2026 price reports and your own answers. A site survey, shade and your DISCOM's feasibility check can all change it.
+It is a planning figure. It rests on city sunshine data, your state's rules and your own answers. A site survey, shade and your DISCOM's feasibility check can all change it.
+
+Why does the result not show a price?
+
+Because every site is different. The roof or land, the location, the distance and the grid connection all change the price. We study your site first, then send a written quotation.
 
 What if I do not know my sanctioned load?
 
@@ -8371,58 +8375,44 @@ Source: https://arraysingenieria.com/solar-plant-cost-india/
 
 Guide · Cost
 
-# Solar Plant Cost in India: Rs 30 per Watt, and What Changes It
+# Solar Plant Cost in India: What Decides the Price
 
-Our estimate is Rs 30 per watt before GST. That is Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. Prices by size, what moves the final figure, how it compares with published costs, and what plants earn back.
+No two solar plants cost the same. What moves the price, what a written quotation should list, how GST and tax work, and what plants earn back.
 
 On this page
 
-- What a plant costs at each size
+- Why there is no single price
 - What changes the price
-- How our price compares
+- What a firm quotation should list
 - What the plant earns back
 - GST and tax
-- What a firm quotation should list
 - Solar for a house
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 23 Dec 2026 · 5 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 23 Dec 2026 · 4 min read
 
 **Key takeaways**
 
-- Our estimate for a solar plant is **Rs 30 per watt before GST**: Rs 30 lakh for 100 kWp, Rs 1.5 crore for 500 kWp, Rs 3 crore for 1 MWp
-- The final price depends on **rooftop or ground mount, location, distance and your site**. We fix it after a survey
-- GST adds about 8.9% on a full contract, and a business can usually claim it back
+- The price depends on **rooftop or ground mount, location, distance and your site**. We fix it after a survey
 - Modules with listed Indian cells cost more. Net-metered plants and public sites need them
+- GST adds about 8.9% on a full contract, and a business can usually claim it back
 - In our 54 worked examples, a net-metered plant pays back in about 2 to 4.5 years
+- Ask every company for the same list of items. Then you are comparing the same plant
 
-## What a plant costs at each size
+## Why there is no single price
 
-We plan every project at **Rs 30 per watt** before GST, or Rs 30,000 per kWp. Use it to judge whether solar makes sense for you. It is an estimate, not a quotation: that comes after we have seen the site.
+Two plants of the same size rarely cost the same. One stands on a strong metal roof next to the main panel. Another needs piling, a long cable and a fence. A price given without seeing the site is only a guess.
 
-Estimated price of a solar plant at Rs 30 per watt
+So we study your power bills, your roof or land and your grid connection first. Then we send one written price for the whole job.
 
-| Size | Before GST | With GST at 8.9% | Units a year | Sheet roof | Or land |
-| --- | --- | --- | --- | --- | --- |
-| 10 kWp | Rs 3 lakh | Rs 3.27 lakh | 12,600 | 60 sq m | - |
-| 25 kWp | Rs 7.5 lakh | Rs 8.17 lakh | 31,400 | 150 sq m | - |
-| 50 kWp | Rs 15 lakh | Rs 16.3 lakh | 62,800 | 300 sq m | - |
-| 100 kWp | Rs 30 lakh | Rs 32.7 lakh | 1.26 lakh | 600 sq m | 0.44 acres |
-| 250 kWp | Rs 75 lakh | Rs 81.7 lakh | 3.14 lakh | 1,500 sq m | 1.1 acres |
-| 500 kWp | Rs 1.5 crore | Rs 1.63 crore | 6.28 lakh | 3,000 sq m | 2.2 acres |
-| 1 MWp | Rs 3 crore | Rs 3.27 crore | 12.6 lakh | 6,000 sq m | 4.4 acres |
-| 5 MWp | Rs 15 crore | Rs 16.3 crore | 62.8 lakh | 30,000 sq m | 22 acres |
+Want a rough figure first? Our calculator works out a plant size, an investment and the savings from your bill.
 
-The units are for average Indian sun: 4.3 hours a day at 80% performance. A flat concrete roof needs more space than a sheet roof, because the tilted rows must not shade each other.
-
-Want the figure for your own site? Answer a few questions and see the size, the price and the saving.
-
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/)
+[Open the Calculator](https://arraysingenieria.com/#calculator)
 
 ## What changes the price
 
-Two plants of the same size rarely cost the same. These are the things we look at before we give a firm price.
+These are the things we look at before we give a firm price.
 
 What moves the price of a solar plant
 
@@ -8431,80 +8421,16 @@ What moves the price of a solar plant
 | Rooftop or ground mount | Usually dearer on the ground. A roof needs no land, fence or piling. On the ground you also pay for levelling, foundations, roads, drains and fencing. |
 | Location | Dearer in the hills, on the coast and in cyclone areas. Strong wind needs heavier steel, salt air needs better coating, and hill roads slow every delivery. |
 | Distance | Dearer when the road or the cable is long. Modules, steel and crews have to reach you, and the power has to reach your main panel. |
-| Size | Dearer per watt on a small plant. The survey, the drawings and the approvals are nearly as much work as for a large one. |
+| Size | A small plant costs more for its size. The survey, the drawings and the approvals are nearly as much work as for a large one. |
 | Type of roof | Dearer on a flat roof. A metal sheet takes panels on short rails. A flat roof needs tilted frames, and a raised frame that keeps the terrace free needs more steel. |
 | Soil | Known only after a soil test. Rock has to be drilled, black cotton soil needs deeper foundations and flood land needs taller ones. |
-| Modules | Dearer with listed Indian cells, by about Rs 8 to 11 a watt in 2026 reports. Net-metered plants and public sites need them. |
+| Modules | Dearer with listed Indian cells. Net-metered plants and public sites need them. |
 | Grid connection | Dearer at high voltage. A small plant joins your own panel. A large one can need a transformer, switchgear and an inspection. |
-| Battery | Not in our estimate. Some states ask for one above a certain size, and we price it separately. |
+| Battery | Priced separately. Some states ask for one above a certain size. |
 
 Our guides go deeper: [rooftop or ground mount](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/), [which plants need listed cells](https://arraysingenieria.com/almm-list-ii-solar-cells/) and [when a battery pays](https://arraysingenieria.com/battery-storage-with-solar/).
 
 Ground mount at Jay Shree Tea, Assam: the foundations, the earthwork and the cable route are part of the price.
-
-## How our price compares
-
-You should not have to take our word for it. These are published figures from 2026.
-
-Published solar plant costs in 2026
-
-| Source | Rs per watt |
-| --- | --- |
-| Our estimate, before GST | 30 |
-| Karnataka's regulator, August 2026: ordinary modules, Rs 27,090 per kW | 27.1 |
-| Karnataka's regulator, August 2026: listed Indian cells, Rs 36,015 per kW | 36.0 |
-| Mercom, July to September 2026: average rooftop system with Chinese modules, Rs 2.97 crore per MW | 29.7 |
-| Mercom, July to September 2026: average rooftop system with Indian cells, Rs 4.44 crore per MW | 44.4 |
-| Mercom: a 2 MW factory roof in Pune, about Rs 3 crore per MWp | 30 |
-
-Our estimate sits close to the figures for ordinary modules. With listed Indian cells, expect the final price to be higher. The regulator's figures include GST and leave out land.
-
-**If a price looks too low**
-
-Ask what is missing. Thin cable, light steel, no lightning protection or missing approvals make a quotation look cheap, and cost you more later.
-
-## What the plant earns back
-
-The price is half the answer. The other half is the power you stop buying. These sites come from our industry pages, each worked out at the same price per watt.
-
-Worked examples with a net meter, before GST and tax
-
-| Site and plant | Price | Saves in year one | Payback |
-| --- | --- | --- | --- |
-
-| A spinning mill on three shifts1,000 kWp | Rs 3 crore | Rs 90 lakh | 3.5 years |
-
-| A component plant on two shifts1,000 kWp | Rs 3 crore | Rs 94 lakh | 3.5 years |
-
-| A moulding unit on three shifts500 kWp | Rs 1.5 crore | Rs 49 lakh | 3 years |
-
-| A packaging unit on two shifts450 kWp | Rs 1.4 crore | Rs 45 lakh | 3 years |
-
-| An average Assam tea factory396 kWp | Rs 1.2 crore | Rs 36 lakh | 3.5 years |
-
-| A potato cold store250 kWp | Rs 75 lakh | Rs 25 lakh | 3 years |
-
-| An office building open five days250 kWp | Rs 75 lakh | Rs 30 lakh | 2.5 years |
-
-| A private hospital220 kWp | Rs 66 lakh | Rs 23 lakh | 3 years |
-
-| A city hotel with a small roof120 kWp | Rs 36 lakh | Rs 14 lakh | 2.5 years |
-
-| A single-tenant dry warehouse100 kWp | Rs 30 lakh | Rs 11 lakh | 2.5 years |
-
-| A day school100 kWp | Rs 30 lakh | Rs 11 lakh | 2.5 years |
-
-| A small workshop on one shift75 kWp | Rs 22 lakh | Rs 8 lakh | 3 years |
-
-Your tariff, your working days and your daytime load decide the result. [Find your industry](https://arraysingenieria.com/industries/) or [your state](https://arraysingenieria.com/where-we-work/) to see the full sums.
-
-## GST and tax
-
-- **GST:** 5% on solar equipment and 18% on services, which comes to about 8.9% on a full contract. A business can usually claim it back. [How GST on solar works](https://arraysingenieria.com/gst-on-solar-india/).
-- **Depreciation:** a business that owns the plant can write off 40% a year, which cuts its income tax. [See the depreciation guide](https://arraysingenieria.com/accelerated-depreciation-solar/).
-- **Paying per unit instead:** under OPEX a developer pays for the plant and sells you the power. We build plants that you own. [Compare the two](https://arraysingenieria.com/capex-vs-opex-solar/).
-
-None of this is in our price or in the payback figures above.
 
 ## What a firm quotation should list
 
@@ -8521,11 +8447,58 @@ Ask every company for the same list. Then you are comparing the same plant.
 - Expected units in the first year, and the warranties
 - GST, shown on its own line
 
+**If a price looks too low**
+
+Ask what is missing. Thin cable, light steel, no lightning protection or missing approvals make a quotation look cheap, and cost you more later.
+
 Our [12 questions for a solar company](https://arraysingenieria.com/choose-solar-epc-partner/) cover the rest.
+
+## What the plant earns back
+
+The price is half the answer. The other half is the power you stop buying. These sites come from our industry pages.
+
+Worked examples with a net meter, before tax
+
+| Site and plant | Saves in year one | Payback |
+| --- | --- | --- |
+
+| A spinning mill on three shifts1,000 kWp | Rs 90 lakh | 3.5 years |
+
+| A component plant on two shifts1,000 kWp | Rs 94 lakh | 3.5 years |
+
+| A moulding unit on three shifts500 kWp | Rs 49 lakh | 3 years |
+
+| A packaging unit on two shifts450 kWp | Rs 45 lakh | 3 years |
+
+| An average Assam tea factory396 kWp | Rs 36 lakh | 3.5 years |
+
+| A potato cold store250 kWp | Rs 25 lakh | 3 years |
+
+| An office building open five days250 kWp | Rs 30 lakh | 2.5 years |
+
+| A private hospital220 kWp | Rs 23 lakh | 3 years |
+
+| A city hotel with a small roof120 kWp | Rs 14 lakh | 2.5 years |
+
+| A single-tenant dry warehouse100 kWp | Rs 11 lakh | 2.5 years |
+
+| A day school100 kWp | Rs 11 lakh | 2.5 years |
+
+| A small workshop on one shift75 kWp | Rs 8 lakh | 3 years |
+
+Your tariff, your working days and your daytime load decide the result. [Find your industry](https://arraysingenieria.com/industries/) or [your state](https://arraysingenieria.com/where-we-work/) to see the full sums.
+
+## GST and tax
+
+- **GST:** 5% on solar equipment and 18% on services, which comes to about 8.9% on a full contract. A business can usually claim it back. [How GST on solar works](https://arraysingenieria.com/gst-on-solar-india/).
+- **Depreciation:** a business that owns the plant can write off 40% a year, which cuts its income tax. [See the depreciation guide](https://arraysingenieria.com/accelerated-depreciation-solar/).
+- **Paying per unit instead:** under OPEX a developer pays for the plant and sells you the power. We build plants that you own. [Compare the two](https://arraysingenieria.com/capex-vs-opex-solar/).
+
+None of this is in the payback figures above.
 
 ## Solar for a house
 
-A home plant is small, so each watt costs more. Karnataka's regulator used Rs 45,000 per kW for homes of 1 to 10 kW in August 2026, against Rs 27,090 for larger plants. Treat Rs 30 per watt as a starting point and ask us for a firm figure.
+A home plant is small, so it costs more for its size. We look at your roof and your bill before we give you a price.
 
 The central subsidy for homes, PM Surya Ghar, stopped taking new applications on 18 December 2026. We still take entries and will call you. [Read how the subsidy works](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
 
@@ -8535,17 +8508,9 @@ Planning solar for your home? Leave your details and we will call you.
 
 ## Frequently asked questions
 
-What does a 1 MW solar plant cost in India?
+How much does a solar plant cost in India?
 
-About Rs 3 crore before GST at our estimate of Rs 30 per watt, or Rs 3.27 crore with GST at 8.9%. The final price depends on rooftop or ground mount, location, distance and the site.
-
-What does a 100 kW solar plant cost?
-
-About Rs 30 lakh before GST, or Rs 32.7 lakh with GST. It needs roughly 600 square metres of clear sheet roof and makes about 1.26 lakh units a year in average sun.
-
-What does a 500 kW solar plant cost?
-
-About Rs 1.5 crore before GST, or Rs 1.63 crore with GST. It makes about 6.28 lakh units a year in average sun.
+It depends on rooftop or ground mount, the location, the distance, the soil and the grid connection. The [calculator](https://arraysingenieria.com/#calculator) on our home page gives a rough figure from your bill. For a firm price we study the site first, then quote in writing.
 
 Is ground mount dearer than rooftop?
 
@@ -8555,21 +8520,18 @@ Why does the final price need a survey?
 
 Because the roof, the soil, the cable route, the distance and the wind all change it. We visit and measure first, then quote in writing.
 
-Does the estimate include GST, land or a battery?
+Do the estimates on this site include GST, land or a battery?
 
-No. It is before GST and leaves out land, batteries, finance and tax benefits.
+No. The calculator and the worked examples are before GST. They leave out land, batteries, finance and tax benefits.
 
-Does a solar plant for a house cost the same per watt?
+Does a solar plant for a house cost more for its size?
 
-Usually more, because the plant is small. Ask us for a firm figure for your roof.
+Usually, because the plant is small. Leave your details and we will look at your roof.
 
 ## Sources
 
-- [Power Peak Digest: KERC's 2026 order, benchmark costs with and without listed Indian cells](https://powerpeakdigest.com/karnataka-solar-dspv-tariffs-2029/)
-- [KERC: tariff order for distributed solar from 25 August 2026 (PDF, BESCOM)](https://srtpv.bescom.org/document/KERC%20Tariff%20Order%20from%2025.08.2026.pdf)
-- [pv magazine India, 26 Nov 2026, citing Mercom: rooftop solar and average system costs](https://www.pv-magazine-india.com/2026/11/26/india-adds-11-2-gw-of-rooftop-solar-capacity-in-first-nine-months-of-2026/)
-- [Mercom India: a Pune bearings maker's 2 MW rooftop plant](https://www.mercomindia.com/rooftop-solar-helps-pune-bearings-maker-lower-electricity-costs)
 - [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
+- [MNRE Office Memorandum No. 283/80/2026-GRID SOLAR, 16 December 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/73b53fd0821e88221b88f0d1e32eb0e8.pdf)
 - [pv magazine India, 4 Sep 2025: GST on solar cells, modules cut to 5%](https://www.pv-magazine-india.com/2025/09/04/gst-on-solar-cells-modules-cut-to-5/)
 - [Taxscan: GST on solar EPC contracts at 8.9% under the 70:30 formula (Andhra Pradesh High Court)](https://www.taxscan.in/top-stories/gst-on-solar-epc-contracts-to-be-levied-at-under-formula-andhra-pradesh-hc-sets-aside-assessment-1440012)
 
@@ -11542,7 +11504,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.6 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 88 lakh**
 
@@ -11560,19 +11522,19 @@ Limited by the daytime load
 
 Yearly output: **15.4 lakh units**
 
-Cost before GST: **Rs 3.7 crore**
+Estimated cost: **Rs 3.7 crore**
 
 Saving in year one: **Rs 92 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The behind-the-meter plant comes out larger, because the mill's own daytime load is bigger than the cap. To supply much more than a fifth of this mill you would need off-site power or storage: at midday the plant already matches the load.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=steel-plants)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -11773,7 +11735,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.6 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 85 lakh**
 
@@ -11791,19 +11753,19 @@ Limited by the space available
 
 Yearly output: **42.3 lakh units**
 
-Cost before GST: **Rs 10 crore**
+Estimated cost: **Rs 10 crore**
 
 Saving in year one: **Rs 2.8 crore**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Net metering hardly matters at this size. The behind-the-meter plant is more than three times larger, and the land is what limits it.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=cement-ceramics-glass)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -12003,7 +11965,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.6 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 90 lakh**
 
@@ -12021,19 +11983,19 @@ Limited by the daytime load
 
 Yearly output: **22.2 lakh units**
 
-Cost before GST: **Rs 5.3 crore**
+Estimated cost: **Rs 5.3 crore**
 
 Saving in year one: **Rs 1.6 crore**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Without exporting a unit, the plant can be about 1.8 MWp. That is larger than net metering allows, and the land would take a little more.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=mines-minerals)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -12221,7 +12183,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.6 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 90 lakh**
 
@@ -12239,19 +12201,19 @@ Limited by the daytime load
 
 Yearly output: **18.4 lakh units**
 
-Cost before GST: **Rs 4.4 crore**
+Estimated cost: **Rs 4.4 crore**
 
 Saving in year one: **Rs 1.3 crore**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** A steady load is worth more than an export permit. The mill can use nearly 1.5 MWp itself, and that plant saves about Rs 36 lakh more a year.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=textile-mills)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -12445,7 +12407,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.6 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 94 lakh**
 
@@ -12463,19 +12425,19 @@ Limited by the daytime load
 
 Yearly output: **20.7 lakh units**
 
-Cost before GST: **Rs 5 crore**
+Estimated cost: **Rs 5 crore**
 
 Saving in year one: **Rs 1.3 crore**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** With two shifts, most of the load falls in daylight. The site can use about 1.65 MWp by itself, or 30% of its units, without a net meter.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=automotive-tyre-plants)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -12671,7 +12633,7 @@ Limited by the sanctioned load
 
 Yearly output: **4.4 lakh units**
 
-Cost before GST: **Rs 1.1 crore**
+Estimated cost: **Rs 1.1 crore**
 
 Saving in year one: **Rs 37 lakh**
 
@@ -12689,19 +12651,19 @@ Limited by the daytime load
 
 Yearly output: **3.2 lakh units**
 
-Cost before GST: **Rs 76 lakh**
+Estimated cost: **Rs 76 lakh**
 
 Saving in year one: **Rs 23 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Here net metering earns its place: it carries Sunday's output into the working week and lifts the solar share from under half to nearly three quarters.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=engineering-electronics)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -12895,7 +12857,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.3 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 49 lakh**
 
@@ -12913,19 +12875,19 @@ Limited by the daytime load
 
 Yearly output: **4.6 lakh units**
 
-Cost before GST: **Rs 1.1 crore**
+Estimated cost: **Rs 1.1 crore**
 
 Saving in year one: **Rs 31 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Both routes pay back in under four years on these figures. Net metering gives the bigger plant and the bigger yearly saving.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=plastics-rubber)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -13117,7 +13079,7 @@ Limited by the sanctioned load
 
 Yearly output: **6.3 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 49 lakh**
 
@@ -13135,19 +13097,19 @@ Limited by the daytime load
 
 Yearly output: **5.0 lakh units**
 
-Cost before GST: **Rs 1.2 crore**
+Estimated cost: **Rs 1.2 crore**
 
 Saving in year one: **Rs 33 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The roof could hold more than twice as much. The sanctioned load, not the space, sets the size of the net-metered plant.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=plywood-wood-panels)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -13332,7 +13294,7 @@ Limited by the space available
 
 Yearly output: **5.7 lakh units**
 
-Cost before GST: **Rs 1.4 crore**
+Estimated cost: **Rs 1.4 crore**
 
 Saving in year one: **Rs 42 lakh**
 
@@ -13350,19 +13312,19 @@ Limited by the space available
 
 Yearly output: **5.7 lakh units**
 
-Cost before GST: **Rs 1.4 crore**
+Estimated cost: **Rs 1.4 crore**
 
 Saving in year one: **Rs 42 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Both routes give the same size, because the roof is the limit. A factory that runs every day wastes almost nothing, so the net meter adds very little. Without it you may also use modules without List-II cells.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=pharma-chemicals)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -13555,7 +13517,7 @@ Limited by the sanctioned load
 
 Yearly output: **5.7 lakh units**
 
-Cost before GST: **Rs 1.4 crore**
+Estimated cost: **Rs 1.4 crore**
 
 Saving in year one: **Rs 45 lakh**
 
@@ -13573,19 +13535,19 @@ Limited by the daytime load
 
 Yearly output: **4.1 lakh units**
 
-Cost before GST: **Rs 99 lakh**
+Estimated cost: **Rs 99 lakh**
 
 Saving in year one: **Rs 28 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Both plants pay back in under four years. Net metering gives nearly half of the unit's yearly power, against under a third without export.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=paper-printing-packaging)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -13776,7 +13738,7 @@ Limited by the sanctioned load
 
 Yearly output: **94,000 units**
 
-Cost before GST: **Rs 22 lakh**
+Estimated cost: **Rs 22 lakh**
 
 Saving in year one: **Rs 8 lakh**
 
@@ -13794,19 +13756,19 @@ Limited by the daytime load
 
 Yearly output: **77,000 units**
 
-Cost before GST: **Rs 18 lakh**
+Estimated cost: **Rs 18 lakh**
 
 Saving in year one: **Rs 5.6 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
-**What this shows.** At 75 kWp the net-metered plant covers about two thirds of the year's units and pays back in about three years. A small plant can cost more per watt than a large one, so treat our price as a starting point.
+**What this shows.** At 75 kWp the net-metered plant covers about two thirds of the year's units and pays back in about three years. A small plant can cost more for its size than a large one, so treat the cost as a starting point.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=msme-factories)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -14001,7 +13963,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.3 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 49 lakh**
 
@@ -14019,19 +13981,19 @@ Limited by the daytime load
 
 Yearly output: **10.4 lakh units**
 
-Cost before GST: **Rs 2.5 crore**
+Estimated cost: **Rs 2.5 crore**
 
 Saving in year one: **Rs 69 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The cap makes the choice here. Without export the plant can be about 65% larger and save roughly Rs 20 lakh more a year.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=food-beverage-fmcg)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -14218,7 +14180,7 @@ Limited by the sanctioned load
 
 Yearly output: **3.8 lakh units**
 
-Cost before GST: **Rs 90 lakh**
+Estimated cost: **Rs 90 lakh**
 
 Saving in year one: **Rs 29 lakh**
 
@@ -14236,19 +14198,19 @@ Limited by the daytime load
 
 Yearly output: **2.9 lakh units**
 
-Cost before GST: **Rs 70 lakh**
+Estimated cost: **Rs 70 lakh**
 
 Saving in year one: **Rs 17 lakh**
 
 Simple payback: **About 4.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Net metering is clearly better here, because the mill stands idle for eight or nine days a month. For a seasonal mill we run the same sums month by month.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=rice-flour-oil-sugar-mills)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -14437,7 +14399,7 @@ Limited by the sanctioned load
 
 Yearly output: **3.1 lakh units**
 
-Cost before GST: **Rs 75 lakh**
+Estimated cost: **Rs 75 lakh**
 
 Saving in year one: **Rs 25 lakh**
 
@@ -14455,19 +14417,19 @@ Limited by the daytime load
 
 Yearly output: **1.3 lakh units**
 
-Cost before GST: **Rs 32 lakh**
+Estimated cost: **Rs 32 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The net-metered plant saves more than twice as much each year. Both pay back in about three years. Which is better depends on how much you want to invest.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=cold-storage)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -14659,7 +14621,7 @@ Limited by the sanctioned load
 
 Yearly output: **5.7 lakh units**
 
-Cost before GST: **Rs 1.4 crore**
+Estimated cost: **Rs 1.4 crore**
 
 Saving in year one: **Rs 44 lakh**
 
@@ -14677,19 +14639,19 @@ Limited by the daytime load
 
 Yearly output: **3.3 lakh units**
 
-Cost before GST: **Rs 80 lakh**
+Estimated cost: **Rs 80 lakh**
 
 Saving in year one: **Rs 26 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Shifting ice-making into the day raises the daytime load, so the no-export plant could be larger than shown. We size that from your compressor log.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=dairies)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -14878,7 +14840,7 @@ Limited by the sanctioned load
 
 Yearly output: **63,000 units**
 
-Cost before GST: **Rs 15 lakh**
+Estimated cost: **Rs 15 lakh**
 
 Saving in year one: **Rs 4.7 lakh**
 
@@ -14896,19 +14858,19 @@ Limited by the daytime load
 
 Yearly output: **18,000 units**
 
-Cost before GST: **Rs 4.2 lakh**
+Estimated cost: **Rs 4.2 lakh**
 
 Saving in year one: **Rs 1.3 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Without a net meter, only a small plant makes sense, because the load is small at any one moment. With one, solar can cover about two thirds of the year's units.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=farms-agriculture)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -15100,7 +15062,7 @@ Limited by the sanctioned load
 
 Yearly output: **1.3 lakh units**
 
-Cost before GST: **Rs 30 lakh**
+Estimated cost: **Rs 30 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
@@ -15118,19 +15080,19 @@ Limited by the daytime load
 
 Yearly output: **53,000 units**
 
-Cost before GST: **Rs 13 lakh**
+Estimated cost: **Rs 13 lakh**
 
 Saving in year one: **Rs 4.7 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The meter, not the roof, limits this plant. Add forklift and van charging and the numbers change quickly, so we size for the fleet you expect in three years.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=warehouses-logistics)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -15317,7 +15279,7 @@ Limited by the space available
 
 Yearly output: **3.1 lakh units**
 
-Cost before GST: **Rs 75 lakh**
+Estimated cost: **Rs 75 lakh**
 
 Saving in year one: **Rs 30 lakh**
 
@@ -15335,19 +15297,19 @@ Limited by the space available
 
 Yearly output: **3.1 lakh units**
 
-Cost before GST: **Rs 75 lakh**
+Estimated cost: **Rs 75 lakh**
 
 Saving in year one: **Rs 22 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Both plants are the same size, but the net-metered one saves about Rs 8 lakh more each year, because weekend output is not lost.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=offices-malls-retail)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -15535,7 +15497,7 @@ Limited by the space available
 
 Yearly output: **1.5 lakh units**
 
-Cost before GST: **Rs 36 lakh**
+Estimated cost: **Rs 36 lakh**
 
 Saving in year one: **Rs 14 lakh**
 
@@ -15553,19 +15515,19 @@ Limited by the space available
 
 Yearly output: **1.5 lakh units**
 
-Cost before GST: **Rs 36 lakh**
+Estimated cost: **Rs 36 lakh**
 
 Saving in year one: **Rs 14 lakh**
 
 Simple payback: **About 2.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** A hotel that never closes gains little from a net meter at this size. The simpler plant without export saves nearly the same and pays back just as fast.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=hotels-resorts)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -15751,7 +15713,7 @@ Limited by the sanctioned load
 
 Yearly output: **38,000 units**
 
-Cost before GST: **Rs 9 lakh**
+Estimated cost: **Rs 9 lakh**
 
 Saving in year one: **Rs 3.6 lakh**
 
@@ -15769,19 +15731,19 @@ Limited by the daytime load
 
 Yearly output: **9,000 units**
 
-Cost before GST: **Rs 2.1 lakh**
+Estimated cost: **Rs 2.1 lakh**
 
 Saving in year one: **Rs 82,000**
 
 Simple payback: **About 2.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Get the net meter. It turns a very small plant into one that covers about 70% of the year's units.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=petrol-pumps-ev-charging)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -15966,7 +15928,7 @@ Limited by the space available
 
 Yearly output: **7.5 lakh units**
 
-Cost before GST: **Rs 1.8 crore**
+Estimated cost: **Rs 1.8 crore**
 
 Saving in year one: **Rs 60 lakh**
 
@@ -15984,19 +15946,19 @@ Limited by the space available
 
 Yearly output: **7.5 lakh units**
 
-Cost before GST: **Rs 1.8 crore**
+Estimated cost: **Rs 1.8 crore**
 
 Saving in year one: **Rs 59 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Skip the net meter: nothing will ever be exported. Then put the main effort into the off-site contract.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=data-centres-telecom)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -16183,7 +16145,7 @@ Limited by the space available
 
 Yearly output: **1.0 lakh units**
 
-Cost before GST: **Rs 24 lakh**
+Estimated cost: **Rs 24 lakh**
 
 Saving in year one: **Rs 8 lakh**
 
@@ -16201,19 +16163,19 @@ Limited by the daytime load
 
 Yearly output: **24,000 units**
 
-Cost before GST: **Rs 5.7 lakh**
+Estimated cost: **Rs 5.7 lakh**
 
 Saving in year one: **Rs 1.9 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** These figures leave out any subsidy. With the housing-society support described below, the payback is much shorter, if applications reopen.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=housing-societies)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -16407,7 +16369,7 @@ Limited by the space available
 
 Yearly output: **2.8 lakh units**
 
-Cost before GST: **Rs 66 lakh**
+Estimated cost: **Rs 66 lakh**
 
 Saving in year one: **Rs 23 lakh**
 
@@ -16425,19 +16387,19 @@ Limited by the daytime load
 
 Yearly output: **2.7 lakh units**
 
-Cost before GST: **Rs 64 lakh**
+Estimated cost: **Rs 64 lakh**
 
 Saving in year one: **Rs 22 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The two routes come out almost the same size, because a hospital has no idle days to export. The plant without export needs no net meter and pays back just as fast.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=hospitals)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -16628,7 +16590,7 @@ Limited by the sanctioned load
 
 Yearly output: **1.3 lakh units**
 
-Cost before GST: **Rs 30 lakh**
+Estimated cost: **Rs 30 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
@@ -16646,19 +16608,19 @@ Limited by the daytime load
 
 Yearly output: **99,000 units**
 
-Cost before GST: **Rs 24 lakh**
+Estimated cost: **Rs 24 lakh**
 
 Saving in year one: **Rs 5.9 lakh**
 
 Simple payback: **About 4.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Few buildings gain more from a net meter than a school. Without it the payback is about a year and a half longer, and that is before counting the summer break.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=schools-universities)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -16850,7 +16812,7 @@ Limited by the space available
 
 Yearly output: **1.5 lakh units**
 
-Cost before GST: **Rs 36 lakh**
+Estimated cost: **Rs 36 lakh**
 
 Saving in year one: **Rs 13 lakh**
 
@@ -16868,19 +16830,19 @@ Limited by the space available
 
 Yearly output: **1.5 lakh units**
 
-Cost before GST: **Rs 36 lakh**
+Estimated cost: **Rs 36 lakh**
 
 Saving in year one: **Rs 9.3 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Take the net meter. A public plant needs approved cells either way, so leaving it out saves nothing and loses every weekend.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=government-psu-defence)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -17062,7 +17024,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.6 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 1 crore**
 
@@ -17080,19 +17042,19 @@ Limited by the daytime load
 
 Yearly output: **12.4 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 85 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Both routes give about 1 MWp. A public owner needs approved cells either way, so the net meter wins: the weekly off is credited instead of lost.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=airports-railways-ports)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -17281,7 +17243,7 @@ Limited by the sanctioned load
 
 Yearly output: **1.0 lakh units**
 
-Cost before GST: **Rs 24 lakh**
+Estimated cost: **Rs 24 lakh**
 
 Saving in year one: **Rs 8.5 lakh**
 
@@ -17299,19 +17261,19 @@ Limited by the daytime load
 
 Yearly output: **35,000 units**
 
-Cost before GST: **Rs 8.4 lakh**
+Estimated cost: **Rs 8.4 lakh**
 
 Saving in year one: **Rs 2.9 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** With a net meter, one roof can cover most of the year. Without it the plant shrinks to about a third of that size.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=temples-trusts)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -17504,7 +17466,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.3 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 47 lakh**
 
@@ -17522,19 +17484,19 @@ Limited by the daytime load
 
 Yearly output: **7.2 lakh units**
 
-Cost before GST: **Rs 1.7 crore**
+Estimated cost: **Rs 1.7 crore**
 
 Saving in year one: **Rs 53 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Here the plant without export is the larger one, because the pumps run every day. Shift more pumping into solar hours and it can grow further.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=water-utilities)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -17967,7 +17929,7 @@ Limited by the sanctioned load
 
 Yearly output: **4.5 lakh units**
 
-Cost before GST: **Rs 1.2 crore**
+Estimated cost: **Rs 1.2 crore**
 
 Saving in year one: **Rs 34 lakh**
 
@@ -17985,19 +17947,19 @@ Limited by the daytime load
 
 Yearly output: **3.5 lakh units**
 
-Cost before GST: **Rs 92 lakh**
+Estimated cost: **Rs 92 lakh**
 
 Saving in year one: **Rs 22 lakh**
 
 Simple payback: **About 4.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Assam gets less sun than the plains, so payback is most of a year longer than in our Haryana example. The plant without export costs about a quarter less and does not depend on how the net-metering question is settled.
 
 How we worked it out
 
-The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=assam)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -18215,7 +18177,7 @@ Limited by the space available
 
 Yearly output: **10.0 lakh units**
 
-Cost before GST: **Rs 2.5 crore**
+Estimated cost: **Rs 2.5 crore**
 
 Saving in year one: **Rs 75 lakh**
 
@@ -18233,19 +18195,19 @@ Limited by the daytime load
 
 Yearly output: **6.0 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 38 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Here the roof sets the size, so a net meter is worth having. It lets the same shed supply over half the year's units instead of a little over a quarter. Check the size limit first: it decides whether this plant is allowed.
 
 How we worked it out
 
-The yield model gives Kolkata 1,417 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,204 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Kolkata 1,417 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,204 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=west-bengal)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -18451,7 +18413,7 @@ Limited by the sanctioned load
 
 Yearly output: **6.5 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 49 lakh**
 
@@ -18469,19 +18431,19 @@ Limited by the daytime load
 
 Yearly output: **3.9 lakh units**
 
-Cost before GST: **Rs 89 lakh**
+Estimated cost: **Rs 89 lakh**
 
 Saving in year one: **Rs 25 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** At 500 kWp this plant fits both today's rules and the draft. A bigger mill that was counting on 1 MW should settle the limit before it orders anything.
 
 How we worked it out
 
-The yield model gives Patna 1,531 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,301 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Patna 1,531 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,301 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=bihar)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -18684,7 +18646,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.8 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 83 lakh**
 
@@ -18702,19 +18664,19 @@ Limited by the daytime load
 
 Yearly output: **8.5 lakh units**
 
-Cost before GST: **Rs 2 crore**
+Estimated cost: **Rs 2 crore**
 
 Saving in year one: **Rs 47 lakh**
 
 Simple payback: **About 4.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** At Rs 6.50 a unit payback is slower than where power costs more. The one-megawatt limit holds the larger plant back, which is why the wording of the latest amendment matters.
 
 How we worked it out
 
-The yield model gives Ranchi 1,508 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,282 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Ranchi 1,508 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,282 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=jharkhand)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -18918,7 +18880,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.1 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 40 lakh**
 
@@ -18936,19 +18898,19 @@ Limited by the daytime load
 
 Yearly output: **5.4 lakh units**
 
-Cost before GST: **Rs 1.3 crore**
+Estimated cost: **Rs 1.3 crore**
 
 Saving in year one: **Rs 35 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** With a round-the-clock load the plant hardly ever exports. The version without a net meter is almost as big, pays back just as fast and does not wait for the new rules.
 
 How we worked it out
 
-The yield model gives Bhubaneswar 1,436 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,221 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Bhubaneswar 1,436 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,221 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=odisha)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -19150,7 +19112,7 @@ Limited by the space available
 
 Yearly output: **1.4 lakh units**
 
-Cost before GST: **Rs 36 lakh**
+Estimated cost: **Rs 36 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
@@ -19168,19 +19130,19 @@ Limited by the daytime load
 
 Yearly output: **60,000 units**
 
-Cost before GST: **Rs 16 lakh**
+Estimated cost: **Rs 16 lakh**
 
 Saving in year one: **Rs 4.7 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** In Meghalaya the net-metered plant would also need a battery, which is not in these sums. That tips the balance towards the smaller plant that never exports. Hill roads and a small plant can take the price above our estimate.
 
 How we worked it out
 
-The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=north-east-india)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -19387,7 +19349,7 @@ Limited by the sanctioned load
 
 Yearly output: **6.9 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 55 lakh**
 
@@ -19405,19 +19367,19 @@ Limited by the daytime load
 
 Yearly output: **5.6 lakh units**
 
-Cost before GST: **Rs 1.2 crore**
+Estimated cost: **Rs 1.2 crore**
 
 Saving in year one: **Rs 38 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** A day-shift factory is the best case for solar. Even without sending a unit to the grid, the plant covers half the year's power. The sanctioned load, not the roof, limits the larger one.
 
 How we worked it out
 
-The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=uttar-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -19622,7 +19584,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **13.3 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 86 lakh**
 
@@ -19640,19 +19602,19 @@ Limited by the daytime load
 
 Yearly output: **7.0 lakh units**
 
-Cost before GST: **Rs 1.6 crore**
+Estimated cost: **Rs 1.6 crore**
 
 Saving in year one: **Rs 45 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The cap decides the larger plant, although the roof could carry twice as much. The plant without a net meter covers about a fifth of the year's units. Both pay back in under four years.
 
 How we worked it out
 
-The yield model gives Dehradun 1,561 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,327 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Dehradun 1,561 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,327 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=uttarakhand)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -19855,7 +19817,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.9 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 52 lakh**
 
@@ -19873,19 +19835,19 @@ Limited by the daytime load
 
 Yearly output: **9.1 lakh units**
 
-Cost before GST: **Rs 2 crore**
+Estimated cost: **Rs 2 crore**
 
 Saving in year one: **Rs 58 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Here the plant without a net meter comes out larger. Once your average daytime load passes about 400 kW, Haryana's cap stops helping and a behind-the-meter plant does more.
 
 How we worked it out
 
-The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=haryana)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -20094,7 +20056,7 @@ Limited by the space available
 
 Yearly output: **2.1 lakh units**
 
-Cost before GST: **Rs 45 lakh**
+Estimated cost: **Rs 45 lakh**
 
 Saving in year one: **Rs 21 lakh**
 
@@ -20112,19 +20074,19 @@ Limited by the space available
 
 Yearly output: **2.1 lakh units**
 
-Cost before GST: **Rs 45 lakh**
+Estimated cost: **Rs 45 lakh**
 
 Saving in year one: **Rs 15 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** High commercial tariffs make a small roof pay fast. The roof fills up long before the load does, so ask about virtual net metering for the rest.
 
 How we worked it out
 
-The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=delhi-ncr)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -20338,7 +20300,7 @@ Limited by the space available
 
 Yearly output: **3.3 lakh units**
 
-Cost before GST: **Rs 72 lakh**
+Estimated cost: **Rs 72 lakh**
 
 Saving in year one: **Rs 25 lakh**
 
@@ -20356,19 +20318,19 @@ Limited by the space available
 
 Yearly output: **3.3 lakh units**
 
-Cost before GST: **Rs 72 lakh**
+Estimated cost: **Rs 72 lakh**
 
 Saving in year one: **Rs 21 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The roof fills up first, so both plants are the same size. The net meter adds about Rs 3.6 lakh a year, the credit for Sundays and holidays. Set that against the dearer modules and the paperwork it brings.
 
 How we worked it out
 
-The yield model gives Ludhiana 1,612 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,370 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Ludhiana 1,612 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,370 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=punjab)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -20574,7 +20536,7 @@ Limited by the sanctioned load
 
 Yearly output: **5.5 lakh units**
 
-Cost before GST: **Rs 1.2 crore**
+Estimated cost: **Rs 1.2 crore**
 
 Saving in year one: **Rs 31 lakh**
 
@@ -20592,19 +20554,19 @@ Limited by the daytime load
 
 Yearly output: **2.8 lakh units**
 
-Cost before GST: **Rs 61 lakh**
+Estimated cost: **Rs 61 lakh**
 
 Saving in year one: **Rs 13 lakh**
 
 Simple payback: **About 5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Himachal's rates are low, so payback takes four to five years. In our Bihar example it is under four. The 80% rule sets the size of the larger plant, not the roof.
 
 How we worked it out
 
-The yield model gives Chandigarh 1,610 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,368 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Chandigarh 1,610 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,368 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=himachal-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -20810,7 +20772,7 @@ Limited by the sanctioned load
 
 Yearly output: **2.1 lakh units**
 
-Cost before GST: **Rs 45 lakh**
+Estimated cost: **Rs 45 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
@@ -20828,19 +20790,19 @@ Limited by the daytime load
 
 Yearly output: **76,000 units**
 
-Cost before GST: **Rs 16 lakh**
+Estimated cost: **Rs 16 lakh**
 
 Saving in year one: **Rs 3.7 lakh**
 
 Simple payback: **About 4.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Solar replaces the cheapest units of the day, so payback takes about four and a half years, longer than in most of our examples. Hill roads can also raise the price. A hotel that runs a diesel generator in power cuts saves more, because those units cost far more.
 
 How we worked it out
 
-The yield model gives Srinagar 1,680 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,428 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Srinagar 1,680 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,428 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=jammu-kashmir-and-ladakh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -21049,7 +21011,7 @@ Limited by the units you use
 
 Yearly output: **10.8 lakh units**
 
-Cost before GST: **Rs 2.3 crore**
+Estimated cost: **Rs 2.3 crore**
 
 Saving in year one: **Rs 81 lakh**
 
@@ -21067,19 +21029,19 @@ Limited by the daytime load
 
 Yearly output: **7.1 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 46 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** With no ceiling at the sanctioned load, the net-metered plant can be sized to the whole year's units. Few other states allow that, so if you own sites in several, look at this one first.
 
 How we worked it out
 
-The yield model gives Jaipur 1,640 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,394 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Jaipur 1,640 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,394 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=rajasthan)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -21292,7 +21254,7 @@ Limited by the sanctioned load
 
 Yearly output: **4.7 lakh units**
 
-Cost before GST: **Rs 1.1 crore**
+Estimated cost: **Rs 1.1 crore**
 
 Saving in year one: **Rs 35 lakh**
 
@@ -21310,19 +21272,19 @@ Limited by the daytime load
 
 Yearly output: **4.1 lakh units**
 
-Cost before GST: **Rs 92 lakh**
+Estimated cost: **Rs 92 lakh**
 
 Saving in year one: **Rs 26 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The plant stays within the contracted demand, so the storage rule does not apply. With one shift, even the smaller plant covers half the year's units.
 
 How we worked it out
 
-The yield model gives Ahmedabad 1,580 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,343 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Ahmedabad 1,580 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,343 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=gujarat)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -21538,7 +21500,7 @@ Limited by the sanctioned load
 
 Yearly output: **25.7 lakh units**
 
-Cost before GST: **Rs 6 crore**
+Estimated cost: **Rs 6 crore**
 
 Saving in year one: **Rs 2.2 crore**
 
@@ -21556,19 +21518,19 @@ Limited by the daytime load
 
 Yearly output: **17.0 lakh units**
 
-Cost before GST: **Rs 4 crore**
+Estimated cost: **Rs 4 crore**
 
 Saving in year one: **Rs 1.2 crore**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** In solar hours this plant uses about 2.2 lakh units a month and makes about 2.1 lakh, so the same-hours rule hardly touches it. A bigger plant would start giving units away. If your daytime rate is lower than Rs 8.50, use that figure instead.
 
 How we worked it out
 
-The yield model gives Pune 1,514 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,287 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Pune 1,514 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,287 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=maharashtra)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -21778,7 +21740,7 @@ Limited by the space available
 
 Yearly output: **2.6 lakh units**
 
-Cost before GST: **Rs 60 lakh**
+Estimated cost: **Rs 60 lakh**
 
 Saving in year one: **Rs 16 lakh**
 
@@ -21796,19 +21758,19 @@ Limited by the daytime load
 
 Yearly output: **1.4 lakh units**
 
-Cost before GST: **Rs 32 lakh**
+Estimated cost: **Rs 32 lakh**
 
 Saving in year one: **Rs 8.1 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The terrace is the limit, because rows on a flat roof need space between them. The smaller plant uses all its power on the spot and pays back in the same time, about four years. A carport over the parking could add to either.
 
 How we worked it out
 
-The yield model gives Mumbai 1,525 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,296 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Goa, so we took Mumbai, the nearest one on the coast. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Mumbai 1,525 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,296 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Goa, so we took Mumbai, the nearest one on the coast. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=goa)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -22014,7 +21976,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.6 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 53 lakh**
 
@@ -22032,19 +21994,19 @@ Limited by the daytime load
 
 Yearly output: **5.8 lakh units**
 
-Cost before GST: **Rs 1.3 crore**
+Estimated cost: **Rs 1.3 crore**
 
 Saving in year one: **Rs 46 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Running all day and night, this plant uses every solar unit as it is made. A net meter adds little. Without one you may also use modules without listed cells, which usually cost less.
 
 How we worked it out
 
-The yield model gives Indore 1,553 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,320 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Indore 1,553 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,320 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=madhya-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -22246,7 +22208,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.4 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 45 lakh**
 
@@ -22264,19 +22226,19 @@ Limited by the daytime load
 
 Yearly output: **21.1 lakh units**
 
-Cost before GST: **Rs 5 crore**
+Estimated cost: **Rs 5 crore**
 
 Saving in year one: **Rs 1.3 crore**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The cap stops at 500 kWp, but the mill's own daytime load could take more than three times that. A plant that never exports nearly fills the roof and covers close to a third of the year's units.
 
 How we worked it out
 
-The yield model gives Nagpur 1,504 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,278 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Chhattisgarh, so we used Nagpur. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Nagpur 1,504 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,278 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Chhattisgarh, so we used Nagpur. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=chhattisgarh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -22414,10 +22376,6 @@ What exports earn
 
 Tariffs are fixed from 25 August 2026 to 30 June 2029. For plants without listed Indian cells the published rate is Rs 2.34 a unit. Group and virtual net metering earn 75% of the rate.
 
-Cost check
-
-The regulator worked with Rs 27,090 per kW for ordinary modules and Rs 36,015 for modules with listed Indian cells. A quotation well above that should explain itself.
-
 On Site
 
 ## What We Plan For in Karnataka
@@ -22477,7 +22435,7 @@ Limited by the space available
 
 Yearly output: **3.2 lakh units**
 
-Cost before GST: **Rs 75 lakh**
+Estimated cost: **Rs 75 lakh**
 
 Saving in year one: **Rs 26 lakh**
 
@@ -22495,19 +22453,19 @@ Limited by the daytime load
 
 Yearly output: **2.7 lakh units**
 
-Cost before GST: **Rs 64 lakh**
+Estimated cost: **Rs 64 lakh**
 
 Saving in year one: **Rs 18 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** A small shop with one shift and a clear roof is close to the ideal case. With a net meter the roof supplies two thirds of the year's units.
 
 How we worked it out
 
-The yield model gives Bengaluru 1,519 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,291 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Bengaluru 1,519 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,291 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=karnataka)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -22720,7 +22678,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.4 lakh units**
 
-Cost before GST: **Rs 3 crore**
+Estimated cost: **Rs 3 crore**
 
 Saving in year one: **Rs 93 lakh**
 
@@ -22738,19 +22696,19 @@ Limited by the daytime load
 
 Yearly output: **17.6 lakh units**
 
-Cost before GST: **Rs 4.2 crore**
+Estimated cost: **Rs 4.2 crore**
 
 Saving in year one: **Rs 1.3 crore**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The mill uses every unit the moment it is made, so the feed-in rate hardly matters. What does matter is the network charge. Ask TNPDCL how it applies to each of the two.
 
 How we worked it out
 
-The yield model gives Coimbatore 1,463 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,244 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Coimbatore 1,463 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,244 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=tamil-nadu)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -22954,7 +22912,7 @@ Limited by the space available
 
 Yearly output: **5.1 lakh units**
 
-Cost before GST: **Rs 1.2 crore**
+Estimated cost: **Rs 1.2 crore**
 
 Saving in year one: **Rs 39 lakh**
 
@@ -22972,19 +22930,19 @@ Limited by the daytime load
 
 Yearly output: **3.4 lakh units**
 
-Cost before GST: **Rs 80 lakh**
+Estimated cost: **Rs 80 lakh**
 
 Saving in year one: **Rs 26 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The flat roof is the limit. Filling it takes a net meter, because the plant can outrun the load around noon. Both plants pay back in a little over three years.
 
 How we worked it out
 
-The yield model gives Hyderabad 1,508 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,282 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Hyderabad 1,508 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,282 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=telangana)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -23187,7 +23145,7 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.3 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 44 lakh**
 
@@ -23205,19 +23163,19 @@ Limited by the daytime load
 
 Yearly output: **4.0 lakh units**
 
-Cost before GST: **Rs 95 lakh**
+Estimated cost: **Rs 95 lakh**
 
 Saving in year one: **Rs 28 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The cap sets the larger plant. The smaller one covers less but pays back just as fast, and it never waits for a metering approval above the limit.
 
 How we worked it out
 
-The yield model gives Chennai 1,494 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,270 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Andhra Pradesh, so we used Chennai. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Chennai 1,494 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,270 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Andhra Pradesh, so we used Chennai. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=andhra-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -23418,7 +23376,7 @@ Limited by the space available
 
 Yearly output: **2.9 lakh units**
 
-Cost before GST: **Rs 75 lakh**
+Estimated cost: **Rs 75 lakh**
 
 Saving in year one: **Rs 22 lakh**
 
@@ -23436,19 +23394,19 @@ Limited by the daytime load
 
 Yearly output: **1.4 lakh units**
 
-Cost before GST: **Rs 37 lakh**
+Estimated cost: **Rs 37 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Start with the smaller plant. It needs no export credit, costs half as much and pays back just as fast. Leave the wiring and the space ready for the rest of the roof.
 
 How we worked it out
 
-The yield table has no city in Kerala, so we used 4.0 sun hours a day, the cautious setting in our calculator. That is about 1,168 units a year for each kWp. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield table has no city in Kerala, so we used 4.0 sun hours a day, the cautious setting in our calculator. That is about 1,168 units a year for each kWp. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=kerala)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -23647,7 +23605,7 @@ Limited by the space available
 
 Yearly output: **2.1 lakh units**
 
-Cost before GST: **Rs 45 lakh**
+Estimated cost: **Rs 45 lakh**
 
 Saving in year one: **Rs 14 lakh**
 
@@ -23665,19 +23623,19 @@ Limited by the daytime load
 
 Yearly output: **1.8 lakh units**
 
-Cost before GST: **Rs 40 lakh**
+Estimated cost: **Rs 40 lakh**
 
 Saving in year one: **Rs 9.8 lakh**
 
 Simple payback: **About 4.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Both plants are close in size. The net-metered one pays back in about three and a half years, the other in a little over four. The net meter earns its keep on Sundays, when an empty office would waste what the roof makes.
 
 How we worked it out
 
-The yield model gives Chandigarh 1,610 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,368 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Chandigarh 1,610 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,368 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=union-territories)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

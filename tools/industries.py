@@ -566,7 +566,7 @@ dict(
           ("Sheet condition", "If the sheets have five years left, change them now. Taking a plant down to replace a roof costs far more.")],
     example=dict(who="A small workshop on one shift", text="It buys 12,000 units a month at Rs 8.50 and works 26 days. It has 700 square metres of roof and a 75 kW sanctioned load.",
                  fit=dict(units_month=12000, tariff=8.5, pattern="day", days=26, area_m2=700, load_kw=75, cap_kw=500),
-                 take="At 75 kWp the net-metered plant covers about two thirds of the year's units and pays back in about three years. A small plant can cost more per watt than a large one, so treat our price as a starting point."),
+                 take="At 75 kWp the net-metered plant covers about two thirds of the year's units and pays back in about three years. A small plant can cost more for its size than a large one, so treat the cost as a starting point."),
     rules=[("Papers a bank asks for", "Usually two years of accounts, twelve power bills, Udyam registration, a roof drawing, a quotation naming the module and inverter makes, and the DISCOM's feasibility letter."),
            ("Electrical inspector", "Each state sets its own size limit for inspection. Small plants are often covered by self-certification."),
            ("Cells and modules", "A net-metered plant commissioned after 31 December 2026 needs modules with List-II cells. Ask the seller for the model number and check it on the list.")],

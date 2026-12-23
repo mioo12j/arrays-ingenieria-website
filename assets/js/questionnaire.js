@@ -2,7 +2,8 @@
    Six short steps, then a result worked out here in the browser: two plant sizes, what limits them, what is ready, the rules
    that apply and the papers to collect. Nothing is sent unless the visitor fills in the form under the result and presses Send.
    Every planning figure, state limit and sector rule comes from the JSON block in the page (tools/questionnaire.py writes it).
-   The sums are fit() in tools/solar_data.py, line for line. Without JavaScript every question shows and the form posts normally. */
+   The sums are fit() in tools/solar_data.py, line for line. The visitor never sees a cost or a payback: those go only into the
+   email to the company. Without JavaScript every question shows and the form posts normally. */
 (function () {
   "use strict";
   const form = document.getElementById("qzForm");
@@ -222,7 +223,7 @@
       out.push("Both plants come out the same size, so a net meter adds " + (a.days >= 30 ? "little here." : "only credit for the days you are closed."));
       out.push("The plant behind the meter needs no export approval.");
     }
-    if (a.state === "Meghalaya" && nm.size > 10) out.push("Meghalaya also asks for a battery with the larger plant. Its cost is not in these sums.");
+    if (a.state === "Meghalaya" && nm.size > 10) out.push("Meghalaya also asks for a battery with the larger plant.");
     if (a.state === "Tamil Nadu") out.push("Tamil Nadu's network charge is not in these sums.");
     return out.join(" ");
   }
@@ -289,7 +290,7 @@
     $(".ex-share b", c).textContent = share + "%";
     $(".ex-meter span", c).style.width = Math.max(share, 1) + "%";
     const none = "–";
-    [units(p.gen), rs(p.cost), rs(p.saving), years(p.payback)].forEach((t, i) => { $$(".spec b", c)[i].textContent = p.size ? t : none; });
+    [units(p.gen), rs(p.saving)].forEach((t, i) => { $$(".spec b", c)[i].textContent = p.size ? t : none; });
     return c;
   }
 
@@ -332,7 +333,7 @@
   function asText(rep) {
     const a = rep.a, out = ["Solar questionnaire, Arrays Ingenieria", rep.title, basis(a), ""];
     if (rep.plants) {
-      PLANTS.forEach(([k, t]) => { const p = rep.plants[k]; out.push(t + ": " + (p.size ? num(p.size) : "under 1") + " kWp, limited by " + LIMIT[p.limit] + ". " + units(p.gen) + " a year, " + rs(p.cost) + " before GST, saving " + rs(p.saving) + " in year one, payback " + years(p.payback).toLowerCase() + "."); });
+      PLANTS.forEach(([k, t]) => { const p = rep.plants[k]; out.push(t + ": " + (p.size ? num(p.size) : "under 1") + " kWp, limited by " + LIMIT[p.limit] + ". " + units(p.gen) + " a year, saving " + rs(p.saving) + " in year one."); });
       out.push("", rep.take, "");
     }
     rep.checks.forEach((c) => out.push(WORD[c.state].toUpperCase() + " " + c.title + ": " + c.text));
@@ -343,6 +344,10 @@
     out.push("", "For planning only. " + location.origin + location.pathname);
     return out.join("\n");
   }
+
+  /* the lump sum, for the company only */
+  const forUs = (rep) => rep.plants ? PLANTS.map(([k, t]) => { const p = rep.plants[k]; return t + ": " + (p.size ? "about " + rs(p.cost) + " before GST, payback " + years(p.payback).toLowerCase() : "too small"); }).join(". ") +
+    ". For us only: the customer was not shown a cost." : "";
 
   /* ---- steps ---- */
   form.classList.add("is-stepped", "is-live");
@@ -492,6 +497,7 @@
     const bad = $$("input, textarea", send).find((i) => !i.checkValidity());
     if (bad) { bad.reportValidity(); bad.focus(); return; }
     $('input[name="result"]').value = asText(report);
+    $('input[name="estimate_cost"]').value = forUs(report);
     const who = field("company").value.trim() || field("name").value.trim();
     $('input[name="_subject"]').value = "Solar questionnaire: " + who + ", " + report.a.sectorName + ", " + report.a.state;
     const btn = $('button[type="submit"]');

@@ -35,7 +35,7 @@ Arrays Ingenieria delivers CAPEX plants end to end. We are an **installation, EP
 
 ### What it costs
 
-We plan at **Rs 30 per watt** before GST: Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. We study your power bills and visit first, then send one written price for the whole job. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 ### Why businesses choose CAPEX
 

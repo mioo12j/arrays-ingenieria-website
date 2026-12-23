@@ -138,7 +138,7 @@ Limited by the sanctioned load
 
 Yearly output: **6.9 lakh units**
 
-Cost before GST: **Rs 1.5 crore**
+Estimated cost: **Rs 1.5 crore**
 
 Saving in year one: **Rs 55 lakh**
 
@@ -156,19 +156,19 @@ Limited by the daytime load
 
 Yearly output: **5.6 lakh units**
 
-Cost before GST: **Rs 1.2 crore**
+Estimated cost: **Rs 1.2 crore**
 
 Saving in year one: **Rs 38 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** A day-shift factory is the best case for solar. Even without sending a unit to the grid, the plant covers half the year's power. The sanctioned load, not the roof, limits the larger one.
 
 How we worked it out
 
-The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=uttar-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

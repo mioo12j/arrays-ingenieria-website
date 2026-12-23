@@ -137,7 +137,7 @@ Limited by the space available
 
 Yearly output: **2.9 lakh units**
 
-Cost before GST: **Rs 75 lakh**
+Estimated cost: **Rs 75 lakh**
 
 Saving in year one: **Rs 22 lakh**
 
@@ -155,19 +155,19 @@ Limited by the daytime load
 
 Yearly output: **1.4 lakh units**
 
-Cost before GST: **Rs 37 lakh**
+Estimated cost: **Rs 37 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
 Simple payback: **About 3.5 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Start with the smaller plant. It needs no export credit, costs half as much and pays back just as fast. Leave the wiring and the space ready for the rest of the roof.
 
 How we worked it out
 
-The yield table has no city in Kerala, so we used 4.0 sun hours a day, the cautious setting in our calculator. That is about 1,168 units a year for each kWp. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield table has no city in Kerala, so we used 4.0 sun hours a day, the cautious setting in our calculator. That is about 1,168 units a year for each kWp. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=kerala)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

@@ -100,7 +100,7 @@
 
     const note = $("rAssume");
     if (note) note.textContent = (r.capped ? "The smallest practical system is 1 kWp; output beyond your own use is not counted as savings. " : "") + window.SolarModel.assumptions;
-    $("rPrice").textContent = window.SolarModel.priceNote(isRes);
+    $("rPrice").textContent = window.SolarModel.priceNote;
     $("calcResults").hidden = false;
     const q = $("calcQuote");
     if (q) q.href = quoteUrl;
@@ -197,7 +197,7 @@
 
     // breakdown table
     font(12, "bold"); t(C.ink); doc.text("Detailed Breakdown", M, y); y += 12;
-    const rows = [["System size", d.size.toFixed(1) + " kWp", 0], ["Investment at Rs " + window.SolarModel.COST_PER_KW / 1000 + " per watt, before GST", rs(d.cost), 0]];
+    const rows = [["System size", d.size.toFixed(1) + " kWp", 0], ["Estimated investment, before GST", "About " + rsShort(d.cost), 0]];
     if (d.subsidy > 0) rows.push(["PM Surya Ghar subsidy (paused, not included)", rs(d.subsidy), 0]);
     rows.push(["Annual generation", Math.round(d.annualGen).toLocaleString("en-IN") + " kWh", 0],
               ["Monthly savings", rs(d.monthlySave), 0], ["Annual savings", rs(d.annualSave), 0],
@@ -265,7 +265,7 @@
     y += 70;
 
     font(7.5, "italic"); t(C.mut);
-    const disc = window.SolarModel.priceNote(d.isRes) + " " + window.SolarModel.assumptions + " Disclaimer: This is an indicative estimate based on the inputs provided and standard assumptions (generation, tariff, " +
+    const disc = window.SolarModel.priceNote + " " + window.SolarModel.assumptions + " Disclaimer: This is an indicative estimate based on the inputs provided and standard assumptions (generation, tariff, " +
       "component costs and PM Surya Ghar subsidy slabs). Actual system size, cost, subsidy and savings are subject to a detailed site " +
       "survey, shadow analysis, sanctioned load, net-metering policy and final component selection. This document is not a quotation." +
       (d.subsidy > 0 ? " Note on the subsidy: PM Surya Ghar stopped taking new applications on 18 December 2026. Count on it only if your application was accepted, or once new slots are announced. We still take entries from homes at arraysingenieria.com/free-solar-quote." : "");

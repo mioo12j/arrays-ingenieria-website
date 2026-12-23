@@ -1074,8 +1074,7 @@ dict(
     rules=[
         ("Net metering", "Up to 1,000 kW, or your sanctioned load or contract demand. The regulations were notified on 24 August 2026."),
         ("Storage", "The draft asked for a battery with every system above 10 kW. The final rules dropped that."),
-        ("What exports earn", "Tariffs are fixed from 25 August 2026 to 30 June 2029. For plants without listed Indian cells the published rate is Rs 2.34 a unit. Group and virtual net metering earn 75% of the rate."),
-        ("Cost check", "The regulator worked with Rs 27,090 per kW for ordinary modules and Rs 36,015 for modules with listed Indian cells. A quotation well above that should explain itself.")],
+        ("What exports earn", "Tariffs are fixed from 25 August 2026 to 30 June 2029. For plants without listed Indian cells the published rate is Rs 2.34 a unit. Group and virtual net metering earn 75% of the rate.")],
     site=[
         ("Mild wind", "The wind code gives Bengaluru and Mysuru 33 m/s, the lowest in its table. Structures can be lighter, but never thinner than the design says."),
         ("Granite", "Hard rock lies close to the surface across the south. Rock drilling is priced after test pits, not before."),

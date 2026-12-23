@@ -5,7 +5,7 @@ SOLAR_MW   installed solar by state from MNRE's state-wise tables, in MW: ground
            (solar part), off-grid, total. Rows marked "oct" were only available as on 31 October 2026; the others are as on
            30 November 2026. None = the figure was not in the table we could read.
 YIELD      modelled annual yield of a fixed-tilt, unshaded plant in kWh per kWp (PVGIS, as listed by Rayvo by city).
-MODEL      the planning figures, the price per watt among them: the same as at the top of SolarModel in assets/js/components.js
+MODEL      the planning figures, the cost behind the lump sums among them: the same as at the top of SolarModel in assets/js/components.js
            (tools/build.py checks the two).
 fit()      how big a plant fits a site, what it costs and what it saves.
 """
@@ -80,12 +80,12 @@ def state_table(names):
 
 
 # ---- the planning figures, the same as in assets/js/components.js
-# COST_PER_KW is the company's own planning price: Rs 30 per watt before GST, set by the owner on 23 December 2026. Every estimate on the
-# site uses it: the worked examples, the calculator, the quote form, the questionnaire and the cost guide. To change it, change it here and
-# in components.js, build, and read the conclusions ("take") under the examples again.
+# COST_PER_KW is the company's own planning price: Rs 30 per watt before GST, set by the owner on 23 December 2026. It only works out lump
+# sums: in the calculator, in the worked examples and in the enquiry emails to the company. The rate itself is never shown, and visitors who
+# send an enquiry see no cost at all (build.py, check_no_rate). To change it, change it here and in components.js, build, and read the
+# conclusions ("take") under the examples again.
 MODEL = dict(ENERGY_SHARE=0.9, COVERAGE=0.9, PR=0.8, DEGRADATION=0.007, OM_RATE=0.01, MIN_KWP=1, YEARS=25, COST_PER_KW=30000)
 COST_PER_KW = MODEL["COST_PER_KW"]
-PRICE = f"Rs {COST_PER_KW // 1000} per watt"
 
 
 def inr(v):

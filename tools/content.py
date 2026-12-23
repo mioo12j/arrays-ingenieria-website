@@ -6,11 +6,6 @@ Arrays Ingenieria does installation & commissioning (I&C), EPC and civil
 works on a CAPEX basis; it does not manufacture modules or inverters and does
 not offer OPEX/RESCO financing.
 """
-import os
-import sys
-
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import solar_data as SD  # noqa: E402  the price per watt
 
 # ------------------------------------------------------------ projects ----
 # file: page name; photos: [(src, alt)]; docs: [(src, caption)];
@@ -954,8 +949,9 @@ FAQ[1:1] = [
      "under our ISO 45001 system. Foundations, structure, cables and earthing are inspected as they go up, and the plant is tested before "
      "it is switched on."),
     ("How much does a solar plant cost?",
-     f"Our estimate is {SD.PRICE} before GST. That is {SD.inr(100 * SD.COST_PER_KW)} for 100 kWp and {SD.inr(1000 * SD.COST_PER_KW)} for 1 MWp. The final price "
-     "depends on rooftop or ground mount, location, distance and your site, so we survey first and then quote in writing."),
+     "Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. "
+     "Send us a recent power bill: we study your project, visit the site and then send a written quotation. For a rough figure first, use the "
+     "<a href=\"index.html#calculator\">savings calculator</a> on our home page."),
     ("Did Arrays Ingenieria build the Koomber Tea Estate solar plant inaugurated by the Chief Minister of Assam?",
      "Yes. Arrays Ingenieria was the installation partner for the 595 kWp ground-mounted, on-grid solar plant at Koomber Tea Estate, "
      "Cachar, inaugurated by Chief Minister Dr Himanta Biswa Sarma on 1 October 2026. It is part of the 3.11 MW Goodricke Tea Estates "

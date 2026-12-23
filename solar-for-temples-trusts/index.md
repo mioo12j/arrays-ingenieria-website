@@ -99,7 +99,7 @@ Limited by the sanctioned load
 
 Yearly output: **1.0 lakh units**
 
-Cost before GST: **Rs 24 lakh**
+Estimated cost: **Rs 24 lakh**
 
 Saving in year one: **Rs 8.5 lakh**
 
@@ -117,19 +117,19 @@ Limited by the daytime load
 
 Yearly output: **35,000 units**
 
-Cost before GST: **Rs 8.4 lakh**
+Estimated cost: **Rs 8.4 lakh**
 
 Saving in year one: **Rs 2.9 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** With a net meter, one roof can cover most of the year. Without it the plant shrinks to about a third of that size.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=temples-trusts)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

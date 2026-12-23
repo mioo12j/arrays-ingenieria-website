@@ -141,7 +141,7 @@ Limited by the space available
 
 Yearly output: **2.6 lakh units**
 
-Cost before GST: **Rs 60 lakh**
+Estimated cost: **Rs 60 lakh**
 
 Saving in year one: **Rs 16 lakh**
 
@@ -159,19 +159,19 @@ Limited by the daytime load
 
 Yearly output: **1.4 lakh units**
 
-Cost before GST: **Rs 32 lakh**
+Estimated cost: **Rs 32 lakh**
 
 Saving in year one: **Rs 8.1 lakh**
 
 Simple payback: **About 4 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** The terrace is the limit, because rows on a flat roof need space between them. The smaller plant uses all its power on the spot and pays back in the same time, about four years. A carport over the parking could add to either.
 
 How we worked it out
 
-The yield model gives Mumbai 1,525 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,296 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Goa, so we took Mumbai, the nearest one on the coast. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+The yield model gives Mumbai 1,525 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,296 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Goa, so we took Mumbai, the nearest one on the coast. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=goa)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

@@ -169,7 +169,7 @@ document.addEventListener("click", (e) => {
 })();
 
 /* ---------- One solar estimate model, shared by the home calculator and the quote funnel ----------
-   Every assumption is named here and shown to the visitor:
+   The assumptions behind the savings are shown to the visitor. The price per watt is not: it only works out a lump sum (see README):
    - 90% of the bill is treated as energy charges (fixed charges, duty and taxes are not reduced by solar);
    - the plant is sized to cover 90% of those units, so output is used on site and nothing is counted for export;
    - generation = kWp x peak sun-hours x 365 x 0.80 (wiring, inverter, heat and dust losses);
@@ -206,9 +206,10 @@ window.SolarModel = {
              co2: (gen1 * 0.82) / 1000 };
   },
 };
-/* The two notes shown with every estimate: the price, and the rest of the assumptions. */
-window.SolarModel.priceNote = (home) => "Based on Rs " + window.SolarModel.COST_PER_KW / 1000 + " per watt before GST. The final price depends on rooftop or " +
-  "ground mount, location, distance and your site" + (home ? ", and a small home plant usually costs more per watt." : ".");
+/* The notes shown with an estimate: about the investment (calculator only), the size and savings (quote form), and all the assumptions (calculator). */
+window.SolarModel.priceNote = "The investment is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site.";
+window.SolarModel.sizing = "Assumes 90% of your bill is energy charges, a plant sized to cover 90% of those units and 80% system " +
+  "efficiency. Only units you would otherwise buy are counted; export and fixed charges are not included.";
 window.SolarModel.assumptions = "Assumes 90% of your bill is energy charges, a plant sized to cover 90% of those units, 80% system " +
   "efficiency, 0.7% yearly module degradation, O&M at 1% of plant cost a year and a flat tariff. Only units you would " +
   "otherwise buy are counted; export, fixed charges, financing and taxes are not included.";

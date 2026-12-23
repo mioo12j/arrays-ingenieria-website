@@ -99,7 +99,7 @@ Limited by the sanctioned load
 
 Yearly output: **5.7 lakh units**
 
-Cost before GST: **Rs 1.4 crore**
+Estimated cost: **Rs 1.4 crore**
 
 Saving in year one: **Rs 44 lakh**
 
@@ -117,19 +117,19 @@ Limited by the daytime load
 
 Yearly output: **3.3 lakh units**
 
-Cost before GST: **Rs 80 lakh**
+Estimated cost: **Rs 80 lakh**
 
 Saving in year one: **Rs 26 lakh**
 
 Simple payback: **About 3 years**
 
-Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
 **What this shows.** Shifting ice-making into the day raises the daytime load, so the no-export plant could be larger than shown. We size that from your compressor log.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=dairies)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
