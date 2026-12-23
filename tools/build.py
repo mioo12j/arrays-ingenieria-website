@@ -3435,6 +3435,15 @@ def projects_ld():
                 for i, p in enumerate(order)]}}
 
 
+BARE_AMP = re.compile(r"&(?!#\d+;|#x[0-9a-fA-F]+;|[a-zA-Z][a-zA-Z0-9]*;)")
+
+
+def escape_bare_amps(text):
+    """Write a bare "&" as "&amp;" outside scripts and styles, so that "&reg=48" in a source link is never read as the (R) sign."""
+    parts = re.split(r"(<(?:script|style)\b.*?</(?:script|style)>)", text, flags=re.S)
+    return "".join(p if i % 2 else BARE_AMP.sub("&amp;", p) for i, p in enumerate(parts))
+
+
 def process_page(fname):
     path = page_path(fname)
     text = open(path, encoding="utf8").read()
@@ -3529,7 +3538,7 @@ def process_page(fname):
     if fname == "404.html":
         text = re.sub(r'(src|href)="(?!https?:|mailto:|tel:|/|#|data:)([^"]+)"', r'\1="/\2"', text)
 
-    open(path, "w", encoding="utf8").write(text)
+    open(path, "w", encoding="utf8").write(escape_bare_amps(text))
 
 
 # -------------------------------------------------------- site files ----
