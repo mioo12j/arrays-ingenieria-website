@@ -74,7 +74,7 @@ projects that are in `TRACK_RECORD` or `PROJECTS` in `tools/content.py`. Where t
 
 ### After publishing
 For about a minute after a push to `main`, Cloudflare answers some requests with the old version and some with the new one. Scripts and styles
-are therefore checked with the server on every visit (`netlify.toml`): do not give them a long storage time again. If a wrong copy ever
+are therefore stored for five minutes only, and only in the visitor's browser (`netlify.toml`): do not give them a long storage time again. If a wrong copy ever
 stays somewhere, raise the number in `_asset_version()` in `tools/build.py`, build and publish.
 
 ### When a rule changes
