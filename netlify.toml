@@ -18,15 +18,18 @@
     Content-Security-Policy = "default-src 'self'; script-src 'self' https://platform.twitter.com https://platform.x.com https://cdn.syndication.twimg.com https://static.cloudflareinsights.com https://connect.facebook.net https://www.instagram.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; media-src 'self'; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://*.x.com https://*.facebook.com https://*.twitter.com https://*.twimg.com https://*.instagram.com; frame-src https://www.youtube-nocookie.com https://platform.twitter.com https://platform.x.com https://syndication.twitter.com https://www.facebook.com https://web.facebook.com https://www.instagram.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; upgrade-insecure-requests"
 
 # ---- Caching ----
-# CSS and JS are versioned (?v=<content hash>) and fonts never change: cache for a year.
+# CSS and JS are checked with the server on every visit (a small "not changed" answer). Do not store them for longer: while a new version
+# goes live, Cloudflare can still answer with the old file for some seconds, even at the new ?v= address. On 23 December 2026 an old
+# calculator.min.js was stored that way "for a year" and stopped the calculator on the live site.
 [[headers]]
   for = "/assets/css/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
+    Cache-Control = "public, max-age=0, must-revalidate"
 [[headers]]
   for = "/assets/js/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
+    Cache-Control = "public, max-age=0, must-revalidate"
+# Fonts never change: store them for a year.
 [[headers]]
   for = "/assets/fonts/*"
   [headers.values]

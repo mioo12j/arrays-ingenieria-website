@@ -72,6 +72,11 @@ the sitemap, `llms.txt` and the questionnaire on the next build. Rules for these
 listed in `SRC`; the text must be about that industry or state, not a copy with the name changed; and a page may only claim
 projects that are in `TRACK_RECORD` or `PROJECTS` in `tools/content.py`. Where there is none, the page says so.
 
+### After publishing
+For about a minute after a push to `main`, Cloudflare answers some requests with the old version and some with the new one. Scripts and styles
+are therefore checked with the server on every visit (`netlify.toml`): do not give them a long storage time again. If a wrong copy ever
+stays somewhere, raise the number in `_asset_version()` in `tools/build.py`, build and publish.
+
 ### When a rule changes
 - A state's net-metering limit: change it in `NET_METERING` (the words) and `NM_CAP` (the numbers for the questionnaire) in
   `tools/states.py`. The net-metering guide, the state pages and the questionnaire all read from there.

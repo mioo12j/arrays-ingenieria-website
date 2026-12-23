@@ -45,8 +45,7 @@ JS_SOURCES = ("components", "main", "calculator", "india-map-data", "quote", "qu
 
 def _asset_version():
     """Short hash of the CSS, fonts and JS sources: changes whenever they change, so browsers never reuse stale files."""
-    import hashlib
-    h = hashlib.sha1()
+    h = hashlib.sha1(b"2")  # raise the number to give every file a new address, if a wrong copy is ever stored somewhere
     for rel in ["assets/css/fonts.css", "assets/css/style.css"] + [f"assets/js/{n}.js" for n in JS_SOURCES]:
         with open(os.path.join(ROOT, rel), "rb") as fh:
             h.update(fh.read())
