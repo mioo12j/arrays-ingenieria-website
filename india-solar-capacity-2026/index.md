@@ -2,7 +2,7 @@
 title: India Solar Capacity 2026: 180 GW | Arrays Ingenieria
 description: India reached 180.54 GW of solar by 30 November 2026. State-wise figures, the rooftop boom, and what the growth means for a business planning solar.
 url: https://arraysingenieria.com/india-solar-capacity-2026/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -184,6 +184,16 @@ From Our Sites
 Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)[Utility-Scale · Piling: **SECI 300 MW Solar Project, Koppal: Piling and DC Installation**300 MW solar project · Koppal, KarnatakaRead the case study](https://arraysingenieria.com/project-seci-300mw-koppal-pile-foundation/)
+
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)[**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 Keep Reading
 

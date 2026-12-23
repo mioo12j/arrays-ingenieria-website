@@ -170,9 +170,9 @@ Super Smelters Ltd. letter of appreciation, 1980.3 kWp solar plant
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[All Projects →](https://arraysingenieria.com/projects/)
+[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[Solar for Steel & Foundries](https://arraysingenieria.com/solar-for-steel-plants/)[Solar EPC in West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

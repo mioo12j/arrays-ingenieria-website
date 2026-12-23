@@ -2,7 +2,7 @@
 title: Get a Free Solar Quote | Arrays Ingenieria Solar EPC
 description: Free, no-obligation solar quote from Arrays Ingenieria: CAPEX solar EPC, installation & commissioning and civil works. Three quick questions, one engineer.
 url: https://arraysingenieria.com/free-solar-quote/
-last_updated: 2026-10-13
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

@@ -125,6 +125,16 @@ Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)[Industrial · Rooftop I&C: **SRMB Steel, Durgapur: Rooftop Solar I&C in Three Phases**1895.4 kWp, 1060 kWp and 1.69 MWp · Durgapur, West BengalRead the case study](https://arraysingenieria.com/project-srmb-steel-durgapur-rooftop-solar/)[Industrial · Rooftop I&C: **Apar Industries, Jharsuguda: 1.2 MWp Rooftop Solar I&C**1.2 MWp (1203 kWp) · Jharsuguda, OdishaRead the case study](https://arraysingenieria.com/project-apar-industries-jharsuguda-1-2mwp-rooftop-solar/)
 
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Automotive & Tyres**Shed roofs, vehicle yards and customers who ask how green your power is.](https://arraysingenieria.com/solar-for-automotive-tyre-plants/)[**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)[**Offices, Malls & Showrooms**Air conditioning peaks in the afternoon, and so does the roof.](https://arraysingenieria.com/solar-for-offices-malls-retail/)[**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**Plastics & Rubber**Moulding and extrusion lines where power is a cost in every part you sell.](https://arraysingenieria.com/solar-for-plastics-rubber/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
+
 Keep Reading
 
 ## Related Guides

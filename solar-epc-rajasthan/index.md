@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Rajasthan for Industry | Arrays Ingenieria
+title: Solar EPC Company in Rajasthan, India | Arrays Ingenieria
 description: Solar EPC in Rajasthan: the 1 MW net-metering limit with no sanctioned-load ceiling, storage for large captive plants, dust, water and a worked example.
 url: https://arraysingenieria.com/solar-epc-rajasthan/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Rajasthan
+# Solar EPC Company in Rajasthan
 
 India's largest solar state. The sun is the easy part. Dust, water and the new storage rules need the planning.
 

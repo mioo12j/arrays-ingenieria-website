@@ -851,7 +851,7 @@ h1, h2, h3, h4 { font-family: var(--head); color: var(--ink); line-height: 1.15;
 .calc-form select:focus { border-color:var(--green-500); background:#fff; box-shadow:0 0 0 4px rgba(16,185,129,.12); }
 .calc-form .btn { margin-top:4px; }
 
-.calc-results { animation: lbIn .4s ease; }
+.calc-results { margin-top: 18px; animation: lbIn .4s ease; }
 .cr-head { display:flex; align-items:center; justify-content:space-between; gap:12px; background:var(--grad-green); color:#fff; border-radius:14px; padding:16px 20px; margin-bottom:14px; }
 .cr-head span { font-size:12.5px; color:#dcf3e7; display:block; }
 .cr-head b { font-family:var(--head); font-size:28px; line-height:1; }
@@ -1973,6 +1973,11 @@ body[data-page="quote"] .cta-strip, body[data-page="quote"] .contact-dock { disp
 .q-money .q-unit { order: -1; }
 .q-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .q-chip { padding: 7px 14px; border-radius: 999px; border: 1.5px solid var(--line); background: #fff; font: 600 13px var(--head); color: var(--body); cursor: pointer; transition: .2s; }
+.q-from { margin: -4px 0 16px; padding: 10px 14px; border-left: 3px solid var(--green-500); border-radius: 0 10px 10px 0; background: rgba(16,185,129,.07); color: var(--ink); font-size: 14px; line-height: 1.55; }
+.q-opts--1 { grid-template-columns: 1fr; }
+.q-chk .q-opt__box span { display: block; }
+.q-chk .q-opt__box small { display: block; margin-top: 3px; }
+.q-done__scheme { padding: 12px 14px; border-radius: 12px; background: rgba(16,185,129,.09); color: var(--ink); font-size: 14px; }
 .q-chip:hover, .q-chip.on { border-color: var(--green-500); color: var(--green-700); background: rgba(16,185,129,.08); }
 .q-estimate { margin: 20px 0 4px; padding: 20px; border-radius: 18px; background: var(--grad-green); color: #fff; box-shadow: 0 18px 40px rgba(5,90,60,.25); animation: lbIn .4s ease; }
 .q-est__kicker { margin: 0 0 12px; font: 700 12px var(--head); letter-spacing: .12em; text-transform: uppercase; color: #fde68a; }
@@ -2088,6 +2093,8 @@ body[data-page="quote"] .cta-strip, body[data-page="quote"] .contact-dock { disp
 .art-sec h3 { font-size: clamp(18px, 2vw, 21px); margin: 1.4em 0 .5em; scroll-margin-top: 96px; }
 .art-list { margin: 0 0 1.2em; padding-left: 1.3em; }
 .art-list li { margin: .35em 0; }
+ul.art-list, .scheme-card ul { list-style: disc; }
+.art-list li::marker, .scheme-card li::marker { color: var(--green-600); }
 .art-table { overflow-x: auto; margin: 1.2em 0 1.6em; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
 .art-table table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; min-width: 520px; }
 .art-table caption { caption-side: top; text-align: left; padding: 12px 16px; font-weight: 700; color: #0f2a1f; font-size: 14.5px; }
@@ -2120,6 +2127,8 @@ body[data-page="quote"] .cta-strip, body[data-page="quote"] .contact-dock { disp
 .art-quote p { font-style: italic; margin: 0 0 6px !important; }
 .art-quote cite { font-size: 13.5px; color: var(--muted); font-style: normal; }
 .art-cta { margin: 1.8em 0; padding: 20px 22px; border-radius: 16px; background: var(--grad-green); color: #fff; display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.art-cta p a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.entry-band { margin: 38px 0 0; }
 .art-cta p { margin: 0 !important; color: #fff !important; font-weight: 600; flex: 1 1 260px; }
 .art-sources { padding-left: 1.3em; font-size: 15px; }
 .art-sources li { margin: .4em 0; }
@@ -2165,6 +2174,18 @@ body[data-page="quote"] .cta-strip, body[data-page="quote"] .contact-dock { disp
 .sc-nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 0 0 22px; }
 .sc-nav a { padding: 7px 14px; border-radius: 50px; border: 1px solid var(--line); background: #fff; font-size: 13.5px; font-weight: 600; color: var(--green-700); text-decoration: none; }
 .sc-nav a:hover { background: #eef7f2; }
+.state-links { margin: 28px 0 0; align-items: center; }
+.state-links b { flex-basis: 100%; margin-bottom: 4px; text-align: center; font-family: var(--head); font-size: 16px; color: var(--ink); }
+.state-links .all { background: var(--bg-mint); border-color: var(--green-300); }
+.explore--many .ind-card { align-items: center; }
+@media (max-width: 600px) {
+  .explore--many .ind-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .explore--many .ind-card { gap: 10px; padding: 11px; }
+  .explore--many .ind-card .ic { width: 36px; height: 36px; border-radius: 10px; }
+  .explore--many .ind-card .ic svg { width: 20px; height: 20px; }
+  .explore--many .ind-card b { font-size: 14px; }
+  .explore--many .ind-card span span { display: none; }
+}
 .sc-nav + .cmp-wrap { margin-bottom: 28px; }
 .scheme-card { scroll-margin-top: 100px; }
 .sc-status { align-self: flex-start; font-size: 12.5px; font-weight: 700; color: #7a5200; background: #fff6df; padding: 3px 10px; border-radius: 8px; }

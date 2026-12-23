@@ -118,9 +118,9 @@ CEIG approval and conventional earthing were part of the rooftop scope, so the p
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[All Projects →](https://arraysingenieria.com/projects/)
+[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Textile Mills](https://arraysingenieria.com/solar-for-textile-mills/)[Solar EPC in Haryana](https://arraysingenieria.com/solar-epc-haryana/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

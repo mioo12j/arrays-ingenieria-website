@@ -2,7 +2,7 @@
 title: Solar Installation & Commissioning Steps | Arrays Ingenieria
 description: Step by step through installing and commissioning a solar plant in India: civil works, structures, modules, cabling, earthing, tests and handover.
 url: https://arraysingenieria.com/solar-plant-commissioning-checklist/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -127,6 +127,16 @@ From Our Sites
 Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Tea Estates · Multi-Site I&C: **Amalgamated Plantations, Assam: Solar Across Tea Estates**About 5 MW across tea estates (3.8 MWp piled at 11 sites) · Chubwa, Kakajan, Powai, Nonoi, Diffloo, Nahortoli, Naharkatia, Namrup, Borhat and other estates, AssamRead the case study](https://arraysingenieria.com/project-amalgamated-plantations-assam-tea-estates-solar/)[Tea Estates · Ground-Mount I&C: **Rossell India Tea Estates, Assam: Ground-Mount Solar I&C**302 kW, 493.24 kWp, 170.51 kWp and 367 kW · Kharikatia, Nagrijuli, Romai and Dikom Tea Estates, AssamRead the case study](https://arraysingenieria.com/project-rossell-india-assam-tea-estates-solar/)[Industrial · Rooftop I&C: **SRMB Steel, Durgapur: Rooftop Solar I&C in Three Phases**1895.4 kWp, 1060 kWp and 1.69 MWp · Durgapur, West BengalRead the case study](https://arraysingenieria.com/project-srmb-steel-durgapur-rooftop-solar/)
+
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Dairies & Milk Chilling**Milk arrives morning and evening. Solar and an ice bank do the work in between.](https://arraysingenieria.com/solar-for-dairies/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 Keep Reading
 

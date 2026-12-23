@@ -2,7 +2,7 @@
 title: Solar O&M and Maintenance Services | Arrays Ingenieria
 description: Solar plant operations & maintenance, statutory compliance and lifecycle support from Arrays Ingenieria to keep every plant at peak output.
 url: https://arraysingenieria.com/service-om/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -67,33 +67,13 @@ Through live generation monitoring, scheduled servicing, safety checks and statu
 
 Who We Serve
 
-## Sectors We Power
+## Solar O&M, by Industry
 
-From a single home to a 300 MW utility park, we tailor solar to every sector across India.
+Each page explains what that kind of site needs and how we would build it.
 
-### Residential
+[**Plywood & Wood Panels**Chippers, sanders and presses, with fire safety designed in from the start.](https://arraysingenieria.com/solar-for-plywood-wood-panels/)[**Paper & Packaging**Paper mills with their own turbines, and packaging units that buy every unit.](https://arraysingenieria.com/solar-for-paper-printing-packaging/)[**Dairies & Milk Chilling**Milk arrives morning and evening. Solar and an ice bank do the work in between.](https://arraysingenieria.com/solar-for-dairies/)[**Hotels & Resorts**Steady loads day and night, little roof, and guests who should not notice.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Temples & Trusts**Kitchens, guest houses and many meters, often paid for by a donor.](https://arraysingenieria.com/solar-for-temples-trusts/)[**Petrol Pumps & EV Charging**Canopies in full sun, PESO's safety rules, and fast chargers that change the sums.](https://arraysingenieria.com/solar-for-petrol-pumps-ev-charging/)
 
-Rooftop solar for homes & housing societies, lower bills and energy independence, with PM Surya Ghar subsidy support.
-
-#### Commercial
-
-Offices, malls, hotels & fuel stations, slash operating costs and carbon with reliable clean power.
-
-#### Industrial
-
-Factories, smelters & manufacturing units, large rooftop and ground-mount systems built at scale.
-
-#### Institutional
-
-Schools, hospitals & campuses, compliant, dependable solar that funds itself over time.
-
-#### Agriculture & Tea Estates
-
-Ground-mount plants for estates & agri-loads, proven across Assam's tea gardens.
-
-#### Government & PSU
-
-Utility-scale & PSU projects (SECI, Tata Power EPC) executed exactly to specification.
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 On Site
 

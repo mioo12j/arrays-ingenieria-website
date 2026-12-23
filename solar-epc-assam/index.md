@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Assam: Tea and Industry | Arrays Ingenieria
+title: Solar EPC Company in Assam, India | Arrays Ingenieria
 description: Solar EPC in Assam: our tea-estate plants, the net-metering position after the August 2026 order, flood and wind design, and a worked example with sums.
 url: https://arraysingenieria.com/solar-epc-assam/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Assam
+# Solar EPC Company in Assam
 
 Our biggest region. We have worked on tea estates from Cachar in the south to North Lakhimpur on the north bank.
 

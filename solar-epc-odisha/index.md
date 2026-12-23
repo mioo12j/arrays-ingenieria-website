@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Odisha: Industrial Roofs | Arrays Ingenieria
+title: Solar EPC Company in Odisha, India | Arrays Ingenieria
 description: Solar EPC in Odisha: our 1.2 MWp roof at Apar Industries, Jharsuguda, today's 500 kW net-metering rule, the August 2026 draft, and cyclone-ready design.
 url: https://arraysingenieria.com/solar-epc-odisha/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Odisha
+# Solar EPC Company in Odisha
 
 Metals, power and ports. The rooftop rules are being rewritten, so plant size and timing go together.
 

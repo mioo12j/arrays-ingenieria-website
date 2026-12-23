@@ -169,9 +169,9 @@ The standard rooftop installation & commissioning scope we deliver to EPC majors
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[All Projects →](https://arraysingenieria.com/projects/)
+[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[Solar for Engineering & Cables](https://arraysingenieria.com/solar-for-engineering-electronics/)[Solar EPC in Odisha](https://arraysingenieria.com/solar-epc-odisha/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

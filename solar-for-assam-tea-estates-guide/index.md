@@ -149,6 +149,16 @@ Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
 
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Plywood & Wood Panels**Chippers, sanders and presses, with fire safety designed in from the start.](https://arraysingenieria.com/solar-for-plywood-wood-panels/)[**Farms, Poultry & Livestock**Fans, pumps and chillers, with PM-KUSUM dates that are about to pass.](https://arraysingenieria.com/solar-for-farms-agriculture/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
+
 Keep Reading
 
 ## Related Guides

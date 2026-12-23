@@ -116,6 +116,16 @@ Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)[Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)[Industrial · Piling & Civil: **Tata Motors, Jamshedpur: Piling, Civil Works and I&C for 5.5 MW Solar**5.5 MW · Jamshedpur, JharkhandRead the case study](https://arraysingenieria.com/project-tata-motors-jamshedpur-5-5mw-solar-piling/)
 
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Plywood & Wood Panels**Chippers, sanders and presses, with fire safety designed in from the start.](https://arraysingenieria.com/solar-for-plywood-wood-panels/)[**Temples & Trusts**Kitchens, guest houses and many meters, often paid for by a donor.](https://arraysingenieria.com/solar-for-temples-trusts/)[**Cement, Tiles & Glass**Kilns and grinding mills that never stop, on land that has already been worked.](https://arraysingenieria.com/solar-for-cement-ceramics-glass/)[**Mines & Minerals**Pumps, crushers and conveyors, fed from reclaimed land close to the pit.](https://arraysingenieria.com/solar-for-mines-minerals/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Food, Drinks & FMCG**Packing lines, cold rooms and compressors under clean, wide roofs.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
+
 Keep Reading
 
 ## Related Guides

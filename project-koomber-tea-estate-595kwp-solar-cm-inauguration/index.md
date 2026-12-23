@@ -2,7 +2,7 @@
 title: Assam CM Opens 595 kWp Koomber Solar | Arrays Ingenieria
 description: Assam CM Dr Himanta Biswa Sarma inaugurated the 595 kWp solar plant at Koomber Tea Estate, Cachar, on 1 Oct 2026. Installation partner: Arrays Ingenieria.
 url: https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -181,9 +181,9 @@ Azad Sipahi, Ranchi, 3 Oct 2026: solar plant inaugurated at Koomber tea garden
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[All Projects →](https://arraysingenieria.com/projects/)
+[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

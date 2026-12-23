@@ -67,33 +67,13 @@ From 10 kWp for homes and shops to multi-megawatt industrial rooftops, such as t
 
 Who We Serve
 
-## Sectors We Power
+## Rooftop Solar, by Industry
 
-From a single home to a 300 MW utility park, we tailor solar to every sector across India.
+Each page explains what that kind of site needs and how we would build it.
 
-### Residential
+[**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)[**Food, Drinks & FMCG**Packing lines, cold rooms and compressors under clean, wide roofs.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)[**Schools & Universities**Long holidays decide the design, and the net meter makes them pay.](https://arraysingenieria.com/solar-for-schools-universities/)[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)
 
-Rooftop solar for homes & housing societies, lower bills and energy independence, with PM Surya Ghar subsidy support.
-
-#### Commercial
-
-Offices, malls, hotels & fuel stations, slash operating costs and carbon with reliable clean power.
-
-#### Industrial
-
-Factories, smelters & manufacturing units, large rooftop and ground-mount systems built at scale.
-
-#### Institutional
-
-Schools, hospitals & campuses, compliant, dependable solar that funds itself over time.
-
-#### Agriculture & Tea Estates
-
-Ground-mount plants for estates & agri-loads, proven across Assam's tea gardens.
-
-#### Government & PSU
-
-Utility-scale & PSU projects (SECI, Tata Power EPC) executed exactly to specification.
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 On Site
 

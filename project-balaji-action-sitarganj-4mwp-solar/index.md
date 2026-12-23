@@ -182,9 +182,9 @@ The standard rooftop installation & commissioning scope we deliver to EPC majors
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[All Projects →](https://arraysingenieria.com/projects/)
+[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[Solar for Plywood & Wood Panels](https://arraysingenieria.com/solar-for-plywood-wood-panels/)[Solar EPC in Uttarakhand](https://arraysingenieria.com/solar-epc-uttarakhand/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

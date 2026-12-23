@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Maharashtra for Industry | Arrays Ingenieria
+title: Solar EPC Company for Maharashtra | Arrays Ingenieria
 description: Solar for industry in Maharashtra: net metering to 5 MW, credit only from 9 am to 5 pm, the draft storage rule and a worked example for a Chakan plant.
 url: https://arraysingenieria.com/solar-epc-maharashtra/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Maharashtra
+# Solar EPC Company for Maharashtra
 
 Net metering up to 5 MW, the widest limit we know of in India. The clock matters too: daytime units are cheaper than evening ones.
 

@@ -111,9 +111,9 @@ Moving from piling to DC installation on the same project shows how one veteran-
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Pile Foundations](https://arraysingenieria.com/service-piling/)[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[All Projects →](https://arraysingenieria.com/projects/)
+[Pile Foundations](https://arraysingenieria.com/service-piling/)[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Solar for Developers & Utility Scale](https://arraysingenieria.com/solar-for-developers-utility-scale/)[Solar EPC in Karnataka](https://arraysingenieria.com/solar-epc-karnataka/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

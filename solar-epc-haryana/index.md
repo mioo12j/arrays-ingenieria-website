@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Haryana and Gurugram | Arrays Ingenieria
+title: Solar EPC Company in Haryana & Gurugram | Arrays Ingenieria
 description: Solar EPC in Haryana: our work for DCM Textile, Tata Croma and A K Automatics, the 500 kW net-metering limit upheld in 2026, and a worked example.
 url: https://arraysingenieria.com/solar-epc-haryana/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Haryana
+# Solar EPC Company in Haryana
 
 From a textile mill in Hisar to a Croma roof in Gurugram. One rule shapes every plant here: the 500 kW limit.
 

@@ -154,6 +154,16 @@ Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Ground-Mount: **Borpatra (Barpatra) Tea Estate: 230 kWp On-Grid Solar Plant**230 kWp · Borhat, Sivasagar district, AssamRead the case study](https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/)
 
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Automotive & Tyres**Shed roofs, vehicle yards and customers who ask how green your power is.](https://arraysingenieria.com/solar-for-automotive-tyre-plants/)[**Government, PSU & Defence**RESCO or outright purchase, stricter module rules, and security at the gate.](https://arraysingenieria.com/solar-for-government-psu-defence/)[**Airports, Railways & Ports**Long roofs and spare land, with aviation, traction and marine rules on top.](https://arraysingenieria.com/solar-for-airports-railways-ports/)[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)[**Water & Sewage Works**Pumps that can wait for the sun, and reservoirs that store the result.](https://arraysingenieria.com/solar-for-water-utilities/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
+
 Keep Reading
 
 ## Related Guides

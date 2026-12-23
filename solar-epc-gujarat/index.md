@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Gujarat for Industry | Arrays Ingenieria
+title: Solar EPC Company for Gujarat Industry | Arrays Ingenieria
 description: Solar for factories in Gujarat under the rules of October 2026: five metering options, the 1 MW limit, when storage is needed, coast design and an example.
 url: https://arraysingenieria.com/solar-epc-gujarat/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Gujarat
+# Solar EPC Company for Gujarat
 
 No state has more solar on its roofs. The rules were rewritten in October 2026, so last year's advice is out of date.
 

@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Karnataka for Industry | Arrays Ingenieria
+title: Solar EPC Company in Karnataka, India | Arrays Ingenieria
 description: Solar EPC in Karnataka: our piling and DC work on the 300 MW SECI plant at Koppal, the August 2026 rules with no storage mandate, and a worked example.
 url: https://arraysingenieria.com/solar-epc-karnataka/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Karnataka
+# Solar EPC Company in Karnataka
 
 In 2025 we worked on the 300 MW SECI plant at Koppal. For factories, the rules of August 2026 are among the clearest in India.
 

@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Andhra Pradesh | Arrays Ingenieria, India
+title: Solar EPC Company for Andhra Pradesh | Arrays Ingenieria
 description: Solar for factories in Andhra Pradesh: net metering only up to 500 kWp after the June 2026 clarification, cyclone design, aquaculture and a worked example.
 url: https://arraysingenieria.com/solar-epc-andhra-pradesh/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Andhra Pradesh
+# Solar EPC Company for Andhra Pradesh
 
 Seafood, pharma and ports along a cyclone coast. In June 2026 the regulator settled a long doubt about the net-metering limit.
 

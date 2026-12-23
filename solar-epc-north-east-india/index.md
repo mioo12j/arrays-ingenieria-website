@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in the North-East States | Arrays Ingenieria
+title: Solar EPC Company in North-East India | Arrays Ingenieria
 description: Solar EPC for Meghalaya, Tripura, Manipur, Mizoram, Nagaland, Arunachal Pradesh and Sikkim: each state's 2026 rules, hill-site design and an example.
 url: https://arraysingenieria.com/solar-epc-north-east-india/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in North-East India
+# Solar EPC Company in North-East India
 
 Meghalaya, Tripura, Manipur, Mizoram, Nagaland, Arunachal Pradesh and Sikkim, served by the teams who work in Assam.
 

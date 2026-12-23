@@ -151,6 +151,16 @@ Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Industrial · Civil Works: **DCM Textile, Hisar: Civil Works, Piling and I&C for Solar**9979 kWp (10 MW) · Hisar, HaryanaRead the case study](https://arraysingenieria.com/project-dcm-hisar-10mw-solar-civil-works/)[Utility-Scale · Civil & Fencing: **Noida International Airport (YIAPL): 14.36 MW Solar, Piling & Fencing**14.36 MW · Noida International Airport, Gautam Buddh Nagar, Uttar PradeshRead the case study](https://arraysingenieria.com/project-yiapl-14-36mw-solar-civil-fencing/)[Utility-Scale · Piling: **SECI 300 MW Solar Project, Koppal: Piling and DC Installation**300 MW solar project · Koppal, KarnatakaRead the case study](https://arraysingenieria.com/project-seci-300mw-koppal-pile-foundation/)
 
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Data Centres & Telecom**Every roof unit gets used, and the rest has to come from outside.](https://arraysingenieria.com/solar-for-data-centres-telecom/)[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)[**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Mines & Minerals**Pumps, crushers and conveyors, fed from reclaimed land close to the pit.](https://arraysingenieria.com/solar-for-mines-minerals/)[**Pharma & Chemicals**Clean rooms and process plants with steady loads and crowded roofs.](https://arraysingenieria.com/solar-for-pharma-chemicals/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
+
 Keep Reading
 
 ## Related Guides

@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Uttarakhand for Factories | Arrays Ingenieria
+title: Solar EPC Company in Uttarakhand | Arrays Ingenieria
 description: Solar EPC in Uttarakhand: our 4 MWp project at Sitarganj, work at Pantnagar, Roorkee and Ramnagar, the firm 1 MW net-metering cap and an example.
 url: https://arraysingenieria.com/solar-epc-uttarakhand/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Uttarakhand
+# Solar EPC Company in Uttarakhand
 
 We have worked at Sitarganj, Pantnagar, Roorkee and Ramnagar, on factory roofs, a car park and open ground.
 

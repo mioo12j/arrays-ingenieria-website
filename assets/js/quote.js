@@ -32,7 +32,7 @@ async function formAccepted(res) {
     tea: "Tea estates are our specialty: 19 on-grid plants in Assam's tea gardens, including Koomber, inaugurated by the Chief Minister.",
     commercial: "We build rooftop plants for commercial sites, from TCPL Greenery Agro (319 kWp) to a Bharat Petroleum fuel station.",
     epc: "We are installation partner to Tata Power and Sustvest, from tea-estate plants to pile foundations on the 300 MW SECI park.",
-    home: "For homes, PM Surya Ghar gives up to Rs 78,000 subsidy through registered vendors. We focus on business plants, but leave your details and we will guide you.",
+    home: "PM Surya Ghar pays up to Rs 78,000 for a home. The government has paused new applications, but we are still taking entries: finish these steps and we will call you.",
     other: "Tell us what you have in mind and the right engineer will get back to you.",
   };
   const COST_PER_KW = { home: 60000, commercial: 52000, industry: 48000, tea: 48000, epc: 48000, other: 52000 };
@@ -45,22 +45,44 @@ async function formAccepted(res) {
     return k ? k.value : "other";
   }
 
+  const isHome = () => segKey() === "home";
+  const scheme = $('input[name="scheme"]');
+  const START = JSON.parse(document.getElementById("qStart").textContent); // {industries: {key: [label, segment]}, states: {key: name}}
+  let cameFrom = null; // [industry label, segment] when the visitor came from an industry page
+
   form.classList.add("is-stepped");
 
   /* Requests for O&M, piling, civil or I&C only do not need a new-plant estimate: they skip the power-use step,
      the payment question and the savings summary, and are asked about the plant and the work instead. */
   const PLANT = /Complete solar plant|Advice/;
+  const NOT_FOR_HOMES = /^(Installation & commissioning only|Pile foundations|Fencing)/;
   function serviceOnly() {
     const ticked = $$('input[name="services"]:checked').map((b) => b.value);
     return ticked.length > 0 && !ticked.some((v) => PLANT.test(v));
   }
   function applyBranch() {
+    const home = isHome();
+    // a home chooses between a plant, upkeep and advice; the trade jobs and the payment question are for businesses
+    $$('input[name="services"]').forEach((b) => {
+      const hide = home && NOT_FOR_HOMES.test(b.value);
+      b.closest("label").hidden = hide;
+      if (hide) b.checked = false;
+    });
     const only = serviceOnly();
-    $$("[data-plant-only]").forEach((el) => { el.hidden = only; });
-    $$('[data-plant-only] input[name="ownership"]').forEach((r) => { r.required = !only; if (only) r.checked = false; });
+    $$("[data-plant-only]").forEach((el) => { el.hidden = only || home; });
+    $$('[data-plant-only] input[name="ownership"]').forEach((r) => { r.required = !only && !home; if (only || home) r.checked = false; });
     $$("[data-service-only]").forEach((el) => { el.hidden = !only; });
     $("#q-scope").required = only;
     $("#q-bill").required = !only;
+    // a home has a small bill and no work email, and can join the PM Surya Ghar list
+    $$("[data-home-only]").forEach((el) => { el.hidden = !home; });
+    $$("[data-business-only]").forEach((el) => { el.hidden = home; });
+    if (!home) scheme.checked = false;
+    $("#q-bill").min = home ? 100 : 1000;
+    $("#q-bill").placeholder = home ? "e.g. 3000" : "e.g. 200000";
+    $("#q-load").placeholder = home ? "e.g. 5" : "e.g. 500";
+    $('label[for="q-email"]').textContent = home ? "Email *" : "Work email *";
+    $('input[name="industry"]').value = cameFrom && cameFrom[1] === segKey() ? cameFrom[0] : "";
   }
   const active = () => steps.filter((st) => !(st.hasAttribute("data-plant-step") && serviceOnly()));
 
@@ -114,7 +136,7 @@ async function formAccepted(res) {
   /* instant estimate: the same shared model as the home-page calculator (components.js, window.SolarModel) */
   function calc() {
     const bill = +$("#q-bill").value || 0;
-    if (bill < 1000 || !window.SolarModel) return null;
+    if (bill < 1000 || serviceOnly() || !window.SolarModel) return null;
     const tariff = Math.max(1, +$("#q-tariff").value || 8);
     const r = window.SolarModel.estimate({ bill, tariff, sun: SUN, costPerKw: COST_PER_KW[segKey()] || 52000 });
     return { size: r.size, monthly: r.monthly, payback: r.payback, co2: r.co2 };
@@ -122,6 +144,8 @@ async function formAccepted(res) {
   function estimate() {
     const box = document.getElementById("qEstimate");
     const r = calc();
+    $('input[name="estimate_kwp"]').value = r ? r.size + " kWp" : "";
+    $('input[name="estimate_monthly_savings"]').value = r ? inr(r.monthly) : "";
     if (!r) { box.hidden = true; return; }
     $('[data-est="size"]').textContent = r.size.toLocaleString("en-IN") + " kWp";
     $('[data-est="save"]').textContent = inrShort(r.monthly);
@@ -131,8 +155,6 @@ async function formAccepted(res) {
     const a = $('[data-est="assume"]');
     if (a && window.SolarModel) a.textContent = window.SolarModel.assumptions;
     box.hidden = false;
-    $('input[name="estimate_kwp"]').value = r.size + " kWp";
-    $('input[name="estimate_monthly_savings"]').value = inr(r.monthly);
   }
   ["#q-bill", "#q-tariff"].forEach((s) => $(s).addEventListener("input", estimate));
   $$(".q-chip").forEach((c) => c.addEventListener("click", () => {
@@ -150,7 +172,9 @@ async function formAccepted(res) {
     const r = serviceOnly() ? null : calc();
     const rows = [
       ["For", val("segment")],
+      ["Industry", $('input[name="industry"]').value],
       ["Need", services],
+      ["Subsidy", scheme.checked ? "On our PM Surya Ghar list" : ""],
       ["Site", [$("#q-city").value, val("state")].filter(Boolean).join(", ")],
       ["Work", serviceOnly() ? ($("#q-scope").value || "").trim().slice(0, 160) : ""],
       ["Bill", bill && !serviceOnly() ? inr(bill) + " a month" : ""],
@@ -162,8 +186,9 @@ async function formAccepted(res) {
     box.hidden = !rows.length;
   }
 
-  /* lead score for the sales team: bill size, urgency, decision power */
+  /* lead score for the sales team: bill size, urgency, decision power. Homes get their own mark. */
   function score() {
+    if (isHome()) return "HOME";
     let s = 0;
     const bill = +$("#q-bill").value || 0;
     s += bill >= 500000 ? 4 : bill >= 200000 ? 3 : bill >= 50000 ? 2 : 1;
@@ -171,7 +196,6 @@ async function formAccepted(res) {
     s += /1 month/.test(t) ? 4 : /1 to 3/.test(t) ? 3 : /3 to 6/.test(t) ? 2 : /6 to 12/.test(t) ? 1 : 0;
     const role = $("#q-role").value;
     s += /Owner/.test(role) ? 2 : /manager|procurement/i.test(role) ? 1 : 0;
-    if (segKey() === "home") s -= 3;
     return s >= 8 ? "HOT" : s >= 5 ? "WARM" : "COLD";
   }
 
@@ -193,12 +217,30 @@ async function formAccepted(res) {
       const o = $$('input[name="ownership"]').find((x) => /CAPEX/.test(x.value));
       if (o) o.checked = true;
     }
-    const seg = q.get("segment");
+    // the page the visitor came from: an industry page picks the first answer, a state page picks the state.
+    // ?industry=hospitals and ?state=assam do the same for links shared in messages and adverts.
+    const came = document.referrer.startsWith(location.origin + "/") ? new URL(document.referrer).pathname : "";
+    const page = (kind) => (came.match(new RegExp("^/" + kind + "([a-z0-9-]+)/$")) || [])[1];
+    const own = (o, k) => (Object.prototype.hasOwnProperty.call(o, k) ? o[k] : null);
+    cameFrom = own(START.industries, q.get("industry") || page("solar-for-"));
+    const state = own(START.states, q.get("state") || page("solar-epc-"));
+    if (state) $("#q-state").value = state;
+    const seg = q.get("segment") || (cameFrom ? cameFrom[1] : "");
     if (seg) {
       const h = $$("[data-seg-key]").find((x) => x.value === seg);
       const r = h && $$('input[name="segment"]').find((x) => x.value === h.dataset.segKey);
       if (r) r.checked = true;
     }
+    const note = $("[data-from]");
+    if (q.get("scheme") === "pm-surya-ghar" && isHome()) {
+      scheme.checked = true;
+      const c = $$('input[name="services"]').find((x) => /Complete solar plant/.test(x.value));
+      if (c) c.checked = true;
+      note.textContent = "PM Surya Ghar entry. The government has paused new applications, but our list is open. Answer a few short steps and we will call you.";
+    } else if (cameFrom && cameFrom[1] === seg) {
+      note.textContent = "You came from our page on " + cameFrom[0] + ", so we picked the closest answer. Change it if you like.";
+    }
+    note.hidden = !note.textContent;
   })();
 
   form.addEventListener("click", (e) => {
@@ -222,7 +264,7 @@ async function formAccepted(res) {
     $('input[name="lead_score"]').value = lead;
     const who = $("#q-company").value || $("#q-name").value;
     const r = serviceOnly() ? null : calc();
-    $('input[name="_subject"]').value = "[" + lead + "] Solar quote: " + who + ", " + ($("#q-city").value || "") +
+    $('input[name="_subject"]').value = "[" + lead + "] " + (scheme.checked ? "PM Surya Ghar entry: " : "Solar quote: ") + who + ", " + ($("#q-city").value || "") +
       (r ? ", ~" + r.size + " kWp" : "");
     const btn = $('button[type="submit"]');
     const label = btn.innerHTML;
@@ -239,6 +281,7 @@ async function formAccepted(res) {
       $(".q-top").hidden = true;
       const first = ($("#q-name").value || "").trim().split(" ")[0];
       done.querySelector("[data-done-name]").textContent = first ? ", " + first : "";
+      done.querySelector("[data-done-scheme]").hidden = !scheme.checked;
       done.hidden = false;
       done.scrollIntoView({ behavior: "smooth", block: "center" });
     } catch (err) {

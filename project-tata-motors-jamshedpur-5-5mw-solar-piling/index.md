@@ -178,9 +178,9 @@ The standard ground-mount installation & commissioning scope we deliver to EPC m
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Pile Foundations](https://arraysingenieria.com/service-piling/)[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[All Projects →](https://arraysingenieria.com/projects/)
+[Pile Foundations](https://arraysingenieria.com/service-piling/)[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[Solar for Automotive & Tyres](https://arraysingenieria.com/solar-for-automotive-tyre-plants/)[Solar EPC in Jharkhand](https://arraysingenieria.com/solar-epc-jharkhand/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

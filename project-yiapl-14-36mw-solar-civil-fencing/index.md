@@ -90,9 +90,9 @@ Three pile depths were used, matched to the ground conditions across the 14.36 M
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[All Projects →](https://arraysingenieria.com/projects/)
+[Civil Works & Fencing](https://arraysingenieria.com/service-civil/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Airports, Railways & Ports](https://arraysingenieria.com/solar-for-airports-railways-ports/)[Solar EPC in Uttar Pradesh](https://arraysingenieria.com/solar-epc-uttar-pradesh/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

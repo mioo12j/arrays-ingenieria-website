@@ -171,7 +171,15 @@ Operations, maintenance and statutory compliance, keeping every plant performing
 
 [Learn more about O&M & Support](https://arraysingenieria.com/service-om/)
 
-[Solar for Your Industry](https://arraysingenieria.com/industries/)
+Find Your Page
+
+## Solar for Your Industry, in Your State
+
+A steel mill, a cold store and a school need three different solar plants. Pick your page. Each page explains what that kind of site needs and how we would build it.
+
+[**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Automotive & Tyres**Shed roofs, vehicle yards and customers who ask how green your power is.](https://arraysingenieria.com/solar-for-automotive-tyre-plants/)[**Food, Drinks & FMCG**Packing lines, cold rooms and compressors under clean, wide roofs.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)[**Cold Storage**Compressors work hardest on the hottest days, and so do the panels.](https://arraysingenieria.com/solar-for-cold-storage/)[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Schools & Universities**Long holidays decide the design, and the net meter makes them pay.](https://arraysingenieria.com/solar-for-schools-universities/)[**Hotels & Resorts**Steady loads day and night, little roof, and guests who should not notice.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 How Solar Works
 
@@ -638,7 +646,7 @@ Sunlight in your region
 
 Property type
 
-Apply Govt. subsidy **(PM Surya Ghar, homes only; new applications paused)**
+Apply Govt. subsidy **(PM Surya Ghar, for homes; paused now, but we take entries)**
 
 Why Go Solar
 
@@ -646,7 +654,7 @@ Why Go Solar
 
 Electricity is one of the largest recurring costs for Indian industries, institutions and households, and grid tariffs only climb year after year. A well-engineered **solar power plant** turns that liability into a 25-year asset: it slashes your monthly bills from day one, protects you from tariff hikes, and typically pays for itself in just **3 to 5 years**. Everything after that is effectively free, clean power.
 
-With falling module prices, accelerated depreciation for businesses, and the government's **PM Surya Ghar** subsidy for residential rooftops, there has never been a better time to switch. As an **ISO-certified, veteran-led solar EPC company**, Ingenieria (Arrays Ingenieria Pvt. Ltd.) makes the transition effortless, handling everything from feasibility and engineering to procurement, civil works, installation, net-metering and long-term maintenance.
+Solar equipment carries 5% GST, a business that owns its plant can claim accelerated depreciation, and the government's **PM Surya Ghar** scheme subsidises home rooftops. As an **ISO-certified, veteran-led solar EPC company**, Ingenieria (Arrays Ingenieria Pvt. Ltd.) makes the transition effortless, handling everything from feasibility and engineering to procurement, civil works, installation, net-metering and long-term maintenance.
 
 ### Built for Indian conditions
 
@@ -664,6 +672,10 @@ No juggling multiple vendors. Ingenieria delivers complete turnkey EPC under one
 - End-to-end approvals & net-metering
 - Lifetime O&M & performance monitoring
 
+**Solar for your home?** The government has paused new PM Surya Ghar applications. We still take entries: leave your details and we will call you. [How the subsidy works](https://arraysingenieria.com/pm-surya-ghar-subsidy/)
+
+[Leave Your Details](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar)
+
 FAQ
 
 ## Frequently Asked Questions
@@ -680,7 +692,7 @@ As a guide, installed cost ranges from about **₹42,000–₹60,000 per kWp** d
 
 Is there a government subsidy for solar?
 
-Yes. Under the **PM Surya Ghar: Muft Bijli Yojana**, residential rooftop systems are eligible for a central subsidy of up to **₹78,000** (₹30,000/kW for the first 2 kW + ₹18,000 for the 3rd kW). Businesses can also claim **accelerated depreciation**. Our calculator factors the residential subsidy in automatically.
+Yes. Under the **PM Surya Ghar: Muft Bijli Yojana**, residential rooftop systems are eligible for a central subsidy of up to **₹78,000** (₹30,000/kW for the first 2 kW + ₹18,000 for the 3rd kW). The government paused new applications on 18 December 2026, but [we are still taking entries](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar) and will call you. Businesses can also claim **accelerated depreciation**. Our calculator can include the home subsidy.
 
 What is the payback period and how much can I save?
 

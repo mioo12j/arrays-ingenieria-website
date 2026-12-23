@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Chhattisgarh for Steel | Arrays Ingenieria
+title: Solar EPC Company in Chhattisgarh | Arrays Ingenieria
 description: Solar for steel, rice and cement in Chhattisgarh: the December 2026 storage and banking rules, the 500 kW net-metering cap and a Raipur mill example.
 url: https://arraysingenieria.com/solar-epc-chhattisgarh/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Chhattisgarh
+# Solar EPC Company in Chhattisgarh
 
 Steel, sponge iron, rice and cement. The regulator has just changed the rules on storage and banking for larger plants.
 

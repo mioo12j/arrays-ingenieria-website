@@ -134,6 +134,7 @@ from articles import ARTICLES, IMG, S as ART_SRC  # noqa: E402  long-form guides
 import industries as IND  # noqa: E402  one page per industry
 import states as ST  # noqa: E402  one page per state, and the all-India table
 import solar_data as SD  # noqa: E402  installed solar, city yields and the sizing sums
+import explore as EX  # noqa: E402  which industry and state pages the other pages lead to
 import questionnaire as QZ  # noqa: E402  the solar questionnaire: papers, planning tables and the figures its script uses
 import profile as PROFILE  # noqa: E402  founder & CEO profile page
 
@@ -1211,6 +1212,9 @@ def render_national_facts():
     return '<div class="nf-grid">' + "".join(cards) + "</div>"
 
 
+SURYA_ENTRY = "/free-solar-quote/?segment=home&scheme=pm-surya-ghar"  # quote.js ticks the PM Surya Ghar box and marks the email
+
+
 def render_schemes():
     nav = "".join(f'<a href="#scheme-{art_slug(t)}">{esc(t)}</a>' for t, *_ in SCHEMES)
     cards = []
@@ -1220,7 +1224,8 @@ def render_schemes():
                   else f'<span class="sc-src">Source: {esc(src)}</span>')
         cards.append(f'<article class="scheme-card reveal" id="scheme-{art_slug(title)}" data-d="{i % 3}"><span class="sc-who">{esc(who)}</span><h3>{esc(title)}</h3>'
                      f'<span class="sc-status">{esc(status)}</span><ul>{pts}</ul><p class="sc-fit"><b>Where we fit:</b> {esc(fit)}</p>'
-                     f'<a class="sc-guide" href="{guide}">Read the full guide {ARROW_SVG}</a>{source}</article>')
+                     + (f'<a class="sc-guide" href="{SURYA_ENTRY}">Leave your details {ARROW_SVG}</a>' if guide == "pm-surya-ghar-subsidy.html" else "")
+                     + f'<a class="sc-guide" href="{guide}">Read the full guide {ARROW_SVG}</a>{source}</article>')
     rows = "".join(f'<tr><th scope="row"><a href="#scheme-{art_slug(t)}">{esc(t)}</a></th><td>{esc(who)}</td><td>{esc(status)}</td><td><a href="{guide}">Guide</a></td></tr>'
                    for t, who, _p, _f, _s, _u, guide, status in SCHEMES)
     table = (f'<div class="cmp-wrap reveal" tabindex="0" role="region" aria-label="Schemes at a glance"><table class="cmp-table">'
@@ -1587,7 +1592,11 @@ def render_project_page(p):
     </div>
   </div>
 </section>"""
-    related = "".join(f'<a href="{f}">{esc(page_label(f))}</a>' for f in p["services"])
+    sector, state = EX.PROJECTS[p["file"]]
+    links = {f: page_label(f) for f in p["services"]}
+    links.setdefault(f"solar-for-{sector}.html", "Solar for " + page_label(f"solar-for-{sector}.html"))
+    links[state_page(state)] = f"Solar EPC in {state}"
+    related = "".join(f'<a href="{f}">{esc(label)}</a>' for f, label in links.items())
     others = [q for q in PROJECTS if q["file"] != p["file"]]
     same = [q for q in others if q["cat"] == p["cat"]] + [q for q in others if q["cat"] != p["cat"]]
     hero_alt = p.get("hero_alt") or next((a for s, a in p["photos"] if s == p["hero"]), p["name"])
@@ -1619,7 +1628,7 @@ def render_project_page(p):
 {impact}{render_project_detail(p)}{extra}{docs}
 <section class="section">
   <div class="container">
-    <div class="section-head center reveal"><span class="eyebrow">Related</span><h2>Services Used on <span class="text-grad">This Project</span></h2></div>
+    <div class="section-head center reveal"><span class="eyebrow">Related</span><h2>Services, Industry <span class="text-grad">and State</span></h2></div>
     <div class="svc-other reveal">{related}<a href="projects.html">All Projects &rarr;</a></div>
   </div>
 </section>
@@ -1683,7 +1692,9 @@ def render_faq_page():
     </div>
     <div class="section-cta reveal"><a class="btn btn--sun" href="contact.html">Ask Us Anything {ARROW_SVG}</a><a class="btn btn--outline" href="solar-glossary.html">Solar Glossary</a></div>
   </div>
-</section>"""
+</section>
+
+{render_explore("faq.html")}"""
     return page_shell("faq", body, "assets/photos/arrays-ingenieria-towkok-tea-estate-535kwp-ground-mount-solar-assam.jpg", "Towkok Tea Estate solar plant by Arrays Ingenieria", ld)
 
 
@@ -1736,8 +1747,9 @@ def art_block(b):
     if kind == "quote":
         _, text, cite = b
         return f"\n        <blockquote class=\"art-quote\"><p>{text}</p><cite>{cite}</cite></blockquote>"
-    if kind == "cta":
-        return (f'\n        <div class="art-cta"><p>{b[1]}</p><a class="btn btn--sun" href="free-solar-quote.html">Get a Free Solar Quote {ARROW_SVG}</a></div>')
+    if kind == "cta":  # ("cta", text) or ("cta", text, button label, link)
+        label, href = b[2:] or ("Get a Free Solar Quote", "free-solar-quote.html")
+        return f'\n        <div class="art-cta"><p>{b[1]}</p><a class="btn btn--sun" href="{href}">{label} {ARROW_SVG}</a></div>'
     raise ValueError(f"unknown article block {kind}")
 
 
@@ -1770,6 +1782,9 @@ def render_article_page(a):
     <div class="case-grid">{"".join(case_card(p, i) for i, p in enumerate(cases))}</div>
   </div>
 </section>"""
+    inds, states = guide_readers(a["file"])
+    readers = explore_section('Who This <span class="text-grad">Matters To</span>', "The same rule plays out differently on each site. " + PAGE_TEXT,
+                              inds, states, "section" if cases else "section section--soft", "By Industry and State") if inds else ""
     plain = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t))
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["desc"],
            "image": [f"{SITE_URL}/{a['hero'][0]}"], "datePublished": ist(a["date"]), "dateModified": ist(a["updated"]),
@@ -1811,7 +1826,8 @@ def render_article_page(a):
   </div>
 </section>
 {cases_html}
-<section class="section">
+{readers}
+<section class="section{" section--soft" if bool(cases) == bool(readers) else ""}">
   <div class="container">
     <div class="section-head center reveal"><span class="eyebrow">Keep Reading</span><h2>Related <span class="text-grad">Guides</span></h2></div>
     <div class="art-grid-cards">{"".join(art_card(x, i) for i, x in enumerate(related))}</div>
@@ -2009,11 +2025,15 @@ QUOTE_SEGMENTS = [
      '<path d="M4 21V4h10v17M14 9h6v12"/><path d="M8 8h2M8 12h2M8 16h2"/>'),
     ("epc", "EPC company or developer", "You need an installation, civil or piling partner",
      '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>'),
-    ("home", "Home", "A rooftop system for your house",
+    ("home", "Home or housing society", "A rooftop system for your house or your society",
      '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/>'),
-    ("other", "Something else", "Government, institution or anything else",
+    ("other", "Something else", "Government, farms, trusts or anything else",
      '<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>'),
 ]
+# the answer to the form's first question that suits a visitor who comes from an industry page: by group, then the exceptions
+SEGMENT_OF = {"heavy": "industry", "making": "industry", "food": "industry", "building": "commercial", "public": "other", "developers": "epc",
+              "tea-estates": "tea", "farms-agriculture": "other", "warehouses-logistics": "industry", "housing-societies": "home",
+              "hospitals": "commercial", "schools-universities": "commercial"}
 QUOTE_SERVICES = ["Complete solar plant (design, supply, build, commission)", "Installation & commissioning only",
                   "Pile foundations & civil works", "Fencing, roads & drainage", "O&M for an existing plant", "Advice: not sure yet"]
 QUOTE_STATES = ["Assam", "Arunachal Pradesh", "Meghalaya", "Tripura", "Mizoram", "Manipur", "Nagaland", "Sikkim", "West Bengal",
@@ -2059,8 +2079,14 @@ def render_quote_page():
         ("Not sure, advise me", "<b>Not sure yet</b><small>Our engineer will compare both for you.</small>")])
     timeline = cards("timeline", [(x, f"<b>{esc(x)}</b>") for x in
                                   ["Within 1 month", "In 1 to 3 months", "In 3 to 6 months", "In 6 to 12 months", "Just exploring"]], "q-opt q-pill")
-    chips = "".join(f'<button type="button" class="q-chip" data-bill="{v}">{l}</button>'
-                    for v, l in [(50000, "Rs 50k"), (200000, "Rs 2 lakh"), (500000, "Rs 5 lakh"), (1000000, "Rs 10 lakh+")])
+
+    def chips(items):
+        return "".join(f'<button type="button" class="q-chip" data-bill="{v}">{l}</button>' for v, l in items)
+
+    # what the script needs to start the form for a visitor from an industry or state page (or from a link with ?industry= or ?state=)
+    start = {"industries": {industry_key(e): [e["short"], SEGMENT_OF.get(industry_key(e), SEGMENT_OF[e["group"]])] for e in [IND.TEA] + IND.INDUSTRIES},
+             "states": {re.sub(r"[^a-z]+", "-", s.lower().replace("&", "and")): s for s in QUOTE_STATES}}
+    start = json.dumps(start, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     rai = next(c for c in COVERAGE if c["id"] == "kaushik-rai-koomber")
     tick = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>'
 
@@ -2082,7 +2108,9 @@ def render_quote_page():
       <input type="hidden" name="estimate_kwp" value="" />
       <input type="hidden" name="estimate_monthly_savings" value="" />
       <input type="hidden" name="source" value="" />
+      <input type="hidden" name="industry" value="" />
       {seg_keys}
+      <script type="application/json" id="qStart">{start}</script>
 
       <div class="q-top">
         <div class="q-bar" aria-hidden="true"><span class="q-bar__fill"></span></div>
@@ -2092,6 +2120,7 @@ def render_quote_page():
       <fieldset class="q-step" data-step="1">
         <legend>Who is the solar plant for?</legend>
         <p class="q-sub">Pick one. It helps us send the right engineer.</p>
+        <p class="q-from" data-from hidden></p>
         <div class="q-opts q-opts--3">{seg_cards}</div>
         <div class="q-nav"><span></span><button type="button" class="btn btn--sun" data-next>Continue {ARROW_SVG}</button></div>
       </fieldset>
@@ -2101,6 +2130,10 @@ def render_quote_page():
         <p class="q-proof" data-proof hidden></p>
         <p class="q-sub">Tick all that apply.</p>
         <div class="q-opts">{svc_cards}</div>
+        <div data-home-only hidden>
+          <p class="q-label">The government subsidy for homes</p>
+          <div class="q-opts q-opts--1"><label class="q-opt q-chk"><input type="checkbox" name="scheme" value="PM Surya Ghar entry" /><span class="q-opt__box"><span><b>Put me on your PM Surya Ghar list</b><small>The government has paused new applications. We still take entries and will call you about your roof and papers. This is not a government application.</small></span></span></label></div>
+        </div>
         <div data-plant-only>
           <p class="q-label">How would you like to pay for it?</p>
           <div class="q-opts q-opts--3">{own}</div>
@@ -2127,7 +2160,8 @@ def render_quote_page():
         <legend>How much power do you use?</legend>
         <p class="q-sub">Your bill lets us size the plant and estimate your savings right now.</p>
         <div class="field"><label for="q-bill">Average monthly electricity bill *</label><div class="q-inline q-money"><span class="q-unit">Rs</span><input type="number" id="q-bill" name="monthly_bill" min="1000" step="any" inputmode="numeric" placeholder="e.g. 200000" required /></div>
-          <div class="q-chips" aria-label="Quick picks">{chips}</div></div>
+          <div class="q-chips" role="group" aria-label="Quick picks" data-business-only>{chips([(50000, "Rs 50k"), (200000, "Rs 2 lakh"), (500000, "Rs 5 lakh"), (1000000, "Rs 10 lakh+")])}</div>
+          <div class="q-chips" role="group" aria-label="Quick picks" data-home-only hidden>{chips([(1500, "Rs 1,500"), (3000, "Rs 3,000"), (6000, "Rs 6,000"), (12000, "Rs 12,000+")])}</div></div>
         <div class="field-row">
           <div class="field"><label for="q-tariff">Tariff per unit (if known)</label><div class="q-inline q-money"><span class="q-unit">Rs</span><input type="number" id="q-tariff" name="tariff" min="1" max="30" step="0.1" inputmode="decimal" placeholder="8" /></div></div>
           {sel("connection", "Grid connection", ["LT (low tension)", "HT (high tension)", "Not sure"])}
@@ -2187,6 +2221,7 @@ def render_quote_page():
         <span class="q-done__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
         <h2>Thank you<span data-done-name></span>! Your request is in.</h2>
         <p>An engineer from our team will study your details and contact you to plan the next step. Meanwhile, see what we have built for others.</p>
+        <p class="q-done__scheme" data-done-scheme hidden><b>You are on our PM Surya Ghar list.</b> Keep a recent power bill, a photo of the roof and your bank details ready. When the government opens new slots, you apply on the <a href="https://pmsuryaghar.gov.in/" target="_blank" rel="noopener">national portal</a>.</p>
         <ol class="q-done__next"><li><b>Review</b>We study your site, load and goals.</li><li><b>Call &amp; survey</b>We talk, and survey the site where needed.</li><li><b>Proposal</b>Plant size, scope and price, with no obligation.</li></ol>
         <div class="q-nav q-nav--center"><a class="btn btn--outline" href="/projects/">See Our Projects</a><a class="btn btn--outline" href="/project-koomber-tea-estate-595kwp-solar-cm-inauguration/">Koomber: Inaugurated by the CM</a></div>
       </div>
@@ -2804,6 +2839,62 @@ def render_industry_page(e):
 def ind_card(e, text=None):
     icon = f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{IND.ICONS[e["icon"]]}</svg>'
     return f'<a class="ind-card" href="{e["file"]}"><span class="ic">{icon}</span><span><b>{esc(e["short"])}</b><span>{text or e["card"]}</span></span></a>'
+
+
+def explore_body(inds, states, more="All States"):
+    """Linked industry cards, then a row of state links."""
+    by_key = {industry_key(e): e for e in [IND.TEA] + IND.INDUSTRIES}
+    cards = "".join(ind_card(by_key[k]) for k in inds)
+    chips = "".join(f'<a href="{state_page(s)}">{esc(s)}</a>' for s in states)
+    row = f'<nav class="sc-nav state-links reveal" aria-label="Solar by state"><b>Solar by State</b>{chips}<a class="all" href="where-we-work.html#states">{more}</a></nav>'
+    return f'<div class="ind-grid reveal">{cards}</div>\n    {row}'
+
+
+def explore_section(head, text, inds, states, cls="section section--soft", eyebrow="Who We Serve"):
+    return f"""<section class="{cls} explore">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">{eyebrow}</span><h2>{head}</h2><p>{text}</p></div>
+    {explore_body(inds, states)}
+    <div class="section-cta reveal"><a class="btn btn--outline" href="industries.html">All {len(IND.INDUSTRIES) + 1} Industries {ARROW_SVG}</a></div>
+  </div>
+</section>"""
+
+
+PAGE_TEXT = "Each page explains what that kind of site needs and how we would build it."
+
+
+def render_explore(fname):
+    """The block on the service pages and on the general pages (home, FAQ, how it works, about)."""
+    if fname == "index.html":
+        return explore_section('Solar for Your Industry, <span class="text-grad nobr">in Your State</span>',
+                               "A steel mill, a cold store and a school need three different solar plants. Pick your page. " + PAGE_TEXT,
+                               EX.HOME, [e["name"] for e in ST.STATES], "section explore--many", "Find Your Page")
+    if fname in EX.SERVICES:
+        name, inds, states = EX.SERVICES[fname]
+        return explore_section(f'{name}, <span class="text-grad">by Industry</span>', PAGE_TEXT, inds, states)
+    return explore_section('Find Your Industry <span class="text-grad">and State</span>', PAGE_TEXT, EX.GENERAL, [e["name"] for e in ST.STATES])
+
+
+def guide_readers(fname):
+    """Industries and states a guide matters to: from explore.py, or else those whose own pages name the guide."""
+    if fname in EX.GUIDES:
+        return EX.GUIDES[fname]
+    rank = lambda e: e["guides"].index(fname)  # noqa: E731  the earlier an entry names the guide, the closer the fit
+    inds = sorted((e for e in IND.INDUSTRIES if fname in e["guides"]), key=rank)
+    states = sorted((e for e in ST.STATES if fname in e["guides"]), key=rank)
+    return [industry_key(e) for e in inds][:6], [e["name"] for e in states][:8]
+
+
+def check_explore():
+    """Every industry and state must be reached from enough service, guide and project pages."""
+    seen = {}
+    for inds, states in [(i, s) for _, i, s in EX.SERVICES.values()] + [guide_readers(a["file"]) for a in ARTICLES] + [([i], [s]) for i, s in EX.PROJECTS.values()]:
+        for x in list(inds) + list(states):
+            seen[x] = seen.get(x, 0) + 1
+    names = [industry_key(e) for e in [IND.TEA] + IND.INDUSTRIES] + [e["name"] for e in ST.STATES]
+    return ([f"explore.py: {n} is reached from only {seen.get(n, 0)} pages" for n in names if seen.get(n, 0) < EX.MIN_LINKS]
+            + [f"explore.py: no page for {n}" for n in seen if n not in names]
+            + [f"explore.py: no entry for {p['file']}" for p in PROJECTS if p["file"] not in EX.PROJECTS])
 
 
 def render_industry_grid():
@@ -3464,6 +3555,8 @@ def process_page(fname):
     text = re.sub(r"<!-- build:cases(?::([\w.-]+))? -->.*?<!-- /build:cases -->",
                   lambda m: f"<!-- build:cases{':' + m.group(1) if m.group(1) else ''} -->\n"
                             f"{render_case_cards(service=m.group(1))}\n<!-- /build:cases -->", text, flags=re.S)
+    if "<!-- build:explore -->" in text:
+        text = replace_block(text, "explore", render_explore(fname))
     for name, render in BLOCKS.items():
         if f"<!-- build:{name} -->" in text:
             text = replace_block(text, name, render())
@@ -3983,7 +4076,7 @@ def main():
     write_robots()
     write_redirects()
     write_headers()
-    problems = check_links() + check_model()
+    problems = check_links() + check_model() + check_explore()
     for p in problems:
         print("PROBLEM:", p)
     print(f"Built {len(PAGES)} pages for {SITE_URL}, {len(problems)} problem(s).")

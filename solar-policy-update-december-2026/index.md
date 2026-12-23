@@ -43,7 +43,7 @@ Solar policy changes, November and December 2026
 | --- | --- | --- | --- |
 | ALMM List-II for net-metering and open-access plants, with no blanket extension | MNRE memorandum, 16 December 2026 | Plants commissioned after 31 December 2026 | Specify List-II cells, or apply for protection by 15 January 2027 |
 | Private behind-the-meter captive plants confirmed outside ALMM | Same memorandum | Sites that use all their solar themselves | Compare a zero-export design with net metering |
-| PM Surya Ghar: new applications paused | 18 December 2026 | Homes and housing societies | Finish pending installations; wait for announced slots |
+| PM Surya Ghar: new applications paused | 18 December 2026 | Homes and housing societies | Finish pending installations. Not applied yet? Leave your details with us and keep your papers ready |
 | Revised draft consumer rules: storage with rooftop solar | Draft of 23 November 2026, proposed from 1 April 2027 | Rooftop systems above a threshold | Do not treat it as law; ask for a storage-ready design |
 | PM-KUSUM: last date for financial closure moved | MNRE notification, 25 November 2026 | Components A and C | Close finance by 31 December 2026; complete by 31 March 2027 |
 
@@ -103,7 +103,7 @@ Every state's DISCOMs, regulator and installed capacity are on [solar by state](
 - **Modules on site, plant not finished**Apply for protection on the NISE portal by 15 January 2027. Keep invoices, delivery papers and the metering application together.
 - **At the quotation stage**Ask for two prices: a net-metered plant with List-II cells, and a behind-the-meter plant sized to your daytime load.
 - **Planning for mid-2027**Ask for space, cable routes and an inverter that can take a battery later, so that a storage rule would not mean rebuilding.
-- **Home or housing society**If you have applied under PM Surya Ghar, finish the installation. If not, keep your papers ready for the next announced slot.
+- **Home or housing society**If you have applied under PM Surya Ghar, finish the installation. If not, [leave your details with us](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar): we still take entries, so that your papers are ready for the next announced slot.
 
 Our [solar questionnaire](https://arraysingenieria.com/solar-questionnaire/) flags which of these rules apply to your sector and state, and gives an indicative plant size.
 
@@ -163,6 +163,16 @@ From Our Sites
 Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)[Industrial · Rooftop I&C: **Apar Industries, Jharsuguda: 1.2 MWp Rooftop Solar I&C**1.2 MWp (1203 kWp) · Jharsuguda, OdishaRead the case study](https://arraysingenieria.com/project-apar-industries-jharsuguda-1-2mwp-rooftop-solar/)
+
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Cold Storage**Compressors work hardest on the hottest days, and so do the panels.](https://arraysingenieria.com/solar-for-cold-storage/)[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 Keep Reading
 

@@ -93,11 +93,12 @@
     $("r25").textContent = inrShort(save25);
     $("rCo2").textContent = co2.toFixed(1) + " t";
 
+    const quoteUrl = "/free-solar-quote/?bill=" + Math.round(bill) + "&tariff=" + tariff + (isRes ? "&segment=home" : "") + (subsidy > 0 ? "&scheme=pm-surya-ghar" : "");
     const subEl = $("rSubsidy");
     if (subsidy > 0) {
       subEl.hidden = false;
       subEl.innerHTML = "🏛️ Govt. subsidy applied: <b>−" + inr(subsidy) + "</b> &nbsp;→&nbsp; Net investment: <b>" + inr(netCost) + "</b><br>" +
-        "New applications have been paused since 18 December 2026. <a href=\"/pm-surya-ghar-subsidy/\">What to do now</a>";
+        "The government paused new applications on 18 December 2026. We still take entries: <a href=\"" + quoteUrl + "\">leave your details</a>.";
     } else if (subsidyNote) {
       subEl.hidden = false; subEl.textContent = subsidyNote;
     } else { subEl.hidden = true; }
@@ -109,7 +110,7 @@
     if (note) note.textContent = (r.capped ? "The smallest practical system is 1 kWp; output beyond your own use is not counted as savings. " : "") + window.SolarModel.assumptions;
     $("calcResults").hidden = false;
     const q = $("calcQuote");
-    if (q) q.href = "/free-solar-quote/?bill=" + Math.round(bill) + "&tariff=" + tariff + (isRes ? "&segment=home" : "");
+    if (q) q.href = quoteUrl;
   }
 
   $("calcBtn").addEventListener("click", compute);
@@ -274,7 +275,7 @@
     const disc = "Assumptions: " + window.SolarModel.assumptions + " Disclaimer: This is an indicative estimate based on the inputs provided and standard assumptions (generation, tariff, " +
       "component costs and PM Surya Ghar subsidy slabs). Actual system size, cost, subsidy and savings are subject to a detailed site " +
       "survey, shadow analysis, sanctioned load, net-metering policy and final component selection. This document is not a quotation." +
-      (d.subsidy > 0 ? " Note on the subsidy: PM Surya Ghar stopped taking new applications on 18 December 2026. Count on it only if your application was accepted, or once new slots are announced." : "");
+      (d.subsidy > 0 ? " Note on the subsidy: PM Surya Ghar stopped taking new applications on 18 December 2026. Count on it only if your application was accepted, or once new slots are announced. We still take entries from homes at arraysingenieria.com/free-solar-quote." : "");
     doc.text(doc.splitTextToSize(disc, CW), M, y);
     footer(2);
     return doc;

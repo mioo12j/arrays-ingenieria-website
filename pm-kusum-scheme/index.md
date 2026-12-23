@@ -2,7 +2,7 @@
 title: PM-KUSUM Scheme 2026: Deadlines | Arrays Ingenieria
 description: PM-KUSUM in 2026: solar plants on farmland, solar pumps and feeder solarisation, the support on offer, the extended deadlines and the proposed 2.0.
 url: https://arraysingenieria.com/pm-kusum-scheme/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -119,10 +119,20 @@ Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Industrial · Civil Works: **DCM Textile, Hisar: Civil Works, Piling and I&C for Solar**9979 kWp (10 MW) · Hisar, HaryanaRead the case study](https://arraysingenieria.com/project-dcm-hisar-10mw-solar-civil-works/)[Utility-Scale · Civil & Fencing: **Noida International Airport (YIAPL): 14.36 MW Solar, Piling & Fencing**14.36 MW · Noida International Airport, Gautam Buddh Nagar, Uttar PradeshRead the case study](https://arraysingenieria.com/project-yiapl-14-36mw-solar-civil-fencing/)[Utility-Scale · Piling: **SECI 300 MW Solar Project, Koppal: Piling and DC Installation**300 MW solar project · Koppal, KarnatakaRead the case study](https://arraysingenieria.com/project-seci-300mw-koppal-pile-foundation/)
 
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Farms, Poultry & Livestock**Fans, pumps and chillers, with PM-KUSUM dates that are about to pass.](https://arraysingenieria.com/solar-for-farms-agriculture/)[**Water & Sewage Works**Pumps that can wait for the sun, and reservoirs that store the result.](https://arraysingenieria.com/solar-for-water-utilities/)[**Rice, Flour, Oil & Sugar**Mills that follow the harvest, and what to do with the sun in the off season.](https://arraysingenieria.com/solar-for-rice-flour-oil-sugar-mills/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
+
 Keep Reading
 
 ## Related Guides
 
-[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Schemes: **PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply**India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. New applications were paused on 18 December 2026, when active applications reached one crore. What you get, where the scheme stands, and what to do while you wait.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
+[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Schemes: **PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply**India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. The government paused new applications on 18 December 2026, when active applications reached one crore. We are still taking entries, so that your papers are ready when slots open.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)[System Design: **Rooftop vs Ground-Mount Solar: Which Is Right for Your Site?**Use the roof you already have, or build on land? A practical comparison of rooftop and ground-mount solar: cost, space, structure, safety, foundations, approvals and maintenance.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

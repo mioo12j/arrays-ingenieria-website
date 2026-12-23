@@ -196,7 +196,7 @@ A(dict(
              ["What changed", "Date", "Who it affects", "What to do"],
              [["ALMM List-II for net-metering and open-access plants, with no blanket extension", "MNRE memorandum, 16 December 2026", "Plants commissioned after 31 December 2026", "Specify List-II cells, or apply for protection by 15 January 2027"],
               ["Private behind-the-meter captive plants confirmed outside ALMM", "Same memorandum", "Sites that use all their solar themselves", "Compare a zero-export design with net metering"],
-              ["PM Surya Ghar: new applications paused", "18 December 2026", "Homes and housing societies", "Finish pending installations; wait for announced slots"],
+              ["PM Surya Ghar: new applications paused", "18 December 2026", "Homes and housing societies", "Finish pending installations. Not applied yet? <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">Leave your details with us</a> and keep your papers ready"],
               ["Revised draft consumer rules: storage with rooftop solar", "Draft of 23 November 2026, proposed from 1 April 2027", "Rooftop systems above a threshold", "Do not treat it as law; ask for a storage-ready design"],
               ["PM-KUSUM: last date for financial closure moved", "MNRE notification, 25 November 2026", "Components A and C", "Close finance by 31 December 2026; complete by 31 March 2027"]]),
         ]),
@@ -243,7 +243,7 @@ A(dict(
                        ("Modules on site, plant not finished", "Apply for protection on the NISE portal by 15 January 2027. Keep invoices, delivery papers and the metering application together."),
                        ("At the quotation stage", "Ask for two prices: a net-metered plant with List-II cells, and a behind-the-meter plant sized to your daytime load."),
                        ("Planning for mid-2027", "Ask for space, cable routes and an inverter that can take a battery later, so that a storage rule would not mean rebuilding."),
-                       ("Home or housing society", "If you have applied under PM Surya Ghar, finish the installation. If not, keep your papers ready for the next announced slot.")]),
+                       ("Home or housing society", "If you have applied under PM Surya Ghar, finish the installation. If not, <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">leave your details with us</a>: we still take entries, so that your papers are ready for the next announced slot.")]),
             "Our <a href=\"solar-questionnaire.html\">solar questionnaire</a> flags which of these rules apply to your sector and state, and gives an indicative plant size.",
             ("cta", "Want both options priced for your site? Send us your last 12 power bills."),
         ]),
@@ -973,10 +973,11 @@ A(dict(
     old_ids=["pm-surya-ghar-subsidy"],
     title="PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply",
     seo_title="PM Surya Ghar Subsidy 2026 Guide | Arrays Ingenieria",
-    desc="PM Surya Ghar gives homes up to Rs 78,000 for rooftop solar, but new applications were paused on 18 December 2026. Rates, status and what to do now.",
-    summary="India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. New applications were paused on 18 December 2026, when active applications reached one crore. What you get, where the scheme stands, and what to do while you wait.",
+    desc="PM Surya Ghar pays homes up to Rs 78,000 for rooftop solar. New applications are paused, but we still take entries. Rates, status and what to do now.",
+    summary="India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. The government paused new applications on 18 December 2026, when active applications reached one crore. We are still taking entries, so that your papers are ready when slots open.",
     hero=IMG["assam_rooftop"], keywords=["PM Surya Ghar subsidy", "Muft Bijli Yojana 2026", "rooftop solar subsidy India", "PM Surya Ghar paused", "PM Surya Ghar apply", "solar subsidy 3 kW"],
     takeaways=["<strong>New applications are paused</strong> since 18 December 2026: active applications have reached the one-crore target. Fresh slots open only when MNRE announces them",
+               "<strong>We are still taking entries.</strong> <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">Leave your details</a> and we will call you about your roof, your papers and what you can do now",
                "Central subsidy: <strong>Rs 30,000 for 1 kW, Rs 60,000 for 2 kW, Rs 78,000 for 3 kW or more</strong>",
                "Housing societies and RWAs get <strong>Rs 18,000 per kW</strong> for common facilities, up to 500 kW",
                "In the North-Eastern and other special-category states the rates are higher, up to <strong>Rs 85,800</strong> a home",
@@ -996,6 +997,8 @@ A(dict(
              "If you have applied, finish the installation: applications that stand still are the ones being removed. If you have not, keep your bill, roof photo, bank details and "
              "a vendor quotation ready, and watch the national portal and your DISCOM. Nobody can sell you a slot. You can also install without the subsidy: "
              "only the subsidy applications are paused, not rooftop solar or net metering."),
+            ("cta", "The government portal is paused. Our list is open. Leave your details and we will call you about your roof and your papers.",
+             "Leave Your Details", "/free-solar-quote/?segment=home&scheme=pm-surya-ghar"),
         ]),
         dict(h="What the scheme offers", blocks=[
             "<strong>PM Surya Ghar: Muft Bijli Yojana</strong> was launched by the Prime Minister on 13 February 2024 and approved by the Union "
@@ -1033,8 +1036,12 @@ A(dict(
                     "Keep the panels clean: dust can cut output noticeably in dry months (see <a href=\"solar-om-module-cleaning.html\">O&M and module cleaning</a>)."]),
         ]),
         dict(h="Where Arrays Ingenieria fits", blocks=[
-            "PM Surya Ghar is a scheme for homes and housing societies. Arrays Ingenieria focuses on commercial, industrial and tea-estate plants, "
-            "which fall outside it, and on installation & commissioning for developers. For businesses, the equivalent levers are "
+            "PM Surya Ghar is a scheme for homes and housing societies, and <strong>we are still taking entries</strong> for it. "
+            "<a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">Leave your details</a> and we will call you to talk about your roof, the size that suits your bill and the papers to keep ready. "
+            "An entry with us is not an application to the government and does not hold a slot: you still apply on the national portal when slots open, "
+            "and the system must be installed by a vendor registered with your DISCOM.",
+            "Most of our work is on commercial, industrial and tea-estate plants, which fall outside the scheme, and on installation & commissioning for developers. "
+            "For businesses, the equivalent levers are "
             "<a href=\"accelerated-depreciation-solar.html\">accelerated depreciation</a>, the <a href=\"gst-on-solar-india.html\">5% GST rate</a> "
             "and <a href=\"net-metering-india.html\">net metering</a> or <a href=\"green-energy-open-access.html\">open access</a>.",
             ("cta", "Running a business, school, hospital or housing society with a large roof? We can design a plant that pays back fast."),
@@ -1042,6 +1049,8 @@ A(dict(
     ],
     faq=[("Is PM Surya Ghar open for new applications?",
           "Not at the moment. MNRE paused new applications on 18 December 2026 because active applications had reached the one-crore target. Fresh slots open only when the Ministry announces a number, date and time on the national portal."),
+         ("Can I still give my name to Arrays Ingenieria for PM Surya Ghar?",
+          "Yes. We are still taking entries. Fill in our short form and choose Home, and we will call you about your roof, the size that suits your bill and the papers to keep ready. It is not a government application and does not hold a slot on the national portal."),
          ("How much subsidy do I get under PM Surya Ghar?",
           "Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more. In special-category states the cap is Rs 85,800. Housing societies get Rs 18,000 per kW for common facilities up to 500 kW."),
          ("Can I install rooftop solar while the subsidy is paused?",

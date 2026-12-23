@@ -2,7 +2,7 @@
 title: Rossell India Tea Estate Solar Plants | Arrays Ingenieria
 description: Case study: piling, BOS works and installation & commissioning of ground-mount solar plants at four Rossell India tea estates in Assam, for Tata Power.
 url: https://arraysingenieria.com/project-rossell-india-assam-tea-estates-solar/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -176,9 +176,9 @@ The standard ground-mount installation & commissioning scope we deliver to EPC m
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Pile Foundations](https://arraysingenieria.com/service-piling/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[All Projects →](https://arraysingenieria.com/projects/)
+[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Pile Foundations](https://arraysingenieria.com/service-piling/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

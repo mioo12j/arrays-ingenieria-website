@@ -1,6 +1,6 @@
 ---
 title: PM Surya Ghar Subsidy 2026 Guide | Arrays Ingenieria
-description: PM Surya Ghar gives homes up to Rs 78,000 for rooftop solar, but new applications were paused on 18 December 2026. Rates, status and what to do now.
+description: PM Surya Ghar pays homes up to Rs 78,000 for rooftop solar. New applications are paused, but we still take entries. Rates, status and what to do now.
 url: https://arraysingenieria.com/pm-surya-ghar-subsidy/
 last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
@@ -10,7 +10,7 @@ Guide · Schemes
 
 # PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply
 
-India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. New applications were paused on 18 December 2026, when active applications reached one crore. What you get, where the scheme stands, and what to do while you wait.
+India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. The government paused new applications on 18 December 2026, when active applications reached one crore. We are still taking entries, so that your papers are ready when slots open.
 
 On this page
 
@@ -28,6 +28,7 @@ By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/)
 **Key takeaways**
 
 - **New applications are paused** since 18 December 2026: active applications have reached the one-crore target. Fresh slots open only when MNRE announces them
+- **We are still taking entries.** [Leave your details](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar) and we will call you about your roof, your papers and what you can do now
 - Central subsidy: **Rs 30,000 for 1 kW, Rs 60,000 for 2 kW, Rs 78,000 for 3 kW or more**
 - Housing societies and RWAs get **Rs 18,000 per kW** for common facilities, up to 500 kW
 - In the North-Eastern and other special-category states the rates are higher, up to **Rs 85,800** a home
@@ -47,6 +48,10 @@ On **18 December 2026** the Ministry of New and Renewable Energy said that activ
 **What to do now**
 
 If you have applied, finish the installation: applications that stand still are the ones being removed. If you have not, keep your bill, roof photo, bank details and a vendor quotation ready, and watch the national portal and your DISCOM. Nobody can sell you a slot. You can also install without the subsidy: only the subsidy applications are paused, not rooftop solar or net metering.
+
+The government portal is paused. Our list is open. Leave your details and we will call you about your roof and your papers.
+
+[Leave Your Details](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar)
 
 ## What the scheme offers
 
@@ -97,7 +102,9 @@ Collateral-free loans of around 7% are available from public-sector banks for re
 
 ## Where Arrays Ingenieria fits
 
-PM Surya Ghar is a scheme for homes and housing societies. Arrays Ingenieria focuses on commercial, industrial and tea-estate plants, which fall outside it, and on installation & commissioning for developers. For businesses, the equivalent levers are [accelerated depreciation](https://arraysingenieria.com/accelerated-depreciation-solar/), the [5% GST rate](https://arraysingenieria.com/gst-on-solar-india/) and [net metering](https://arraysingenieria.com/net-metering-india/) or [open access](https://arraysingenieria.com/green-energy-open-access/).
+PM Surya Ghar is a scheme for homes and housing societies, and **we are still taking entries** for it. [Leave your details](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar) and we will call you to talk about your roof, the size that suits your bill and the papers to keep ready. An entry with us is not an application to the government and does not hold a slot: you still apply on the national portal when slots open, and the system must be installed by a vendor registered with your DISCOM.
+
+Most of our work is on commercial, industrial and tea-estate plants, which fall outside the scheme, and on installation & commissioning for developers. For businesses, the equivalent levers are [accelerated depreciation](https://arraysingenieria.com/accelerated-depreciation-solar/), the [5% GST rate](https://arraysingenieria.com/gst-on-solar-india/) and [net metering](https://arraysingenieria.com/net-metering-india/) or [open access](https://arraysingenieria.com/green-energy-open-access/).
 
 Running a business, school, hospital or housing society with a large roof? We can design a plant that pays back fast.
 
@@ -108,6 +115,10 @@ Running a business, school, hospital or housing society with a large roof? We ca
 Is PM Surya Ghar open for new applications?
 
 Not at the moment. MNRE paused new applications on 18 December 2026 because active applications had reached the one-crore target. Fresh slots open only when the Ministry announces a number, date and time on the national portal.
+
+Can I still give my name to Arrays Ingenieria for PM Surya Ghar?
+
+Yes. We are still taking entries. Fill in our short form and choose Home, and we will call you about your roof, the size that suits your bill and the papers to keep ready. It is not a government application and does not hold a slot on the national portal.
 
 How much subsidy do I get under PM Surya Ghar?
 
@@ -150,6 +161,16 @@ From Our Sites
 Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [On-Grid · I&C: **1711.66 kWp On-Grid Solar PV Project, Assam**1711.66 kWp · AssamRead the case study](https://arraysingenieria.com/project-assam-1711kwp-on-grid-solar/)
+
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 Keep Reading
 

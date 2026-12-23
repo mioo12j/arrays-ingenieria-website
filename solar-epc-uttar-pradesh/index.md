@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Uttar Pradesh and Noida | Arrays Ingenieria
+title: Solar EPC Company in Uttar Pradesh | Arrays Ingenieria
 description: Solar EPC in Uttar Pradesh from our Greater Noida office: our work at Noida International Airport, the unsettled net-metering limit, and a worked example.
 url: https://arraysingenieria.com/solar-epc-uttar-pradesh/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Uttar Pradesh
+# Solar EPC Company in Uttar Pradesh
 
 Our home state. Our corporate office is in Greater Noida, and we built foundations for the solar plant at Noida International Airport.
 
@@ -73,7 +73,7 @@ It aims at 22,000 MW by 2026-27 and runs to 2027. Ask UPNEDA which benefits are 
 
 Homes
 
-The state adds Rs 15,000 per kW, up to Rs 30,000, to the central subsidy. New applications under the central scheme have been paused since 18 December 2026. [See PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
+The state adds Rs 15,000 per kW, up to Rs 30,000, to the central subsidy. New applications under the central scheme have been paused since 18 December 2026, but we still take entries. [See PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
 
 On Site
 

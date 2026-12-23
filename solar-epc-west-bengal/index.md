@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in West Bengal for Industry | Arrays Ingenieria
+title: Solar EPC Company in West Bengal | Arrays Ingenieria
 description: Solar EPC in West Bengal: our work on more than 6 MWp of steel-plant roofs at Durgapur and Jamuria, the 2025 metering rules and a worked example.
 url: https://arraysingenieria.com/solar-epc-west-bengal/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in West Bengal
+# Solar EPC Company in West Bengal
 
 Steel, foundries and tea. Plenty of industry, very little solar so far, and new metering rules since July 2025.
 

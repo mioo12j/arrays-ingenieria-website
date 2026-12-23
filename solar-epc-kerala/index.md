@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Kerala for Business | Arrays Ingenieria
+title: Solar EPC Company for Kerala, India | Arrays Ingenieria
 description: Solar for hospitals, hotels and plants in Kerala: why the metering rules are uncertain, what to size for meanwhile, monsoon-ready roofs and an example.
 url: https://arraysingenieria.com/solar-epc-kerala/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Kerala
+# Solar EPC Company for Kerala
 
 A state of rooftops, with rules that have been to the High Court. Plan for your own use first and treat export credit as a bonus.
 

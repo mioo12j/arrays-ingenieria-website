@@ -2,7 +2,7 @@
 title: 230 kWp Solar, Borpatra Tea Estate | Arrays Ingenieria
 description: Case study: 230 kWp on-grid ground-mount solar at Goodricke's Borpatra (Barpatra) Tea Estate, Sonari, Assam, with net-metering approvals from APDCL.
 url: https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -117,9 +117,9 @@ Listed in Tata Power / TPREL media monitoring, 27 Sep 2026
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[All Projects →](https://arraysingenieria.com/projects/)
+[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

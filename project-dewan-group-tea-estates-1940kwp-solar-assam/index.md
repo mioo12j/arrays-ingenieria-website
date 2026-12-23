@@ -2,7 +2,7 @@
 title: 1940 kWp Solar, Dewan Group Tea Estates | Arrays Ingenieria
 description: Case study: supply of BOS plus installation & commissioning of 1940 kWp of ground-mount solar at Dewan, Burtoll and Labac tea estates, Cachar, Assam.
 url: https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -173,9 +173,9 @@ Jay Shree Tea certificate of appreciation: 585 kWp, Labac Tea Estate
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[All Projects →](https://arraysingenieria.com/projects/)
+[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

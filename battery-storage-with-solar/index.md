@@ -114,6 +114,16 @@ Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)
 
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Cold Storage**Compressors work hardest on the hottest days, and so do the panels.](https://arraysingenieria.com/solar-for-cold-storage/)[**Dairies & Milk Chilling**Milk arrives morning and evening. Solar and an ice bank do the work in between.](https://arraysingenieria.com/solar-for-dairies/)[**Hotels & Resorts**Steady loads day and night, little roof, and guests who should not notice.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**Offices, Malls & Showrooms**Air conditioning peaks in the afternoon, and so does the roof.](https://arraysingenieria.com/solar-for-offices-malls-retail/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
+
 Keep Reading
 
 ## Related Guides

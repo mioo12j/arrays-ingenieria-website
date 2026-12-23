@@ -2,7 +2,7 @@
 title: CAPEX Solar EPC Company in India | Arrays Ingenieria
 description: Own your solar plant outright. Arrays Ingenieria designs, supplies, builds and commissions rooftop and ground-mount solar on the CAPEX model.
 url: https://arraysingenieria.com/capex-solar-epc/
-last_updated: 2026-10-13
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -149,6 +149,16 @@ Can you work with our own engineers or consultant?
 Yes. We regularly build to specifications and approved makes set by the client or the lead EPC, such as Tata Power.
 
 [All FAQs](https://arraysingenieria.com/faq/)[Request a CAPEX Proposal](https://arraysingenieria.com/free-solar-quote/?service=capex)
+
+Who We Serve
+
+## CAPEX Solar, by Industry
+
+Each page explains what that kind of site needs and how we would build it.
+
+[**Plastics & Rubber**Moulding and extrusion lines where power is a cost in every part you sell.](https://arraysingenieria.com/solar-for-plastics-rubber/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)[**Rice, Flour, Oil & Sugar**Mills that follow the harvest, and what to do with the sun in the off season.](https://arraysingenieria.com/solar-for-rice-flour-oil-sugar-mills/)[**Petrol Pumps & EV Charging**Canopies in full sun, PESO's safety rules, and fast chargers that change the sums.](https://arraysingenieria.com/solar-for-petrol-pumps-ev-charging/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 Explore More
 

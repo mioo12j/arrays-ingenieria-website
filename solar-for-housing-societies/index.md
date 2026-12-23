@@ -118,7 +118,7 @@ Rules, December 2026
 
 PM Surya Ghar
 
-Societies can get Rs 18,000 per kW for common facilities, up to 500 kW at 3 kW per house. The government paused new applications on 18 December 2026. [Read what to do now](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
+Societies can get Rs 18,000 per kW for common facilities, up to 500 kW at 3 kW per house. The government paused new applications on 18 December 2026. We are still taking entries. [Read what to do now](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
 
 Virtual net metering
 
@@ -153,7 +153,7 @@ FAQ
 
 Can our society get the PM Surya Ghar subsidy now?
 
-New applications have been paused since 18 December 2026. If you already have an approved application, finish the installation. Otherwise keep your papers ready for the next announced window.
+New applications have been paused since 18 December 2026. If you already have an approved application, finish the installation. Otherwise [leave your details with us](https://arraysingenieria.com/free-solar-quote/?industry=housing-societies&scheme=pm-surya-ghar). We still take entries, and we will call you so that the papers are ready for the next announced window.
 
 What is virtual net metering?
 

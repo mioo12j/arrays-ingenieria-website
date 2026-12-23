@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Bihar: Rooftop and Land | Arrays Ingenieria
+title: Solar EPC Company in Bihar, India | Arrays Ingenieria
 description: Solar EPC in Bihar from our branch office in Madhubani: the 319 kWp TCPL roof, the October 2026 draft on net metering, flood-plain design and an example.
 url: https://arraysingenieria.com/solar-epc-bihar/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Bihar
+# Solar EPC Company in Bihar
 
 Our branch office is in Madhubani. Bihar's net-metering limit may be about to halve, so timing matters here.
 

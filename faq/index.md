@@ -2,7 +2,7 @@
 title: Solar EPC FAQs: CAPEX, I&C & Civil Works | Arrays Ingenieria
 description: Answers on CAPEX solar, installation & commissioning, civil works, DG synchronisation, net-metering and working with Arrays Ingenieria.
 url: https://arraysingenieria.com/faq/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -94,7 +94,7 @@ ALMM List-II lists approved solar PV cell manufacturers. Net-metering and open-a
 
 Is PM Surya Ghar open for new applications?
 
-Not at the moment. MNRE paused new applications on 18 December 2026, when active applications reached the one-crore target. Fresh slots open only when the Ministry announces them on the national portal. The scheme is for homes and housing societies, not businesses.
+Not at the moment. MNRE paused new applications on 18 December 2026, when active applications reached the one-crore target. Fresh slots open only when the Ministry announces them on the national portal. We are still taking entries: choose Home in our free quote form and we will call you about your roof and your papers. The scheme is for homes and housing societies, not businesses.
 
 How do I know what size of solar plant my site needs?
 
@@ -109,3 +109,13 @@ How do I get a quote?
 Send us your site location, the type of plant (rooftop or ground-mount), the approximate capacity or your monthly electricity bill, and whether you need full EPC, I&C only or civil works only. Use the contact form or email arraysingenieria@gmail.com.
 
 [Ask Us Anything](https://arraysingenieria.com/contact/)[Solar Glossary](https://arraysingenieria.com/solar-glossary/)
+
+Who We Serve
+
+## Find Your Industry and State
+
+Each page explains what that kind of site needs and how we would build it.
+
+[**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Food, Drinks & FMCG**Packing lines, cold rooms and compressors under clean, wide roofs.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Housing Societies & Builders**Lifts and lights run after dark, so the meter makes the roof pay.](https://arraysingenieria.com/solar-for-housing-societies/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)

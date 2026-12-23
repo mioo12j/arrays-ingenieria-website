@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Jharkhand for Industry | Arrays Ingenieria
+title: Solar EPC Company in Jharkhand | Arrays Ingenieria
 description: Solar EPC in Jharkhand: our 5.5 MW works at Tata Motors, Jamshedpur, the rooftop limits, how far the 2022 target is, and a worked example for a factory.
 url: https://arraysingenieria.com/solar-epc-jharkhand/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Jharkhand
+# Solar EPC Company in Jharkhand
 
 Steel, vehicles and mines. We have done piling, civil works and installation inside the Tata plants at Jamshedpur.
 

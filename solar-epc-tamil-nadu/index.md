@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Tamil Nadu for Industry | Arrays Ingenieria
+title: Solar EPC Company for Tamil Nadu | Arrays Ingenieria
 description: Solar for mills and factories in Tamil Nadu: how net feed-in differs from net metering, the network charge, cyclone design and a worked mill example.
 url: https://arraysingenieria.com/solar-epc-tamil-nadu/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Tamil Nadu
+# Solar EPC Company for Tamil Nadu
 
 Spinning mills, vehicles and engineering. The state has its own way of crediting solar, so sums from another state do not carry over.
 

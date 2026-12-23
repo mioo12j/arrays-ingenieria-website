@@ -2,7 +2,7 @@
 title: RCO, CCTS and CBAM for Industry 2026 | Arrays Ingenieria
 description: Renewable Consumption Obligation, India's carbon market, the green steel rating and EU CBAM: who each rule binds, and where your own solar plant helps.
 url: https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -165,6 +165,16 @@ From Our Sites
 Real plants our veteran-led crews have built, with the scope of work in detail.
 
 [Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)[Industrial · Rooftop I&C: **SRMB Steel, Durgapur: Rooftop Solar I&C in Three Phases**1895.4 kWp, 1060 kWp and 1.69 MWp · Durgapur, West BengalRead the case study](https://arraysingenieria.com/project-srmb-steel-durgapur-rooftop-solar/)[Industrial · Civil Works: **DCM Textile, Hisar: Civil Works, Piling and I&C for Solar**9979 kWp (10 MW) · Hisar, HaryanaRead the case study](https://arraysingenieria.com/project-dcm-hisar-10mw-solar-civil-works/)
+
+By Industry and State
+
+## Who This Matters To
+
+The same rule plays out differently on each site. Each page explains what that kind of site needs and how we would build it.
+
+[**Steel & Foundries**Rolling mills, furnaces and foundries: megawatt roofs, metal dust and harmonics.](https://arraysingenieria.com/solar-for-steel-plants/)[**Cement, Tiles & Glass**Kilns and grinding mills that never stop, on land that has already been worked.](https://arraysingenieria.com/solar-for-cement-ceramics-glass/)[**Paper & Packaging**Paper mills with their own turbines, and packaging units that buy every unit.](https://arraysingenieria.com/solar-for-paper-printing-packaging/)[**Data Centres & Telecom**Every roof unit gets used, and the rest has to come from outside.](https://arraysingenieria.com/solar-for-data-centres-telecom/)
+
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 Keep Reading
 

@@ -498,7 +498,8 @@ SCHEMES = [
       "Special-category states, including the North-East: up to Rs 85,800 a home",
       "Collateral-free loans of around 7% for home systems up to 3 kW; Indian-made (DCR) modules and a registered vendor required",
       "New applications paused on 18 December 2026, when active applications reached one crore; fresh slots open only when MNRE announces them"],
-     "The scheme is aimed at homes. For businesses the equivalent levers are depreciation, 5% GST and net metering, which our CAPEX plants are built around.",
+     "We are still taking entries from homes and housing societies: leave your details and we will call you about your roof and your papers. For businesses "
+     "the equivalent levers are depreciation, 5% GST and net metering, which our CAPEX plants are built around.",
      "PIB, 18 Dec 2026", "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2", "pm-surya-ghar-subsidy.html", "New applications paused; scheme runs to 31 Mar 2027"),
     ("PM-KUSUM", "Farmers, cooperatives, panchayats, FPOs",
      ["Component A: grid-connected solar plants of 500 kW to 2 MW on farmers' land, power bought by the DISCOM",
@@ -962,7 +963,8 @@ FAQ[-1:-1] = [
      "per MNRE's memorandum of 16 December 2026. We specify the listed makes each project needs."),
     ("Is PM Surya Ghar open for new applications?",
      "Not at the moment. MNRE paused new applications on 18 December 2026, when active applications reached the one-crore target. Fresh "
-     "slots open only when the Ministry announces them on the national portal. The scheme is for homes and housing societies, not businesses."),
+     "slots open only when the Ministry announces them on the national portal. We are still taking entries: choose Home in our free quote "
+     "form and we will call you about your roof and your papers. The scheme is for homes and housing societies, not businesses."),
     ("How do I know what size of solar plant my site needs?",
      "Take our solar questionnaire. It asks about your bill, roof or land, load and approvals, then shows an indicative plant size, what limits "
      "it, what is ready and what to fix first. Nothing is sent to us unless you choose to send it."),

@@ -2,7 +2,7 @@
 title: 1 MW Solar, Jay Shree Tea Estates Assam | Arrays Ingenieria
 description: Case study: 1035 kWp ground-mount solar (535 kWp Towkok + 500 kWp Manjushree) for Jay Shree Tea, BK Birla Group, in Sonari, Assam, under Tata Power's EPC.
 url: https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -73,9 +73,9 @@ Jay Shree Tea certificate of appreciation: 500 kWp ground-mount solar
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[All Projects →](https://arraysingenieria.com/projects/)
+[CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

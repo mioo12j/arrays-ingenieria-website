@@ -2,7 +2,7 @@
 title: Turnkey Solar EPC Contractor in India | Arrays Ingenieria
 description: Turnkey solar EPC from Arrays Ingenieria: engineering, procurement and construction under single-window responsibility, including Tata Power EPC projects.
 url: https://arraysingenieria.com/service-epc/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -67,33 +67,13 @@ Timelines depend on capacity and site conditions, but our military-grade plannin
 
 Who We Serve
 
-## Sectors We Power
+## Turnkey Solar EPC, by Industry
 
-From a single home to a 300 MW utility park, we tailor solar to every sector across India.
+Each page explains what that kind of site needs and how we would build it.
 
-### Residential
+[**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)[**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**Pharma & Chemicals**Clean rooms and process plants with steady loads and crowded roofs.](https://arraysingenieria.com/solar-for-pharma-chemicals/)[**Cold Storage**Compressors work hardest on the hottest days, and so do the panels.](https://arraysingenieria.com/solar-for-cold-storage/)[**Hospitals**Buildings that never close, where solar cuts the bill but is never the backup.](https://arraysingenieria.com/solar-for-hospitals/)[**Offices, Malls & Showrooms**Air conditioning peaks in the afternoon, and so does the roof.](https://arraysingenieria.com/solar-for-offices-malls-retail/)
 
-Rooftop solar for homes & housing societies, lower bills and energy independence, with PM Surya Ghar subsidy support.
-
-#### Commercial
-
-Offices, malls, hotels & fuel stations, slash operating costs and carbon with reliable clean power.
-
-#### Industrial
-
-Factories, smelters & manufacturing units, large rooftop and ground-mount systems built at scale.
-
-#### Institutional
-
-Schools, hospitals & campuses, compliant, dependable solar that funds itself over time.
-
-#### Agriculture & Tea Estates
-
-Ground-mount plants for estates & agri-loads, proven across Assam's tea gardens.
-
-#### Government & PSU
-
-Utility-scale & PSU projects (SECI, Tata Power EPC) executed exactly to specification.
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 On Site
 

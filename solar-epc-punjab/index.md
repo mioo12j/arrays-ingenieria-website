@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Punjab for Factories | Arrays Ingenieria
+title: Solar EPC Company for Punjab Factories | Arrays Ingenieria
 description: Solar for factories in Punjab: what the April 2026 amendment allows, from net billing to plants that never export, with a worked example for Ludhiana.
 url: https://arraysingenieria.com/solar-epc-punjab/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Punjab
+# Solar EPC Company for Punjab
 
 Since April 2026 a Punjab factory has more ways to connect: net billing, virtual net metering, or no export at all.
 

@@ -2,7 +2,7 @@
 title: 400 kWp Solar, Harmutty Tea Estate Assam | Arrays Ingenieria
 description: Case study: installation and commissioning of the 400 kWp ground-mounted on-grid solar plant at Goodricke's Harmutty Tea Estate, inaugurated 7 Oct 2026.
 url: https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -66,9 +66,9 @@ Goodricke certificate of appreciation: installation & commissioning of the 400 k
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[All Projects →](https://arraysingenieria.com/projects/)
+[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

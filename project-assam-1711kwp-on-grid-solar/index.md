@@ -2,7 +2,7 @@
 title: 1711.66 kWp On-Grid Solar Project, Assam | Arrays Ingenieria
 description: Case study: supply of components and installation & commissioning of a 1711.66 kWp on-grid solar PV project in Assam for Sustvest (SolarGridX Ventures).
 url: https://arraysingenieria.com/project-assam-1711kwp-on-grid-solar/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -50,9 +50,9 @@ Talk to our veteran-led team about EPC, installation & commissioning or civil wo
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[All Projects →](https://arraysingenieria.com/projects/)
+[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[Solar for Developers & Utility Scale](https://arraysingenieria.com/solar-for-developers-utility-scale/)[Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

@@ -144,9 +144,9 @@ The standard rooftop installation & commissioning scope we deliver to EPC majors
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[All Projects →](https://arraysingenieria.com/projects/)
+[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[EPC Turnkey](https://arraysingenieria.com/service-epc/)[Solar for Food, Drinks & FMCG](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)[Solar EPC in Bihar](https://arraysingenieria.com/solar-epc-bihar/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

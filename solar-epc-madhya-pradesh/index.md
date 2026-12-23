@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Madhya Pradesh | Arrays Ingenieria, India
+title: Solar EPC Company for Madhya Pradesh | Arrays Ingenieria
 description: Solar for factories in Madhya Pradesh: the reported 500 kW net-metering limit, ten years free of electricity duty, black-soil foundations and an example.
 url: https://arraysingenieria.com/solar-epc-madhya-pradesh/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Madhya Pradesh
+# Solar EPC Company for Madhya Pradesh
 
 Grid power at about Rs 8 a unit and strong sun make a good case here. The net-metering limit is the part to check.
 

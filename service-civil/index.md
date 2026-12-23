@@ -67,33 +67,13 @@ Yes, including pre-cast boundary walls such as the one delivered for Tata Motors
 
 Who We Serve
 
-## Sectors We Power
+## Solar Civil Works, by Industry
 
-From a single home to a 300 MW utility park, we tailor solar to every sector across India.
+Each page explains what that kind of site needs and how we would build it.
 
-### Residential
+[**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)[**Airports, Railways & Ports**Long roofs and spare land, with aviation, traction and marine rules on top.](https://arraysingenieria.com/solar-for-airports-railways-ports/)[**Government, PSU & Defence**RESCO or outright purchase, stricter module rules, and security at the gate.](https://arraysingenieria.com/solar-for-government-psu-defence/)[**Textile Mills**Spinning, weaving and processing mills with long hours and very big roofs.](https://arraysingenieria.com/solar-for-textile-mills/)[**Data Centres & Telecom**Every roof unit gets used, and the rest has to come from outside.](https://arraysingenieria.com/solar-for-data-centres-telecom/)[**Warehouses & Logistics**The biggest roof and the smallest bill: how to find a use for the power.](https://arraysingenieria.com/solar-for-warehouses-logistics/)
 
-Rooftop solar for homes & housing societies, lower bills and energy independence, with PM Surya Ghar subsidy support.
-
-#### Commercial
-
-Offices, malls, hotels & fuel stations, slash operating costs and carbon with reliable clean power.
-
-#### Industrial
-
-Factories, smelters & manufacturing units, large rooftop and ground-mount systems built at scale.
-
-#### Institutional
-
-Schools, hospitals & campuses, compliant, dependable solar that funds itself over time.
-
-#### Agriculture & Tea Estates
-
-Ground-mount plants for estates & agri-loads, proven across Assam's tea gardens.
-
-#### Government & PSU
-
-Utility-scale & PSU projects (SECI, Tata Power EPC) executed exactly to specification.
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 On Site
 

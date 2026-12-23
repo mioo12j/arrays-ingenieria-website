@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Delhi NCR for Business | Arrays Ingenieria
+title: Solar EPC Company in Delhi NCR, India | Arrays Ingenieria
 description: Solar for offices, malls, schools and institutions in Delhi, Gurugram, Noida, Faridabad and Ghaziabad: three sets of rules, a worked example and our work.
 url: https://arraysingenieria.com/solar-epc-delhi-ncr/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Delhi NCR
+# Solar EPC Company in Delhi NCR
 
 One city region, three sets of rules: Delhi's own, Haryana's for Gurugram and Faridabad, and Uttar Pradesh's for Noida and Ghaziabad.
 

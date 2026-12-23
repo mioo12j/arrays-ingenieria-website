@@ -161,9 +161,9 @@ STATES = []
 STATES += [
 dict(
     name="Assam", region="east", hero="koomber", city="Guwahati", wind="Guwahati, 50 m/s",
-    title="Solar EPC in Assam: Tea and Industry | Arrays Ingenieria",
+    title="Solar EPC Company in Assam, India | Arrays Ingenieria",
     desc="Solar EPC in Assam: our tea-estate plants, the net-metering position after the August 2026 order, flood and wind design, and a worked example with sums.",
-    h1="Solar EPC in <span class='text-sun'>Assam</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Assam</span>",
     lead="Our biggest region. We have worked on tea estates from Cachar in the south to North Lakhimpur on the north bank.",
     discom="APDCL", regulator="AERC", agency="AEDA",
     today=[
@@ -214,9 +214,9 @@ dict(
 
 dict(
     name="West Bengal", region="east", hero="supersmelters", city="Kolkata", wind="Kolkata, 50 m/s",
-    title="Solar EPC in West Bengal for Industry | Arrays Ingenieria",
+    title="Solar EPC Company in West Bengal | Arrays Ingenieria",
     desc="Solar EPC in West Bengal: our work on more than 6 MWp of steel-plant roofs at Durgapur and Jamuria, the 2025 metering rules and a worked example.",
-    h1="Solar EPC in <span class='text-sun'>West Bengal</span>",
+    h1="Solar EPC Company in <span class='text-sun'>West Bengal</span>",
     lead="Steel, foundries and tea. Plenty of industry, very little solar so far, and new metering rules since July 2025.",
     discom="WBSEDCL, CESC, DVC (large supply)", regulator="WBERC", agency="WBREDA",
     today=[
@@ -260,9 +260,9 @@ dict(
 
 dict(
     name="Bihar", region="east", hero="madhepura", city="Patna", wind="Patna 47, Darbhanga 55 m/s",
-    title="Solar EPC in Bihar: Rooftop and Land | Arrays Ingenieria",
+    title="Solar EPC Company in Bihar, India | Arrays Ingenieria",
     desc="Solar EPC in Bihar from our branch office in Madhubani: the 319 kWp TCPL roof, the October 2026 draft on net metering, flood-plain design and an example.",
-    h1="Solar EPC in <span class='text-sun'>Bihar</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Bihar</span>",
     lead="Our branch office is in Madhubani. Bihar's net-metering limit may be about to halve, so timing matters here.",
     discom="NBPDCL, SBPDCL", regulator="BERC", agency="BREDA",
     today=[
@@ -305,9 +305,9 @@ dict(
 
 dict(
     name="Jharkhand", region="east", hero="boundary", city="Ranchi", wind="Ranchi, 39 m/s",
-    title="Solar EPC in Jharkhand for Industry | Arrays Ingenieria",
+    title="Solar EPC Company in Jharkhand | Arrays Ingenieria",
     desc="Solar EPC in Jharkhand: our 5.5 MW works at Tata Motors, Jamshedpur, the rooftop limits, how far the 2022 target is, and a worked example for a factory.",
-    h1="Solar EPC in <span class='text-sun'>Jharkhand</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Jharkhand</span>",
     lead="Steel, vehicles and mines. We have done piling, civil works and installation inside the Tata plants at Jamshedpur.",
     discom="JBVNL, Tata Steel UISL, DVC", regulator="JSERC", agency="JREDA",
     today=[
@@ -349,9 +349,9 @@ dict(
 
 dict(
     name="Odisha", region="east", hero="industrial", city="Bhubaneswar", wind="Bhubaneswar, 50 m/s",
-    title="Solar EPC in Odisha: Industrial Roofs | Arrays Ingenieria",
+    title="Solar EPC Company in Odisha, India | Arrays Ingenieria",
     desc="Solar EPC in Odisha: our 1.2 MWp roof at Apar Industries, Jharsuguda, today's 500 kW net-metering rule, the August 2026 draft, and cyclone-ready design.",
-    h1="Solar EPC in <span class='text-sun'>Odisha</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Odisha</span>",
     lead="Metals, power and ports. The rooftop rules are being rewritten, so plant size and timing go together.",
     discom="TPCODL, TPNODL, TPSODL, TPWODL", regulator="OERC", agency="OREDA",
     today=[
@@ -391,9 +391,9 @@ dict(
 
 dict(
     name="North-East India", region="east", hero="appl", city="Guwahati", wind="", mw_text=f"Tripura leads with {tot('Tripura')}",
-    title="Solar EPC in the North-East States | Arrays Ingenieria",
+    title="Solar EPC Company in North-East India | Arrays Ingenieria",
     desc="Solar EPC for Meghalaya, Tripura, Manipur, Mizoram, Nagaland, Arunachal Pradesh and Sikkim: each state's 2026 rules, hill-site design and an example.",
-    h1="Solar EPC in <span class='text-sun'>North-East India</span>",
+    h1="Solar EPC Company in <span class='text-sun'>North-East India</span>",
     lead="Meghalaya, Tripura, Manipur, Mizoram, Nagaland, Arunachal Pradesh and Sikkim, served by the teams who work in Assam.",
     discom="State power departments, MePDCL, TSECL, MSPDCL", regulator="One in each state", agency="MNREDA, TREDA, MANIREDA, ZEDA, APEDA, SREDA",
     today=[
@@ -438,9 +438,9 @@ dict(
 STATES += [
 dict(
     name="Uttar Pradesh", region="north", hero="fencing", city="Lucknow", wind="Agra and Kanpur, 47 m/s",
-    title="Solar EPC in Uttar Pradesh and Noida | Arrays Ingenieria",
+    title="Solar EPC Company in Uttar Pradesh | Arrays Ingenieria",
     desc="Solar EPC in Uttar Pradesh from our Greater Noida office: our work at Noida International Airport, the unsettled net-metering limit, and a worked example.",
-    h1="Solar EPC in <span class='text-sun'>Uttar Pradesh</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Uttar Pradesh</span>",
     lead="Our home state. Our corporate office is in Greater Noida, and we built foundations for the solar plant at Noida International Airport.",
     discom="PVVNL, MVVNL, DVVNL, PuVVNL, KESCO, NPCL", regulator="UPERC", agency="UPNEDA",
     today=[
@@ -454,7 +454,7 @@ dict(
         ("The net-metering limit", "Sources disagree. Mercom reports that the regulator raised it from 1 MW to 2 MW; other guides still say 500 kW or the sanctioned load. Get your DISCOM's answer in writing."),
         ("What a surplus earns", "The same report puts the settlement rate at Rs 2 a unit. Size the plant for what you use, not for what you could sell."),
         ("Solar Policy 2022", "It aims at 22,000 MW by 2026-27 and runs to 2027. Ask UPNEDA which benefits are still open before you count on one."),
-        ("Homes", "The state adds Rs 15,000 per kW, up to Rs 30,000, to the central subsidy. New applications under the central scheme have been paused since 18 December 2026. <a href='pm-surya-ghar-subsidy.html'>See PM Surya Ghar</a>.")],
+        ("Homes", "The state adds Rs 15,000 per kW, up to Rs 30,000, to the central subsidy. New applications under the central scheme have been paused since 18 December 2026, but we still take entries. <a href='pm-surya-ghar-subsidy.html'>See PM Surya Ghar</a>.")],
     site=[
         ("Monkeys", "In Agra, Mathura and Varanasi they pull at anything loose. Cables run in closed trays, never along the frame."),
         ("Fog", "Western districts lose many mornings in December and January. Yearly figures include that; a January bill does not show a fault."),
@@ -482,9 +482,9 @@ dict(
 
 dict(
     name="Uttarakhand", region="north", hero="carport", city="Dehradun", wind="Almora, 47 m/s",
-    title="Solar EPC in Uttarakhand for Factories | Arrays Ingenieria",
+    title="Solar EPC Company in Uttarakhand | Arrays Ingenieria",
     desc="Solar EPC in Uttarakhand: our 4 MWp project at Sitarganj, work at Pantnagar, Roorkee and Ramnagar, the firm 1 MW net-metering cap and an example.",
-    h1="Solar EPC in <span class='text-sun'>Uttarakhand</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Uttarakhand</span>",
     lead="We have worked at Sitarganj, Pantnagar, Roorkee and Ramnagar, on factory roofs, a car park and open ground.",
     discom="UPCL", regulator="UERC", agency="UREDA",
     today=[
@@ -527,9 +527,9 @@ dict(
 
 dict(
     name="Haryana", region="north", hero="rooftop", city="Delhi", wind="Delhi, next door, 47 m/s",
-    title="Solar EPC in Haryana and Gurugram | Arrays Ingenieria",
+    title="Solar EPC Company in Haryana & Gurugram | Arrays Ingenieria",
     desc="Solar EPC in Haryana: our work for DCM Textile, Tata Croma and A K Automatics, the 500 kW net-metering limit upheld in 2026, and a worked example.",
-    h1="Solar EPC in <span class='text-sun'>Haryana</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Haryana</span>",
     lead="From a textile mill in Hisar to a Croma roof in Gurugram. One rule shapes every plant here: the 500 kW limit.",
     discom="UHBVN, DHBVN", regulator="HERC", agency="HAREDA",
     today=[
@@ -572,9 +572,9 @@ dict(
 
 dict(
     name="Delhi NCR", region="north", hero="rooftop", city="Delhi", wind="Delhi, 47 m/s", mw_key="Delhi",
-    title="Solar EPC in Delhi NCR for Business | Arrays Ingenieria",
+    title="Solar EPC Company in Delhi NCR, India | Arrays Ingenieria",
     desc="Solar for offices, malls, schools and institutions in Delhi, Gurugram, Noida, Faridabad and Ghaziabad: three sets of rules, a worked example and our work.",
-    h1="Solar EPC in <span class='text-sun'>Delhi NCR</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Delhi NCR</span>",
     lead="One city region, three sets of rules: Delhi's own, Haryana's for Gurugram and Faridabad, and Uttar Pradesh's for Noida and Ghaziabad.",
     discom="BRPL, BYPL, Tata Power-DDL, NDMC", regulator="DERC", agency="EE&amp;REM Centre",
     today=[
@@ -618,9 +618,9 @@ dict(
 
 dict(
     name="Punjab", region="north", hero="industrial", city="Ludhiana", wind="Amritsar, 47 m/s",
-    title="Solar EPC in Punjab for Factories | Arrays Ingenieria",
+    title="Solar EPC Company for Punjab Factories | Arrays Ingenieria",
     desc="Solar for factories in Punjab: what the April 2026 amendment allows, from net billing to plants that never export, with a worked example for Ludhiana.",
-    h1="Solar EPC in <span class='text-sun'>Punjab</span>",
+    h1="Solar EPC Company for <span class='text-sun'>Punjab</span>",
     lead="Since April 2026 a Punjab factory has more ways to connect: net billing, virtual net metering, or no export at all.",
     discom="PSPCL", regulator="PSERC", agency="PEDA",
     today=[
@@ -664,9 +664,9 @@ dict(
 
 dict(
     name="Rajasthan", region="north", hero="earthing", city="Jaipur", wind="Ajmer, 47 m/s",
-    title="Solar EPC in Rajasthan for Industry | Arrays Ingenieria",
+    title="Solar EPC Company in Rajasthan, India | Arrays Ingenieria",
     desc="Solar EPC in Rajasthan: the 1 MW net-metering limit with no sanctioned-load ceiling, storage for large captive plants, dust, water and a worked example.",
-    h1="Solar EPC in <span class='text-sun'>Rajasthan</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Rajasthan</span>",
     lead="India's largest solar state. The sun is the easy part. Dust, water and the new storage rules need the planning.",
     discom="JVVNL, AVVNL, JdVVNL", regulator="RERC", agency="RRECL",
     today=[
@@ -710,9 +710,9 @@ dict(
 STATES += [
 dict(
     name="Gujarat", region="west", hero="industrial", city="Ahmedabad", wind="Ahmedabad, 39 m/s",
-    title="Solar EPC in Gujarat for Industry | Arrays Ingenieria",
+    title="Solar EPC Company for Gujarat Industry | Arrays Ingenieria",
     desc="Solar for factories in Gujarat under the rules of October 2026: five metering options, the 1 MW limit, when storage is needed, coast design and an example.",
-    h1="Solar EPC in <span class='text-sun'>Gujarat</span>",
+    h1="Solar EPC Company for <span class='text-sun'>Gujarat</span>",
     lead="No state has more solar on its roofs. The rules were rewritten in October 2026, so last year's advice is out of date.",
     discom="UGVCL, DGVCL, MGVCL, PGVCL, Torrent Power", regulator="GERC", agency="GEDA",
     today=[
@@ -755,9 +755,9 @@ dict(
 
 dict(
     name="Maharashtra", region="west", hero="rooftop", city="Pune", wind="Mumbai, 44 m/s",
-    title="Solar EPC in Maharashtra for Industry | Arrays Ingenieria",
+    title="Solar EPC Company for Maharashtra | Arrays Ingenieria",
     desc="Solar for industry in Maharashtra: net metering to 5 MW, credit only from 9 am to 5 pm, the draft storage rule and a worked example for a Chakan plant.",
-    h1="Solar EPC in <span class='text-sun'>Maharashtra</span>",
+    h1="Solar EPC Company for <span class='text-sun'>Maharashtra</span>",
     lead="Net metering up to 5 MW, the widest limit we know of in India. The clock matters too: daytime units are cheaper than evening ones.",
     discom="MSEDCL, Adani Electricity, Tata Power, BEST", regulator="MERC", agency="MEDA",
     today=[
@@ -801,9 +801,9 @@ dict(
 
 dict(
     name="Madhya Pradesh", region="west", hero="earthing", city="Indore", wind="",
-    title="Solar EPC in Madhya Pradesh | Arrays Ingenieria, India",
+    title="Solar EPC Company for Madhya Pradesh | Arrays Ingenieria",
     desc="Solar for factories in Madhya Pradesh: the reported 500 kW net-metering limit, ten years free of electricity duty, black-soil foundations and an example.",
-    h1="Solar EPC in <span class='text-sun'>Madhya Pradesh</span>",
+    h1="Solar EPC Company for <span class='text-sun'>Madhya Pradesh</span>",
     lead="Grid power at about Rs 8 a unit and strong sun make a good case here. The net-metering limit is the part to check.",
     discom="Three regional DISCOMs: Indore, Bhopal and Jabalpur", regulator="MPERC", agency="MPUVNL",
     today=[
@@ -846,9 +846,9 @@ dict(
 dict(
     name="Chhattisgarh", region="west", hero="balaji", city="Nagpur", wind="Raipur, 39 m/s",
     city_note="The yield table has no city in Chhattisgarh, so we used Nagpur.",
-    title="Solar EPC in Chhattisgarh for Steel | Arrays Ingenieria",
+    title="Solar EPC Company in Chhattisgarh | Arrays Ingenieria",
     desc="Solar for steel, rice and cement in Chhattisgarh: the December 2026 storage and banking rules, the 500 kW net-metering cap and a Raipur mill example.",
-    h1="Solar EPC in <span class='text-sun'>Chhattisgarh</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Chhattisgarh</span>",
     lead="Steel, sponge iron, rice and cement. The regulator has just changed the rules on storage and banking for larger plants.",
     discom="CSPDCL", regulator="CSERC", agency="CREDA",
     today=[
@@ -891,9 +891,9 @@ dict(
 STATES += [
 dict(
     name="Karnataka", region="south", hero="groundbreaking", city="Bengaluru", wind="Bengaluru and Mysuru, 33 m/s",
-    title="Solar EPC in Karnataka for Industry | Arrays Ingenieria",
+    title="Solar EPC Company in Karnataka, India | Arrays Ingenieria",
     desc="Solar EPC in Karnataka: our piling and DC work on the 300 MW SECI plant at Koppal, the August 2026 rules with no storage mandate, and a worked example.",
-    h1="Solar EPC in <span class='text-sun'>Karnataka</span>",
+    h1="Solar EPC Company in <span class='text-sun'>Karnataka</span>",
     lead="In 2025 we worked on the 300 MW SECI plant at Koppal. For factories, the rules of August 2026 are among the clearest in India.",
     discom="BESCOM, HESCOM, GESCOM, MESCOM, CESC Mysuru", regulator="KERC", agency="KREDL",
     today=[
@@ -933,9 +933,9 @@ dict(
 
 dict(
     name="Tamil Nadu", region="south", hero="industrial", city="Coimbatore", wind="Chennai, 50 m/s",
-    title="Solar EPC in Tamil Nadu for Industry | Arrays Ingenieria",
+    title="Solar EPC Company for Tamil Nadu | Arrays Ingenieria",
     desc="Solar for mills and factories in Tamil Nadu: how net feed-in differs from net metering, the network charge, cyclone design and a worked mill example.",
-    h1="Solar EPC in <span class='text-sun'>Tamil Nadu</span>",
+    h1="Solar EPC Company for <span class='text-sun'>Tamil Nadu</span>",
     lead="Spinning mills, vehicles and engineering. The state has its own way of crediting solar, so sums from another state do not carry over.",
     discom="TNPDCL", regulator="TNERC", agency="TNGECL",
     today=[
@@ -979,9 +979,9 @@ dict(
 
 dict(
     name="Telangana", region="south", hero="rooftop", city="Hyderabad", wind="",
-    title="Solar EPC in Telangana for Factories | Arrays Ingenieria",
+    title="Solar EPC Company for Telangana | Arrays Ingenieria",
     desc="Solar for factories in Telangana: Regulation 1 of 2025, net metering to 500 kWp and gross metering to 1 MWp, rock and heat on site, and a worked example.",
-    h1="Solar EPC in <span class='text-sun'>Telangana</span>",
+    h1="Solar EPC Company for <span class='text-sun'>Telangana</span>",
     lead="Pharma, plastics and data centres around Hyderabad, under rooftop rules that were rewritten in November 2025.",
     discom="TGSPDCL, TGNPDCL", regulator="TGERC", agency="TGREDCO",
     today=[
@@ -1024,9 +1024,9 @@ dict(
 dict(
     name="Andhra Pradesh", region="south", hero="commissioning", city="Chennai", wind="Kurnool, 39 m/s",
     city_note="The yield table has no city in Andhra Pradesh, so we used Chennai.",
-    title="Solar EPC in Andhra Pradesh | Arrays Ingenieria, India",
+    title="Solar EPC Company for Andhra Pradesh | Arrays Ingenieria",
     desc="Solar for factories in Andhra Pradesh: net metering only up to 500 kWp after the June 2026 clarification, cyclone design, aquaculture and a worked example.",
-    h1="Solar EPC in <span class='text-sun'>Andhra Pradesh</span>",
+    h1="Solar EPC Company for <span class='text-sun'>Andhra Pradesh</span>",
     lead="Seafood, pharma and ports along a cyclone coast. In June 2026 the regulator settled a long doubt about the net-metering limit.",
     discom="APSPDCL, APCPDCL, APEPDCL", regulator="APERC", agency="NREDCAP",
     today=[
@@ -1069,9 +1069,9 @@ dict(
 dict(
     name="Kerala", region="south", hero="harmutty", city="", sun=4.0, wind="",
     city_note="The yield table has no city in Kerala, so we used 4.0 sun hours a day, the cautious setting in our calculator.",
-    title="Solar EPC in Kerala for Business | Arrays Ingenieria",
+    title="Solar EPC Company for Kerala, India | Arrays Ingenieria",
     desc="Solar for hospitals, hotels and plants in Kerala: why the metering rules are uncertain, what to size for meanwhile, monsoon-ready roofs and an example.",
-    h1="Solar EPC in <span class='text-sun'>Kerala</span>",
+    h1="Solar EPC Company for <span class='text-sun'>Kerala</span>",
     lead="A state of rooftops, with rules that have been to the High Court. Plan for your own use first and treat export credit as a bonus.",
     discom="KSEB", regulator="KSERC", agency="ANERT",
     today=[

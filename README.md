@@ -23,6 +23,7 @@ addresses (`/about.html`, `/privacy.html`) 301 to the new ones.
 | `solar-epc-*/`, one page per state, and the all-India table on `where-we-work/` | `tools/states.py` |
 | `solar-questionnaire/` | `tools/questionnaire.py`, `assets/js/questionnaire.js` |
 | `gallery/` | `GALLERY` in `tools/build.py` |
+| Which industry and state pages the services, guides, case studies and home page lead to | `tools/explore.py` |
 
 Solar capacity by state, city yields and the sizing sums are in `tools/solar_data.py`.
 
@@ -78,6 +79,17 @@ projects that are in `TRACK_RECORD` or `PROJECTS` in `tools/content.py`. Where t
 - Plant cost, output and module price: `MODEL` and the constants next to it in `tools/solar_data.py`. `SolarModel` in
   `assets/js/components.js` must hold the same figures; the build fails if it does not.
 - The date the questionnaire shows as "Rules checked": `CHECKED` in `tools/questionnaire.py`.
+
+- PM Surya Ghar: new applications were paused on 18 December 2026 and we still take entries. When the portal reopens, search the
+  repository for `PM Surya Ghar` and change the wording in `index.html`, `assets/js/quote.js`, `assets/js/calculator.js` and
+  `tools/` (`articles.py`, `content.py`, `industries.py`, `states.py`, `build.py`).
+
+### The free quote form
+`/free-solar-quote/` is six short steps in `assets/js/quote.js`. It starts itself from the page the visitor came from: an industry
+page picks the first answer, a state page picks the state, and the industry is written into the email. Links can do the same, for
+WhatsApp messages and adverts: `/free-solar-quote/?industry=hospitals&state=assam`. Homes see fewer questions. The link
+`/free-solar-quote/?segment=home&scheme=pm-surya-ghar` opens it as a PM Surya Ghar entry. Email subjects start with `[HOT]`,
+`[WARM]` or `[COLD]` for businesses and `[HOME]` for homes and housing societies.
 
 ### The solar questionnaire
 The result is worked out in the visitor's browser by `assets/js/questionnaire.js`; its sums follow `fit()` in

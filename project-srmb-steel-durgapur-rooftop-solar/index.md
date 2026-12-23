@@ -170,9 +170,9 @@ The standard rooftop installation & commissioning scope we deliver to EPC majors
 
 Related
 
-## Services Used on This Project
+## Services, Industry and State
 
-[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[All Projects →](https://arraysingenieria.com/projects/)
+[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[Solar for Steel & Foundries](https://arraysingenieria.com/solar-for-steel-plants/)[Solar EPC in West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)[All Projects →](https://arraysingenieria.com/projects/)
 
 More Case Studies
 

@@ -2,7 +2,7 @@
 title: Ground-Mount Solar Power Plants | Arrays Ingenieria
 description: Utility and industrial ground-mount solar plants designed, built and commissioned across India by Arrays Ingenieria, from piling to grid connection.
 url: https://arraysingenieria.com/service-ground-mount/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -67,33 +67,13 @@ From sub-megawatt plants to pile foundations for the 300 MW SECI park at Koppal,
 
 Who We Serve
 
-## Sectors We Power
+## Ground-Mount Solar, by Industry
 
-From a single home to a 300 MW utility park, we tailor solar to every sector across India.
+Each page explains what that kind of site needs and how we would build it.
 
-### Residential
+[**Tea Estates**Our home ground: ground-mounted plants beside factories and generators.](https://arraysingenieria.com/solar-for-tea-estates/)[**Mines & Minerals**Pumps, crushers and conveyors, fed from reclaimed land close to the pit.](https://arraysingenieria.com/solar-for-mines-minerals/)[**Cement, Tiles & Glass**Kilns and grinding mills that never stop, on land that has already been worked.](https://arraysingenieria.com/solar-for-cement-ceramics-glass/)[**Farms, Poultry & Livestock**Fans, pumps and chillers, with PM-KUSUM dates that are about to pass.](https://arraysingenieria.com/solar-for-farms-agriculture/)[**Water & Sewage Works**Pumps that can wait for the sun, and reservoirs that store the result.](https://arraysingenieria.com/solar-for-water-utilities/)[**Rice, Flour, Oil & Sugar**Mills that follow the harvest, and what to do with the sun in the off season.](https://arraysingenieria.com/solar-for-rice-flour-oil-sugar-mills/)
 
-Rooftop solar for homes & housing societies, lower bills and energy independence, with PM Surya Ghar subsidy support.
-
-#### Commercial
-
-Offices, malls, hotels & fuel stations, slash operating costs and carbon with reliable clean power.
-
-#### Industrial
-
-Factories, smelters & manufacturing units, large rooftop and ground-mount systems built at scale.
-
-#### Institutional
-
-Schools, hospitals & campuses, compliant, dependable solar that funds itself over time.
-
-#### Agriculture & Tea Estates
-
-Ground-mount plants for estates & agri-loads, proven across Assam's tea gardens.
-
-#### Government & PSU
-
-Utility-scale & PSU projects (SECI, Tata Power EPC) executed exactly to specification.
+[All 30 Industries](https://arraysingenieria.com/industries/)
 
 On Site
 

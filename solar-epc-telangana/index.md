@@ -1,5 +1,5 @@
 ---
-title: Solar EPC in Telangana for Factories | Arrays Ingenieria
+title: Solar EPC Company for Telangana | Arrays Ingenieria
 description: Solar for factories in Telangana: Regulation 1 of 2025, net metering to 500 kWp and gross metering to 1 MWp, rock and heat on site, and a worked example.
 url: https://arraysingenieria.com/solar-epc-telangana/
 last_updated: 2026-12-23
@@ -8,7 +8,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 Where We Work
 
-# Solar EPC in Telangana
+# Solar EPC Company for Telangana
 
 Pharma, plastics and data centres around Hyderabad, under rooftop rules that were rewritten in November 2025.
 
