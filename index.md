@@ -2,7 +2,7 @@
 title: Arrays Ingenieria | Veteran-Led Solar EPC Company in India
 description: Veteran-led, ISO-certified solar installation & commissioning, EPC and civil works on the CAPEX model, for Tata Power, Jay Shree Tea and more across India.
 url: https://arraysingenieria.com/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -170,6 +170,8 @@ Pre-cast boundary walls, RCC works and chain-link fencing, including the 14.36 M
 Operations, maintenance and statutory compliance, keeping every plant performing at peak efficiency, safely and reliably.
 
 [Learn more about O&M & Support](https://arraysingenieria.com/service-om/)
+
+[Solar for Your Industry](https://arraysingenieria.com/industries/)
 
 How Solar Works
 
@@ -610,6 +612,8 @@ Corporate Office, Greater Noida, UP Branch Office, Madhubani, Bihar
 
 **50 MW+**Capacity Worked On
 
+[Solar rules in your state](https://arraysingenieria.com/where-we-work/)
+
 Free Tool
 
 ## Solar Savings Calculator
@@ -619,6 +623,8 @@ Estimate your ideal system size, investment, monthly savings and payback period 
 - Instant system-size & cost estimate
 - Projected monthly, yearly & 25-year savings
 - CO₂ offset, payback & downloadable PDF
+
+For a factory, hospital, school or farm, the [solar questionnaire](https://arraysingenieria.com/solar-questionnaire/) also looks at your roof, your sanctioned load and the rules in your state.
 
 Average monthly electricity bill
 
@@ -632,7 +638,7 @@ Sunlight in your region
 
 Property type
 
-Apply Govt. subsidy **(PM Surya Ghar, residential rooftop)**
+Apply Govt. subsidy **(PM Surya Ghar, homes only; new applications paused)**
 
 Why Go Solar
 

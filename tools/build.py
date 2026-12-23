@@ -701,23 +701,28 @@ PLATFORM_ICON = {
 }
 
 # ----------------------------------------------------- header / footer ----
+# Industries named in the menu and the footer on every page, in this order; the rest are one click away on the industries page
+_IND = {e["file"]: e for e in [IND.TEA] + IND.INDUSTRIES}
+TOP_INDUSTRIES = [(_IND[f"solar-for-{k}.html"]["short"], f"solar-for-{k}.html") for k in (
+    "steel-plants", "textile-mills", "automotive-tyre-plants", "pharma-chemicals", "food-beverage-fmcg", "cold-storage", "tea-estates",
+    "warehouses-logistics", "hospitals", "schools-universities", "government-psu-defence")]
 # Top-level menu: (label, href, page keys that light it up, dropdown items or None)
 NAV = [
     ("About", "about.html", {"about", "clients", "achievements"}, [
         ("About Us", "about.html"), ("Message from the Leadership", "leadership.html"), ("Our Founder & CEO", "lt-gen-ashish-ranjan-prasad.html"), ("Ex-Servicemen-Led MSME", "ex-servicemen-led-msme.html"),
         ("Quality & Safety", "quality-safety.html"), ("Clients & Partners", "clients.html"), ("Achievements", "achievements.html")]),
-    ("Services", "/#services", {"services", "industries"}, [
+    ("Services", "/#services", {"services", "how"}, [
         ("CAPEX Solar EPC", "capex-solar-epc.html"), ("Installation & Commissioning", "solar-installation-commissioning.html"),
         ("EPC Turnkey", "service-epc.html"), ("Ground-Mount Solar", "service-ground-mount.html"), ("Rooftop Solar", "service-rooftop.html"),
         ("Pile Foundations", "service-piling.html"), ("Civil Works & Fencing", "service-civil.html"), ("O&M & Support", "service-om.html"),
-        ("Solar for Tea Estates", "solar-for-tea-estates.html"), ("Industries We Serve", "industries.html")]),
-    ("How It Works", "how-it-works.html", {"how"}, None),
-    ("Projects", "projects.html", {"projects", "gallery"}, [
+        ("How It Works", "how-it-works.html")]),
+    ("Industries", "industries.html", {"industries"}, TOP_INDUSTRIES + [("All Industries", "industries.html")]),
+    ("Projects", "projects.html", {"projects", "gallery", "where"}, [
         ("All Projects", "projects.html"), ("Case Studies", "projects.html#case-studies"),
         ("Where We Work", "where-we-work.html"), ("Photo & Video Gallery", "gallery.html")]),
     ("News & Media", "recognition.html", {"recognition"}, None),
-    ("Resources", "insights.html", {"insights", "faq"}, [
-        ("Solar Insights", "insights.html"), ("Government Solar Schemes", "solar-schemes-india.html"),
+    ("Resources", "insights.html", {"insights", "faq", "questionnaire"}, [
+        ("Solar Questionnaire", "solar-questionnaire.html"), ("Solar Insights", "insights.html"), ("Government Solar Schemes", "solar-schemes-india.html"),
         ("Solar Glossary", "solar-glossary.html"), ("FAQ", "faq.html")]),
     ("Contact", "contact.html", {"contact"}, None),
 ]
@@ -757,6 +762,16 @@ def render_header(page_key, fname=""):
   </header>"""
 
 
+def _footer_links(title, links, more):
+    items = "".join(f'<li><a href="{f}">{html.escape(t)}</a></li>' for t, f in links + [more])
+    return f'<div><h2 class="footer__h">{title}</h2><ul>{items}</ul></div>'
+
+
+FOOTER_MORE = _footer_links("Solar by Industry", TOP_INDUSTRIES, ("All industries", "industries.html")) + _footer_links(
+    "Solar by State", [(n, state_page(n)) for n in ("Assam", "West Bengal", "Bihar", "Uttar Pradesh", "Delhi NCR", "Rajasthan", "Gujarat", "Maharashtra",
+                                                    "Karnataka", "Tamil Nadu", "Telangana")], ("All states", "where-we-work.html"))
+
+
 FOOTER = f"""<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
     <div class="container cta-strip__in">
       <div class="cta-strip__txt"><span class="eyebrow">Talk to an engineer</span><h2>Planning a solar plant? <span class="text-sun">Let's build it together.</span></h2>
@@ -789,13 +804,12 @@ FOOTER = f"""<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
             <li><a href="how-it-works.html">How It Works</a></li>
             <li><a href="quality-safety.html">Quality &amp; Safety</a></li>
             <li><a href="where-we-work.html">Where We Work</a></li>
-            <li><a href="industries.html">Industries</a></li>
-            <li><a href="solar-for-tea-estates.html">Solar for Tea Estates</a></li>
             <li><a href="projects.html">Projects &amp; Case Studies</a></li>
             <li><a href="clients.html">Clients &amp; Partners</a></li>
             <li><a href="gallery.html">Photo &amp; Video Gallery</a></li>
             <li><a href="recognition.html">News &amp; Media</a></li>
             <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="solar-questionnaire.html">Solar Questionnaire</a></li>
             <li><a href="insights.html">Insights</a></li>
             <li><a href="solar-schemes-india.html">Government Solar Schemes</a></li>
             <li><a href="solar-glossary.html">Solar Glossary</a></li>
@@ -827,6 +841,7 @@ FOOTER = f"""<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
           </p>
         </div>
       </div>
+      <div class="footer__more">{FOOTER_MORE}</div>
       <div class="footer__bottom">
         <span>© <span id="year">{date.today().year}</span> Arrays Ingenieria Pvt. Ltd. All rights reserved.</span>
         <span class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="gallery.html">Gallery</a></span>
@@ -3591,14 +3606,15 @@ def write_llms():
         m = PAGES[f]
         return f"- [{m['title'].split(' | ')[0]}]({SITE_URL}{m['path']}): {m['desc']}"
     groups = [
-        ("Company", ["about.html", "leadership.html", "lt-gen-ashish-ranjan-prasad.html", "ex-servicemen-led-msme.html", "quality-safety.html", "where-we-work.html",
+        ("Company", ["about.html", "leadership.html", "lt-gen-ashish-ranjan-prasad.html", "ex-servicemen-led-msme.html", "quality-safety.html",
                      "clients.html", "achievements.html", "recognition.html", "contact.html", "free-solar-quote.html"]),
         ("Services", ["capex-solar-epc.html", "solar-installation-commissioning.html", "service-ground-mount.html", "service-rooftop.html",
-                      "service-epc.html", "service-piling.html", "service-civil.html", "service-om.html", "solar-for-tea-estates.html",
-                      "industries.html", "how-it-works.html"]),
+                      "service-epc.html", "service-piling.html", "service-civil.html", "service-om.html", "how-it-works.html"]),
+        ("Solar by industry", ["industries.html", "solar-for-tea-estates.html"] + [e["file"] for e in IND.INDUSTRIES]),
+        ("Solar by state", ["where-we-work.html"] + [state_page(e["name"]) for e in ST.STATES]),
         ("Projects and case studies", ["projects.html"] + [p["file"] for p in PROJECTS] + ["gallery.html"]),
         ("Solar guides for India (updated " + max(a["updated"] for a in ARTICLES) + ")", ["insights.html"] + [a["file"] for a in ARTICLES]),
-        ("Reference", ["solar-schemes-india.html", "solar-glossary.html", "faq.html"]),
+        ("Tools and reference", ["solar-questionnaire.html", "solar-schemes-india.html", "solar-glossary.html", "faq.html"]),
     ]
     out = ["# Arrays Ingenieria Pvt. Ltd. (INGENIERIA)", "",
            "> Ex-servicemen-led, ISO-certified Indian MSME that delivers solar installation & commissioning (I&C), CAPEX solar EPC "
@@ -3619,7 +3635,8 @@ def write_llms():
            "- At the Koomber inauguration, MLAs Kaushik Rai (Lakhipur) and Rajdeep Goala (Udharbond) publicly praised Arrays Ingenieria "
            "as an MSME led by ex-servicemen under Lt. Gen. A.R. Prasad (Retd) delivering critical renewable-energy infrastructure.",
            "- Registrations: CIN U45309DL2018PTC340544 (incorporated 2018); Udyam UDYAM-DL-03-0023905; ISO 9001, ISO 14001, ISO 45001.",
-           "- Where we work: pan India, from tea estates in Assam to industrial rooftops and utility-scale ground-mount plants.",
+           "- Where we work: pan India, from tea estates in Assam to industrial rooftops and utility-scale ground-mount plants. "
+           f"The rules for every state and union territory are at {SITE_URL}/where-we-work/.",
            f"- Contact: arraysingenieria@gmail.com, the form at {SITE_URL}/contact/ or a free quote at {SITE_URL}/free-solar-quote/", ""]
     for title, files in groups:
         out.append(f"## {title}")
@@ -3930,6 +3947,14 @@ def check_links():
     return problems
 
 
+def check_model():
+    """The calculators (assets/js/components.js) and the worked examples (tools/solar_data.py) must use the same planning figures."""
+    js = open(os.path.join(ROOT, "assets", "js", "components.js"), encoding="utf8").read()
+    m = re.search(r"window\.SolarModel = \{\s*((?:[A-Z_]+: [\d.]+, ?)+)", js)
+    figures = {k: float(v) for k, v in re.findall(r"([A-Z_]+): ([\d.]+)", m.group(1))} if m else {}
+    return [] if figures == SD.MODEL else [f"components.js: SolarModel {figures} differs from solar_data.MODEL {SD.MODEL}"]
+
+
 def main():
     write_min_assets()
     write_page("gallery.html", render_gallery_page())
@@ -3945,7 +3970,7 @@ def main():
     write_robots()
     write_redirects()
     write_headers()
-    problems = check_links()
+    problems = check_links() + check_model()
     for p in problems:
         print("PROBLEM:", p)
     print(f"Built {len(PAGES)} pages for {SITE_URL}, {len(problems)} problem(s).")

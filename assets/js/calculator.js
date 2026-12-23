@@ -96,7 +96,8 @@
     const subEl = $("rSubsidy");
     if (subsidy > 0) {
       subEl.hidden = false;
-      subEl.innerHTML = "🏛️ Govt. subsidy applied: <b>−" + inr(subsidy) + "</b> &nbsp;→&nbsp; Net investment: <b>" + inr(netCost) + "</b>";
+      subEl.innerHTML = "🏛️ Govt. subsidy applied: <b>−" + inr(subsidy) + "</b> &nbsp;→&nbsp; Net investment: <b>" + inr(netCost) + "</b><br>" +
+        "New applications have been paused since 18 December 2026. <a href=\"/pm-surya-ghar-subsidy/\">What to do now</a>";
     } else if (subsidyNote) {
       subEl.hidden = false; subEl.textContent = subsidyNote;
     } else { subEl.hidden = true; }
@@ -169,7 +170,7 @@
     const inputs = [
       ["Monthly bill", rs(d.bill)], ["Electricity tariff", "Rs " + d.tariff + " / unit"],
       ["Regional sunlight", d.sun + " kWh/kWp/day"], ["Property type", d.type],
-      ["Govt. subsidy", d.subsidy > 0 ? "Applied (PM Surya Ghar)" : (d.subsidyOn ? "Not applicable" : "Not applied")]
+      ["Govt. subsidy", d.subsidy > 0 ? "Applied (now paused)" : (d.subsidyOn ? "Not applicable" : "Not applied")]
     ];
     let iy = y + 46;
     inputs.forEach(r => {
@@ -272,7 +273,8 @@
     font(7.5, "italic"); t(C.mut);
     const disc = "Assumptions: " + window.SolarModel.assumptions + " Disclaimer: This is an indicative estimate based on the inputs provided and standard assumptions (generation, tariff, " +
       "component costs and PM Surya Ghar subsidy slabs). Actual system size, cost, subsidy and savings are subject to a detailed site " +
-      "survey, shadow analysis, sanctioned load, net-metering policy and final component selection. This document is not a quotation.";
+      "survey, shadow analysis, sanctioned load, net-metering policy and final component selection. This document is not a quotation." +
+      (d.subsidy > 0 ? " Note on the subsidy: PM Surya Ghar stopped taking new applications on 18 December 2026. Count on it only if your application was accepted, or once new slots are announced." : "");
     doc.text(doc.splitTextToSize(disc, CW), M, y);
     footer(2);
     return doc;
