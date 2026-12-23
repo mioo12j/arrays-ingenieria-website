@@ -143,7 +143,7 @@ Most estates we work with install between about 200 kWp and 600 kWp, sized to th
 
 This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 23 Dec 2026.
 
-**About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
+**About the authors.** Arrays Ingenieria is a solar EPC and installation & commissioning company with an all ex-army team. We work Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
 [Solar for Tea Estates](https://arraysingenieria.com/solar-for-tea-estates/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
 
@@ -151,7 +151,7 @@ From Our Sites
 
 ## Case Studies on This Topic
 
-Real plants our veteran-led crews have built, with the scope of work in detail.
+Real plants built by our ex-army team, with the scope of work in detail.
 
 [Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
 

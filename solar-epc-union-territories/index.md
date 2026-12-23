@@ -12,6 +12,8 @@ Where We Work
 
 Silvassa, Daman and Diu, Puducherry, Chandigarh and the islands: one regulator, and four very different kinds of site.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 Photo: Super Smelters, Jamuria, West Bengal
 
 ## Solar in the Union Territories Today
@@ -37,6 +39,8 @@ Supplier: **DNHDDPDCL (Torrent Power), CPDL, and the electricity departments of 
 Regulator: **JERC (Goa and UTs)**
 
 Energy agency: **CREST in Chandigarh, REAP in Puducherry, elsewhere the electricity department**
+
+Our team: **All ex-army**
 
 ### Is Your Site Ready?
 
@@ -104,6 +108,19 @@ On the islands much of the power comes from diesel, so solar saves fuel. The gri
 
 Panels for Port Blair (now Sri Vijaya Puram) or Kavaratti travel by ship. We pack for damp and send the spares with the plant.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## An Office Block in Chandigarh
@@ -122,11 +139,11 @@ Limited by the space available
 
 Yearly output: **2.1 lakh units**
 
-Cost before GST: **Rs 84 to 88 lakh**
+Cost before GST: **Rs 45 lakh**
 
 Saving in year one: **Rs 14 lakh**
 
-Simple payback: **About 7 years**
+Simple payback: **About 3.5 years**
 
 ### Behind the Meter
 
@@ -140,15 +157,19 @@ Limited by the daytime load
 
 Yearly output: **1.8 lakh units**
 
-Cost before GST: **Rs 63 lakh**
+Cost before GST: **Rs 40 lakh**
 
 Saving in year one: **Rs 9.8 lakh**
 
-Simple payback: **About 7 yearsWhat this shows.** Both plants are close in size and pay back in about seven years. The net meter earns its keep on Sundays, when an empty office would waste what the roof makes.
+Simple payback: **About 4.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Both plants are close in size. The net-metered one pays back in about three and a half years, the other in a little over four. The net meter earns its keep on Sundays, when an empty office would waste what the roof makes.
 
 How we worked it out
 
-The yield model gives Chandigarh 1,610 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,368 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+The yield model gives Chandigarh 1,610 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,368 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=union-territories)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -217,7 +238,5 @@ Read Next
 - [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.

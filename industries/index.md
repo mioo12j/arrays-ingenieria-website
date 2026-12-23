@@ -2,7 +2,7 @@
 title: Solar for Every Industry in India | Arrays Ingenieria
 description: Solar for 30 industries in India, from steel, textile and food plants to hospitals, schools and mines: plant size, site checks, costs and current rules.
 url: https://arraysingenieria.com/industries/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -11,6 +11,8 @@ Industries We Serve
 # Solar for Every Industry in India
 
 Thirty sectors, one page each: how the load behaves, what can go wrong on site, the sums behind a sensible plant size, and the rules as they stand in December 2026.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
 
 Who We Power
 
@@ -43,6 +45,19 @@ A steel mill, a cold store and a school need three different solar plants. Pick 
 [**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)
 
 [Take the Solar Questionnaire](https://arraysingenieria.com/solar-questionnaire/)[Solar by State](https://arraysingenieria.com/where-we-work/#states)
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 Our work in the news
 
@@ -81,10 +96,10 @@ Our founder on national TV
 
 ## For factories and businesses
 
-We size the plant to your load, your roof or land and your state's rules, and price it with and without a net meter. On our worked examples most plants pay back in about five to seven years before tax. A business that owns its plant can also claim depreciation at 40% a year on the written-down value.
+We size the plant to your load, your roof or land and your state's rules, and price it with and without a net meter.  At Rs 30 per watt, a net-metered plant in our worked examples pays back in about 2 to 4.5 years before tax. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).  A business that owns its plant can also claim depreciation at 40% a year on the written-down value.
 
 ## For institutions and government
 
-Public projects need documents as much as panels: approved module lists, test records, safety files and passes. We have worked to those standards on the 300 MW SECI project at Koppal and at Noida International Airport. Our site teams are led by ex-servicemen, who are used to exactly this kind of work.
+Public projects need documents as much as panels: approved module lists, test records, safety files and passes. We have worked to those standards on the 300 MW SECI project at Koppal and at Noida International Airport. Our entire team is ex-army and used to exactly this kind of work.
 
 [Get a Free Solar Quote](https://arraysingenieria.com/free-solar-quote/)

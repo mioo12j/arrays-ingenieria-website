@@ -14,11 +14,19 @@ What we do, how the CAPEX model works, what installation & commissioning covers,
 
 What does Arrays Ingenieria do?
 
-Arrays Ingenieria is a veteran-led solar contractor. We do three things: installation & commissioning (I&C) of solar plants, complete EPC (engineering, procurement and construction), and all the civil works a plant needs, from pile foundations to boundary walls and fencing. We work on the CAPEX model, so the plant belongs to our client.
+Arrays Ingenieria is a solar contractor with an all ex-army team. We do three things: installation & commissioning (I&C) of solar plants, complete EPC (engineering, procurement and construction), and all the civil works a plant needs, from pile foundations to boundary walls and fencing. We work on the CAPEX model, so the plant belongs to our client.
 
-Is Arrays Ingenieria (Ingenieria) an ex-servicemen-led company?
+Is the whole Arrays Ingenieria team ex-army?
 
-Yes. Arrays Ingenieria Pvt. Ltd., known as Ingenieria, is an ex-servicemen-led MSME founded in 2018 by Lt. Gen. Ashish Ranjan Prasad (Retd), its Chief Executive Officer. Veterans lead its project teams under the motto "Olive Green to Go Green".
+Yes. Our entire team is ex-army. Arrays Ingenieria Pvt. Ltd., known as Ingenieria, is an ex-servicemen-led MSME founded in 2018 by Lt. Gen. Ashish Ranjan Prasad (Retd), its Chief Executive Officer. Our motto is "Olive Green to Go Green".
+
+What does an ex-army team change on a solar site?
+
+You deal with one named site lead, who has direct access to our leadership. Work follows a written programme and a site safety plan under our ISO 45001 system. Foundations, structure, cables and earthing are inspected as they go up, and the plant is tested before it is switched on.
+
+How much does a solar plant cost?
+
+Our estimate is Rs 30 per watt before GST. That is Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site, so we survey first and then quote in writing.
 
 Did Arrays Ingenieria build the Koomber Tea Estate solar plant inaugurated by the Chief Minister of Assam?
 
@@ -78,7 +86,7 @@ Tea, steel, textiles, automotive and tyres, food and consumer goods, beverages, 
 
 Who runs Arrays Ingenieria?
 
-The company was founded in 2018 by Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, former Signal Officer-in-Chief of the Indian Army, and is run by ex-servicemen who bring military discipline, safety and timeliness to every site.
+The company was founded in 2018 by Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, former Signal Officer-in-Chief of the Indian Army. The entire team is ex-army, and brings military discipline, safety and timeliness to every site.
 
 Which certifications do you hold?
 

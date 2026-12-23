@@ -12,6 +12,8 @@ Solar EPC Service
 
 Utility and industrial-scale ground-mount solar power plants - engineered for maximum generation and built to endure India's harshest terrains, from the deserts of Rajasthan to the tea gardens of Assam.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 What We Do
 
 ## Ground-Mount Solar
@@ -29,6 +31,10 @@ Because our teams are drawn entirely from the armed forces, every site runs with
 - Grid synchronisation & commissioning
 - Performance testing & handover
 
+### What It Costs
+
+We plan at **Rs 30 per watt** before GST: Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
 ### Proven Experience
 
 We have delivered large-scale ground-mount installations including the **10 MW DCM Hisar** project in Haryana, **1 MW Jayshree Tea Estate** (Sonari, Assam) under a Tata Power EPC contract, **535 kWp Towkok** and **500 kWp Manjushree** tea-estate plants, and ground-mount works for **Tata Steel, Noamundi**.
@@ -43,11 +49,26 @@ Scope: **EPC & balance-of-system**
 
 Sectors: **Industrial, tea estates, utilities**
 
+Our team: **All ex-army**
+
 #### Planning a project?
 
-Talk to our veteran-led team for a free, no-obligation consultation.
+Talk to our ex-army team for a free, no-obligation consultation.
 
 [Get a Free Quote](https://arraysingenieria.com/#contact)
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 FAQ
 

@@ -12,6 +12,8 @@ Industries · Public and Institutions
 
 Kitchens, pumps, guest rooms and lights from before dawn until late. A trust can cut that bill without changing how the place looks or feels.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Trust
 
 Community kitchens, water pumps, halls and guest houses run every day of the year, so little solar output is wasted.
@@ -29,6 +31,8 @@ Best place: **Dining hall, guest house, parking**
 Watch for: **Heritage, crowds, many meters**
 
 Our record: **RSSB, at Raipur and Bhati**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Large kitchens put out soot and oil. Arrays stay upwind.
 
 We train the people who will really do it, and leave a one-page checklist in their language.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Temple Trust with a Kitchen and Guest House
@@ -82,11 +99,11 @@ Limited by the sanctioned load
 
 Yearly output: **1.0 lakh units**
 
-Cost before GST: **Rs 48 to 50 lakh**
+Cost before GST: **Rs 24 lakh**
 
 Saving in year one: **Rs 8.5 lakh**
 
-Simple payback: **About 6 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **35,000 units**
 
-Cost before GST: **Rs 15 lakh**
+Cost before GST: **Rs 8.4 lakh**
 
 Saving in year one: **Rs 2.9 lakh**
 
-Simple payback: **About 5.5 yearsWhat this shows.** With a net meter, one roof can cover most of the year. Without it the plant shrinks to about a third of that size.
+Simple payback: **About 3 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** With a net meter, one roof can cover most of the year. Without it the plant shrinks to about a third of that size.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=temples-trusts)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -200,7 +221,5 @@ Read Next
 - [pv magazine India, 4 Apr 2025: 250 kW at a rest house in Salangpur Dham](https://www.pv-magazine-india.com/2025/04/04/kosol-energie-installs-250-kw-solar-system-at-rest-house-in-salangpur-dham/)
 - [PIB: 75 lakh households targeted for rooftop solar by December 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268992)
 - [CEEW: virtual and group net metering explained](https://ceew.in/gfc/quick-reads/explains/virtual-net-metering-group-net-metering)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

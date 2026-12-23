@@ -12,6 +12,8 @@ Solar EPC Service
 
 On-grid rooftop solar PV for factories, institutions and businesses - converting unused roof space into a clean, reliable and bill-slashing power asset.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 What We Do
 
 ## Rooftop Solar
@@ -29,6 +31,10 @@ Every installation is executed with rigorous safety standards and statutory comp
 - Walkways, earthing & safety systems
 - Generation monitoring & reporting
 
+### What It Costs
+
+We plan at **Rs 30 per watt** before GST: Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
 ### Proven Experience
 
 Our rooftop portfolio includes a **1711.66 kWp on-grid rooftop** project in Assam, the **1980.3 kWp Super Smelters** industrial plant in Asansol (with Tata Power Solar), rooftop solar at **Balaji Action Tesa, Sitarganj**, and an RCC rooftop system for **Bharat Petroleum** in Gurugram.
@@ -43,11 +49,26 @@ Connection: **On-grid / net-metered**
 
 Sectors: **Industrial, fuel retail, institutional**
 
+Our team: **All ex-army**
+
 #### Planning a project?
 
-Talk to our veteran-led team for a free, no-obligation consultation.
+Talk to our ex-army team for a free, no-obligation consultation.
 
 [Get a Free Quote](https://arraysingenieria.com/#contact)
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 FAQ
 

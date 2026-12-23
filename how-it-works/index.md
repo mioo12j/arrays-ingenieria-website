@@ -12,6 +12,8 @@ How It Works
 
 How solar makes power, the three ways to work with us, and every step from your first call to a plant generating power.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 How Solar Works
 
 ## From Sunlight to Savings
@@ -32,7 +34,7 @@ Choose Your Path
 Learn more](https://arraysingenieria.com/capex-solar-epc/)[2Installation & commissioning: **Build for a developer or EPC**For EPC companies and OPEX/RESCO developers
 
 - You own the design and the equipment
-- Our veteran-led crews install and commission
+- Our ex-army team installs and commissions
 - Work to your specifications and approved makes
 Learn more](https://arraysingenieria.com/solar-installation-commissioning/)[3Piling & civil works: **Foundations & civil only**For any solar project that needs groundwork
 
@@ -118,6 +120,19 @@ Net-metering and DISCOM approvals and inspections, testing, and grid synchronisa
 As-built documents, test reports and equipment warranty papers handed over, your team shown how to run the plant; O&M support if you want it.
 
 **You get:** Your plant, fully documented
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 Who Owns What
 

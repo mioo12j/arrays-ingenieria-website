@@ -10,7 +10,7 @@ Our Founder & CEO
 
 # Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, Ph.D
 
-Thirty-seven years in the Indian Army's Corps of Signals, rising to Signal Officer-in-Chief, followed by a second innings building India's solar plants at the head of a veteran-led MSME.
+Thirty-seven years in the Indian Army's Corps of Signals, rising to Signal Officer-in-Chief, followed by a second innings building India's solar plants at the head of an all ex-army team.
 
 On this page
 
@@ -45,7 +45,7 @@ Lt. Gen. Ashish Ranjan Prasad (Retd), founder and CEO of Arrays Ingenieria.
 
 ## At a glance
 
-Lieutenant General Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, Ph.D, is a retired three-star officer of the Indian Army and the founder and Chief Executive Officer of Arrays Ingenieria Pvt. Ltd. (INGENIERIA), an ex-servicemen-led solar EPC and installation & commissioning company. He spent his military career in the Corps of Signals, the arm that carries the Army's communications, and retired as its head, the Signal Officer-in-Chief. Colleagues, clients and the press usually refer to him as **Lt. Gen. A.R. Prasad (Retd)**.
+Lieutenant General Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, Ph.D, is a retired three-star officer of the Indian Army and the founder and Chief Executive Officer of Arrays Ingenieria Pvt. Ltd. (INGENIERIA), a solar EPC and installation & commissioning company with an all ex-army team. He spent his military career in the Corps of Signals, the arm that carries the Army's communications, and retired as its head, the Signal Officer-in-Chief. Colleagues, clients and the press usually refer to him as **Lt. Gen. A.R. Prasad (Retd)**.
 
 Lt. Gen. Ashish Ranjan Prasad (Retd) at a glance
 
@@ -135,7 +135,7 @@ Lt. Gen. Prasad retired as Signal Officer-in-Chief on 31 July 2018 ([IANS, 31 Ju
 
 In 2018 he founded [Arrays Ingenieria Pvt. Ltd.](https://arraysingenieria.com/about/), known as INGENIERIA, to give fellow veterans a second innings of national service in clean energy. The company's motto, **"Olive Green to Go Green"**, captures the move from the Army's olive-green uniform to renewable energy. Assam's daily The Sentinel described the company as "a unique MSME founded by ex-servicemen, symbolizing a disciplined, mission-driven transition from OG (Olive Green-the military uniform) to GG (Go Green-renewable energy)" ([The Sentinel, 22 May 2025](https://www.sentinelassam.com/north-east-india-news/assam-news/assam-aipl-commissions-1-mw-solar-power-plant-at-jayshree-tea-estate)).
 
-Under his leadership the company works pan India as a [CAPEX solar EPC](https://arraysingenieria.com/capex-solar-epc/) contractor and as an [installation & commissioning partner](https://arraysingenieria.com/solar-installation-commissioning/) to India's largest solar developers, with civil works, pile foundations and operations & maintenance alongside. It holds ISO 9001, ISO 14001 and ISO 45001 certification, and its site teams are drawn largely from the armed forces. Read more in [our ex-servicemen story](https://arraysingenieria.com/ex-servicemen-led-msme/).
+Under his leadership the company works pan India as a [CAPEX solar EPC](https://arraysingenieria.com/capex-solar-epc/) contractor and as an [installation & commissioning partner](https://arraysingenieria.com/solar-installation-commissioning/) to India's largest solar developers, with civil works, pile foundations and operations & maintenance alongside. It holds ISO 9001, ISO 14001 and ISO 45001 certification, and its entire team is ex-army: [meet the team](https://arraysingenieria.com/ex-servicemen-led-msme/).
 
 As a team comprised entirely of former military professionals, we bring a distinct approach to every challenge, strategic planning, decisive action, and an unwavering commitment to excellence.
 
@@ -250,7 +250,7 @@ On an India TV studio panel
 
 Who is Lt. Gen. Ashish Ranjan Prasad?
 
-Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, Ph.D, is a retired Indian Army officer of the Corps of Signals who served as Signal Officer-in-Chief until 31 July 2018. He is the founder and Chief Executive Officer of Arrays Ingenieria Pvt. Ltd., an ex-servicemen-led solar EPC company.
+Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, Ph.D, is a retired Indian Army officer of the Corps of Signals who served as Signal Officer-in-Chief until 31 July 2018. He is the founder and Chief Executive Officer of Arrays Ingenieria Pvt. Ltd., a solar EPC company with an all ex-army team.
 
 What was Lt. Gen. A.R. Prasad's last appointment in the Army?
 
@@ -294,4 +294,4 @@ Olive green is the colour of the Indian Army's uniform. The motto describes vete
 
 This profile draws on public reports and official honours lists, linked above. Last checked 14 Nov 2026.
 
-[Message from the Leadership](https://arraysingenieria.com/leadership/)[Ex-Servicemen-Led MSME](https://arraysingenieria.com/ex-servicemen-led-msme/)[Our Founder on National TV](https://arraysingenieria.com/recognition/#national-tv)[Our Projects](https://arraysingenieria.com/projects/)
+[Message from the Leadership](https://arraysingenieria.com/leadership/)[Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)[Our Founder on National TV](https://arraysingenieria.com/recognition/#national-tv)[Our Projects](https://arraysingenieria.com/projects/)

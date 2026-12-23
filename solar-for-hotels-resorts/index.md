@@ -12,6 +12,8 @@ Industries · Buildings and Business
 
 Hotels use power day and night, so the roof's output is always used. Space and looks are the harder problem.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Hotel
 
 Cooling, kitchens, laundry and pumps keep a hotel's load high all day. Even without a net meter, little is wasted.
@@ -29,6 +31,8 @@ Best place: **Roof, pergolas, car park, back lawn**
 Watch for: **Looks, noise, salt air**
 
 Our record: **Closest: small rooftops, ground plants**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Guests come for the trees. We design around them rather than cutting.
 
 Rooftop refuge areas and access stay open, and the plant is shown on the fire plan.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A City Hotel with a Small Roof
@@ -82,11 +99,11 @@ Limited by the space available
 
 Yearly output: **1.5 lakh units**
 
-Cost before GST: **Rs 72 to 76 lakh**
+Cost before GST: **Rs 36 lakh**
 
 Saving in year one: **Rs 14 lakh**
 
-Simple payback: **About 5.5 years**
+Simple payback: **About 2.5 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the space available
 
 Yearly output: **1.5 lakh units**
 
-Cost before GST: **Rs 62 lakh**
+Cost before GST: **Rs 36 lakh**
 
 Saving in year one: **Rs 14 lakh**
 
-Simple payback: **About 4.5 yearsWhat this shows.** A hotel that never closes gains little from a net meter at this size. The simpler plant without export saves nearly the same and pays back sooner.
+Simple payback: **About 2.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** A hotel that never closes gains little from a net meter at this size. The simpler plant without export saves nearly the same and pays back just as fast.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=hotels-resorts)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -193,7 +214,5 @@ Read Next
 - [Mercom India: Maharashtra eco resort runs on 183 kW of solar](https://www.mercomindia.com/maharashtras-100-solar-powered-eco-resort-saves-%E2%82%B92-9-million-annually)
 - [Mercom India, 2019: Oberoi and Trident hotels in Gurugram switch to captive solar](https://mercomindia.com/oberoi-trident-hotels-gurgaon-solar/)
 - [Eco-Business: Amendment to India's electricity rules brings green energy to smaller consumers](https://www.eco-business.com/news/amendment-to-indias-electricity-rules-seen-to-bring-green-energy-to-more-small-consumers/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

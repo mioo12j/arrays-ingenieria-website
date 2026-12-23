@@ -18,7 +18,7 @@ The Project
 
 SolarGridX Ventures Pvt. Ltd., which trades as Sustvest, appointed Arrays Ingenieria as contractor by a purchase order dated 25 March 2026, for the supply of components and the installation and commissioning of the project.
 
-It is a clear example of the company's installation & commissioning (I&C) work for solar developers: the developer finances and owns the project, and Arrays Ingenieria's veteran-led crews build and commission it.
+It is a clear example of the company's installation & commissioning (I&C) work for solar developers: the developer finances and owns the project, and Arrays Ingenieria's ex-army team builds and commissions it.
 
 ### Our scope of work
 
@@ -44,7 +44,7 @@ Year: **2026 (purchase order dated 25 March 2026)**
 
 ## Planning a similar project?
 
-Talk to our veteran-led team about EPC, installation & commissioning or civil works.
+Talk to our ex-army team about EPC, installation & commissioning or civil works.
 
 [Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

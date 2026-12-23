@@ -87,7 +87,7 @@ Tests are recorded on formats that follow IEC 62446-1 and the DISCOM's and Elect
 
 On many of our projects the installation & commissioning scope also includes collecting the warranty certificates and the client's I&C-cum-handover certificate, so the plant owner and the EPC both close the project with a complete file.
 
-Need an installation & commissioning partner for a rooftop or ground-mount plant? Our veteran-led crews work Pan-India.
+Need an installation & commissioning partner for a rooftop or ground-mount plant? Our ex-army team works Pan-India.
 
 [Get a Free Solar Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -116,7 +116,7 @@ As-built drawings, test reports, equipment and warranty documents, approvals, an
 
 This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 11 Oct 2026.
 
-**About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
+**About the authors.** Arrays Ingenieria is a solar EPC and installation & commissioning company with an all ex-army team. We work Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
 [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)
 
@@ -124,7 +124,7 @@ From Our Sites
 
 ## Case Studies on This Topic
 
-Real plants our veteran-led crews have built, with the scope of work in detail.
+Real plants built by our ex-army team, with the scope of work in detail.
 
 [Tea Estates · Multi-Site I&C: **Amalgamated Plantations, Assam: Solar Across Tea Estates**About 5 MW across tea estates (3.8 MWp piled at 11 sites) · Chubwa, Kakajan, Powai, Nonoi, Diffloo, Nahortoli, Naharkatia, Namrup, Borhat and other estates, AssamRead the case study](https://arraysingenieria.com/project-amalgamated-plantations-assam-tea-estates-solar/)[Tea Estates · Ground-Mount I&C: **Rossell India Tea Estates, Assam: Ground-Mount Solar I&C**302 kW, 493.24 kWp, 170.51 kWp and 367 kW · Kharikatia, Nagrijuli, Romai and Dikom Tea Estates, AssamRead the case study](https://arraysingenieria.com/project-rossell-india-assam-tea-estates-solar/)[Industrial · Rooftop I&C: **SRMB Steel, Durgapur: Rooftop Solar I&C in Three Phases**1895.4 kWp, 1060 kWp and 1.69 MWp · Durgapur, West BengalRead the case study](https://arraysingenieria.com/project-srmb-steel-durgapur-rooftop-solar/)
 

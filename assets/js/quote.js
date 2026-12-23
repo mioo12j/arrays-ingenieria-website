@@ -2,15 +2,6 @@
    Six short steps, a live progress bar, a proof point matched to the visitor's choice, an instant savings
    estimate, a summary of their answers, and a lead score in the email subject for the sales team.
    Without JavaScript every step shows and the form posts normally. */
-/* A form service can answer HTTP 200 and still refuse the message (FormSubmit sends {"success":"false"}, for example
-   before the inbox has been activated). Only an explicit success in the JSON body counts as sent. */
-async function formAccepted(res) {
-  let data = null;
-  try { data = await res.json(); } catch (e) { data = null; }
-  const ok = res.ok && data && (data.success === true || data.success === "true" || data.ok === true);
-  return { ok: !!ok, message: data && typeof data.message === "string" ? data.message : "" };
-}
-
 (function () {
   const form = document.getElementById("quoteForm");
   if (!form) return;
@@ -35,7 +26,6 @@ async function formAccepted(res) {
     home: "PM Surya Ghar pays up to Rs 78,000 for a home. The government has paused new applications, but we are still taking entries: finish these steps and we will call you.",
     other: "Tell us what you have in mind and the right engineer will get back to you.",
   };
-  const COST_PER_KW = { home: 60000, commercial: 52000, industry: 48000, tea: 48000, epc: 48000, other: 52000 };
   const SUN = 4.3;
 
   function segKey() {
@@ -138,7 +128,7 @@ async function formAccepted(res) {
     const bill = +$("#q-bill").value || 0;
     if (bill < 1000 || serviceOnly() || !window.SolarModel) return null;
     const tariff = Math.max(1, +$("#q-tariff").value || 8);
-    const r = window.SolarModel.estimate({ bill, tariff, sun: SUN, costPerKw: COST_PER_KW[segKey()] || 52000 });
+    const r = window.SolarModel.estimate({ bill, tariff, sun: SUN });
     return { size: r.size, monthly: r.monthly, payback: r.payback, co2: r.co2 };
   }
   function estimate() {
@@ -153,7 +143,7 @@ async function formAccepted(res) {
     $('[data-est="co2"]').textContent = r.co2.toFixed(1) + " t";
     $('[data-est="loss"]').textContent = "Every month without solar could be costing you about " + inrShort(r.monthly) + ".";
     const a = $('[data-est="assume"]');
-    if (a && window.SolarModel) a.textContent = window.SolarModel.assumptions;
+    if (a && window.SolarModel) a.textContent = window.SolarModel.priceNote(isHome()) + " " + window.SolarModel.assumptions;
     box.hidden = false;
   }
   ["#q-bill", "#q-tariff"].forEach((s) => $(s).addEventListener("input", estimate));
@@ -273,9 +263,7 @@ async function formAccepted(res) {
     btn.classList.add("is-loading");
     btn.textContent = "Sending…";
     try {
-      const res = await fetch(form.dataset.endpoint, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
-      const result = await formAccepted(res);
-      if (!result.ok) throw new Error(result.message || "send failed");
+      await sendForm(form, status); // main.js
       steps.forEach((s) => { s.hidden = true; });
       fill.style.width = "100%";
       $(".q-top").hidden = true;

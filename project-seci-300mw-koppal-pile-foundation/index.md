@@ -20,7 +20,7 @@ Tata Power Renewable Energy Ltd. (TPREL) issued Arrays Ingenieria an outline agr
 
 In July 2025 TPREL extended the company's role on the same project to DC installation: loading and installing modules on 112-module interior and exterior trackers, installing string combiner boxes, terminating the main DC cables, and trenching and laying the cable routes.
 
-Pile foundations carry the module mounting structures of a ground-mount plant, so their depth, alignment and levels decide how the rest of the plant goes up. Arrays Ingenieria's veteran-led site teams work to the EPC's specifications and schedule.
+Pile foundations carry the module mounting structures of a ground-mount plant, so their depth, alignment and levels decide how the rest of the plant goes up. Arrays Ingenieria's ex-army site teams work to the EPC's specifications and schedule.
 
 ### Our scope of work
 
@@ -51,7 +51,7 @@ Year: **2025 (agreement dated 17 February 2025)**
 
 ## Planning a similar project?
 
-Talk to our veteran-led team about EPC, installation & commissioning or civil works.
+Talk to our ex-army team about EPC, installation & commissioning or civil works.
 
 [Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -107,7 +107,7 @@ Tracker structures demand accurate piles: a misaligned pile stops a tracker row 
 
 ### From civil to electrical
 
-Moving from piling to DC installation on the same project shows how one veteran-led team can cover several trades on a large site.
+Moving from piling to DC installation on the same project shows how one ex-army team can cover several trades on a large site.
 
 Related
 

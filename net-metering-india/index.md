@@ -184,7 +184,7 @@ It depends on the state and capacity. The national rules set maximum timelines f
 
 This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 23 Dec 2026.
 
-**About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
+**About the authors.** Arrays Ingenieria is a solar EPC and installation & commissioning company with an all ex-army team. We work Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
 [CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/)[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)
 
@@ -192,7 +192,7 @@ From Our Sites
 
 ## Case Studies on This Topic
 
-Real plants our veteran-led crews have built, with the scope of work in detail.
+Real plants built by our ex-army team, with the scope of work in detail.
 
 [Tea Estate · Ground-Mount: **Borpatra (Barpatra) Tea Estate: 230 kWp On-Grid Solar Plant**230 kWp · Borhat, Sivasagar district, AssamRead the case study](https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/)[Industrial · Rooftop: **TCPL Greenery Agro, Vaishali: 319 kWp Rooftop Solar**319 kWp · Bhagwanpur, Vaishali district, BiharRead the case study](https://arraysingenieria.com/project-tcpl-vaishali-319kwp-rooftop-solar/)
 

@@ -12,6 +12,8 @@ CAPEX Solar EPC
 
 You invest once and own the plant outright. We design it, supply it, build it and commission it, and every unit it generates is yours.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 [Request a CAPEX Proposal](https://arraysingenieria.com/free-solar-quote/?service=capex) See a Plant Our Client Owns
 
 What CAPEX Means
@@ -31,6 +33,10 @@ Arrays Ingenieria delivers CAPEX plants end to end. We are an **installation, EP
 - Support with net-metering, DISCOM and Electrical Inspector (CEIG) approvals, as agreed in the contract scope, plus testing and commissioning
 - Handover documentation, and O&M support if you want it
 
+### What it costs
+
+We plan at **Rs 30 per watt** before GST: Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
 ### Why businesses choose CAPEX
 
 Owning the plant often gives the lowest lifetime cost of power, because no developer margin is built into a tariff. The real result depends on your finance cost, tariff, roof or land, and how well the plant is maintained. A business that owns the plant may also claim **accelerated depreciation** under the Income Tax Act, which lowers tax in the early years; check the current rate with your tax adviser.
@@ -47,9 +53,11 @@ Plants: **Rooftop & ground-mount**
 
 Assurance: **ISO 9001, 14001, 45001**
 
+Our team: **All ex-army**
+
 ## Thinking of owning your plant?
 
-Talk to our veteran-led team for a free, no-obligation consultation.
+Talk to our ex-army team for a free, no-obligation consultation.
 
 [Request a CAPEX Proposal](https://arraysingenieria.com/free-solar-quote/?service=capex)
 
@@ -95,7 +103,7 @@ Tier-1 modules, inverters and balance-of-system equipment, to our specification 
 
 **Civil & installation**
 
-Piling or roof works, structures, modules, cabling, earthing and lightning protection, run by ex-servicemen site teams.
+Piling or roof works, structures, modules, cabling, earthing and lightning protection, by our ex-army team.
 
 - 5
 
@@ -108,6 +116,19 @@ Net-metering and DISCOM approvals, testing, grid synchronisation and commissioni
 **Handover & support**
 
 As-built documents and training for your team, with O&M support available.
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 Ownership
 

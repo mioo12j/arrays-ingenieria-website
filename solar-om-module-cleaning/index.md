@@ -104,7 +104,7 @@ Less cleaning, but more electrical attention: check earthing, lightning protecti
 
 This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 11 Oct 2026.
 
-**About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
+**About the authors.** Arrays Ingenieria is a solar EPC and installation & commissioning company with an all ex-army team. We work Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
 [O&M & Support](https://arraysingenieria.com/service-om/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
 
@@ -112,7 +112,7 @@ From Our Sites
 
 ## Case Studies on This Topic
 
-Real plants our veteran-led crews have built, with the scope of work in detail.
+Real plants built by our ex-army team, with the scope of work in detail.
 
 [Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)[Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)[Industrial · Piling & Civil: **Tata Motors, Jamshedpur: Piling, Civil Works and I&C for 5.5 MW Solar**5.5 MW · Jamshedpur, JharkhandRead the case study](https://arraysingenieria.com/project-tata-motors-jamshedpur-5-5mw-solar-piling/)
 

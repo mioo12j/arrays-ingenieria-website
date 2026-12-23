@@ -12,6 +12,8 @@ Industries · Buildings and Business
 
 Air conditioning peaks in the afternoon, when the panels are at their best and commercial tariffs bite hardest.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Commercial Building
 
 Commercial users pay some of the highest tariffs in most states, and most of their load is cooling. Both raise the value of each solar unit.
@@ -29,6 +31,8 @@ Best place: **RCC roof, car park, podium**
 Watch for: **Chillers, waterproofing, tenants**
 
 Our record: **Tata Croma, Gurugram, 500 kWp**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Drilling and lifting happen early, late or on Sundays. Shoppers and staff should
 
 Refuge areas, stair heads and fire tanks stay clear, and the shut-off is marked at the control room.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## An Office Building Open Five Days
@@ -82,11 +99,11 @@ Limited by the space available
 
 Yearly output: **3.1 lakh units**
 
-Cost before GST: **Rs 1.5 to 1.6 crore**
+Cost before GST: **Rs 75 lakh**
 
 Saving in year one: **Rs 30 lakh**
 
-Simple payback: **About 5.5 years**
+Simple payback: **About 2.5 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the space available
 
 Yearly output: **3.1 lakh units**
 
-Cost before GST: **Rs 1.3 crore**
+Cost before GST: **Rs 75 lakh**
 
 Saving in year one: **Rs 22 lakh**
 
-Simple payback: **About 6.5 yearsWhat this shows.** Both plants are the same size, but the net-metered one saves about Rs 8 lakh more each year, because weekend output is not lost.
+Simple payback: **About 3.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Both plants are the same size, but the net-metered one saves about Rs 8 lakh more each year, because weekend output is not lost.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=offices-malls-retail)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -195,7 +216,5 @@ Read Next
 - [Delhi Solar Portal: Delhi Solar Policy, for more information (PDF)](https://solar.delhi.gov.in/public/assets/solar/for-more-information.pdf)
 - [Bureau of Energy Efficiency: buildings programme and star rating](https://beeindia.gov.in/en/buildings)
 - [Secured Engineers: solar roof load calculator (weight per square metre by roof type)](https://www.securedengineers.com/solar-roof-load-calculator/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

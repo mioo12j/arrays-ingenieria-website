@@ -44,10 +44,9 @@
       const gen = size * perKwp;
       const usedShare = mode === "nm" ? 1 : Math.min(1, (a.days * 12) / 365);
       const used = Math.min(gen * usedShare, unitsYear);
-      const extra = mode === "nm" || a.isPublic ? D.dcr : [0, 0];
-      const om = size * a.cost * D.model.OM_RATE;
-      return { limit, size, gen, share: used / unitsYear, saving: used * a.tariff, cost: extra.map((x) => size * (a.cost + x)),
-               payback: payback(size * a.cost + (size * (extra[0] + extra[1])) / 2, gen, usedShare, unitsYear, a.tariff, om) };
+      const cost = size * D.model.COST_PER_KW;
+      return { limit, size, gen, share: used / unitsYear, saving: used * a.tariff, cost,
+               payback: payback(cost, gen, usedShare, unitsYear, a.tariff, cost * D.model.OM_RATE) };
     };
     return {
       nm: plant("nm", [["units", (unitsYear * D.model.COVERAGE) / perKwp], ["area", byArea], ["load", a.loadCap], ["cap", a.cap]]),
@@ -59,12 +58,9 @@
   /* ---- numbers in words, as on the industry and state pages ---- */
   const num = (n) => Math.round(n).toLocaleString("en-IN");
   const sig = (v) => (v >= 10 ? v.toFixed(0) : v.toFixed(1).replace(/\.0$/, ""));
-  function rs(lo, hi) {
-    const top = hi || lo;
-    if (top < 1e5) return "Rs " + num(Math.round(lo / 1000) * 1000);
-    const [div, unit] = top >= 1e7 ? [1e7, " crore"] : [1e5, " lakh"];
-    const a = sig(lo / div), z = sig(top / div);
-    return "Rs " + (a === z ? z : a + " to " + z) + unit;
+  function rs(v) {
+    if (v < 1e5) return "Rs " + num(Math.round(v / 1000) * 1000);
+    return "Rs " + (v >= 1e7 ? sig(v / 1e7) + " crore" : sig(v / 1e5) + " lakh");
   }
   function units(v) {
     if (v >= 1e7) return (v / 1e7).toFixed(1) + " crore units";
@@ -88,7 +84,7 @@
 
   function answers() {
     const key = sectorKey();
-    const sector = D.sectors[key] || { cost: 48000 };
+    const sector = D.sectors[key] || {};
     const state = field("state").value;
     const st = D.states[state];
     const special = st.sector && st.sector[key];
@@ -105,7 +101,7 @@
       pattern: chosen("hours"), days: (+chosen("days_a_week") || 26) * (sector.season || 1), // tea factories shut for part of the year
       cuts: chosen("power_cuts"), onSite: ticked("on_site"),
       goals: ticked("goals"), funding: chosen("funding"), start: chosen("start"), papers: ticked("papers"),
-      loadCap: load && st.load ? load * st.load : null, sun: st.sun || D.sun, cost: st.hill ? Math.max(D.hill, sector.cost) : sector.cost,
+      loadCap: load && st.load ? load * st.load : null, sun: st.sun || D.sun,
       dev: developer(),
     };
   }
@@ -224,8 +220,7 @@
       out.push("Such a plant must never export, so ask your DISCOM for its procedure.");
     } else {
       out.push("Both plants come out the same size, so a net meter adds " + (a.days >= 30 ? "little here." : "only credit for the days you are closed."));
-      const half = (p) => (p.payback === null ? Infinity : Math.round(p.payback * 2)); // half years, as the cards show them
-      out.push("The plant behind the meter " + (half(btm) < half(nm) ? "pays back sooner and " : "") + "needs no export approval.");
+      out.push("The plant behind the meter needs no export approval.");
     }
     if (a.state === "Meghalaya" && nm.size > 10) out.push("Meghalaya also asks for a battery with the larger plant. Its cost is not in these sums.");
     if (a.state === "Tamil Nadu") out.push("Tamil Nadu's network charge is not in these sums.");
@@ -251,8 +246,7 @@
     const lo = Math.min(r.nm.size, r.btm.size), hi = Math.max(r.nm.size, r.btm.size);
     const title = !hi ? "Very little daytime use to cover" : "Your site could take " + (lo && lo !== hi ? num(lo) + " to " + num(hi) : num(hi)) + " kWp";
     return { a, title, plants: r, take: takeaway(a, r), checks: checks(a, r), rules: rules(a),
-             how: D.how[a.isPublic ? "public" : "private"].replace("{SUN}", a.st.how || "We used " + a.sun + " sun hours a day at 80% performance, about " + num(a.sun * 365 * D.model.PR) + " units per kWp a year.")
-               .replace("{COST}", num(a.cost)) + (option("load-unit").dataset.kw !== "1" && a.load ? " We took 1 kVA as 0.9 kW." : "") +
+             how: D.how.replace("{SUN}", a.st.how || "We used " + a.sun + " sun hours a day at 80% performance, about " + num(a.sun * 365 * D.model.PR) + " units per kWp a year.") + (option("load-unit").dataset.kw !== "1" && a.load ? " We took 1 kVA as 0.9 kW." : "") +
                (number("units") ? "" : " We took " + Math.round(D.model.ENERGY_SHARE * 100) + "% of the bill as units.") };
   }
 
@@ -295,7 +289,7 @@
     $(".ex-share b", c).textContent = share + "%";
     $(".ex-meter span", c).style.width = Math.max(share, 1) + "%";
     const none = "–";
-    [units(p.gen), rs(p.cost[0], p.cost[1]), rs(p.saving), years(p.payback)].forEach((t, i) => { $$(".spec b", c)[i].textContent = p.size ? t : none; });
+    [units(p.gen), rs(p.cost), rs(p.saving), years(p.payback)].forEach((t, i) => { $$(".spec b", c)[i].textContent = p.size ? t : none; });
     return c;
   }
 
@@ -338,7 +332,7 @@
   function asText(rep) {
     const a = rep.a, out = ["Solar questionnaire, Arrays Ingenieria", rep.title, basis(a), ""];
     if (rep.plants) {
-      PLANTS.forEach(([k, t]) => { const p = rep.plants[k]; out.push(t + ": " + (p.size ? num(p.size) : "under 1") + " kWp, limited by " + LIMIT[p.limit] + ". " + units(p.gen) + " a year, " + rs(p.cost[0], p.cost[1]) + " before GST, saving " + rs(p.saving) + " in year one, payback " + years(p.payback).toLowerCase() + "."); });
+      PLANTS.forEach(([k, t]) => { const p = rep.plants[k]; out.push(t + ": " + (p.size ? num(p.size) : "under 1") + " kWp, limited by " + LIMIT[p.limit] + ". " + units(p.gen) + " a year, " + rs(p.cost) + " before GST, saving " + rs(p.saving) + " in year one, payback " + years(p.payback).toLowerCase() + "."); });
       out.push("", rep.take, "");
     }
     rep.checks.forEach((c) => out.push(WORD[c.state].toUpperCase() + " " + c.title + ": " + c.text));
@@ -506,11 +500,8 @@
     btn.disabled = true;
     btn.classList.add("is-loading");
     btn.textContent = "Sending…";
-    status.className = "form-status";
     try {
-      const res = await fetch(form.dataset.endpoint, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
-      const out = await formAccepted(res); // main.js: a form service can answer 200 and still refuse the message
-      if (!out.ok) throw new Error(out.message || "send failed");
+      await sendForm(form, status); // main.js
       $("[data-done-name]", done).textContent = ", " + field("name").value.trim().split(" ")[0];
       send.hidden = true;
       done.hidden = false;

@@ -12,6 +12,8 @@ Solar EPC Service
 
 Complete Engineering, Procurement & Construction under one roof - a single, accountable partner from first drawing to final commissioning.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 What We Do
 
 ## EPC Turnkey
@@ -29,6 +31,10 @@ As a trusted implementing partner for **Tata Power Solar**, we have executed EPC
 - Testing, commissioning & grid sync
 - Documentation & statutory compliance
 
+### What It Costs
+
+We plan at **Rs 30 per watt** before GST: Rs 30 lakh for 100 kWp and Rs 3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
 ### Proven Experience
 
 We have delivered turnkey and EPC-scope projects including the **1 MW Jayshree Tea Estate** plant under a Tata Power EPC contract, the **1980.3 kWp Super Smelters** plant with Tata Power Solar, and multiple ground-mount and rooftop plants across India.
@@ -43,11 +49,26 @@ Scope: **Design to commissioning**
 
 Assurance: **Triple ISO certified**
 
+Our team: **All ex-army**
+
 #### Planning a project?
 
-Talk to our veteran-led team for a free, no-obligation consultation.
+Talk to our ex-army team for a free, no-obligation consultation.
 
 [Get a Free Quote](https://arraysingenieria.com/#contact)
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 FAQ
 

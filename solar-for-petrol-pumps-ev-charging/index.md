@@ -12,6 +12,8 @@ Industries · Buildings and Business
 
 A canopy in full sun, lights until midnight, and now fast chargers. Fuel stations suit small solar plants, within PESO's safety rules.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Fuel Station
 
 Dispensers, canopy lights, air and the sales room use most of their power after dark. So the meter matters more than the roof. In our example net metering allows 30 kWp, while a plant that never exports would stop at about 7.
@@ -29,6 +31,8 @@ Best place: **Sales room roof, canopy, compound**
 Watch for: **Hazardous zones and vent pipes**
 
 Our record: **Bharat Petroleum station, Gurugram**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Older canopies were designed for sheets and lights. We check the columns for win
 
 PESO asks for a cross-section of the canopy with the panels. We prepare it with the layout.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Highway Petrol Pump Without Chargers
@@ -82,11 +99,11 @@ Limited by the sanctioned load
 
 Yearly output: **38,000 units**
 
-Cost before GST: **Rs 18 to 19 lakh**
+Cost before GST: **Rs 9 lakh**
 
 Saving in year one: **Rs 3.6 lakh**
 
-Simple payback: **About 5.5 years**
+Simple payback: **About 2.5 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **9,000 units**
 
-Cost before GST: **Rs 3.6 lakh**
+Cost before GST: **Rs 2.1 lakh**
 
 Saving in year one: **Rs 82,000**
 
-Simple payback: **About 4.5 yearsWhat this shows.** Get the net meter. It turns a very small plant into one that covers about 70% of the year's units.
+Simple payback: **About 2.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Get the net meter. It turns a very small plant into one that covers about 70% of the year's units.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=petrol-pumps-ev-charging)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -192,7 +213,5 @@ Read Next
 - [PESO circular, 25 February 2025: solar panels at fuel retail outlets (PDF)](https://peso.gov.in/sites/default/files/2025-02/Installation%20of%20Solar%20panels%20guidelines.PDF)
 - [Domain-b: over 27,000 EV charging stations at fuel outlets](https://www.domain-b.com/economy/government-policies/india-crosses-27-000-ev-charger-milestone-as-petrol-pumps-morph-into-energy-stations)
 - [PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions](https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

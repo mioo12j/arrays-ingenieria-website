@@ -20,7 +20,7 @@ The plant is part of the 3.11 MW Goodricke Tea Estates Solar Programme, develope
 
 On behalf of the company's Chief Executive Officer, Lt. Gen. A.R. Prasad (Retd), AVSM, VSM, ADC, Ph.D, Shri Ranveer Singh welcomed the Chief Minister with a traditional Assamese gamosa. At the inauguration the Chief Minister said the state government is working to promote tea-garden tourism and to connect tea gardens with solar power, so that they become more self-reliant in energy.
 
-The plant was built by the Arrays Ingenieria team, including the ex-servicemen Shri Birendra and Shri Dinesh, with the guidance of Shri Kundal Kant Singh, Abhinanda Basu, Shri Santosh Singh and Baliram of TPREL, and Shri Hardik (CEO) and Shri Devyansh of Sustvest.
+The plant was built by the ex-army team of Arrays Ingenieria, including Shri Birendra and Shri Dinesh, with the guidance of Shri Kundal Kant Singh, Abhinanda Basu, Shri Santosh Singh and Baliram of TPREL, and Shri Hardik (CEO) and Shri Devyansh of Sustvest.
 
 The inauguration was announced by the Chief Minister's Office on X and Facebook, posted by MLAs Kaushik Rai and Rajdeep Goala, and reported by The Sentinel on its website, Facebook and Instagram.
 
@@ -55,7 +55,7 @@ Year: **2026 (inaugurated 1 October 2026)**
 
 ## Planning a similar project?
 
-Talk to our veteran-led team about EPC, installation & commissioning or civil works.
+Talk to our ex-army team about EPC, installation & commissioning or civil works.
 
 [Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

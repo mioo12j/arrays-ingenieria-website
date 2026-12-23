@@ -12,6 +12,8 @@ Industries · Public and Institutions
 
 Pumps can wait for the sun, and a full reservoir works through the evening. A waterworks already owns its storage.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Water Utility
 
 Almost the whole load is pumps, and most of them do not mind when they run. Fill the tanks between 9 am and 4 pm and gravity serves the town in the evening. It is storage you have already paid for.
@@ -29,6 +31,8 @@ Best place: **Filter-bed land, tank tops, water**
 Watch for: **Chlorine, sewer gas, flood level**
 
 Our record: **Closest: parts for Tata Steel's floating plant**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ We look at tank levels and pump logs first, because the timetable is worth more 
 
 Floating arrays need moorings for changing levels, safe walkways, and life jackets on every shift.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Municipal Pumping Station
@@ -82,11 +99,11 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.3 lakh units**
 
-Cost before GST: **Rs 2.8 to 3 crore**
+Cost before GST: **Rs 1.5 crore**
 
 Saving in year one: **Rs 47 lakh**
 
-Simple payback: **About 6.5 years**
+Simple payback: **About 3.5 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **7.2 lakh units**
 
-Cost before GST: **Rs 3.2 to 3.4 crore**
+Cost before GST: **Rs 1.7 crore**
 
 Saving in year one: **Rs 53 lakh**
 
-Simple payback: **About 6.5 yearsWhat this shows.** Here the plant without export is the larger one, because the pumps run every day. Shift more pumping into solar hours and it can grow further.
+Simple payback: **About 3.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Here the plant without export is the larger one, because the pumps run every day. Shift more pumping into solar hours and it can grow further.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. The extra cost applies to both plants here, because a public owner needs listed cells either way. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=water-utilities)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -192,7 +213,5 @@ Read Next
 - [ICLEI South Asia: solar at Rajkot's Aji water treatment plant (PDF)](https://southasia.iclei.org/wp-content/uploads/2022/04/Quickwin-Projects-Rajkot_Aji-Solar.pdf)
 - [PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions](https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/)
 - [CEEW: virtual and group net metering explained](https://ceew.in/gfc/quick-reads/explains/virtual-net-metering-group-net-metering)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

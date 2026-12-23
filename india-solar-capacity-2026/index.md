@@ -135,7 +135,7 @@ Planning a rooftop or ground-mount plant for 2026-27? Our engineers will size it
 
 ## How Arrays Ingenieria fits in
 
-Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning (I&C) company. We build on the CAPEX model, where you own the plant, and we work as the installation partner for EPC majors and developers. Our work runs Pan-India: tea-estate ground-mount plants in Assam, industrial rooftops in West Bengal, Odisha, Bihar, Haryana and Uttarakhand, and piling, fencing and civil works on utility-scale projects.
+Arrays Ingenieria is a solar EPC and installation & commissioning (I&C) company, and our entire team is ex-army. We build on the CAPEX model, where you own the plant, and we work as the installation partner for EPC majors and developers. Our work runs Pan-India: tea-estate ground-mount plants in Assam, industrial rooftops in West Bengal, Odisha, Bihar, Haryana and Uttarakhand, and piling, fencing and civil works on utility-scale projects.
 
 The Chief Minister of Assam inaugurates the 595 kWp Koomber Tea Estate plant on 1 October 2026, installed by Arrays Ingenieria under the Goodricke programme with Tata Power Renewable Energy and Sustvest.
 
@@ -173,7 +173,7 @@ MNRE publishes cumulative installed capacity every month on its physical-progres
 
 This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 
-**About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
+**About the authors.** Arrays Ingenieria is a solar EPC and installation & commissioning company with an all ex-army team. We work Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
 [CAPEX Solar EPC](https://arraysingenieria.com/capex-solar-epc/)[Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)[Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)[Rooftop Solar](https://arraysingenieria.com/service-rooftop/)
 
@@ -181,7 +181,7 @@ From Our Sites
 
 ## Case Studies on This Topic
 
-Real plants our veteran-led crews have built, with the scope of work in detail.
+Real plants built by our ex-army team, with the scope of work in detail.
 
 [Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)[Utility-Scale · Piling: **SECI 300 MW Solar Project, Koppal: Piling and DC Installation**300 MW solar project · Koppal, KarnatakaRead the case study](https://arraysingenieria.com/project-seci-300mw-koppal-pile-foundation/)
 

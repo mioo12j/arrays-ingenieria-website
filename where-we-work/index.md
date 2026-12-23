@@ -10,7 +10,9 @@ Where We Work
 
 # Solar Projects Across India
 
-From Assam's tea gardens to Karnataka's solar parks: where our veteran-led teams have worked, and what solar needs in every other state.
+From Assam's tea gardens to Karnataka's solar parks: where our ex-army team has worked, and what solar needs in every other state.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
 
 Pan-India
 
@@ -162,6 +164,19 @@ Solar installed, suppliers and regulators, state by state
 | Puducherry | 94.7 | Electricity Department | JERC (Goa and UTs) | REAP |
 
 Installed solar is from the renewable energy ministry's tables for [30 November 2026](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf), or [31 October 2026](https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf) where that was the latest we could read. A plus sign means at least: off-grid solar was not in that table. A dash means we had no figure. The company that supplies you is named on your electricity bill. For the size limits in each state, see [our net-metering guide](https://arraysingenieria.com/net-metering-india/).
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 Our work in the news
 

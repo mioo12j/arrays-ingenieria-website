@@ -12,6 +12,8 @@ Industries · Public and Institutions
 
 Classes run in daylight, which suits solar well. The school calendar does not, and that is why the net meter matters more here than anywhere.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why the Calendar Decides the Design
 
 A day school uses power on about 20 days a month and very little in the summer break, just when the sun is strongest. Without a net meter, more than a third of a solar plant's output has nowhere to go.
@@ -29,6 +31,8 @@ Best place: **Classroom and hostel roofs**
 Watch for: **Holidays, trees, roof access**
 
 Our record: **Approvals and cabling for RSSB sites**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ A cricket ball can crack a module. Arrays stay back from the edge that faces the
 
 A display in the lobby with today's units turns the roof into a science lesson.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Day School
@@ -82,11 +99,11 @@ Limited by the sanctioned load
 
 Yearly output: **1.3 lakh units**
 
-Cost before GST: **Rs 60 to 63 lakh**
+Cost before GST: **Rs 30 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
-Simple payback: **About 6 years**
+Simple payback: **About 2.5 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **99,000 units**
 
-Cost before GST: **Rs 41 lakh**
+Cost before GST: **Rs 24 lakh**
 
 Saving in year one: **Rs 5.9 lakh**
 
-Simple payback: **About 7.5 yearsWhat this shows.** Few buildings gain more from a net meter than a school. Without it the payback is about two years longer, and that is before counting the summer break.
+Simple payback: **About 4.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Few buildings gain more from a net meter than a school. Without it the payback is about a year and a half longer, and that is before counting the summer break.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=schools-universities)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -199,7 +220,5 @@ Read Next
 - [Energetica India: SECI and Kendriya Vidyalaya Sangathan sign up for school solar](https://www.energetica-india.net/news/seci-kvs-sign-mou-for-nationwide-solarisation-of-kendriya-vidyalayas)
 - [SolarQuarter, 15 Dec 2026: SECI tender for 12.25 MW on Navodaya schools](https://solarquarter.com/2026/12/15/seci-invites-developers-to-install-12-25-mw-rooftop-solar-projects-across-21-states-and-uts-under-the-jnv-phase-ii-programme/)
 - [Mercom India: Andhra Pradesh's school rooftop programme](https://mercomindia.com/andhra-pradesh-schools-trim-energy-costs-with-1-mw-rooftop-solar-program)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

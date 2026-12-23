@@ -12,6 +12,8 @@ Civil Service
 
 Robust civil infrastructure for solar sites - pre-cast boundary walls, RCC works and secure chain-link fencing that protect and complete every installation.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 What We Do
 
 ## Civil Works & Fencing
@@ -43,11 +45,26 @@ Fencing: **Chain-link supply + erection**
 
 Scope: **Full civil BOS**
 
+Our team: **All ex-army**
+
 #### Planning a project?
 
-Talk to our veteran-led team for a free, no-obligation consultation.
+Talk to our ex-army team for a free, no-obligation consultation.
 
 [Get a Free Quote](https://arraysingenieria.com/#contact)
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 FAQ
 

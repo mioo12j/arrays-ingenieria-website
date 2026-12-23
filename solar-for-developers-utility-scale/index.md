@@ -12,6 +12,8 @@ Industries · Developers and EPC Companies
 
 You hold the land, the power contract and the modules. We bring the crews that put the plant in the ground, from the first trial pile to the last DC termination.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## What a Field Contractor Has to Get Right
 
 On a large plant the modules and inverters are known quantities. What goes wrong is in the ground: rows off line, piles that refuse, trenches left open in the monsoon, and crews that leave in week six.
@@ -29,6 +31,8 @@ Scope: **Piling, civil, structures, DC work**
 Where: **Pan-India, from Koppal to Assam**
 
 Our record: **SECI Koppal, Noida airport, DCM Hisar**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -52,9 +56,9 @@ Trackers forgive less than fixed-tilt tables. Set-out, pile tops and verticality
 
 Rain turns a farm track into a stream. Access, turning space and a hardstand come before the first trailer.
 
-### Camp and local labour
+### Camp and welfare
 
-Shelter, water, toilets and first aid are ready on day one. We hire locally where the skills are there.
+Shelter, water, toilets and first aid are ready on day one, before the crew arrives.
 
 ### Daily records
 
@@ -62,7 +66,20 @@ Pile logs, torque sheets, insulation and string tests are handed over as we go, 
 
 ### Safety
 
-Permits, toolbox talks and lifting plans under an ISO 45001 system, run by site teams that ex-servicemen lead.
+Permits, toolbox talks and lifting plans under an ISO 45001 system, run by an ex-army team.
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 ## Who Does What on a Typical Project
 

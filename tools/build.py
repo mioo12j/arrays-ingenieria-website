@@ -76,11 +76,11 @@ TODAY = date.today().isoformat()
 # path: URL path; title <= 60 chars; desc <= ~158 chars; crumb: breadcrumb name.
 PAGES = {
     "index.html": dict(path="/", crumb="Home",
-        title="Arrays Ingenieria | Veteran-Led Solar EPC Company in India",
-        desc="Veteran-led, ISO-certified solar installation & commissioning, EPC and civil works on the CAPEX model, for Tata Power, Jay Shree Tea and more across India."),
+        title="Arrays Ingenieria | Ex-Army Solar EPC Company in India",
+        desc="Our entire team is ex-army. ISO-certified solar EPC, installation & commissioning and civil works across India, for Tata Power, Jay Shree Tea and more."),
     "about.html": dict(path="/about.html", crumb="About",
-        title="About Arrays Ingenieria | Veteran-Led Solar EPC, India",
-        desc="Founded in 2018 by ex-servicemen and led by Lt. Gen. A.R. Prasad (Retd), Arrays Ingenieria is an ISO 9001/14001/45001-certified solar EPC company."),
+        title="About Arrays Ingenieria | Ex-Army Solar EPC Team, India",
+        desc="Founded in 2018 by Lt. Gen. A.R. Prasad (Retd) and run by an all ex-army team, Arrays Ingenieria is an ISO 9001, 14001 and 45001 solar EPC company."),
     "projects.html": dict(path="/projects.html", crumb="Projects",
         title="Solar Projects Across India | Arrays Ingenieria Portfolio",
         desc="Solar EPC projects by Arrays Ingenieria: 300 MW SECI piling, 14.36 MW YIAPL, 10 MW DCM Hisar, Assam tea-estate solar plants and industrial rooftops."),
@@ -130,7 +130,7 @@ PAGES = {
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import (PROJECTS, FAQ, GLOSSARY, CLIENTS, LEADER_QUOTES, NATIONAL_FACTS, SCHEMES, TIMELINE,  # noqa: E402
                      PANCHAMRIT, PANCHAMRIT_URL, KOOMBER_ALBUM, BORPATRA_ALBUM, INSIGHTS, TRACK_RECORD)
-from articles import ARTICLES, IMG, S as ART_SRC  # noqa: E402  long-form guides, one page each
+from articles import ARTICLES, IMG, RETURNS, S as ART_SRC  # noqa: E402  long-form guides, one page each
 import industries as IND  # noqa: E402  one page per industry
 import states as ST  # noqa: E402  one page per state, and the all-India table
 import solar_data as SD  # noqa: E402  installed solar, city yields and the sizing sums
@@ -144,7 +144,7 @@ PAGES.update({
         desc="Own your solar plant outright. Arrays Ingenieria designs, supplies, builds and commissions rooftop and ground-mount solar on the CAPEX model."),
     "solar-installation-commissioning.html": dict(path="/solar-installation-commissioning.html", crumb="Installation & Commissioning",
         parent="services", title="Solar Installation & Commissioning (I&C) | Arrays Ingenieria",
-        desc="Solar I&C for EPC companies, developers and plant owners: structures, modules, cabling, earthing, testing and commissioning by veteran-led crews."),
+        desc="Solar I&C for EPC companies, developers and plant owners: structures, modules, cabling, earthing, testing and commissioning by an all ex-army team."),
     "solar-for-tea-estates.html": dict(path="/solar-for-tea-estates.html", crumb="Solar for Tea Estates", parent="industries",
         title="Solar Power for Tea Estates in Assam | Arrays Ingenieria",
         desc="Solar for tea estates: 19 plants built in Assam for Jay Shree Tea and Goodricke, a worked example, garden-land rules, banking and generators."),
@@ -157,21 +157,21 @@ PAGES.update({
     "solar-glossary.html": dict(path="/solar-glossary.html", crumb="Solar Glossary",
         title="Solar Glossary: EPC, CAPEX, I&C Terms | Arrays Ingenieria",
         desc="Plain-English definitions of solar terms: EPC, I&C, CAPEX vs OPEX, net metering, kWp, ALMM, pile foundations, DG synchronisation and more."),
-    "ex-servicemen-led-msme.html": dict(path="/ex-servicemen-led-msme.html", crumb="Ex-Servicemen-Led MSME",
-        title="Ex-Servicemen-Led Solar EPC MSME | Arrays Ingenieria",
-        desc="Arrays Ingenieria is an ex-servicemen-led MSME founded by Lt. Gen. A.R. Prasad (Retd): Olive Green to Go Green, a second innings of national service."),
+    "ex-servicemen-led-msme.html": dict(path="/ex-servicemen-led-msme.html", crumb="Our Ex-Army Team",
+        title="Ex-Servicemen Solar EPC Company in India | Arrays Ingenieria",
+        desc="Our entire team is ex-army. Founded by Lt. Gen. A.R. Prasad (Retd), Arrays Ingenieria builds solar plants with army discipline: Olive Green to Go Green."),
     "solar-schemes-india.html": dict(path="/solar-schemes-india.html", crumb="Solar Schemes in India",
         title="Government Solar Schemes in India 2026 | Arrays Ingenieria",
         desc="Solar schemes in India, checked December 2026: PM Surya Ghar pause, PM-KUSUM dates, ALMM List-II, GST at 5%, depreciation, net metering and RCO."),
     "leadership.html": dict(path="/leadership.html", crumb="Message from the Leadership",
         title="Message from the Leadership | Arrays Ingenieria Solar",
-        desc="A message from Lt. Gen. A.R. Prasad (Retd), AVSM, VSM, ADC, Ph.D, Chief Executive Officer of Arrays Ingenieria, the ex-servicemen-led solar MSME."),
+        desc="A message from Lt. Gen. A.R. Prasad (Retd), AVSM, VSM, ADC, Ph.D, Chief Executive Officer of Arrays Ingenieria, and its all ex-army solar team."),
     "how-it-works.html": dict(path="/how-it-works.html", crumb="How It Works",
         title="How It Works: Your Solar Project | Arrays Ingenieria",
         desc="How a solar project with Arrays Ingenieria works: how solar makes power, CAPEX vs I&C, each step from site survey to commissioning, and who owns what."),
     "quality-safety.html": dict(path="/quality-safety.html", crumb="Quality & Safety",
         title="Quality, Safety & Environment (ISO) | Arrays Ingenieria",
-        desc="ISO 9001, ISO 14001 and ISO 45001 certified: how Arrays Ingenieria's veteran-led teams build solar plants safely, to quality and with care for the site."),
+        desc="ISO 9001, ISO 14001 and ISO 45001 certified: how Arrays Ingenieria's all ex-army team builds solar plants safely, to quality and with care for the site."),
     "where-we-work.html": dict(path="/where-we-work.html", crumb="Where We Work",
         title="Solar EPC in Every Indian State | Arrays Ingenieria",
         desc="Solar EPC across India: our projects by state, a page of rules, sunshine and costs for each main state, and the DISCOM and regulator for all 36."),
@@ -706,7 +706,7 @@ TOP_INDUSTRIES = [(_IND[f"solar-for-{k}.html"]["short"], f"solar-for-{k}.html") 
 # Top-level menu: (label, href, page keys that light it up, dropdown items or None)
 NAV = [
     ("About", "about.html", {"about", "clients", "achievements"}, [
-        ("About Us", "about.html"), ("Message from the Leadership", "leadership.html"), ("Our Founder & CEO", "lt-gen-ashish-ranjan-prasad.html"), ("Ex-Servicemen-Led MSME", "ex-servicemen-led-msme.html"),
+        ("About Us", "about.html"), ("Message from the Leadership", "leadership.html"), ("Our Founder & CEO", "lt-gen-ashish-ranjan-prasad.html"), ("Our Ex-Army Team", "ex-servicemen-led-msme.html"),
         ("Quality & Safety", "quality-safety.html"), ("Clients & Partners", "clients.html"), ("Achievements", "achievements.html")]),
     ("Services", "/#services", {"services", "how"}, [
         ("CAPEX Solar EPC", "capex-solar-epc.html"), ("Installation & Commissioning", "solar-installation-commissioning.html"),
@@ -719,7 +719,7 @@ NAV = [
         ("Where We Work", "where-we-work.html"), ("Photo & Video Gallery", "gallery.html")]),
     ("News & Media", "recognition.html", {"recognition"}, None),
     ("Resources", "insights.html", {"insights", "faq", "questionnaire"}, [
-        ("Solar Questionnaire", "solar-questionnaire.html"), ("Solar Insights", "insights.html"), ("Government Solar Schemes", "solar-schemes-india.html"),
+        ("Solar Questionnaire", "solar-questionnaire.html"), ("Solar Plant Cost", "solar-plant-cost-india.html"), ("Solar Insights", "insights.html"), ("Government Solar Schemes", "solar-schemes-india.html"),
         ("Solar Glossary", "solar-glossary.html"), ("FAQ", "faq.html")]),
     ("Contact", "contact.html", {"contact"}, None),
 ]
@@ -772,7 +772,7 @@ FOOTER_MORE = _footer_links("Solar by Industry", TOP_INDUSTRIES, ("All industrie
 FOOTER = f"""<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
     <div class="container cta-strip__in">
       <div class="cta-strip__txt"><span class="eyebrow">Talk to an engineer</span><h2>Planning a solar plant? <span class="text-sun">Let's build it together.</span></h2>
-        <p>CAPEX solar EPC, installation &amp; commissioning and civil works, delivered by an ex-servicemen-led team across India. Tell us about your site and an engineer will get back to you.</p></div>
+        <p>CAPEX solar EPC, installation &amp; commissioning and civil works across India, by an all ex-army team that works with military discipline. Tell us about your site and an engineer will get back to you.</p></div>
       <div class="cta-strip__btns">
         <a class="btn btn--sun" href="free-solar-quote.html">Get a Free Quote {ARROW_SVG}</a>
         <a class="btn btn--ghost" href="mailto:arraysingenieria@gmail.com?subject=Solar%20project%20enquiry">Email arraysingenieria@gmail.com</a>
@@ -786,7 +786,7 @@ FOOTER = f"""<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
           <div class="logo">
             <img src="assets/img/logo-wordmark.svg" alt="INGENIERIA, Arrays Ingenieria Pvt. Ltd." class="brand-logo" width="690" height="72" />
           </div>
-          <p>Developing Green Energy for the Nation. Arrays Ingenieria is an ex-servicemen-led, ISO-certified MSME delivering solar installation, EPC and civil works across India.</p>
+          <p>Developing Green Energy for the Nation. Our entire team is ex-army. We are an ISO-certified MSME delivering solar installation, EPC and civil works across India.</p>
           <a href="mailto:arraysingenieria@gmail.com" class="footer-email">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:8px;" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>arraysingenieria@gmail.com
           </a>
@@ -797,7 +797,7 @@ FOOTER = f"""<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
             <li><a href="about.html">About Us</a></li>
             <li><a href="leadership.html">Message from the Leadership</a></li>
             <li><a href="lt-gen-ashish-ranjan-prasad.html">Our Founder &amp; CEO</a></li>
-            <li><a href="ex-servicemen-led-msme.html">Ex-Servicemen-Led MSME</a></li>
+            <li><a href="ex-servicemen-led-msme.html">Our Ex-Army Team</a></li>
             <li><a href="how-it-works.html">How It Works</a></li>
             <li><a href="quality-safety.html">Quality &amp; Safety</a></li>
             <li><a href="where-we-work.html">Where We Work</a></li>
@@ -807,6 +807,7 @@ FOOTER = f"""<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
             <li><a href="recognition.html">News &amp; Media</a></li>
             <li><a href="achievements.html">Achievements</a></li>
             <li><a href="solar-questionnaire.html">Solar Questionnaire</a></li>
+            <li><a href="solar-plant-cost-india.html">Solar Plant Cost</a></li>
             <li><a href="insights.html">Insights</a></li>
             <li><a href="solar-schemes-india.html">Government Solar Schemes</a></li>
             <li><a href="solar-glossary.html">Solar Glossary</a></li>
@@ -1277,7 +1278,7 @@ def render_koomber_videos():
 
 
 VIDEO_DESC = (" Part of the 3.11 MW Goodricke Tea Estates Solar Programme developed by Tata Power Renewable Energy and Sustvest. "
-              "Arrays Ingenieria (Ingenieria) is an ex-servicemen-led solar EPC and installation MSME.")
+              "Arrays Ingenieria (Ingenieria) is a solar EPC and installation MSME with an all ex-army team.")
 
 
 def koomber_video_ld():
@@ -1353,6 +1354,11 @@ def render_partners():
 
 
 BLOCKS = {
+    "team": lambda: render_team(),
+    "team-card": lambda: render_team_card("h3"),
+    "hero-team": lambda: HERO_TEAM,
+    "price": lambda: render_price_text(),
+    "payback": lambda: render_payback_text(),
     "partners": render_partners,
     "track-record": render_track_record,
     "press-tv": lambda: render_tv(),
@@ -1413,8 +1419,44 @@ def page_shell(page_key, body, og_image, og_alt, ld=None, extra_head=""):
 """
 
 
-def page_hero(img, alt, eyebrow, h1, lead, crumbs, photo=""):
-    """photo: a short line that says where the picture was taken, for pages about another place."""
+# The entire team is ex-army (the owner's words). How a site is run is what /quality-safety/ and /how-it-works/ say.
+HERO_TEAM = '<p class="hero-team"><b>All Ex-Army Team</b><span>ISO 9001 · 14001 · 45001</span></p>'
+TEAM_POINTS = [
+    ('<circle cx="10" cy="8" r="4"/><path d="M3 21v-1a7 7 0 0 1 10.5-6.06"/><path d="m15.5 18.5 2 2 4-4"/>',
+     "One Person in Charge", "A named site lead runs your job, with direct access to our leadership."),
+    ('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="m9 15.5 2 2 4-4"/>',
+     "A Plan for Every Day", "Work follows a written programme, agreed with you and reviewed daily."),
+    ('<path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6L12 3z"/><path d="m9 12 2 2 4-4"/>',
+     "Safety Without Shortcuts", "Method statements, a site safety plan and the right protective gear, under our ISO 45001 system."),
+    ('<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/>',
+     "Checked Before Switch-On", "Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested."),
+]
+TEAM_ROW = ("Our team", "All ex-army")
+
+
+def render_team_card(tag="h2"):
+    points = "".join(
+        f'<li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{icon}</svg></span>'
+        f"<span><b>{head}</b>{text}</span></li>" for icon, head, text in TEAM_POINTS)
+    return f"""<div class="team-card reveal">
+      <div class="team-card__txt"><span class="eyebrow">Discipline on Every Site</span>
+        <{tag}>Our Entire Team <span class="text-sun nobr">Is Ex-Army</span></{tag}>
+        <p>Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.</p>
+        <a class="btn btn--ghost" href="ex-servicemen-led-msme.html">Meet Our Ex-Army Team {ARROW_SVG}</a></div>
+      <ul class="team-card__pts">{points}</ul>
+    </div>"""
+
+
+def render_team():
+    return f"""<section class="section team-sec">
+  <div class="container">
+    {render_team_card()}
+  </div>
+</section>"""
+
+
+def page_hero(img, alt, eyebrow, h1, lead, crumbs, photo="", team=False):
+    """photo: a short line that says where the picture was taken, for pages about another place. team: add the ex-army line."""
     trail = '<a href="/">Home</a>' + "".join(
         f'<span>/</span><a href="{href}">{esc(name)}</a>' if href else f"<span>/</span>{esc(name)}" for name, href in crumbs)
     credit = f'\n  <p class="page-hero__photo">Photo: {photo}</p>' if photo else ""
@@ -1423,7 +1465,7 @@ def page_hero(img, alt, eyebrow, h1, lead, crumbs, photo=""):
   <div class="container">
     <span class="eyebrow">{eyebrow}</span>
     <h1>{h1}</h1>
-    <p>{lead}</p>
+    <p>{lead}</p>{HERO_TEAM if team else ""}
     <nav class="breadcrumb" aria-label="Breadcrumb">{trail}</nav>
   </div>{credit}
 </section>"""
@@ -1620,7 +1662,7 @@ def render_project_page(p):
       </div>
       <div class="aside-card cta">
         <h2 class="aside-h">Planning a similar project?</h2>
-        <p>Talk to our veteran-led team about EPC, installation &amp; commissioning or civil works.</p>
+        <p>Talk to our ex-army team about EPC, installation &amp; commissioning or civil works.</p>
         <a class="btn btn--sun" href="free-solar-quote.html" style="width:100%;">Get a Free Quote</a>
       </div>
     </aside>
@@ -1748,6 +1790,14 @@ def art_block(b):
     if kind == "quote":
         _, text, cite = b
         return f"\n        <blockquote class=\"art-quote\"><p>{text}</p><cite>{cite}</cite></blockquote>"
+    if kind == "examples":
+        by_file = {e["file"]: e for e in [IND.TEA] + IND.INDUSTRIES}
+        rows = []
+        for e in (by_file[f] for f in b[2]):
+            ex = e["example"]
+            x = SD.fit(**(ST.example_args(e) if ex.get("city") else ex["fit"]))["nm"]
+            rows.append([f'<a href="{e["file"]}#example">{ex["who"]}</a><br>{x["size"]:,} kWp', rs(x["cost"]), rs(x["saving"]), f'{half(x["payback"])} years'])
+        return art_block(("table", b[1], ["Site and plant", "Price", "Saves in year one", "Payback"], rows, "fit"))
     if kind == "cta":  # ("cta", text) or ("cta", text, button label, link)
         label, href = b[2:] or ("Get a Free Solar Quote", "free-solar-quote.html")
         return f'\n        <div class="art-cta"><p>{b[1]}</p><a class="btn btn--sun" href="{href}">{label} {ARROW_SVG}</a></div>'
@@ -1779,7 +1829,7 @@ def render_article_page(a):
         cases_html = f"""
 <section class="section section--soft">
   <div class="container">
-    <div class="section-head center reveal"><span class="eyebrow">From Our Sites</span><h2>Case Studies <span class="text-grad">on This Topic</span></h2><p>Real plants our veteran-led crews have built, with the scope of work in detail.</p></div>
+    <div class="section-head center reveal"><span class="eyebrow">From Our Sites</span><h2>Case Studies <span class="text-grad">on This Topic</span></h2><p>Real plants built by our ex-army team, with the scope of work in detail.</p></div>
     <div class="case-grid">{"".join(case_card(p, i) for i, p in enumerate(cases))}</div>
   </div>
 </section>"""
@@ -1821,7 +1871,7 @@ def render_article_page(a):
         <ol class="art-sources">{srcs}</ol>
         <p class="art-disclaimer">This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked {fmt_date(a['updated'])}.</p>
       </section>
-      <div class="art-author"><img src="assets/img/logo-wordmark.svg" alt="Ingenieria wordmark, Arrays Ingenieria" width="160" height="40" /><p><b>About the authors.</b> Arrays Ingenieria is an ex-servicemen-led solar EPC and installation &amp; commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. <a href="ex-servicemen-led-msme.html">Our story</a> · <a href="projects.html">Our projects</a></p></div>
+      <div class="art-author"><img src="assets/img/logo-wordmark.svg" alt="Ingenieria wordmark, Arrays Ingenieria" width="160" height="40" /><p><b>About the authors.</b> Arrays Ingenieria is a solar EPC and installation &amp; commissioning company with an all ex-army team. We work Pan-India, from Assam's tea estates to industrial rooftops. <a href="ex-servicemen-led-msme.html">Our story</a> · <a href="projects.html">Our projects</a></p></div>
       {f'<div class="svc-other art-services">{services}</div>' if services else ''}
     </article>
   </div>
@@ -1899,7 +1949,7 @@ def render_profile_page():
         <ol class="art-sources">{srcs}</ol>
         <p class="art-disclaimer">This profile draws on public reports and official honours lists, linked above. Last checked {fmt_date(P.UPDATED)}.</p>
       </section>
-      <div class="svc-other art-services"><a href="leadership.html">Message from the Leadership</a><a href="ex-servicemen-led-msme.html">Ex-Servicemen-Led MSME</a><a href="recognition.html#national-tv">Our Founder on National TV</a><a href="projects.html">Our Projects</a></div>
+      <div class="svc-other art-services"><a href="leadership.html">Message from the Leadership</a><a href="ex-servicemen-led-msme.html">Our Ex-Army Team</a><a href="recognition.html#national-tv">Our Founder on National TV</a><a href="projects.html">Our Projects</a></div>
     </article>
   </div>
 </section>"""
@@ -1924,7 +1974,7 @@ def render_insights_page():
                          "author": {"@id": SITE_URL + "/#organization"}, "publisher": {"@id": SITE_URL + "/#organization"}} for a in ARTICLES]}]
     body = page_hero(img, "Industrial rooftop solar array installed by Arrays Ingenieria", "Solar Insights 2026",
                      'Solar Power in India, <span class="text-sun">Explained</span>',
-                     f"{len(ARTICLES)} in-depth guides from our ex-servicemen-led engineering team on India's solar policy, taxes, schemes, standards "
+                     f"{len(ARTICLES)} in-depth guides from our ex-army team on India's solar policy, taxes, schemes, standards "
                      "and how to build a plant that pays back. Updated for December 2026, every figure linked to its source.", [("Insights", None)]) + f"""
 
 <section class="section" id="guides">
@@ -1993,7 +2043,7 @@ def render_clients_page():
            "mentions": [{"@type": "Organization", "name": n} for n, *_ in CLIENTS]}]
     body = page_hero("assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg", "Super Smelters rooftop solar plant built by Arrays Ingenieria with Tata Power Solar",
                      "Clients &amp; Partners", 'Trusted by <span class="text-sun">India\'s Leading Names</span>',
-                     "EPC majors, developers and plant owners who have engaged our veteran-led team for installation, EPC and civil works.",
+                     "EPC majors, developers and plant owners who have engaged our ex-army team for installation, EPC and civil works.",
                      [("Clients & Partners", None)]) + f"""
 <!-- build:partners --><!-- /build:partners -->
 
@@ -2095,7 +2145,7 @@ def render_quote_page():
                      "Free Solar Quote · Takes about 1 minute",
                      'See What Solar Can <span class="text-sun">Save You</span>',
                      "Answer a few quick questions, see an instant savings estimate, and get a free, no-obligation proposal from "
-                     "the ex-servicemen-led team trusted by Tata Power, Goodricke and Jay Shree Tea.", [("Free Solar Quote", None)]) + f"""
+                     "the all ex-army team trusted by Tata Power, Goodricke and Jay Shree Tea.", [("Free Solar Quote", None)]) + f"""
 
 <section class="section quote-section">
   <div class="container quote-grid">
@@ -2180,7 +2230,7 @@ def render_quote_page():
             <div><b data-est="co2">-</b><span>CO2 avoided a year</span></div>
           </div>
           <p class="q-est__loss" data-est="loss"></p>
-          <p class="q-est__note">Indicative only. Same model as our savings calculator: <span data-est="assume"></span> Your free proposal will be based on your actual site.</p>
+          <p class="q-est__note"><span data-est="assume"></span> Your free proposal will be based on your actual site.</p>
         </div>
         <div class="q-nav"><button type="button" class="btn btn--outline" data-back>Back</button><button type="button" class="btn btn--sun" data-next>Continue {ARROW_SVG}</button></div>
       </fieldset>
@@ -2232,7 +2282,7 @@ def render_quote_page():
       <figure class="qt-photo"><img src="{hero}" alt="Chief Minister Dr Himanta Biswa Sarma inaugurates the 595 kWp Koomber Tea Estate solar plant installed by Arrays Ingenieria" />
         <figcaption><b>Inaugurated by the Chief Minister of Assam</b>595 kWp at Koomber Tea Estate, 1 October 2026</figcaption></figure>
       <ul class="qt-points">
-        <li><b>Ex-servicemen-led MSME</b>Military discipline on every site, led by Lt. Gen. A.R. Prasad (Retd).</li>
+        <li><b>Our entire team is ex-army</b>Military discipline on every site, led by Lt. Gen. A.R. Prasad (Retd).</li>
         <li><b>ISO 9001 · 14001 · 45001</b>Quality, environment and safety systems, certified.</li>
         <li><b>Trusted by industry</b>Tata Power, Goodricke, Jay Shree Tea, Sustvest, Super Smelters.</li>
         <li><b>19 on-grid plants in Assam's tea gardens</b>Including Koomber, Orangajuli and Borpatra in 2026.</li>
@@ -2280,9 +2330,7 @@ def render_questionnaire_page():
     sectors = '<option value="">Select…</option>' + "".join(
         f'<optgroup label="{esc(label)}">' + "".join(f'<option data-key="{QZ.key(e["file"])}">{esc(e["short"])}</option>' for e in [IND.TEA] + IND.INDUSTRIES if e["group"] == g) + "</optgroup>"
         for g, label in IND.GROUPS) + '<option data-key="other">Something else</option>'
-    note = {k: example_note(dict(cost_per_kwp=0, public=public), "{SUN}") for k, public in (("private", False), ("public", True))}
-    assert all(t.count("Rs 0 per kWp") == 1 for t in note.values()), "example_note() changed: the questionnaire fills in the cost per kWp"
-    data = QZ.data(page_url, page_label, state_sun_text, {k: t.replace("Rs 0 per kWp", "Rs {COST} per kWp") for k, t in note.items()})
+    data = QZ.data(page_url, page_label, state_sun_text, example_note("{SUN}"))
     card = ex_card("", "", *([""] * 7))
     block = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
@@ -2391,6 +2439,7 @@ def render_questionnaire_page():
         <div class="qz-head"><p class="eyebrow">Your Result</p><h2 id="qzTitle" tabindex="-1">Your Result</h2><p class="qz-basis" data-r="basis"></p><ul class="qz-count" data-r="count"></ul>
           <p class="qz-print">Arrays Ingenieria Pvt. Ltd. · arraysingenieria.com/solar-questionnaire/ · arraysingenieria@gmail.com</p></div>
         <div data-r="plants"><div class="ex-grid" data-r="cards"></div>
+          {PRICE_LINE}
           <div class="ex-notes"><p class="ex-take"><b>What this means.</b> <span data-r="take"></span></p>
           <details class="ex-how"><summary>How we worked it out</summary><p data-r="how"></p></details></div></div>
         <h3>Is the Site Ready?</h3>
@@ -2630,20 +2679,12 @@ def lakh(v, unit="units"):
     return f"{round(v, -3):,.0f} {unit}"
 
 
-def rs(lo, hi=None):
-    """Rs 88 lakh, Rs 5.6 to 5.9 crore, Rs 82,000: two figures are plenty for a planning number."""
-    def sig(v, div):
-        x = v / div
-        return f"{x:.0f}" if x >= 10 else f"{x:.1f}".rstrip("0").rstrip(".")
-    top = hi or lo
-    if top >= 1e7:
-        div, unit = 1e7, " crore"
-    elif top >= 1e5:
-        div, unit = 1e5, " lakh"
-    else:
-        return f"Rs {round(lo, -3):,.0f}"
-    a, z = sig(lo, div), sig(top, div)
-    return f"Rs {z}{unit}" if a == z else f"Rs {a} to {z}{unit}"
+def rs(v):
+    """Rs 88 lakh, Rs 5.6 crore, Rs 82,000: two figures are plenty for a planning number."""
+    if v < 1e5:
+        return f"Rs {round(v, -3):,.0f}"
+    x, unit = (v / 1e7, "crore") if v >= 1e7 else (v / 1e5, "lakh")
+    return f"Rs {x:.0f} {unit}" if x >= 10 else f"Rs {round(x, 1):g} {unit}"
 
 
 def half(v):
@@ -2678,19 +2719,34 @@ def example_cards(fit_args, labels=NET_METER):
     for key, labels in (("nm", labels), ("btm", BEHIND_METER)):
         x = r[key]
         share = round(x["share"] * 100)
-        out.append(ex_card(*labels, f'{x["size"]:,.0f}', LIMITS[x["limit"]], f"{share}%", lakh(x["gen"]), rs(*x["cost_range"]), rs(x["saving"]),
+        out.append(ex_card(*labels, f'{x["size"]:,.0f}', LIMITS[x["limit"]], f"{share}%", lakh(x["gen"]), rs(x["cost"]), rs(x["saving"]),
                            f'About {half(x["payback"])} years', max(share, 1)))
     return '<div class="ex-grid reveal">' + "".join(out) + "</div>"
 
 
-def example_note(fit_args, sun_text="We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year."):
-    cost = fit_args.get("cost_per_kwp", 48000)
-    who = "The extra cost applies to both plants here, because a public owner needs listed cells either way." if fit_args.get("public") else \
-          "A private plant that exports nothing does not need them."
-    return (f"{sun_text} The plant costs Rs {cost:,} per kWp before GST, plus Rs 8,000 to 11,000 "
-            f"per kWp for modules with listed Indian cells. {who} Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday "
-            "output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. "
-            "Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.")
+def example_note(sun_text="We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year."):
+    return (f"{sun_text} The plant costs Rs {SD.COST_PER_KW:,} per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, "
+            "which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. "
+            "The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. "
+            "Fixed charges, finance and tax benefits are left out.")
+
+
+# Under every estimate, in plain sight
+PRICE_LINE = (f'<p class="ex-price">Our estimate is <b>{SD.PRICE}</b> before GST. The final price depends on rooftop or ground mount, location, distance and your site. '
+              '<a href="solar-plant-cost-india.html">See what changes the price</a>.</p>')
+
+
+def render_price_text():
+    """The price in the running text of the service pages."""
+    return (f"<p>We plan at <b>{SD.PRICE}</b> before GST: {SD.inr(100 * SD.COST_PER_KW)} for 100 kWp and {SD.inr(1000 * SD.COST_PER_KW)} for 1 MWp. "
+            "The final price depends on rooftop or ground mount, location, distance and your site. "
+            '<a href="solar-plant-cost-india.html">See what changes the price</a>.</p>')
+
+
+def render_payback_text():
+    """One sentence for the industries page, from the worked examples."""
+    return (f"At {SD.PRICE}, a net-metered plant in our worked examples pays back in about {RETURNS[1]} to {RETURNS[2]} years before tax. "
+            '<a href="solar-plant-cost-india.html">See what changes the price</a>.')
 
 
 def src_list(keys):
@@ -2745,12 +2801,13 @@ def industry_site(e):
 def industry_example(e):
     """The worked example. An entry may name a "city": the sums then use that city's yield, as on the state pages."""
     ex = e["example"]
-    fit, note = (ST.example_args(e), state_example_note(e)) if ex.get("city") else (ex["fit"], example_note(ex["fit"]))
+    fit, note = (ST.example_args(e), state_example_note(e)) if ex.get("city") else (ex["fit"], example_note())
     return f"""
 <section class="section" id="example">
   <div class="container">
     <div class="section-head center reveal"><span class="eyebrow">Worked Example</span><h2>{two_tone(ex["who"])}</h2><p>{ex["text"]}</p></div>
     {example_cards(fit)}
+    {PRICE_LINE}
     <div class="ex-notes reveal"><p class="ex-take"><b>What this shows.</b> {ex["take"]}</p>
     <details class="ex-how"><summary>How we worked it out</summary><p>{note}</p></details></div>
     <div class="section-cta reveal"><a class="btn btn--sun" href="/solar-questionnaire/?sector={industry_key(e)}">Check Your Own Site {ARROW_SVG}</a><a class="btn btn--outline" href="free-solar-quote.html">Get a Free Quote</a></div>
@@ -2777,7 +2834,7 @@ def industry_faq(e, soft, attrs=""):
 
 
 def industry_more(e, soft, checked=CHECKED):
-    sources = list(e["sources"]) + (["ci_price", "dcr_gap"] if e.get("example") else [])
+    sources = list(e["sources"])
     return f"""<section class="section{" section--soft" if soft else ""}">
   <div class="container">
     <div class="section-head center reveal"><span class="eyebrow">Read Next</span><h2>Guides, Industries <span class="text-grad">and States</span></h2></div>
@@ -2792,14 +2849,14 @@ def render_tea_detail():
     """The practical half of the hand-written tea-estate page, from IND.TEA."""
     e = IND.TEA
     ld = json.dumps(faq_ld(e["faq"]), ensure_ascii=False, indent=2)
-    return "\n\n".join([industry_site(e), industry_example(e).strip(), industry_rules(e, ' id="rules"'), industry_faq(e, False, ' id="faq"'),
+    return "\n\n".join([industry_site(e), render_team(), industry_example(e).strip(), industry_rules(e, ' id="rules"'), industry_faq(e, False, ' id="faq"'),
                         industry_more(e, True, STATES_CHECKED), f'<script type="application/ld+json">\n{ld}\n</script>'])
 
 
 def render_industry_page(e):
     img, alt = IMG[e["hero"]]
     group = dict(IND.GROUPS)[e["group"]]
-    spec = "".join(f'<div class="spec"><span>{k}</span><b>{v}</b></div>' for k, v in e["glance"])
+    spec = "".join(f'<div class="spec"><span>{k}</span><b>{v}</b></div>' for k, v in e["glance"] + [TEAM_ROW])
     why_h, paras = e["why"]
     quiz = f"/solar-questionnaire/?sector={industry_key(e)}"
     example = industry_example(e) if e.get("example") else ""
@@ -2825,7 +2882,7 @@ def render_industry_page(e):
     <ul class="pub-list reveal">{items}</ul>
   </div>
 </section>"""
-    body = page_hero(img, alt, f"Industries · {group}", e["h1"], e["lead"], [("Industries", "industries.html"), (e["short"], None)]) + f"""
+    body = page_hero(img, alt, f"Industries · {group}", e["h1"], e["lead"], [("Industries", "industries.html"), (e["short"], None)], team=True) + f"""
 <section class="section">
   <div class="container detail-grid">
     <div class="detail-body reveal">
@@ -2840,6 +2897,8 @@ def render_industry_page(e):
 </section>
 
 {industry_site(e)}
+
+{render_team()}
 {example}
 
 {industry_rules(e)}
@@ -2949,7 +3008,7 @@ def state_glance(e):
         rows.append(("Modelled yield", f'{SD.YIELD[e["city"]]:,} units per kWp ({e["city"]})'))
     if e["wind"]:
         rows.append(("Wind code", e["wind"]))
-    rows += [("Supplier", e["discom"]), ("Regulator", e["regulator"]), ("Energy agency", e["agency"])]
+    rows += [("Supplier", e["discom"]), ("Regulator", e["regulator"]), ("Energy agency", e["agency"]), TEAM_ROW]
     return "".join(f'<div class="spec"><span>{k}</span><b>{v}</b></div>' for k, v in rows)
 
 
@@ -2963,7 +3022,7 @@ def state_sun_text(e):
 
 
 def state_example_note(e):
-    return example_note(ST.example_args(e), state_sun_text(e))
+    return example_note(state_sun_text(e))
 
 
 def record_list(record):
@@ -2990,9 +3049,9 @@ def render_state_page(e):
     ex = e["example"]
     by_file = {x["file"]: x for x in [IND.TEA] + IND.INDUSTRIES}
     row = SD.SOLAR_MW.get(e.get("mw_key", name))
-    sources = list(e["sources"]) + ["mnre_state_oct" if row and row[5] == "oct" else "mnre_state"] + (["yield"] if e["city"] else []) + ["ci_price", "dcr_gap"]
+    sources = list(e["sources"]) + ["mnre_state_oct" if row and row[5] == "oct" else "mnre_state"] + (["yield"] if e["city"] else [])
     near = "".join(f'<li><a href="{state_page(s)}">Solar EPC in {esc(ST.IN_TEXT.get(s, s))}</a></li>' for s in e["near"])
-    body = page_hero(img, alt, "Where We Work", e["h1"], e["lead"], [("Where We Work", "where-we-work.html"), (name, None)], ST.PHOTO[e["hero"]]) + f"""
+    body = page_hero(img, alt, "Where We Work", e["h1"], e["lead"], [("Where We Work", "where-we-work.html"), (name, None)], ST.PHOTO[e["hero"]], team=True) + f"""
 <section class="section">
   <div class="container detail-grid">
     <div class="detail-body reveal">
@@ -3026,10 +3085,13 @@ def render_state_page(e):
   </div>
 </section>
 
+{render_team()}
+
 <section class="section" id="example">
   <div class="container">
     <div class="section-head center reveal"><span class="eyebrow">Worked Example</span><h2>{two_tone(ex["who"])}</h2><p>{ex["text"]}</p></div>
     {example_cards(ST.example_args(e), *([ex["labels"]] if ex.get("labels") else []))}
+    {PRICE_LINE}
     <div class="ex-notes reveal"><p class="ex-take"><b>What this shows.</b> {ex["take"]}</p>
     <details class="ex-how"><summary>How we worked it out</summary><p>{state_example_note(e)}</p></details></div>
     <div class="section-cta reveal"><a class="btn btn--sun" href="{quiz}">Check Your Own Site {ARROW_SVG}</a><a class="btn btn--outline" href="free-solar-quote.html">Get a Free Quote</a></div>
@@ -3572,6 +3634,30 @@ def keep_emails(text):
     return text.replace("</body>", "<!--/email_off-->\n</body>", 1)
 
 
+VOID_TAGS = {"area", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
+
+def keep_ex_army(body):
+    """Keep "ex-army" on one line in running text: a browser may otherwise break the line after the hyphen.
+    Only directly inside a paragraph, a main heading or an FAQ answer. In a button, a menu link or an FAQ question
+    (flex boxes) the extra tag would become a box of its own and push the words apart."""
+    body = re.sub(r'<span class="nobr">(ex-army)</span>', r"\1", body, flags=re.I)
+    out, stack = [], []
+    for part in re.split(r"(<!--.*?-->|<(?:script|style|svg)\b.*?</(?:script|style|svg)>|<[^>]+>)", body, flags=re.S | re.I):
+        tag = re.match(r"<(/?)([a-zA-Z][\w-]*)", part)
+        if part.startswith("<!--") or re.match(r"<(script|style|svg)\b", part, re.I):
+            pass
+        elif tag and tag.group(1):
+            while stack and stack.pop()[0] != tag.group(2).lower():
+                pass
+        elif tag and tag.group(2).lower() not in VOID_TAGS and not part.endswith("/>"):
+            stack.append((tag.group(2).lower(), part))
+        elif not tag and stack and (stack[-1][0] in ("p", "h1", "h2") or 'class="faq-a"' in stack[-1][1]):
+            part = re.sub(r"\bex-army\b", r'<span class="nobr">\g<0></span>', part, flags=re.I)
+        out.append(part)
+    return "".join(out)
+
+
 def process_page(fname):
     path = page_path(fname)
     text = open(path, encoding="utf8").read()
@@ -3598,7 +3684,7 @@ def process_page(fname):
     og_image = og_img.group(1) if og_img else f"{SITE_URL}/{hero.group(1).lstrip('/')}"
     alt = html.unescape(og_alt.group(1)) if og_alt else ""
     if not alt or alt.startswith("Ingenieria, veteran-led solar EPC"):
-        alt = html.unescape(hero.group(2)) if hero and hero.group(1) in og_image else f"{BRAND}, veteran-led solar EPC company in India"
+        alt = html.unescape(hero.group(2)) if hero and hero.group(1) in og_image else f"{BRAND}, ex-army solar EPC company in India"
     # brand share image (1200 x 630) everywhere except guides and case studies, which share their own photo
     if PAGES[fname].get("kind") != "article" and PAGES[fname].get("parent") != "projects":
         og_image = f"{SITE_URL}/{OG_BRAND}"
@@ -3660,7 +3746,7 @@ def process_page(fname):
     head, body = text.split("</head>", 1)
     # the header logo is chrome; the hero is the first image after </header>
     pre, sep, post = body.partition("</header>")
-    body = pre + sep + fix_heading_levels(process_images(post)) if sep else process_images(body)
+    body = pre + sep + keep_ex_army(fix_heading_levels(process_images(post))) if sep else process_images(body)
     body = add_main(body)
     text = optimise_head_and_scripts(head + "</head>" + body)
 
@@ -3752,7 +3838,7 @@ def write_llms():
         ("Tools and reference", ["solar-questionnaire.html", "solar-schemes-india.html", "solar-glossary.html", "faq.html"]),
     ]
     out = ["# Arrays Ingenieria Pvt. Ltd. (INGENIERIA)", "",
-           "> Ex-servicemen-led, ISO-certified Indian MSME that delivers solar installation & commissioning (I&C), CAPEX solar EPC "
+           "> ISO-certified Indian MSME with an all ex-army (ex-servicemen) team that delivers solar installation & commissioning (I&C), CAPEX solar EPC "
            "and all solar civil works (pile foundations, fencing, roads, drainage) for ground-mount and rooftop plants, pan India. "
            "Motto: \"Olive Green to Go Green\". Founder and CEO: Lt. Gen. Ashish Ranjan Prasad (Retd). "
            "Corporate office in Greater Noida (Uttar Pradesh), branch office in Madhubani (Bihar).", "",
@@ -3761,6 +3847,9 @@ def write_llms():
            "## Key facts",
            "- What we do: installation & commissioning of solar plants, turnkey CAPEX solar EPC, and solar civil works "
            "(pile foundations, RCC, roads, drainage, boundary walls and fencing), for ground-mount and rooftop plants.",
+           "- Our team: the entire team is ex-army. The company was founded in 2018 and is led by Lt. Gen. Ashish Ranjan Prasad (Retd), former Signal "
+           "Officer-in-Chief of the Indian Army. Every job has a named site lead, a written programme and a site safety plan.",
+           f"- Price: our estimate is {SD.PRICE} before GST. The final price depends on rooftop or ground mount, location, distance and the site.",
            "- What we do not do: we do not manufacture solar modules or inverters, and we do not run OPEX/RESCO or PPA models. "
            "We build plants the client owns (CAPEX) and work as installation partner to developers and EPC companies such as "
            "Tata Power Renewable Energy and Sustvest.",
@@ -3978,7 +4067,7 @@ def write_feed():
   <title>{BRAND}: Solar Guides for India</title>
   <link>{SITE_URL}/insights/</link>
   <atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml" />
-  <description>Plain-English guides to solar in India: GST, ALMM, subsidies, net metering, open access, CAPEX vs OPEX, commissioning and O&amp;M, from an ex-servicemen-led solar EPC company.</description>
+  <description>Plain-English guides to solar in India: GST, ALMM, subsidies, net metering, open access, CAPEX vs OPEX, commissioning and O&amp;M, from a solar EPC company with an all ex-army team.</description>
   <language>en-in</language>
   <lastBuildDate>{last}</lastBuildDate>
 {chr(10).join(items)}

@@ -12,6 +12,8 @@ Industries · Manufacturing
 
 Moulding and extrusion use a lot of power per kilo, day and night. A roof plant takes the daytime part, when your chillers work hardest.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Moulding Unit
 
 Injection moulding typically takes 0.9 to 1.6 units per kilo of plastic. An energy audit published by the Bureau of Energy Efficiency found 1.48 at one unit. At that rate, power is a cost you can see in every part you sell.
@@ -29,6 +31,8 @@ Best place: **Moulding shed and godown roofs**
 Watch for: **Fire load, silos, machine trips**
 
 Our record: **Goodyear, 1,000.845 kWp BOS work**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ A supply dip leaves plastic frozen in the barrel. The final connection is made d
 
 Rubber units cure with steam. Solar power does not replace it, so we leave it out of the savings.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Moulding Unit on Three Shifts
@@ -82,11 +99,11 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.3 lakh units**
 
-Cost before GST: **Rs 2.8 to 3 crore**
+Cost before GST: **Rs 1.5 crore**
 
 Saving in year one: **Rs 49 lakh**
 
-Simple payback: **About 6.5 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **4.6 lakh units**
 
-Cost before GST: **Rs 1.8 crore**
+Cost before GST: **Rs 1.1 crore**
 
 Saving in year one: **Rs 31 lakh**
 
-Simple payback: **About 6 yearsWhat this shows.** Both routes pay back in a little over six years on these figures. Net metering gives the bigger plant and the bigger yearly saving.
+Simple payback: **About 4 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Both routes pay back in under four years on these figures. Net metering gives the bigger plant and the bigger yearly saving.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=plastics-rubber)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -199,6 +220,5 @@ Read Next
 - [MSEDCL: Tariff order, Case No. 75 of 2025, 25 March 2026 (PDF)](https://www.mahadiscom.in/wp-content/uploads/2026/07/Tariff-Order_Case-No.-75-of-2025-dated-25th-March-2026.pdf)
 - [Income Tax Department: Appendix I, Income-tax Rules, 2026, depreciation rates](https://www.incometaxindia.gov.in/w/new-appendix-i)
 - [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

@@ -12,6 +12,8 @@ Industries · Manufacturing
 
 Flat shed roofs, acres of parked vehicles, and customers who ask how green your power is. Auto plants have good reasons to build solar.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits an Auto Plant
 
 Press, weld and machining lines work through the day, and paint shops need conditioned air whenever they run. A two-shift plant uses most of what its roof can make.
@@ -29,6 +31,8 @@ Best place: **Shed roofs, vehicle yards, car parks**
 Watch for: **Paint-shop zones, carbon black**
 
 Our record: **Tata Motors, Goodyear, A K Automatics**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ On the off day a behind-the-meter plant has little to feed. The controller cuts 
 
 Newer sheds can be clamped without drilling a hole. We use a clamp the roof maker accepts, so that the warranty holds.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Component Plant on Two Shifts
@@ -82,11 +99,11 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.6 lakh units**
 
-Cost before GST: **Rs 5.6 to 5.9 crore**
+Cost before GST: **Rs 3 crore**
 
 Saving in year one: **Rs 94 lakh**
 
-Simple payback: **About 6.5 years**
+Simple payback: **About 3.5 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **20.7 lakh units**
 
-Cost before GST: **Rs 7.9 crore**
+Cost before GST: **Rs 5 crore**
 
 Saving in year one: **Rs 1.3 crore**
 
-Simple payback: **About 6.5 yearsWhat this shows.** With two shifts, most of the load falls in daylight. The site can use about 1.65 MWp by itself, or 30% of its units, without a net meter.
+Simple payback: **About 4 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** With two shifts, most of the load falls in daylight. The site can use about 1.65 MWp by itself, or 30% of its units, without a net meter.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=automotive-tyre-plants)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -203,7 +224,5 @@ Read Next
 - [Mercom India: Maharashtra raises the net-metering cap for rooftop solar to 5 MW](https://mercomindia.com/maharashtra-net-metering-cap-rooftop-5-mw)
 - [PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions](https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/)
 - [Income Tax Department: Appendix I, Income-tax Rules, 2026, depreciation rates](https://www.incometaxindia.gov.in/w/new-appendix-i)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

@@ -12,6 +12,8 @@ Industries · Buildings and Business
 
 Lifts, pumps and corridor lights run mostly after dark. Net metering, and now virtual net metering, is what makes a society's roof pay.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why the Meter Matters More than the Roof
 
 In our example an 80 kWp plant covers about 56% of the common-area units with a net meter. Without one, less than 20 kWp makes sense, because the load arrives after sunset.
@@ -29,6 +31,8 @@ Best place: **Terrace on a raised frame**
 Watch for: **Roof rights, tanks, wind at height**
 
 Our record: **Closest: small institutional rooftops**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Fix the leaks first. We photograph the slab before and after.
 
 A new array may need its own arrester and earth pits.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Society's Common-area Meter
@@ -82,11 +99,11 @@ Limited by the space available
 
 Yearly output: **1.0 lakh units**
 
-Cost before GST: **Rs 54 to 57 lakh**
+Cost before GST: **Rs 24 lakh**
 
 Saving in year one: **Rs 8 lakh**
 
-Simple payback: **About 7.5 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **24,000 units**
 
-Cost before GST: **Rs 11 lakh**
+Cost before GST: **Rs 5.7 lakh**
 
 Saving in year one: **Rs 1.9 lakh**
 
-Simple payback: **About 6.5 yearsWhat this shows.** These figures leave out any subsidy. With the housing-society support described below, the payback is much shorter, if applications reopen.
+Simple payback: **About 3 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** These figures leave out any subsidy. With the housing-society support described below, the payback is much shorter, if applications reopen.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 60,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=housing-societies)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -201,7 +222,5 @@ Read Next
 - [MERC: statement of reasons, second amendment, 2024 (PDF)](https://merc.gov.in/wp-content/uploads/2024/09/SOR_Second-Amendment-1.pdf)
 - [CEEW: virtual and group net metering explained](https://ceew.in/gfc/quick-reads/explains/virtual-net-metering-group-net-metering)
 - [Delhi Solar Portal: Delhi Solar Policy, for more information (PDF)](https://solar.delhi.gov.in/public/assets/solar/for-more-information.pdf)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

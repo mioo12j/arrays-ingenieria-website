@@ -1,10 +1,26 @@
-/* A form service can answer HTTP 200 and still refuse the message (FormSubmit sends {"success":"false"}, for example
-   before the inbox has been activated). Only an explicit success in the JSON body counts as sent. */
-async function formAccepted(res) {
-  let data = null;
-  try { data = await res.json(); } catch (e) { data = null; }
-  const ok = res.ok && data && (data.success === true || data.success === "true" || data.ok === true);
-  return { ok: !!ok, message: data && typeof data.message === "string" ? data.message : "" };
+/* Send a form to its email service (contact, quote and questionnaire forms) and tell the visitor how it is going.
+   The service often needs 10 to 30 seconds: without a word people close the page or press the button again.
+   It can also answer HTTP 200 and still refuse the message (FormSubmit sends {"success":"false"}, for example before
+   the inbox has been activated), so only an explicit success in the JSON body counts. Throws when it was not accepted. */
+async function sendForm(form, status) {
+  const say = text => { status.className = "form-status wait"; status.textContent = text; };
+  const stop = new AbortController();
+  const body = new FormData(form);
+  // keepalive lets the entry go through even if the visitor closes the page; browsers refuse it above 64 KB
+  const keepalive = [...body.values()].join("").length < 15000;
+  const slow = setTimeout(() => say("Still sending. This can take up to a minute, so please keep this page open."), 4000);
+  const limit = setTimeout(() => stop.abort(), 90000);
+  say("Sending…");
+  try {
+    const res = await fetch(form.dataset.endpoint, { method: "POST", body, keepalive, headers: { Accept: "application/json" }, signal: stop.signal });
+    const data = await res.json();
+    if (!res.ok || !data || !(data.success === true || data.success === "true" || data.ok === true)) throw new Error((data && data.message) || "not accepted");
+    status.className = "form-status";
+    status.textContent = "";
+  } finally {
+    clearTimeout(slow);
+    clearTimeout(limit);
+  }
 }
 
 /* ===========================================================
@@ -632,11 +648,7 @@ async function formAccepted(res) {
           btn.classList.add("is-loading");
           btn.setAttribute("aria-busy", "true");
           btn.textContent = "Sending…";
-          status.className = "form-status";
-          status.textContent = "Sending your enquiry…";
-          const res = await fetch(endpoint, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
-          const result = await formAccepted(res);
-          if (!result.ok) throw new Error(result.message || "send failed");
+          await sendForm(form, status);
           status.className = "form-status ok";
           status.textContent = "✓ Thank you, " + name + "! Your enquiry has been sent. We'll be in touch shortly.";
           form.reset(); // only once the service has confirmed it; on failure the visitor's details stay in the form

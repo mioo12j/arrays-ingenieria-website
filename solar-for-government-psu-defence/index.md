@@ -12,6 +12,8 @@ Industries · Public and Institutions
 
 Public buildings follow their own rules on who owns the plant, which modules are allowed and who may enter the site. Get those right and the engineering is simple.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## How Public Solar Works in 2026
 
 MNRE's guidelines for government buildings, issued in October 2026, make RESCO the main route. A developer invests, owns the plant and sells the power to the department for a fixed term. Buying outright needs approval from the State-Level Committee, and there is no central subsidy for these buildings.
@@ -29,6 +31,8 @@ Best place: **RCC roofs, parking, campus land**
 Watch for: **Approvals, approved cells, passes**
 
 Our record: **Government rooftops, SECI, Koppal**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Listed buildings need heritage consent, and the works department's structural no
 
 Serial numbers, test certificates and warranties are handed over in the department's name, in a form an auditor can follow.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Government Office Building
@@ -82,11 +99,11 @@ Limited by the space available
 
 Yearly output: **1.5 lakh units**
 
-Cost before GST: **Rs 72 to 76 lakh**
+Cost before GST: **Rs 36 lakh**
 
 Saving in year one: **Rs 13 lakh**
 
-Simple payback: **About 6 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the space available
 
 Yearly output: **1.5 lakh units**
 
-Cost before GST: **Rs 72 to 76 lakh**
+Cost before GST: **Rs 36 lakh**
 
 Saving in year one: **Rs 9.3 lakh**
 
-Simple payback: **About 9 yearsWhat this shows.** Take the net meter. A public plant needs approved cells either way, so leaving it out saves nothing and loses every weekend.
+Simple payback: **About 4 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Take the net meter. A public plant needs approved cells either way, so leaving it out saves nothing and loses every weekend.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. The extra cost applies to both plants here, because a public owner needs listed cells either way. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=government-psu-defence)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -132,7 +153,7 @@ Our Work
 
 ## What We Have Built Here
 
-We have done rooftop balance-of-system work on government offices in Kolkata, Patna and Agartala (14 to 28 kWp each), and piling and DC installation on a 300 MW SECI project. The company is led by ex-servicemen, so gate passes, permits and method statements are familiar ground. [Read about our veterans](https://arraysingenieria.com/ex-servicemen-led-msme/).
+We have done rooftop balance-of-system work on government offices in Kolkata, Patna and Agartala (14 to 28 kWp each), and piling and DC installation on a 300 MW SECI project. Our entire team is ex-army, so gate passes, permits and method statements are familiar ground. [Meet our ex-army team](https://arraysingenieria.com/ex-servicemen-led-msme/).
 
 [Utility-Scale · Piling: **SECI 300 MW Solar Project, Koppal: Piling and DC Installation**300 MW solar project · Koppal, KarnatakaRead the case study](https://arraysingenieria.com/project-seci-300mw-koppal-pile-foundation/)[Utility-Scale · Civil & Fencing: **Noida International Airport (YIAPL): 14.36 MW Solar, Piling & Fencing**14.36 MW · Noida International Airport, Gautam Buddh Nagar, Uttar PradeshRead the case study](https://arraysingenieria.com/project-yiapl-14-36mw-solar-civil-fencing/)[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)
 
@@ -189,7 +210,5 @@ Read Next
 - [PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions](https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/)
 - [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
 - [The Tribune: MHA and defence clearance for renewable projects near borders](https://www.tribuneindia.com/news/india/mha-defence-nod-mandatory-for-renewable-projects-near-borders/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

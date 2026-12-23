@@ -1,17 +1,17 @@
 ---
-title: Arrays Ingenieria | Veteran-Led Solar EPC Company in India
-description: Veteran-led, ISO-certified solar installation & commissioning, EPC and civil works on the CAPEX model, for Tata Power, Jay Shree Tea and more across India.
+title: Arrays Ingenieria | Ex-Army Solar EPC Company in India
+description: Our entire team is ex-army. ISO-certified solar EPC, installation & commissioning and civil works across India, for Tata Power, Jay Shree Tea and more.
 url: https://arraysingenieria.com/
 last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
-**Olive Green to Go Green** Ex-servicemen-led · ISO 9001 · 14001 · 45001 certified solar EPC
+**Olive Green to Go Green** All ex-army team · ISO 9001 · 14001 · 45001 certified solar EPC
 
 # Developing Green Energy
 for the Nation
 
-Ingenieria (Arrays Ingenieria Pvt. Ltd.) engineers ground-mount & rooftop solar power plants Pan-India, combining military precision with renewable-energy expertise to power a brighter, cleaner future.
+Ingenieria (Arrays Ingenieria Pvt. Ltd.) engineers ground-mount & rooftop solar power plants Pan-India. Our entire team is ex-army, and every site runs with military discipline and precision.
 
 Start Your Solar Project   [Explore Our Projects](https://arraysingenieria.com/projects/)
 
@@ -27,7 +27,7 @@ Project Reach
 
 100 %
 
-Ex-Servicemen Led
+Ex-Army Team
 
 3 ×ISO
 
@@ -41,7 +41,7 @@ Who We Are
 
 ## Where Engineering Meets Resilience
 
-"Ingeniería" means **engineering** in Spanish, symbolizing our commitment to innovation and precision in renewable energy. Founded and run entirely by former military personnel, Ingenieria blends the discipline of the armed forces with the foresight of modern solar engineering.
+"Ingeniería" means **engineering** in Spanish, symbolizing our commitment to innovation and precision in renewable energy. Our entire team is ex-army. Ingenieria blends the discipline of the armed forces with the foresight of modern solar engineering.
 
 From large-scale ground-mount installations to intricate rooftop ventures, every project is delivered with a steadfast focus on excellence, safety and sustainability, earning the trust of India's biggest industrial names.
 
@@ -91,17 +91,28 @@ With warm regards,
 Lieutenant General A.R. Prasad (Retd), AVSM, VSM, ADC, Ph.D
 Chief Executive Officer, Ingenieria
 
-The Veteran Advantage
+The Ex-Army Advantage
 
 ## Why India's Leaders Choose Ingenieria
 
 A company built on military values, discipline, precision and an unwavering commitment to mission success.
 
-**100% Ex-Servicemen Led**Founded and operated by decorated former military professionals, strategic planning, decisive action, zero-compromise execution.
+Discipline on Every Site
 
-**Veteran-Led**
+### Our Entire Team Is Ex-Army
 
-Founded & run entirely by decorated former military officers, discipline on every site.
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+**All Under One Roof**
+
+Design, supply, civil works, installation and commissioning by one company.
 
 **Triple ISO Certified**
 
@@ -115,13 +126,11 @@ From 10 kWp rooftops to the 300 MW SECI solar park, any size, any terrain.
 
 Dedicated crews mobilised across the length & breadth of the nation.
 
-[Why an Ex-Servicemen-Led MSME](https://arraysingenieria.com/ex-servicemen-led-msme/)
-
 What We Do
 
 ## End-to-End Solar EPC & Civil Solutions
 
-Ingenieria is a full-spectrum renewable-energy contractor. We carry every project from the first feasibility study and geo-technical survey, through detailed engineering, Tier-1 procurement, piling, civil and electrical execution, right up to grid synchronisation, testing, and long-term operations & maintenance. From a single rooftop on a factory shed to a 300 MW utility-scale solar park, our ex-servicemen-led teams deliver with the precision, safety and accountability India's largest industrial houses demand. **Click any service below to explore our full capabilities, scope and project gallery.**
+Ingenieria is a full-spectrum renewable-energy contractor. We carry every project from the first feasibility study and geo-technical survey, through detailed engineering, Tier-1 procurement, piling, civil and electrical execution, right up to grid synchronisation, testing, and long-term operations & maintenance. From a single rooftop on a factory shed to a 300 MW utility-scale solar park, our ex-army team delivers with the precision, safety and accountability India's largest industrial houses demand. **Click any service below to explore our full capabilities, scope and project gallery.**
 
 ### CAPEX Solar EPC
 
@@ -131,7 +140,7 @@ Own your plant outright: we design, supply, build and commission it, and every u
 
 ### Installation & Commissioning
 
-Veteran-led I&C crews for EPC companies, developers and plant owners, built to your design and approved makes.
+An all ex-army I&C team for EPC companies, developers and plant owners, working to your design and approved makes.
 
 [Learn more about Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
 
@@ -397,7 +406,7 @@ Inaugurated by the Chief Minister
 
 ## Koomber Solar Plant, Opened by the CM of Assam
 
-On 1 October 2026 the Chief Minister of Assam inaugurated a 595 kWp solar plant installed by our veteran team.
+On 1 October 2026 the Chief Minister of Assam inaugurated a 595 kWp solar plant installed by our ex-army team.
 
 **1 Oct 2026**Koomber Tea Estate, Assam
 
@@ -423,7 +432,7 @@ In the News
 
 ## Reported by News Channels, Newspapers & Clients
 
-Assam's news channels and newspapers have covered our solar plants, and our clients have thanked our veteran team publicly. Every item links to the original.
+Assam's news channels and newspapers have covered our solar plants, and our clients have thanked our ex-army team publicly. Every item links to the original.
 
 PB: **Prerana Bharati Digital (PBNN)**Silchar, Assam · on YouTube
 
@@ -648,7 +657,7 @@ Sunlight in your region
 
 Property type
 
-Apply Govt. subsidy **(PM Surya Ghar, for homes; paused now, but we take entries)**
+Show the Govt. subsidy **(PM Surya Ghar, for homes; paused now, but we take entries)**
 
 Why Go Solar
 
@@ -656,7 +665,7 @@ Why Go Solar
 
 Electricity is one of the largest recurring costs for Indian industries, institutions and households, and grid tariffs only climb year after year. A well-engineered **solar power plant** turns that liability into a 25-year asset: it slashes your monthly bills from day one, protects you from tariff hikes, and typically pays for itself in just **3 to 5 years**. Everything after that is effectively free, clean power.
 
-Solar equipment carries 5% GST, a business that owns its plant can claim accelerated depreciation, and the government's **PM Surya Ghar** scheme subsidises home rooftops. As an **ISO-certified, veteran-led solar EPC company**, Ingenieria (Arrays Ingenieria Pvt. Ltd.) makes the transition effortless, handling everything from feasibility and engineering to procurement, civil works, installation, net-metering and long-term maintenance.
+Solar equipment carries 5% GST, a business that owns its plant can claim accelerated depreciation, and the government's **PM Surya Ghar** scheme subsidises home rooftops. As an **ISO-certified solar EPC company with an all ex-army team**, Ingenieria (Arrays Ingenieria Pvt. Ltd.) makes the transition effortless, handling everything from feasibility and engineering to procurement, civil works, installation, net-metering and long-term maintenance.
 
 ### Built for Indian conditions
 
@@ -668,7 +677,7 @@ From the deserts of Rajasthan to the tea gardens of Assam, we engineer ground-mo
 
 ### A single, accountable partner
 
-No juggling multiple vendors. Ingenieria delivers complete turnkey EPC under one roof, with the discipline, safety standards and on-time delivery our ex-servicemen leadership is known for, trusted by Tata Power Solar, Tata Steel, Tata Motors and more.
+No juggling multiple vendors. Ingenieria delivers complete turnkey EPC under one roof, with the discipline, safety standards and on-time delivery our ex-army team is known for, trusted by Tata Power Solar, Tata Steel, Tata Motors and more.
 
 - Tier-1 modules & ISO-grade workmanship
 - End-to-end approvals & net-metering
@@ -686,15 +695,15 @@ Everything you need to know about going solar with Ingenieria.
 
 What does Ingenieria (Arrays Ingenieria Pvt. Ltd.) do?
 
-We are a veteran-led, ISO 9001/14001/45001-certified **solar EPC company** operating Pan-India. We design and build ground-mount and rooftop solar power plants and handle pile foundations, civil works, chain-link fencing, grid commissioning and long-term operations & maintenance, from a single rooftop to 300 MW utility-scale parks.
+We are an ISO 9001/14001/45001-certified **solar EPC company** with an all ex-army team, operating Pan-India. We design and build ground-mount and rooftop solar power plants and handle pile foundations, civil works, chain-link fencing, grid commissioning and long-term operations & maintenance, from a single rooftop to 300 MW utility-scale parks.
 
 How much does a solar power system cost in India?
 
-As a guide, installed cost ranges from about **₹42,000–₹60,000 per kWp** depending on whether it is utility ground-mount, industrial, commercial or residential rooftop. Use our free Solar Savings Calculator for a personalised estimate including subsidy and payback.
+We estimate **₹30 per watt before GST**: ₹3 lakh for 10 kWp, ₹30 lakh for 100 kWp and ₹3 crore for 1 MWp. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/), or use our free Solar Savings Calculator for your own estimate and payback.
 
 Is there a government subsidy for solar?
 
-Yes. Under the **PM Surya Ghar: Muft Bijli Yojana**, residential rooftop systems are eligible for a central subsidy of up to **₹78,000** (₹30,000/kW for the first 2 kW + ₹18,000 for the 3rd kW). The government paused new applications on 18 December 2026, but [we are still taking entries](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar) and will call you. Businesses can also claim **accelerated depreciation**. Our calculator can include the home subsidy.
+Yes. Under the **PM Surya Ghar: Muft Bijli Yojana**, residential rooftop systems are eligible for a central subsidy of up to **₹78,000** (₹30,000/kW for the first 2 kW + ₹18,000 for the 3rd kW). The government paused new applications on 18 December 2026, but [we are still taking entries](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar) and will call you. Businesses can also claim **accelerated depreciation**. Our calculator shows the home subsidy for your size.
 
 What is the payback period and how much can I save?
 
@@ -712,9 +721,9 @@ Which areas of India do you serve?
 
 We work **Pan-India**, from tea estates in Assam to industrial rooftops and utility-scale ground-mount plants, operated from our Greater Noida (UP) corporate office and Madhubani (Bihar) branch.
 
-Why choose a veteran-led solar company?
+Why choose a solar company with an all ex-army team?
 
-Ingenieria is founded and run entirely by former military professionals. That means **discipline, meticulous planning, strict safety, and uncompromising on-time delivery** on every site, the same values that have earned us repeat trust from Tata Power Solar, Tata Steel, Tata Motors, Super Smelters and Jay Shree Tea.
+Our entire team is ex-army. That means **discipline, meticulous planning, strict safety, and uncompromising on-time delivery** on every site, the same values that have earned us repeat trust from Tata Power Solar, Tata Steel, Tata Motors, Super Smelters and Jay Shree Tea.
 
 Get In Touch
 

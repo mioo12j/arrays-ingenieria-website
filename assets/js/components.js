@@ -174,9 +174,10 @@ document.addEventListener("click", (e) => {
    - the plant is sized to cover 90% of those units, so output is used on site and nothing is counted for export;
    - generation = kWp x peak sun-hours x 365 x 0.80 (wiring, inverter, heat and dust losses);
    - savings are capped at the energy units actually bought, so they can never exceed the bill;
+   - the plant costs Rs 30 per watt before GST, the company's planning price for every site (also in tools/solar_data.py);
    - lifetime: modules lose 0.7% output a year, O&M costs 1% of the plant cost a year, the tariff is held flat. */
 window.SolarModel = {
-  ENERGY_SHARE: 0.9, COVERAGE: 0.9, PR: 0.8, DEGRADATION: 0.007, OM_RATE: 0.01, MIN_KWP: 1, YEARS: 25,
+  ENERGY_SHARE: 0.9, COVERAGE: 0.9, PR: 0.8, DEGRADATION: 0.007, OM_RATE: 0.01, MIN_KWP: 1, YEARS: 25, COST_PER_KW: 30000,
   estimate(o) {
     const m = this;
     const tariff = o.tariff > 0 ? o.tariff : 8;
@@ -188,11 +189,10 @@ window.SolarModel = {
     const gen1 = size * sun * 365 * m.PR;                             // first-year generation, kWh
     const used1 = Math.min(gen1, unitsYear);                          // only units you would otherwise buy count
     const save1 = used1 * tariff;
-    const cost = size * (o.costPerKw || 52000);
-    const netCost = Math.max(0, cost - (o.subsidy || 0));
+    const cost = size * m.COST_PER_KW;
     const om = cost * m.OM_RATE;
     const flows = [];
-    let cum = -netCost, payback = null;
+    let cum = -cost, payback = null;
     for (let y = 1; y <= m.YEARS; y++) {
       const gen = gen1 * Math.pow(1 - m.DEGRADATION, y - 1);
       const save = Math.min(gen, unitsYear) * tariff - om;
@@ -202,13 +202,16 @@ window.SolarModel = {
       flows.push({ year: y, saving: save, cumulative: cum });
     }
     return { tariff, sun, unitsMonth, unitsYear, size, capped: size > ideal + 0.05, gen1, used1, save1,
-             monthly: save1 / 12, cost, netCost, om, payback, flows, net25: cum,
+             monthly: save1 / 12, cost, om, payback, flows, net25: cum,
              co2: (gen1 * 0.82) / 1000 };
   },
-  assumptions: "Assumes 90% of your bill is energy charges, a plant sized to cover 90% of those units, 80% system " +
-    "efficiency, 0.7% yearly module degradation, O&M at 1% of plant cost a year and a flat tariff. Only units you would " +
-    "otherwise buy are counted; export, fixed charges, financing and taxes are not included.",
 };
+/* The two notes shown with every estimate: the price, and the rest of the assumptions. */
+window.SolarModel.priceNote = (home) => "Based on Rs " + window.SolarModel.COST_PER_KW / 1000 + " per watt before GST. The final price depends on rooftop or " +
+  "ground mount, location, distance and your site" + (home ? ", and a small home plant usually costs more per watt." : ".");
+window.SolarModel.assumptions = "Assumes 90% of your bill is energy charges, a plant sized to cover 90% of those units, 80% system " +
+  "efficiency, 0.7% yearly module degradation, O&M at 1% of plant cost a year and a flat tariff. Only units you would " +
+  "otherwise buy are counted; export, fixed charges, financing and taxes are not included.";
 
 /* ---------- Phone numbers: a real number, not just punctuation (contact and quote forms) ----------
    Spaces, dashes, dots and brackets are ignored. Accepted: an Indian mobile or landline (10 digits, optionally with

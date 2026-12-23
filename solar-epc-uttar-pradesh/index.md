@@ -12,6 +12,8 @@ Where We Work
 
 Our home state. Our corporate office is in Greater Noida, and we built foundations for the solar plant at Noida International Airport.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 Photo: fencing for the 14.36 MW plant at Noida International Airport
 
 ## Solar in Uttar Pradesh Today
@@ -39,6 +41,8 @@ Supplier: **PVVNL, MVVNL, DVVNL, PuVVNL, KESCO, NPCL**
 Regulator: **UPERC**
 
 Energy agency: **UPNEDA**
+
+Our team: **All ex-army**
 
 ### Is Your Site Ready?
 
@@ -103,6 +107,19 @@ Many flat roofs in Kanpur and Moradabad carry tanks, sheds and parapets. The sha
 
 Close to the Ganga and Yamuna the soil is sandy and the water table high. The soil report sets the pile length.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## An Engineering Unit in Greater Noida
@@ -121,11 +138,11 @@ Limited by the sanctioned load
 
 Yearly output: **6.9 lakh units**
 
-Cost before GST: **Rs 2.8 to 3 crore**
+Cost before GST: **Rs 1.5 crore**
 
 Saving in year one: **Rs 55 lakh**
 
-Simple payback: **About 5.5 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -139,15 +156,19 @@ Limited by the daytime load
 
 Yearly output: **5.6 lakh units**
 
-Cost before GST: **Rs 2 crore**
+Cost before GST: **Rs 1.2 crore**
 
 Saving in year one: **Rs 38 lakh**
 
-Simple payback: **About 5.5 yearsWhat this shows.** A day-shift factory is the best case for solar. Even without sending a unit to the grid, the plant covers half the year's power. The sanctioned load, not the roof, limits the larger one.
+Simple payback: **About 3.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** A day-shift factory is the best case for solar. Even without sending a unit to the grid, the plant covers half the year's power. The sanctioned load, not the roof, limits the larger one.
 
 How we worked it out
 
-The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=uttar-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -210,7 +231,5 @@ Read Next
 - [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.

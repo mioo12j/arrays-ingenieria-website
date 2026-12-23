@@ -12,6 +12,8 @@ Where We Work
 
 Meghalaya, Tripura, Manipur, Mizoram, Nagaland, Arunachal Pradesh and Sikkim, served by the teams who work in Assam.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 Photo: Kakajan Tea Estate, Assam
 
 ## Solar in the North-East Today
@@ -35,6 +37,8 @@ Supplier: **State power departments, MePDCL, TSECL, MSPDCL**
 Regulator: **One in each state**
 
 Energy agency: **MNREDA, TREDA, MANIREDA, ZEDA, APEDA, SREDA**
+
+Our team: **All ex-army**
 
 ### Is Your Site Ready?
 
@@ -103,11 +107,24 @@ Hills cut the first and last hours of sun. We measure the horizon before promisi
 
 If the grid fails often, plan for a battery or generator to work with the plant. Solar alone stops when the line does.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Hotel in Shillong
 
-It buys 30,000 units a month at Rs 8.00 and is open every day. It has 1,200 square metres of flat roof and a 150 kW sanctioned load. We raised the cost to Rs 60,000 per kWp for hill transport and a small plant.
+It buys 30,000 units a month at Rs 8.00 and is open every day. It has 1,200 square metres of flat roof and a 150 kW sanctioned load.
 
 ### With a Net Meter
 
@@ -121,11 +138,11 @@ Limited by the space available
 
 Yearly output: **1.4 lakh units**
 
-Cost before GST: **Rs 82 to 85 lakh**
+Cost before GST: **Rs 36 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
-Simple payback: **About 8.5 years**
+Simple payback: **About 3.5 years**
 
 ### Behind the Meter
 
@@ -139,15 +156,19 @@ Limited by the daytime load
 
 Yearly output: **60,000 units**
 
-Cost before GST: **Rs 32 lakh**
+Cost before GST: **Rs 16 lakh**
 
 Saving in year one: **Rs 4.7 lakh**
 
-Simple payback: **About 7.5 yearsWhat this shows.** In Meghalaya the net-metered plant would also need a battery, which is not in these sums. That tips the balance towards the smaller plant that never exports.
+Simple payback: **About 3.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** In Meghalaya the net-metered plant would also need a battery, which is not in these sums. That tips the balance towards the smaller plant that never exports. Hill roads and a small plant can take the price above our estimate.
 
 How we worked it out
 
-The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 60,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=north-east-india)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -214,7 +235,5 @@ Read Next
 - [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.

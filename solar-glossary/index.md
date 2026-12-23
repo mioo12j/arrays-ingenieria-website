@@ -2,7 +2,7 @@
 title: Solar Glossary: EPC, CAPEX, I&C Terms | Arrays Ingenieria
 description: Plain-English definitions of solar terms: EPC, I&C, CAPEX vs OPEX, net metering, kWp, ALMM, pile foundations, DG synchronisation and more.
 url: https://arraysingenieria.com/solar-glossary/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -92,7 +92,7 @@ Engineering, procurement and construction: a single contract covering the design
 
 Ex-servicemen-led MSME
 
-A micro, small or medium enterprise run by former members of the armed forces. Arrays Ingenieria is one, founded by Lt. Gen. A.R. Prasad (Retd).
+A micro, small or medium enterprise run by former members of the armed forces. Arrays Ingenieria is one: it was founded by Lt. Gen. A.R. Prasad (Retd) and its entire team is ex-army.
 
 ## F
 

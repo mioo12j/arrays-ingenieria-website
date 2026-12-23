@@ -12,6 +12,8 @@ Industries · Food and Farming
 
 Milk arrives in the morning and the evening and has to be cold within hours. Solar and an ice bank can do much of that work in between.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Dairy
 
 Refrigeration takes more than 40% of the electricity in a modern milk plant, according to the FAO. It is also the easiest load to move in time.
@@ -29,6 +31,8 @@ Best place: **Process hall, godown, cattle-feed shed**
 Watch for: **Ammonia, steam, weak feeders**
 
 Our record: **Closest: tea estates, TCPL Vaishali**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Panel washing water is kept away from silos and open product areas.
 
 A small centre with a DG set can save as much on diesel as on the grid bill.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A District Milk Plant
@@ -82,11 +99,11 @@ Limited by the sanctioned load
 
 Yearly output: **5.7 lakh units**
 
-Cost before GST: **Rs 2.5 to 2.7 crore**
+Cost before GST: **Rs 1.4 crore**
 
 Saving in year one: **Rs 44 lakh**
 
-Simple payback: **About 6.5 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **3.3 lakh units**
 
-Cost before GST: **Rs 1.3 crore**
+Cost before GST: **Rs 80 lakh**
 
 Saving in year one: **Rs 26 lakh**
 
-Simple payback: **About 5.5 yearsWhat this shows.** Shifting ice-making into the day raises the daytime load, so the no-export plant could be larger than shown. We size that from your compressor log.
+Simple payback: **About 3 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Shifting ice-making into the day raises the daytime load, so the no-export plant could be larger than shown. We size that from your compressor log.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=dairies)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -196,7 +217,5 @@ Read Next
 - [Mercom India: Milky Mist's 25 MW solar project](https://mercomindia.com/milky-mist-banks-on-10-mw-solar-project-for-energy-self-sufficiency)
 - [GIZ: solar milk chilling case study (PDF)](https://www.giz.de/sites/default/files/media/pkb-document/2026-02/giz2023-en-case-study.pdf)
 - [SolarQuarter, 24 Nov 2026: Ministry of Power proposes major changes to the electricity consumer rules](https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

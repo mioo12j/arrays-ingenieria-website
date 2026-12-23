@@ -10,7 +10,9 @@ Our Portfolio
 
 # Renewable Energy Projects in Pictures
 
-A diverse portfolio spanning industrial giants, tea estates and utility-scale solar parks, executed with military precision across India.
+A diverse portfolio spanning industrial giants, tea estates and utility-scale solar parks, built across India by our ex-army team with military precision.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
 
 Trusted by India's leading EPC majors, developers and plant owners
 
@@ -178,6 +180,19 @@ We work Pan-India. Here is where we have worked, what we did and when.
 | 2021 | Ramnagar solar project | 2.71 MWp ground-mount | Uttarakhand | Civil works and piling, I&C, module cleaning |
 | 2021 | Tata Motors, Pantnagar (Phase 4) | 2 MWp | Uttarakhand | Civil works and pile foundations |
 | 2021-23 | SRMB Steel, Durgapur | 1895.4 kWp, 1060 kWp, 1.69 MWp | West Bengal | Rooftop I&C, BOS, module cleaning, module shifting |
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 Our work in the news
 

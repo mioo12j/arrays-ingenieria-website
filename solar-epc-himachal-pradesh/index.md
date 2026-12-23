@@ -12,6 +12,8 @@ Where We Work
 
 A medicine belt at Baddi, apple stores in the hills, and a size limit tied to your contract demand.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 Photo: a flat roof at Tata Steel, Noamundi, Jharkhand
 
 ## Solar in Himachal Pradesh Today
@@ -39,6 +41,8 @@ Supplier: **HPSEBL**
 Regulator: **HPERC**
 
 Energy agency: **HIMURJA**
+
+Our team: **All ex-army**
 
 ### Is Your Site Ready?
 
@@ -106,6 +110,19 @@ Monsoon rain runs fast here. A plant on a slope needs drains above it, and piles
 
 The whole state is earthquake country. We check structures and anchors for that as well as for wind.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Medicine Plant in Baddi
@@ -124,11 +141,11 @@ Limited by the sanctioned load
 
 Yearly output: **5.5 lakh units**
 
-Cost before GST: **Rs 2.2 to 2.4 crore**
+Cost before GST: **Rs 1.2 crore**
 
 Saving in year one: **Rs 31 lakh**
 
-Simple payback: **About 8 years**
+Simple payback: **About 4 years**
 
 ### Behind the Meter
 
@@ -142,15 +159,19 @@ Limited by the daytime load
 
 Yearly output: **2.8 lakh units**
 
-Cost before GST: **Rs 98 lakh**
+Cost before GST: **Rs 61 lakh**
 
 Saving in year one: **Rs 13 lakh**
 
-Simple payback: **About 8 yearsWhat this shows.** Himachal's rates are low, so both plants take about eight years to pay back. In our Bihar example it is closer to six. The 80% rule sets the size of the larger plant, not the roof.
+Simple payback: **About 5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Himachal's rates are low, so payback takes four to five years. In our Bihar example it is under four. The 80% rule sets the size of the larger plant, not the roof.
 
 How we worked it out
 
-The yield model gives Chandigarh 1,610 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,368 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+The yield model gives Chandigarh 1,610 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,368 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=himachal-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -215,7 +236,5 @@ Read Next
 - [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)
 - [MNRE: State-wise installed renewable capacity as on 31 October 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.

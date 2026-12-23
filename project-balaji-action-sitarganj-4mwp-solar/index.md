@@ -51,7 +51,7 @@ Year: **2022-2023**
 
 ## Planning a similar project?
 
-Talk to our veteran-led team about EPC, installation & commissioning or civil works.
+Talk to our ex-army team about EPC, installation & commissioning or civil works.
 
 [Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 

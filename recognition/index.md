@@ -2,7 +2,7 @@
 title: Arrays Ingenieria in the News | CM Inauguration, TV & Press
 description: Koomber solar plant inaugurated by Assam CM Dr Himanta Biswa Sarma; coverage on CMO Assam, The Sentinel, NE Reports, Prerna Bharati and Dainik Bhaskar.
 url: https://arraysingenieria.com/recognition/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -74,7 +74,7 @@ On News Channels
 
 ## Our Solar Plants, Reported on TV News
 
-Assam's regional news channels have reported on the solar power plants our ex-servicemen build for the state's tea gardens. Each report opens on the channel's own page.
+Assam's regional news channels have reported on the solar power plants our ex-army team builds for the state's tea gardens. Each report opens on the channel's own page.
 
 PB: **Prerana Bharati Digital (PBNN)**Silchar, Assam · on YouTube
 

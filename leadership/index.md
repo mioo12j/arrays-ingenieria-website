@@ -1,8 +1,8 @@
 ---
 title: Message from the Leadership | Arrays Ingenieria Solar
-description: A message from Lt. Gen. A.R. Prasad (Retd), AVSM, VSM, ADC, Ph.D, Chief Executive Officer of Arrays Ingenieria, the ex-servicemen-led solar MSME.
+description: A message from Lt. Gen. A.R. Prasad (Retd), AVSM, VSM, ADC, Ph.D, Chief Executive Officer of Arrays Ingenieria, and its all ex-army solar team.
 url: https://arraysingenieria.com/leadership/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -44,4 +44,4 @@ Keynote at DEFCOM India
 
 Koomber inauguration, 2026
 
-[Read His Full Profile](https://arraysingenieria.com/lt-gen-ashish-ranjan-prasad/)[Our Ex-Servicemen Story](https://arraysingenieria.com/ex-servicemen-led-msme/)[Our Founder on National TV](https://arraysingenieria.com/recognition/#national-tv)
+[Read His Full Profile](https://arraysingenieria.com/lt-gen-ashish-ranjan-prasad/)[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)[Our Founder on National TV](https://arraysingenieria.com/recognition/#national-tv)

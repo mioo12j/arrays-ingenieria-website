@@ -76,7 +76,7 @@ def _plain(text):
 
 def _sector(e, page_url):
     fit = (e.get("example") or {}).get("fit") or {}
-    out = dict(n=e["short"], p=page_url(e["file"]), cost=fit.get("cost_per_kwp", 48000))
+    out = dict(n=e["short"], p=page_url(e["file"]))
     if fit.get("pattern"):
         season = e.get("season", 1)  # below 1 where the factory shuts for part of the year; the example's days are averaged over the year
         out.update(pat=fit["pattern"], days=round(fit["days"] / season))
@@ -105,13 +105,11 @@ def _state(name, page, page_url, sun_text):
         out["nm"] = f"{row[2]}. {row[3]}"
     if name in ST.BORDER:
         out["border"] = 1
-    if page in ("North-East India", "Jammu, Kashmir and Ladakh"):
-        out["hill"] = 1  # hill transport and small plants cost more: the worked examples on these pages use Rs 60,000 per kWp
     return out
 
 
 def data(page_url, page_label, sun_text, how):
-    """Everything the script needs, as one JSON-ready dict. how: the note on the sums, for a private and for a public owner."""
+    """Everything the script needs, as one JSON-ready dict. how: the note on the sums."""
     assert set(ST.NM_CAP) == {r[0] for r in ST.NET_METERING}, "states.py: NM_CAP and NET_METERING list different states"
     guides = dict(nm="net-metering-india.html", cells="almm-list-ii-solar-cells.html", battery="battery-storage-with-solar.html", capex="capex-vs-opex-solar.html",
                   surya="pm-surya-ghar-subsidy.html", kusum="pm-kusum-scheme.html", carbon="renewable-consumption-obligation-carbon-market.html",
@@ -121,8 +119,8 @@ def data(page_url, page_label, sun_text, how):
     states["Assam"]["sector"] = {"tea-estates": [1000, "The state's 2025 clean energy policy allows tea, coffee and rubber estates up to 1,000 kW AC at each location, "
                                                        "with surplus units banked for the year."]}
     return dict(
-        model={k: SD.MODEL[k] for k in ("PR", "COVERAGE", "DEGRADATION", "OM_RATE", "YEARS", "ENERGY_SHARE")},
-        m2=SD.M2_PER_KWP, share=SD.DAY_SHARE, noon=SD.NOON, hours=SD.SOLAR_HOURS, dcr=SD.DCR_EXTRA, sun=4.3, hill=60000,
+        model={k: SD.MODEL[k] for k in ("PR", "COVERAGE", "DEGRADATION", "OM_RATE", "YEARS", "ENERGY_SHARE", "COST_PER_KW")},
+        m2=SD.M2_PER_KWP, share=SD.DAY_SHARE, noon=SD.NOON, hours=SD.SOLAR_HOURS, sun=4.3,
         sectors={key(e["file"]): _sector(e, page_url) for e in IND.INDUSTRIES + [IND.TEA]}, states=states,
         papers=dict(users=[[k, name] for k, name, _ in PAPERS], developers=[[k, name] for k, name, _ in PAPERS_DEV]),
         links={k: [page_url(f), page_label(f)] for k, f in guides.items()}, how=how)

@@ -1,6 +1,6 @@
 ---
 title: Solar Installation & Commissioning (I&C) | Arrays Ingenieria
-description: Solar I&C for EPC companies, developers and plant owners: structures, modules, cabling, earthing, testing and commissioning by veteran-led crews.
+description: Solar I&C for EPC companies, developers and plant owners: structures, modules, cabling, earthing, testing and commissioning by an all ex-army team.
 url: https://arraysingenieria.com/solar-installation-commissioning/
 last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
@@ -10,7 +10,9 @@ Installation & Commissioning
 
 # Solar Installation & Commissioning (I&C)
 
-Veteran-led site teams that build and commission solar plants for EPC companies, developers and plant owners, to your design and your schedule.
+Our all ex-army team builds and commissions solar plants for EPC companies, developers and plant owners, to your design and your schedule.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
 
 What I&C Covers
 
@@ -18,7 +20,7 @@ What I&C Covers
 
 **Installation & commissioning (I&C)** is the on-site work of turning a solar design and a delivery of equipment into a working, grid-connected plant. It is where most of the risk in a project sits: safety, quality, schedule and the dozens of trades that have to work in sequence.
 
-This is the heart of what Arrays Ingenieria does. Our site teams are led by ex-servicemen who run every job with military discipline, and we work to the specifications, approved makes and quality plans of the EPC or developer we build for.
+This is the heart of what Arrays Ingenieria does. Our entire team is ex-army and runs every job with military discipline, and we work to the specifications, approved makes and quality plans of the EPC or developer we build for.
 
 ### Scope we take on
 
@@ -48,11 +50,26 @@ Coverage: **Pan-India**
 
 Safety: **ISO 45001:2018**
 
+Our team: **All ex-army**
+
 ## Need an I&C partner?
 
-Talk to our veteran-led team for a free, no-obligation consultation.
+Talk to our ex-army team for a free, no-obligation consultation.
 
 [Get a Free Quote](https://arraysingenieria.com/contact/)
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 How We Run a Site
 

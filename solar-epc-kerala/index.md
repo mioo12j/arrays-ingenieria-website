@@ -12,6 +12,8 @@ Where We Work
 
 A state of rooftops, with rules that have been to the High Court. Plan for your own use first and treat export credit as a bonus.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 Photo: Harmutty Tea Estate, Assam
 
 ## Solar in Kerala Today
@@ -35,6 +37,8 @@ Supplier: **KSEB**
 Regulator: **KSERC**
 
 Energy agency: **ANERT**
+
+Our team: **All ex-army**
 
 ### Is Your Site Ready?
 
@@ -102,6 +106,19 @@ Humid months grow moss at the lower edge of panels. Two gentle washes in the dry
 
 Pre-monsoon and October storms are severe. Surge protection goes on both the DC and the AC side.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Hospital in Ernakulam
@@ -120,11 +137,11 @@ Limited by the space available
 
 Yearly output: **2.9 lakh units**
 
-Cost before GST: **Rs 1.4 to 1.5 crore**
+Cost before GST: **Rs 75 lakh**
 
 Saving in year one: **Rs 22 lakh**
 
-Simple payback: **About 7 years**
+Simple payback: **About 3.5 years**
 
 ### Behind the Meter
 
@@ -138,15 +155,19 @@ Limited by the daytime load
 
 Yearly output: **1.4 lakh units**
 
-Cost before GST: **Rs 59 lakh**
+Cost before GST: **Rs 37 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
-Simple payback: **About 6 yearsWhat this shows.** Start with the smaller plant. It needs no export credit, costs well under half as much and pays back sooner. Leave the wiring and the space ready for the rest of the roof.
+Simple payback: **About 3.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Start with the smaller plant. It needs no export credit, costs half as much and pays back just as fast. Leave the wiring and the space ready for the rest of the roof.
 
 How we worked it out
 
-The yield table has no city in Kerala, so we used 4.0 sun hours a day, the cautious setting in our calculator. That is about 1,168 units a year for each kWp. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+The yield table has no city in Kerala, so we used 4.0 sun hours a day, the cautious setting in our calculator. That is about 1,168 units a year for each kWp. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=kerala)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -204,7 +225,5 @@ Read Next
 - [King Stubb & Kasiva: The Kerala High Court and KSERC's renewable energy regulations](https://ksandk.com/newsletter/kserc-renewable-energy-regulations-kerala-hc/)
 - [Kerala Kaumudi: Battery storage mandatory for solar prosumers under new rules](https://keralakaumudi.com/en/news/news-amp.php?id=1642629)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.

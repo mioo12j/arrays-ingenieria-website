@@ -18,7 +18,7 @@ PORTRAIT = ("assets/press/arrays-ingenieria-ceo-lt-gen-ashish-ranjan-prasad-offi
             "Official portrait of Lt. Gen. Ashish Ranjan Prasad, AVSM, VSM, ADC, as Lieutenant General")
 
 SUMMARY = ("Thirty-seven years in the Indian Army's Corps of Signals, rising to Signal Officer-in-Chief, followed by a second "
-           "innings building India's solar plants at the head of a veteran-led MSME.")
+           "innings building India's solar plants at the head of an all ex-army team.")
 
 J = "https://jharkhandstatenews.com/article/top-stories/964/major-general-ashish-ranjan-prasad-becomes-lt-general"
 PIB = "https://www.indrastra.com/2017/03/NEWS-Increasing-Infrastructure-for-Digital-Army-003-03-2017-0079.html"
@@ -59,8 +59,8 @@ FACTS = [  # (label, value) for the at-a-glance table
 SECTIONS = [
     dict(h="At a glance", blocks=[
         "Lieutenant General Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, Ph.D, is a retired three-star officer of the Indian Army "
-        "and the founder and Chief Executive Officer of Arrays Ingenieria Pvt. Ltd. (INGENIERIA), an ex-servicemen-led solar EPC and "
-        "installation &amp; commissioning company. He spent his military career in the Corps of Signals, the arm that carries the "
+        "and the founder and Chief Executive Officer of Arrays Ingenieria Pvt. Ltd. (INGENIERIA), a solar EPC and installation "
+        "&amp; commissioning company with an all ex-army team. He spent his military career in the Corps of Signals, the arm that carries the "
         "Army's communications, and retired as its head, the Signal Officer-in-Chief. Colleagues, clients and the press usually "
         "refer to him as <b>Lt. Gen. A.R. Prasad (Retd)</b>.",
         ("table", "Lt. Gen. Ashish Ranjan Prasad (Retd) at a glance", ["", "Details"], FACTS),
@@ -152,8 +152,7 @@ SECTIONS = [
         "Under his leadership the company works pan India as a <a href=\"capex-solar-epc.html\">CAPEX solar EPC</a> contractor and as "
         "an <a href=\"solar-installation-commissioning.html\">installation &amp; commissioning partner</a> to India's largest solar "
         "developers, with civil works, pile foundations and operations &amp; maintenance alongside. It holds ISO 9001, ISO 14001 and "
-        "ISO 45001 certification, and its site teams are drawn largely from the armed forces. Read more in "
-        "<a href=\"ex-servicemen-led-msme.html\">our ex-servicemen story</a>.",
+        "ISO 45001 certification, and its entire team is ex-army: <a href=\"ex-servicemen-led-msme.html\">meet the team</a>.",
         ("quote", "As a team comprised entirely of former military professionals, we bring a distinct approach to every challenge, "
                   "strategic planning, decisive action, and an unwavering commitment to excellence.",
          "Lt. Gen. A.R. Prasad (Retd), <a href=\"leadership.html\">Message from the Leadership</a>"),
@@ -263,8 +262,8 @@ GALLERY = [
 FAQ = [
     ("Who is Lt. Gen. Ashish Ranjan Prasad?",
      "Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, Ph.D, is a retired Indian Army officer of the Corps of Signals who served "
-     "as Signal Officer-in-Chief until 31 July 2018. He is the founder and Chief Executive Officer of Arrays Ingenieria Pvt. Ltd., an "
-     "ex-servicemen-led solar EPC company."),
+     "as Signal Officer-in-Chief until 31 July 2018. He is the founder and Chief Executive Officer of Arrays Ingenieria Pvt. Ltd., "
+     "a solar EPC company with an all ex-army team."),
     ("What was Lt. Gen. A.R. Prasad's last appointment in the Army?",
      "Signal Officer-in-Chief and Senior Colonel Commandant of the Corps of Signals, the head of the Indian Army's communications and "
      "information-technology arm."),

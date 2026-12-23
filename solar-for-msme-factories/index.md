@@ -12,6 +12,8 @@ Industries · Manufacturing
 
 A 50 to 150 kWp roof plant is within reach of a small factory. The hard parts are the roof, the loan and the paperwork, so this page starts there.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Small Factory
 
 Small units on low-tension supply often pay more per unit than large ones. So each solar unit saves more, even though a small plant costs a little more per kilowatt.
@@ -29,6 +31,8 @@ Best place: **Your own shed roof**
 Watch for: **Rented sheds, small sanctioned load**
 
 Our record: **Plants from 10 kWp upwards**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ A taller neighbour can shade you by 3 pm. We check at the worst time of the year
 
 If the sheets have five years left, change them now. Taking a plant down to replace a roof costs far more.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Small Workshop on One Shift
@@ -82,11 +99,11 @@ Limited by the sanctioned load
 
 Yearly output: **94,000 units**
 
-Cost before GST: **Rs 45 to 47 lakh**
+Cost before GST: **Rs 22 lakh**
 
 Saving in year one: **Rs 8 lakh**
 
-Simple payback: **About 6 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **77,000 units**
 
-Cost before GST: **Rs 32 lakh**
+Cost before GST: **Rs 18 lakh**
 
 Saving in year one: **Rs 5.6 lakh**
 
-Simple payback: **About 6 yearsWhat this shows.** At 75 kWp the net-metered plant covers about two thirds of the year's units. Prices vary widely: published ranges for 2026 run from about Rs 30,000 to Rs 50,000 per kW, so our planning figure is on the careful side.
+Simple payback: **About 3.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** At 75 kWp the net-metered plant covers about two thirds of the year's units and pays back in about three years. A small plant can cost more per watt than a large one, so treat our price as a starting point.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=msme-factories)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -198,11 +219,9 @@ Read Next
 - [Indian Bank: MSE-GIFT scheme and its closing date](https://indianbank.bank.in/en/ind-mse-gift)
 - [Vision IAS, 22 Jan 2026: NITI Aayog suggests a PM Surya Ghar-like scheme for MSMEs](https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-01-22/business-standard/economy/niti-aayog-suggests-rs6000-cr-vgf-pm-suryaghar-like-scheme-for-msmes)
 - [Income Tax Department: Appendix I, Income-tax Rules, 2026, depreciation rates](https://www.incometaxindia.gov.in/w/new-appendix-i)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
 - [Heaven Green Energy: who needs electrical inspector approval for rooftop solar](https://www.heavengreenenergy.com/blog/ceig-approval-rooftop-solar-gujarat)
 - [PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions](https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/)
 - [Mercom India: Solapur factory trims power costs by Rs 50 lakh a year](https://www.mercomindia.com/solapur-factory-trims-annual-power-costs-by-%E2%82%B95-million-with-rooftop-solar)
 - [Mercom India: Leather goods maker's 509 kW rooftop plant](https://mercomindia.com/leather-products-manufacturer-banks-on-rooftop-solar-for-power-bill-savings)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

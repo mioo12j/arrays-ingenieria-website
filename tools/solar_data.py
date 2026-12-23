@@ -5,7 +5,9 @@ SOLAR_MW   installed solar by state from MNRE's state-wise tables, in MW: ground
            (solar part), off-grid, total. Rows marked "oct" were only available as on 31 October 2026; the others are as on
            30 November 2026. None = the figure was not in the table we could read.
 YIELD      modelled annual yield of a fixed-tilt, unshaded plant in kWh per kWp (PVGIS, as listed by Rayvo by city).
-estimate() the same sums as SolarModel in assets/js/components.js; keep the two in step (tools/build.py checks them).
+MODEL      the planning figures, the price per watt among them: the same as at the top of SolarModel in assets/js/components.js
+           (tools/build.py checks the two).
+fit()      how big a plant fits a site, what it costs and what it saves.
 """
 
 MNRE_NOV = ("MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)", "https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf")
@@ -77,40 +79,21 @@ def state_table(names):
             ["State", "Ground-mounted", "Grid-connected rooftop", "Total solar"], rows)
 
 
-# ---- the savings model, line for line as in assets/js/components.js
-MODEL = dict(ENERGY_SHARE=0.9, COVERAGE=0.9, PR=0.8, DEGRADATION=0.007, OM_RATE=0.01, MIN_KWP=1, YEARS=25)
-
-
-def estimate(bill, tariff=8, sun=4.3, cost_per_kw=52000, subsidy=0):
-    m = MODEL
-    units_month = bill * m["ENERGY_SHARE"] / tariff
-    units_year = units_month * 12
-    ideal = units_year * m["COVERAGE"] / (sun * 365 * m["PR"])
-    size = max(m["MIN_KWP"], int(ideal * 10 + 0.5) / 10)
-    gen1 = size * sun * 365 * m["PR"]
-    save1 = min(gen1, units_year) * tariff
-    cost = size * cost_per_kw
-    net_cost = max(0, cost - subsidy)
-    om = cost * m["OM_RATE"]
-    cum, payback = -net_cost, None
-    for y in range(1, m["YEARS"] + 1):
-        gen = gen1 * (1 - m["DEGRADATION"]) ** (y - 1)
-        save = min(gen, units_year) * tariff - om
-        before = cum
-        cum += save
-        if payback is None and cum >= 0:
-            payback = y - 1 + (-before / save if save > 0 else 0)
-    return dict(units_month=units_month, units_year=units_year, size=size, gen1=gen1, save1=save1, monthly=save1 / 12, cost=cost, net_cost=net_cost,
-                om=om, payback=payback, net25=cum, co2=gen1 * 0.82 / 1000)
+# ---- the planning figures, the same as in assets/js/components.js
+# COST_PER_KW is the company's own planning price: Rs 30 per watt before GST, set by the owner on 23 December 2026. Every estimate on the
+# site uses it: the worked examples, the calculator, the quote form, the questionnaire and the cost guide. To change it, change it here and
+# in components.js, build, and read the conclusions ("take") under the examples again.
+MODEL = dict(ENERGY_SHARE=0.9, COVERAGE=0.9, PR=0.8, DEGRADATION=0.007, OM_RATE=0.01, MIN_KWP=1, YEARS=25, COST_PER_KW=30000)
+COST_PER_KW = MODEL["COST_PER_KW"]
+PRICE = f"Rs {COST_PER_KW // 1000} per watt"
 
 
 def inr(v):
-    """Rs 1.86 crore / Rs 42.3 lakh / Rs 8,500."""
-    if v >= 1e7:
-        return f"Rs {v / 1e7:.2f} crore"
-    if v >= 1e5:
-        return f"Rs {v / 1e5:.1f} lakh"
-    return f"Rs {v:,.0f}"
+    """Rs 1.86 crore, Rs 32.7 lakh, Rs 3 lakh, Rs 8,500: three figures."""
+    if v < 1e5:
+        return f"Rs {v:,.0f}"
+    x, unit = (v / 1e7, "crore") if v >= 1e7 else (v / 1e5, "lakh")
+    return f"Rs {float(format(x, '.3g')):g} {unit}"
 
 
 # ---- how big a plant fits a site: used by the industry pages, the state pages and, line for line, by assets/js/questionnaire.js
@@ -122,7 +105,6 @@ M2_PER_KWP = dict(sheet=6, rcc=10, ground=18, carport=6)   # planning figures: m
 DAY_SHARE = dict(day=0.85, two=0.55, all=0.34, evening=0.25)  # share of a working day's units used in the eight main solar hours
 NOON = 0.8
 SOLAR_HOURS = 8
-DCR_EXTRA = (8000, 11000)  # Rs per kWp: what modules with List-II cells cost above others in 2026 price reports
 
 
 def _payback(net_cost, gen1, used_share, units_year, tariff, om):
@@ -136,9 +118,8 @@ def _payback(net_cost, gen1, used_share, units_year, tariff, om):
     return None
 
 
-def fit(units_month, tariff, pattern="day", days=26, area_m2=None, surface="sheet", load_kw=None, cap_kw=None, cost_per_kwp=48000, sun=4.3, public=False):
-    """units_month: units bought a month; days: working days a month; area_m2: usable shade-free area; load_kw: sanctioned load;
-    public: a government or PSU site, where List-II cells are needed even behind the meter."""
+def fit(units_month, tariff, pattern="day", days=26, area_m2=None, surface="sheet", load_kw=None, cap_kw=None, sun=4.3):
+    """units_month: units bought a month; days: working days a month; area_m2: usable shade-free area; load_kw: sanctioned load."""
     y = sun * 365 * MODEL["PR"]
     units_year = units_month * 12
     day_load = units_month / days * DAY_SHARE[pattern] / SOLAR_HOURS
@@ -151,11 +132,10 @@ def fit(units_month, tariff, pattern="day", days=26, area_m2=None, surface="shee
         gen1 = size * y
         used_share = 1.0 if mode == "nm" else min(1.0, days * 12 / 365)
         used = min(gen1 * used_share, units_year)
-        extra = DCR_EXTRA if mode == "nm" or public else (0, 0)
-        cost = size * cost_per_kwp + size * sum(extra) / 2
-        om = size * cost_per_kwp * MODEL["OM_RATE"]
-        out[mode] = dict(limit=limit, size=size, gen=gen1, used=used, share=used / units_year, saving=used * tariff, base_cost=size * cost_per_kwp,
-                         cost_range=tuple(size * (cost_per_kwp + x) for x in extra), cost=cost, om=om, payback=_payback(cost, gen1, used_share, units_year, tariff, om), limits={k: v for k, v in limits if v})
+        cost = size * COST_PER_KW
+        om = cost * MODEL["OM_RATE"]
+        out[mode] = dict(limit=limit, size=size, gen=gen1, used=used, share=used / units_year, saving=used * tariff,
+                         cost=cost, om=om, payback=_payback(cost, gen1, used_share, units_year, tariff, om), limits={k: v for k, v in limits if v})
     out["day_load"] = day_load
     out["yield"] = y
     return out

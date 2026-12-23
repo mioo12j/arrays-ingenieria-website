@@ -76,8 +76,11 @@ projects that are in `TRACK_RECORD` or `PROJECTS` in `tools/content.py`. Where t
 - A state's net-metering limit: change it in `NET_METERING` (the words) and `NM_CAP` (the numbers for the questionnaire) in
   `tools/states.py`. The net-metering guide, the state pages and the questionnaire all read from there.
 - Monthly MNRE capacity figures: `tools/solar_data.py`.
-- Plant cost, output and module price: `MODEL` and the constants next to it in `tools/solar_data.py`. `SolarModel` in
-  `assets/js/components.js` must hold the same figures; the build fails if it does not.
+- The price per watt (Rs 30, set by the owner on 23 December 2026): `COST_PER_KW` in `MODEL` and `PRICE` in `tools/solar_data.py`, and
+  `COST_PER_KW` in `assets/js/components.js`; the build fails if the two files differ. Every example, table, calculator and form follows.
+  Two places are typed by hand: the cost question on the home page (`index.html`, once in the text and once in the JSON-LD). Then
+  read the "take" lines in `tools/industries.py` and the cost guide again, because a new price can change their conclusion.
+- Plant output, tariffs and module price: the other figures in `MODEL` and the constants next to it, in the same two files.
 - The date the questionnaire shows as "Rules checked": `CHECKED` in `tools/questionnaire.py`.
 
 - PM Surya Ghar: new applications were paused on 18 December 2026 and we still take entries. When the portal reopens, search the
@@ -96,6 +99,15 @@ The result is worked out in the visitor's browser by `assets/js/questionnaire.js
 `tools/solar_data.py` line for line, so change both together. Nothing is sent until the visitor presses Send. Then the answers
 and the result go through FormSubmit like the other forms. Links can fill in the first step:
 `/solar-questionnaire/?sector=steel-plants&state=gujarat`.
+
+### Sending the forms
+All three forms (contact, quote, questionnaire) use `sendForm()` in `assets/js/main.js`. FormSubmit can take half a minute to answer,
+so after four seconds the visitor reads "Still sending…", and the entry goes through even if the page is closed.
+
+### The ex-army team text
+The team card, the line in the page header and the "Our team" row come from `render_team_card()`, `HERO_TEAM` and `TEAM_ROW` in
+`tools/build.py`. Hand-written pages take them, and the price and payback sentences, through the markers `team`, `team-card`,
+`hero-team`, `price` and `payback` (`<!-- build:price -->…<!-- /build:price -->`).
 
 ### Search engines and AI assistants
 The build writes `sitemap.xml` (pages, images and videos), `robots.txt` (welcomes every search engine and AI

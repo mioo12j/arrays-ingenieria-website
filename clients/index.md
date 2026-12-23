@@ -10,7 +10,7 @@ Clients & Partners
 
 # Trusted by India's Leading Names
 
-EPC majors, developers and plant owners who have engaged our veteran-led team for installation, EPC and civil works.
+EPC majors, developers and plant owners who have engaged our ex-army team for installation, EPC and civil works.
 
 Trusted by India's leading EPC majors, developers and plant owners
 

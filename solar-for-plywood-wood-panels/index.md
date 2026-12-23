@@ -12,6 +12,8 @@ Industries · Manufacturing
 
 Chippers, refiners, sanders and presses pull heavy current, and the dust they make can burn. Solar works well here when it is designed around both.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Panel Factory
 
 The electrical load of a panel plant is mostly motors: peelers, chippers, refiners, sanders and dust extraction. Heat for dryers and presses usually comes from burning wood waste. So solar goes straight to work on the power bill.
@@ -29,6 +31,8 @@ Best place: **Press and storage shed roofs**
 Watch for: **Wood dust, resin vapour, fire access**
 
 Our record: **Balaji Action, Sitarganj**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Ducts and cyclones often hang from the same trusses. We check the total, not jus
 
 Clear walkways, and a marked DC shut-off at ground level.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Plywood Factory on Two Shifts
@@ -82,11 +99,11 @@ Limited by the sanctioned load
 
 Yearly output: **6.3 lakh units**
 
-Cost before GST: **Rs 2.8 to 3 crore**
+Cost before GST: **Rs 1.5 crore**
 
 Saving in year one: **Rs 49 lakh**
 
-Simple payback: **About 6.5 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **5.0 lakh units**
 
-Cost before GST: **Rs 1.9 crore**
+Cost before GST: **Rs 1.2 crore**
 
 Saving in year one: **Rs 33 lakh**
 
-Simple payback: **About 6 yearsWhat this shows.** The roof could hold more than twice as much. The sanctioned load, not the space, sets the size of the net-metered plant.
+Simple payback: **About 4 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** The roof could hold more than twice as much. The sanctioned load, not the space, sets the size of the net-metered plant.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=plywood-wood-panels)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -192,7 +213,5 @@ Read Next
 - [Mercom India: Kanpur plywood factory's rooftop solar plant](https://mercomindia.com/kanpur-plywood-factory-hopes-to-save-big-on-power-bills-with-rooftop-solar)
 - [Mercom India: Haryana regulator rejects plea to raise the net-metering limit](https://www.mercomindia.com/haryana-regulator-rejects-plea-to-raise-net-metering-limit-for-solar-project)
 - [SolarQuarter, 9 Jul 2025: Uttarakhand regulator keeps the 1 MW net-metering limit](https://solarquarter.com/2025/07/09/uttarakhand-regulator-denies-request-to-exceed-1-mw-rooftop-solar-net-metering-limit/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

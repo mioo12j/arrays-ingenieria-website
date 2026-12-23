@@ -12,6 +12,8 @@ Where We Work
 
 One city region, three sets of rules: Delhi's own, Haryana's for Gurugram and Faridabad, and Uttar Pradesh's for Noida and Ghaziabad.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 Photo: a rooftop plant by our team
 
 ## Solar in Delhi NCR Today
@@ -39,6 +41,8 @@ Supplier: **BRPL, BYPL, Tata Power-DDL, NDMC**
 Regulator: **DERC**
 
 Energy agency: **EE&REM Centre**
+
+Our team: **All ex-army**
 
 ### Is Your Site Ready?
 
@@ -109,11 +113,24 @@ Diesel sets face restrictions on bad-air days. Solar eases the daytime bill, but
 
 Neighbours build upwards. We look at what may come up next door, not only at what stands there today.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## An Office Block in Delhi
 
-It buys 50,000 units a month at Rs 10.00 and works 22 days a month. It has 1,500 square metres of free flat roof and a 400 kW sanctioned load. We used Rs 52,000 per kWp for a smaller plant.
+It buys 50,000 units a month at Rs 10.00 and works 22 days a month. It has 1,500 square metres of free flat roof and a 400 kW sanctioned load.
 
 ### With a Net Meter
 
@@ -127,11 +144,11 @@ Limited by the space available
 
 Yearly output: **2.1 lakh units**
 
-Cost before GST: **Rs 90 to 94 lakh**
+Cost before GST: **Rs 45 lakh**
 
 Saving in year one: **Rs 21 lakh**
 
-Simple payback: **About 4.5 years**
+Simple payback: **About 2 years**
 
 ### Behind the Meter
 
@@ -145,15 +162,19 @@ Limited by the space available
 
 Yearly output: **2.1 lakh units**
 
-Cost before GST: **Rs 78 lakh**
+Cost before GST: **Rs 45 lakh**
 
 Saving in year one: **Rs 15 lakh**
 
-Simple payback: **About 5.5 yearsWhat this shows.** High commercial tariffs make a small roof pay fast. The roof fills up long before the load does, so ask about virtual net metering for the rest.
+Simple payback: **About 3 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** High commercial tariffs make a small roof pay fast. The roof fills up long before the load does, so ask about virtual net metering for the rest.
 
 How we worked it out
 
-The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=delhi-ncr)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -216,7 +237,5 @@ Read Next
 - [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.

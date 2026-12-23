@@ -12,6 +12,8 @@ Industries · Food and Farming
 
 Fans, pumps, chillers and incubators. On a farm the first question is usually which scheme or connection to use, not which panel.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Farm
 
 Sheds need the most ventilation when the sun is strongest. Heat stress is a growing cost for livestock and poultry keepers, and fan load and solar output rise together.
@@ -29,6 +31,8 @@ Best place: **Open land beside the sheds**
 Watch for: **Ammonia, light sheds, low voltage**
 
 Our record: **19 plants at Assam tea estates**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Structures are raised above grazing height and above the known flood level.
 
 Exhaust fans throw both at anything downwind. The array goes on the other side.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Broiler Farm with a Small Hatchery
@@ -82,11 +99,11 @@ Limited by the sanctioned load
 
 Yearly output: **63,000 units**
 
-Cost before GST: **Rs 30 to 32 lakh**
+Cost before GST: **Rs 15 lakh**
 
 Saving in year one: **Rs 4.7 lakh**
 
-Simple payback: **About 7 years**
+Simple payback: **About 3.5 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **18,000 units**
 
-Cost before GST: **Rs 7.3 lakh**
+Cost before GST: **Rs 4.2 lakh**
 
 Saving in year one: **Rs 1.3 lakh**
 
-Simple payback: **About 6 yearsWhat this shows.** Without a net meter, only a small plant makes sense, because the load is small at any one moment. With one, solar can cover about two thirds of the year's units.
+Simple payback: **About 3.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Without a net meter, only a small plant makes sense, because the load is small at any one moment. With one, solar can cover about two thirds of the year's units.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=farms-agriculture)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -199,7 +220,5 @@ Read Next
 - [Agriculture Infrastructure Fund: eligible projects](https://agriinfra.dac.gov.in/Home/EligibleProjects)
 - [Mercom India: Hydroponics farm saves Rs 3 lakh a year](https://www.mercomindia.com/harbar-farmcult-solarized-hydroponics-farm-saves-electricity-bills)
 - [GIZ: solar milk chilling case study (PDF)](https://www.giz.de/sites/default/files/media/pkb-document/2026-02/giz2023-en-case-study.pdf)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

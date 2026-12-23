@@ -12,6 +12,8 @@ Where We Work
 
 Strong sun, heavy snow, and since September 2026 a tariff that is lowest while the sun shines. The sums are different here, so we show them.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 Photo: Towkok Tea Estate, Assam
 
 ## Solar in Jammu, Kashmir and Ladakh Today
@@ -38,6 +40,8 @@ Regulator: **JERC (J&K and Ladakh)**
 
 Energy agency: **JAKEDA, LREDA, KREDA**
 
+Our team: **All ex-army**
+
 ### Is Your Site Ready?
 
 Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
@@ -48,7 +52,7 @@ Our Work
 
 ## How We Would Serve You in Jammu, Kashmir and Ladakh
 
-We have not built in these two territories yet. We are led by ex-servicemen, and our nearest work is in the Uttarakhand foothills and across Assam.
+We have not built in these two territories yet. Our entire team is ex-army, and our nearest work is in the Uttarakhand foothills and across Assam.
 
 We would visit before we quote. Equipment is chosen for the height and the cold, the roof is checked for snow, and work is planned for the months when the roads are open.
 
@@ -104,6 +108,19 @@ Winter in the Valley is grey, winter in Ladakh is clear. The same panel gives mo
 
 A grid-tied plant stops when the grid does. Where winter cuts are long, we price a battery or a generator link from the start.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Hotel in Srinagar
@@ -122,11 +139,11 @@ Limited by the sanctioned load
 
 Yearly output: **2.1 lakh units**
 
-Cost before GST: **Rs 1 to 1.1 crore**
+Cost before GST: **Rs 45 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
-Simple payback: **About 11 years**
+Simple payback: **About 4.5 years**
 
 ### Behind the Meter
 
@@ -140,15 +157,19 @@ Limited by the daytime load
 
 Yearly output: **76,000 units**
 
-Cost before GST: **Rs 32 lakh**
+Cost before GST: **Rs 16 lakh**
 
 Saving in year one: **Rs 3.7 lakh**
 
-Simple payback: **About 10 yearsWhat this shows.** Solar replaces the cheapest units of the day, so payback takes ten to eleven years. It is shorter for a hotel that runs a generator in power cuts, or one that stores solar power for the evening, when a unit costs Rs 7.38.
+Simple payback: **About 4.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Solar replaces the cheapest units of the day, so payback takes about four and a half years, longer than in most of our examples. Hill roads can also raise the price. A hotel that runs a diesel generator in power cuts saves more, because those units cost far more.
 
 How we worked it out
 
-The yield model gives Srinagar 1,680 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,428 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 60,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+The yield model gives Srinagar 1,680 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,428 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=jammu-kashmir-and-ladakh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -170,7 +191,7 @@ Not if they are chosen for it. Good panels are tested for heavy loads, and the f
 
 Is a battery worth it here?
 
-More often than in most states. For business users a unit is 20% cheaper around noon and 20% dearer in the evening, so power stored at noon is worth half as much again at seven.
+More often than in most states. For business users a unit is 20% cheaper around noon and 20% dearer in the evening, so power stored at noon is worth half as much again at seven. A battery still has to earn its own cost, so we price the plant with and without one.
 
 Can you work in Ladakh?
 
@@ -214,7 +235,5 @@ Read Next
 - [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.

@@ -12,6 +12,8 @@ Industries · Public and Institutions
 
 Long roofs, spare land and loads that run day and night. The engineering is ordinary. The permissions are not.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Transport Hubs Are Building Solar
 
 Airports have led the way. By July 2026, 106 Indian airports ran wholly on renewable power, and the Airports Authority had 57.5 MW of its own solar at 64 of them. Indian Railways had about 1,161 MW of solar by June 2026.
@@ -29,6 +31,8 @@ Best place: **Buffer land, sheds, terminal roofs**
 Watch for: **Glare, height, 25 kV lines, salt**
 
 Our record: **Noida International Airport, 14.36 MW**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Fuel lines, signalling and data cables run everywhere. We scan and dig trial pit
 
 Near a runway an array must not become a nesting site. Mesh and regular checks are part of the plan.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Railway Workshop on Two Shifts
@@ -82,11 +99,11 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.6 lakh units**
 
-Cost before GST: **Rs 5.6 to 5.9 crore**
+Cost before GST: **Rs 3 crore**
 
 Saving in year one: **Rs 1 crore**
 
-Simple payback: **About 6 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **12.4 lakh units**
 
-Cost before GST: **Rs 5.5 to 5.8 crore**
+Cost before GST: **Rs 3 crore**
 
 Saving in year one: **Rs 85 lakh**
 
-Simple payback: **About 7.5 yearsWhat this shows.** Both routes give about 1 MWp. A public owner needs approved cells either way, so the net meter wins: the weekly off is credited instead of lost.
+Simple payback: **About 3.5 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Both routes give about 1 MWp. A public owner needs approved cells either way, so the net meter wins: the weekly off is credited instead of lost.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. The extra cost applies to both plants here, because a public owner needs listed cells either way. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=airports-railways-ports)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -196,7 +217,5 @@ Read Next
 - [Airports Authority of India: circular on height clearance (PDF)](https://portal.mcgm.gov.in/irj/go/km/docs/documents/EODB/BuildingCircular/AAI/2017%20AAI%20ATMC%20Circular_No._6_of_2017.pdf)
 - [PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions](https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/)
 - [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

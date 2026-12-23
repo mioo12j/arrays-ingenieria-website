@@ -6,6 +6,11 @@ Arrays Ingenieria does installation & commissioning (I&C), EPC and civil
 works on a CAPEX basis; it does not manufacture modules or inverters and does
 not offer OPEX/RESCO financing.
 """
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import solar_data as SD  # noqa: E402  the price per watt
 
 # ------------------------------------------------------------ projects ----
 # file: page name; photos: [(src, alt)]; docs: [(src, caption)];
@@ -171,7 +176,7 @@ PROJECTS = [
             "Tata Power Renewable Energy Ltd. (TPREL) issued Arrays Ingenieria an outline agreement on 17 February 2025 for the "
             "construction of pile foundation work at the 300 MW SECI project.",
             "Pile foundations carry the module mounting structures of a ground-mount plant, so their depth, alignment and "
-            "levels decide how the rest of the plant goes up. Arrays Ingenieria's veteran-led site teams run piling to the EPC's "
+            "levels decide how the rest of the plant goes up. Arrays Ingenieria's ex-army site teams run piling to the EPC's "
             "specifications and schedule.",
         ],
         scope=["Construction of pile foundations for the module mounting structures", "Work to Tata Power specifications and schedule"],
@@ -290,7 +295,7 @@ PROJECTS = [
             "SolarGridX Ventures Pvt. Ltd., which trades as Sustvest, appointed Arrays Ingenieria as contractor by a purchase order "
             "dated 25 March 2026, for the supply of components and the installation and commissioning of the project.",
             "It is a clear example of the company's installation & commissioning (I&C) work for solar developers: the developer "
-            "finances and owns the project, and Arrays Ingenieria's veteran-led crews build and commission it.",
+            "finances and owns the project, and Arrays Ingenieria's ex-army team builds and commissions it.",
         ],
         scope=["Supply of components (as per the contract annexure)", "Installation", "Commissioning"],
         photos=[("assets/photos/arrays-ingenieria-assam-1711kwp-on-grid-rooftop-solar.jpg", "1711.66 kWp on-grid solar PV project in Assam by Arrays Ingenieria")],
@@ -303,7 +308,7 @@ PROJECTS = [
 # ----------------------------------------------------------------- FAQ ----
 FAQ = [
     ("What does Arrays Ingenieria do?",
-     "Arrays Ingenieria is a veteran-led solar contractor. We do three things: installation & commissioning (I&C) of solar plants, "
+     "Arrays Ingenieria is a solar contractor with an all ex-army team. We do three things: installation & commissioning (I&C) of solar plants, "
      "complete EPC (engineering, procurement and construction), and all the civil works a plant needs, from pile foundations to "
      "boundary walls and fencing. We work on the CAPEX model, so the plant belongs to our client."),
     ("Do you manufacture solar panels or inverters?",
@@ -349,7 +354,7 @@ FAQ = [
      "industries page explains how solar fits each one, and says plainly where we have built and where we have not."),
     ("Who runs Arrays Ingenieria?",
      "The company was founded in 2018 by Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC, former Signal Officer-in-Chief of the "
-     "Indian Army, and is run by ex-servicemen who bring military discipline, safety and timeliness to every site."),
+     "Indian Army. The entire team is ex-army, and brings military discipline, safety and timeliness to every site."),
     ("Which certifications do you hold?",
      "We are ISO 9001:2015 (quality), ISO 14001:2015 (environment) and ISO 45001:2018 (occupational health & safety) certified, and "
      "a registered MSME (Udyam UDYAM-DL-03-0023905)."),
@@ -683,7 +688,7 @@ PROJECTS.insert(0, dict(
         "welcomed the Chief Minister with a traditional Assamese gamosa. At the inauguration the Chief Minister said the state "
         "government is working to promote tea-garden tourism and to connect tea gardens with solar power, so that they become more "
         "self-reliant in energy.",
-        "The plant was built by the Arrays Ingenieria team, including the ex-servicemen Shri Birendra and Shri Dinesh, with the "
+        "The plant was built by the ex-army team of Arrays Ingenieria, including Shri Birendra and Shri Dinesh, with the "
         "guidance of Shri Kundal Kant Singh, Abhinanda Basu, Shri Santosh Singh and Baliram of TPREL, and Shri Hardik (CEO) and "
         "Shri Devyansh of Sustvest.",
         "The inauguration was announced by the Chief Minister's Office on X and Facebook, posted by MLAs Kaushik Rai and Rajdeep Goala, and reported "
@@ -850,7 +855,7 @@ INSIGHTS = [
             "use, and are they ALMM-listed where required? <strong>7.</strong> Who handles net-metering and DISCOM approvals? "
             "<strong>8.</strong> How will the plant be tested and commissioned, and what documents do I receive at handover? "
             "<strong>9.</strong> What does O&amp;M support look like after handover? <strong>10.</strong> How will you keep the site safe?",
-            "We are happy to answer every one of them. Arrays Ingenieria is an <a href=\"ex-servicemen-led-msme.html\">ex-servicemen-led MSME</a>, "
+            "We are happy to answer every one of them. Arrays Ingenieria is an MSME with an <a href=\"ex-servicemen-led-msme.html\">all ex-army team</a>, "
             "ISO 9001, 14001 and 45001 certified, with work for Tata Power, Jay Shree Tea, Goodricke, Sustvest and Super Smelters documented "
             "on our <a href=\"clients.html\">clients page</a> and in our <a href=\"achievements.html\">certificates</a>.",
          ],
@@ -941,9 +946,16 @@ INSIGHTS = [
 # 2026 additions: recent projects, policy changes and "who are you" questions
 # people (and AI assistants) ask about the company.
 FAQ[1:1] = [
-    ("Is Arrays Ingenieria (Ingenieria) an ex-servicemen-led company?",
-     "Yes. Arrays Ingenieria Pvt. Ltd., known as Ingenieria, is an ex-servicemen-led MSME founded in 2018 by Lt. Gen. Ashish Ranjan "
-     "Prasad (Retd), its Chief Executive Officer. Veterans lead its project teams under the motto \"Olive Green to Go Green\"."),
+    ("Is the whole Arrays Ingenieria team ex-army?",
+     "Yes. Our entire team is ex-army. Arrays Ingenieria Pvt. Ltd., known as Ingenieria, is an ex-servicemen-led MSME founded in 2018 by "
+     "Lt. Gen. Ashish Ranjan Prasad (Retd), its Chief Executive Officer. Our motto is \"Olive Green to Go Green\"."),
+    ("What does an ex-army team change on a solar site?",
+     "You deal with one named site lead, who has direct access to our leadership. Work follows a written programme and a site safety plan "
+     "under our ISO 45001 system. Foundations, structure, cables and earthing are inspected as they go up, and the plant is tested before "
+     "it is switched on."),
+    ("How much does a solar plant cost?",
+     f"Our estimate is {SD.PRICE} before GST. That is {SD.inr(100 * SD.COST_PER_KW)} for 100 kWp and {SD.inr(1000 * SD.COST_PER_KW)} for 1 MWp. The final price "
+     "depends on rooftop or ground mount, location, distance and your site, so we survey first and then quote in writing."),
     ("Did Arrays Ingenieria build the Koomber Tea Estate solar plant inaugurated by the Chief Minister of Assam?",
      "Yes. Arrays Ingenieria was the installation partner for the 595 kWp ground-mounted, on-grid solar plant at Koomber Tea Estate, "
      "Cachar, inaugurated by Chief Minister Dr Himanta Biswa Sarma on 1 October 2026. It is part of the 3.11 MW Goodricke Tea Estates "
@@ -997,8 +1009,8 @@ GLOSSARY += [
                        "1,680 kWh in Srinagar."),
     ("Time-of-day (ToD) tariff", "A tariff that changes with the hour: usually lower in solar hours and higher in the evening peak."),
     ("Virtual net metering", "The output of one plant is shared as bill credits among several consumers, such as the flats of a housing society."),
-    ("Ex-servicemen-led MSME", "A micro, small or medium enterprise run by former members of the armed forces. Arrays Ingenieria is one, "
-                               "founded by Lt. Gen. A.R. Prasad (Retd)."),
+    ("Ex-servicemen-led MSME", "A micro, small or medium enterprise run by former members of the armed forces. Arrays Ingenieria is one: "
+                               "it was founded by Lt. Gen. A.R. Prasad (Retd) and its entire team is ex-army."),
     ("Panchamrit", "The five climate commitments India announced at COP26 in 2021, including 500 GW of non-fossil capacity by 2030 and net "
                    "zero by 2070."),
     ("Puja (commissioning ceremony)", "A traditional prayer held at a new plant, as at the inverters of the "
@@ -1345,7 +1357,7 @@ _p["body"] = ["Tata Power Renewable Energy Ltd. (TPREL) issued Arrays Ingenieria
               "on 112-module interior and exterior trackers, installing string combiner boxes, terminating the main DC cables, and "
               "trenching and laying the cable routes.",
               "Pile foundations carry the module mounting structures of a ground-mount plant, so their depth, alignment and levels "
-              "decide how the rest of the plant goes up. Arrays Ingenieria's veteran-led site teams work to the EPC's specifications and schedule."]
+              "decide how the rest of the plant goes up. Arrays Ingenieria's ex-army site teams work to the EPC's specifications and schedule."]
 
 # ------------------------------------------------ case-study detail ----
 # Timelines (month of each order), on-site challenges and the I&C scope, for the solar case studies.
@@ -1453,7 +1465,7 @@ _project("project-seci-300mw-koppal-pile-foundation.html").update(
             ("Jul 2025", "Further piling", "Pile foundations, 300 mm diameter and 1.7 m deep, with extra items.")],
     detail=[("Scale", "Utility-scale piling means thousands of piles set to tight tolerances of position, depth and level, every day, for weeks."),
             ("Trackers", "Tracker structures demand accurate piles: a misaligned pile stops a tracker row from moving freely."),
-            ("From civil to electrical", "Moving from piling to DC installation on the same project shows how one veteran-led team can cover several trades on a large site.")])
+            ("From civil to electrical", "Moving from piling to DC installation on the same project shows how one ex-army team can cover several trades on a large site.")])
 
 _project("project-yiapl-14-36mw-solar-civil-fencing.html").update(
     phases=[("Mar 2025", "Pile foundations", "Construction of pile foundations, 300 mm diameter, 1.8 m, 2 m and 2.3 m deep."),

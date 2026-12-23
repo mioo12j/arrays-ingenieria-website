@@ -1,6 +1,6 @@
 ---
-title: About Arrays Ingenieria | Veteran-Led Solar EPC, India
-description: Founded in 2018 by ex-servicemen and led by Lt. Gen. A.R. Prasad (Retd), Arrays Ingenieria is an ISO 9001/14001/45001-certified solar EPC company.
+title: About Arrays Ingenieria | Ex-Army Solar EPC Team, India
+description: Founded in 2018 by Lt. Gen. A.R. Prasad (Retd) and run by an all ex-army team, Arrays Ingenieria is an ISO 9001, 14001 and 45001 solar EPC company.
 url: https://arraysingenieria.com/about/
 last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
@@ -10,7 +10,7 @@ About Us
 
 # Engineering a Greener Nation
 
-Veteran-led. ISO-certified. Pan-India. The story of how military precision is powering India's clean-energy transition.
+All ex-army. ISO-certified. Pan-India. The story of how military precision is powering India's clean-energy transition.
 
 Trusted by India's leading EPC majors, developers and plant owners
 
@@ -18,7 +18,7 @@ Who We Are
 
 ## Where Engineering Meets Resilience
 
-**Ingenieria (Arrays Ingenieria Pvt. Ltd.)** is a renewable-energy EPC company founded in 2018 and run entirely by former military personnel. The name "Ingeniería" means engineering in Spanish, a fitting symbol of our commitment to precision, innovation and discipline in everything we build.
+**Ingenieria (Arrays Ingenieria Pvt. Ltd.)** is a renewable-energy EPC company founded in 2018, and our entire team is ex-army. The name "Ingeniería" means engineering in Spanish, a fitting symbol of our commitment to precision, innovation and discipline in everything we build.
 
 We design, engineer and deliver **ground-mount and rooftop solar power plants** across India, along with pile foundations, civil works, chain-link fencing, grid commissioning and long-term operations & maintenance. From a single rooftop to a 300 MW utility-scale solar park, we approach every project with the same steadfast focus on excellence, safety and sustainability.
 
@@ -87,6 +87,19 @@ Triple-ISO systems and a zero-compromise safety culture.
 
 Every project is an investment in a cleaner, greener future.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Lt. Gen. A.R. Prasad (Retd)
 
 Our Leadership
@@ -101,7 +114,7 @@ Ingenieria is led by a decorated military visionary and staffed entirely by form
 
 Under his leadership, Ingenieria blends the precision of engineering with the resilience and foresight honed through decades of military service, driving projects that range from ground-mount solar farms to innovative rooftop systems, each designed to harness the power of the sun while minimising environmental impact.
 
-Ex-Servicemen Led Triple ISO Certified Since 2018 Pan-India
+All Ex-Army Team Triple ISO Certified Since 2018 Pan-India
 
 [See Our Recognition & Media](https://arraysingenieria.com/recognition/)
 
@@ -115,7 +128,7 @@ Project Reach
 
 100 %
 
-Ex-Servicemen Led
+Ex-Army Team
 
 3 ×ISO
 

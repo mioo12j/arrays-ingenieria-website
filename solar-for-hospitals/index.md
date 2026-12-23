@@ -12,6 +12,8 @@ Industries · Public and Institutions
 
 A hospital never closes, so it uses every unit its roof makes. What solar must never be asked to do is keep a theatre running in a power cut.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Hospital
 
 Air handling, chillers, imaging and laboratories draw power all day, every day. Hospitals used about 9% of India's commercial electricity in 2019-20, by a survey of the National Centre for Disease Control. The same survey found solar on site at only 17% of private hospitals and 11% of public ones.
@@ -29,6 +31,8 @@ Best place: **RCC roof, car park, hostel blocks**
 Watch for: **Oxygen, air intakes, theatre lists**
 
 Our record: **Closest: rooftops on occupied offices**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Refuge areas, stair heads and any helipad approach stay clear of modules and cab
 
 Exhaust stacks, chillers and tanks come first. The hostel, the nursing college or the car park often has the better space.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Private Hospital
@@ -82,11 +99,11 @@ Limited by the space available
 
 Yearly output: **2.8 lakh units**
 
-Cost before GST: **Rs 1.3 to 1.4 crore**
+Cost before GST: **Rs 66 lakh**
 
 Saving in year one: **Rs 23 lakh**
 
-Simple payback: **About 6 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **2.7 lakh units**
 
-Cost before GST: **Rs 1.1 crore**
+Cost before GST: **Rs 64 lakh**
 
 Saving in year one: **Rs 22 lakh**
 
-Simple payback: **About 5.5 yearsWhat this shows.** The two routes come out almost the same size, because a hospital has no idle days to export. The plant without export is cheaper to build and pays back sooner.
+Simple payback: **About 3 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** The two routes come out almost the same size, because a hospital has no idle days to export. The plant without export needs no net meter and pays back just as fast.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=hospitals)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -198,7 +219,5 @@ Read Next
 - [Mercom India: Mumbai hospital saves Rs 13 lakh a year](https://www.mercomindia.com/mumbai-hospital-saves-%E2%82%B91-3-million-annually-with-rooftop-solar)
 - [Mercom India: Medical college in Belgaum and its 1 MW solar project](https://mercomindia.com/medical-college-in-belgaum-saves-big-on-power-costs-with-1-mw-solar-project)
 - [PV Tech: MNRE presses ahead with the ALMM List-II start date, offers only limited exemptions](https://www.pv-tech.org/india-almm-ii-solar-cells-no-extension-beyond-end-2026/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

@@ -12,6 +12,8 @@ Industries · Heavy Industry
 
 Mills and furnaces buy power round the clock. Solar will not run a furnace on its own, but it takes a steady slice off the daytime bill, on roofs you already own.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why Solar Suits a Steel Plant
 
 Power is one of the biggest costs in a re-rolling mill or foundry. One Gujarat TMT maker puts energy at nearly a fifth of its cost base. Induction foundries use 700 to 2,000 units for every tonne of finished casting.
@@ -29,6 +31,8 @@ Best place: **Long sheet roofs, spare land**
 Watch for: **Metal dust, hot bays, harmonics**
 
 Our record: **Super Smelters and SRMB Steel**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ Induction and arc furnaces create harmonics and sudden swings. We measure at the
 
 If the mill runs its own turbine or generators, a controller holds solar back so that they never drop below their minimum load.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Re-rolling Mill on Three Shifts
@@ -82,11 +99,11 @@ Limited by the state's net-metering cap
 
 Yearly output: **12.6 lakh units**
 
-Cost before GST: **Rs 5.6 to 5.9 crore**
+Cost before GST: **Rs 3 crore**
 
 Saving in year one: **Rs 88 lakh**
 
-Simple payback: **About 7 years**
+Simple payback: **About 3.5 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **15.4 lakh units**
 
-Cost before GST: **Rs 5.9 crore**
+Cost before GST: **Rs 3.7 crore**
 
 Saving in year one: **Rs 92 lakh**
 
-Simple payback: **About 7 yearsWhat this shows.** The behind-the-meter plant comes out larger, because the mill's own daytime load is bigger than the cap. To supply much more than a fifth of this mill you would need off-site power or storage: at midday the plant already matches the load.
+Simple payback: **About 4 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** The behind-the-meter plant comes out larger, because the mill's own daytime load is bigger than the cap. To supply much more than a fifth of this mill you would need off-site power or storage: at midday the plant already matches the load.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=steel-plants)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -208,7 +229,5 @@ Read Next
 - [EQ: Revised gazette notification on RCO, 27 September 2025](https://www.eqmagpro.com/revised-gazette-notification-on-rco-under-the-energy-conservation-act-2001-notified-on-27th-september-2025-eq/)
 - [pv magazine India: Shyam Sel and Power commissions 8.90 MWp at Jamuria](https://www.pv-magazine-india.com/press-releases/shyam-sel-and-power-limited-commissions-8-90-mwp-captive-solar-power-project-at-jamuria/)
 - [pv magazine India, 14 Jul 2026: Mangalam Worldwide commissions 10.4 MW for steel making](https://www.pv-magazine-india.com/2026/07/14/mangalam-worldwide-commissions-10-4-mw-solar-project-to-power-steel-manufacturing/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

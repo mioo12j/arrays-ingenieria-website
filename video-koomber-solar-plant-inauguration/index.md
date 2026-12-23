@@ -2,7 +2,7 @@
 title: Video: Koomber 595 kWp Solar Plant Inauguration, Assam
 description: Video of the inauguration ceremony at the 595 kWp ground-mounted solar plant at Koomber Tea Estate, Assam, installed by Arrays Ingenieria, 1 Oct 2026.
 url: https://arraysingenieria.com/video-koomber-solar-plant-inauguration/
-last_updated: 2026-10-13
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -10,7 +10,7 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 
 1 Oct 2026 · Koomber Tea Estate, Cachar, Assam
 
-The inauguration ceremony at the Koomber Tea Estate 595 kWp solar plant, 1 October 2026, Arrays Ingenieria installation partner. On 1 October 2026 the Chief Minister of Assam, Dr Himanta Biswa Sarma, inaugurated the 595 kWp ground-mounted, on-grid solar power plant at Koomber Tea Estate in Cachar, Assam. Part of the 3.11 MW Goodricke Tea Estates Solar Programme developed by Tata Power Renewable Energy and Sustvest. Arrays Ingenieria (Ingenieria) is an ex-servicemen-led solar EPC and installation MSME.
+The inauguration ceremony at the Koomber Tea Estate 595 kWp solar plant, 1 October 2026, Arrays Ingenieria installation partner. On 1 October 2026 the Chief Minister of Assam, Dr Himanta Biswa Sarma, inaugurated the 595 kWp ground-mounted, on-grid solar power plant at Koomber Tea Estate in Cachar, Assam. Part of the 3.11 MW Goodricke Tea Estates Solar Programme developed by Tata Power Renewable Energy and Sustvest. Arrays Ingenieria (Ingenieria) is a solar EPC and installation MSME with an all ex-army team.
 
 Filmed at the plant on 1 October 2026. Length: 12 seconds, no sound needed.
 

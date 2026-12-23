@@ -12,6 +12,8 @@ Industries · Buildings and Business
 
 A warehouse has the biggest roof and one of the smallest bills. The real job is finding a use for the power.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## Why a Warehouse Needs a Different Plan
 
 A dry warehouse uses little power. In our example the roof has room for over 1,600 kWp, but the meter justifies only 100. Most quotations start from the roof and get this wrong.
@@ -29,6 +31,8 @@ Best place: **The roof, almost without limit**
 Watch for: **Leases, roof warranty, sprinklers**
 
 Our record: **Tata Croma, Gurugram, 500 kWp**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ If electric trucks are coming, leave room in the transformer and panel now. It c
 
 Cranes and deliveries are planned around your dispatch hours.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Single-tenant Dry Warehouse
@@ -82,11 +99,11 @@ Limited by the sanctioned load
 
 Yearly output: **1.3 lakh units**
 
-Cost before GST: **Rs 60 to 63 lakh**
+Cost before GST: **Rs 30 lakh**
 
 Saving in year one: **Rs 11 lakh**
 
-Simple payback: **About 6 years**
+Simple payback: **About 2.5 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the daytime load
 
 Yearly output: **53,000 units**
 
-Cost before GST: **Rs 22 lakh**
+Cost before GST: **Rs 13 lakh**
 
 Saving in year one: **Rs 4.7 lakh**
 
-Simple payback: **About 5 yearsWhat this shows.** The meter, not the roof, limits this plant. Add forklift and van charging and the numbers change quickly, so we size for the fleet you expect in three years.
+Simple payback: **About 3 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** The meter, not the roof, limits this plant. Add forklift and van charging and the numbers change quickly, so we size for the fleet you expect in three years.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=warehouses-logistics)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -194,7 +215,5 @@ Read Next
 - [Energetica India: solar on logistics parks (Amazon, LOGOS, Horizon)](https://www.energetica-india.net/articles/why-integrated-logistics-will-power-indias-next-solar-growth-phase)
 - [CEEW: virtual and group net metering explained](https://ceew.in/gfc/quick-reads/explains/virtual-net-metering-group-net-metering)
 - [Secured Engineers: solar roof load calculator (weight per square metre by roof type)](https://www.securedengineers.com/solar-roof-load-calculator/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

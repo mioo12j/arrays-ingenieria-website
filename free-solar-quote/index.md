@@ -10,11 +10,11 @@ Free Solar Quote · Takes about 1 minute
 
 # See What Solar Can Save You
 
-Answer a few quick questions, see an instant savings estimate, and get a free, no-obligation proposal from the ex-servicemen-led team trusted by Tata Power, Goodricke and Jay Shree Tea.
+Answer a few quick questions, see an instant savings estimate, and get a free, no-obligation proposal from the all ex-army team trusted by Tata Power, Goodricke and Jay Shree Tea.
 
 **Inaugurated by the Chief Minister of Assam**595 kWp at Koomber Tea Estate, 1 October 2026
 
-- **Ex-servicemen-led MSME**Military discipline on every site, led by Lt. Gen. A.R. Prasad (Retd).
+- **Our entire team is ex-army**Military discipline on every site, led by Lt. Gen. A.R. Prasad (Retd).
 - **ISO 9001 · 14001 · 45001**Quality, environment and safety systems, certified.
 - **Trusted by industry**Tata Power, Goodricke, Jay Shree Tea, Sustvest, Super Smelters.
 - **19 on-grid plants in Assam's tea gardens**Including Koomber, Orangajuli and Borpatra in 2026.

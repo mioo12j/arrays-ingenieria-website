@@ -39,6 +39,8 @@ GUIDES = {
                                                ["Karnataka", "Gujarat", "Chhattisgarh", "Punjab", "Assam", "Maharashtra"]),
     "india-solar-capacity-2026.html": (["steel-plants", "textile-mills", "warehouses-logistics", "tea-estates", "housing-societies", "developers-utility-scale"],
                                        ["Rajasthan", "Gujarat", "Maharashtra", "Tamil Nadu", "Karnataka", "Andhra Pradesh"]),
+    "solar-plant-cost-india.html": (["msme-factories", "textile-mills", "cold-storage", "warehouses-logistics", "hospitals", "tea-estates"],
+                                    ["Uttar Pradesh", "Maharashtra", "Gujarat", "Tamil Nadu", "Karnataka", "West Bengal", "Haryana", "Assam"]),
     "gst-on-solar-india.html": (["msme-factories", "plastics-rubber", "engineering-electronics", "hotels-resorts", "schools-universities", "temples-trusts"], []),
     "solar-import-duty-india.html": (["developers-utility-scale", "engineering-electronics", "msme-factories"], []),
     "pm-surya-ghar-subsidy.html": (["housing-societies"], ["Uttar Pradesh", "Bihar", "Assam", "Gujarat", "Maharashtra", "Kerala"]),

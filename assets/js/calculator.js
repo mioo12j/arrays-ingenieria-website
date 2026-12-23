@@ -55,23 +55,15 @@
     calcError("");
     const sun = +$("calcSun").value || 4.3;
     const typeEl = $("calcType");
-    const costPer = +typeEl.value || 52000;
     const isRes = typeEl.options[typeEl.selectedIndex].dataset.res === "1";
     const subsidyOn = $("calcSubsidy").checked;
 
-    // subsidy is worked out on the shared model's system size
-    const base = window.SolarModel.estimate({ bill, tariff, sun, costPerKw: costPer });
-    const size = base.size;
-    const cost = base.cost;
-    let subsidy = 0, subsidyNote = "";
-    if (subsidyOn && isRes) {
-      subsidy = Math.min(size, 2) * 30000 + Math.min(Math.max(size - 2, 0), 1) * 18000;
-      subsidy = Math.min(subsidy, 78000);
-    } else if (subsidyOn && !isRes) {
-      subsidyNote = "Govt. subsidy (PM Surya Ghar) applies to residential rooftop only.";
-    }
-    const r = window.SolarModel.estimate({ bill, tariff, sun, costPerKw: costPer, subsidy });
-    const netCost = r.netCost;
+    const r = window.SolarModel.estimate({ bill, tariff, sun });
+    const size = r.size;
+    const cost = r.cost;
+    // The home subsidy for this size. It is shown, never taken off the price: the scheme is paused, and its plants need
+    // Indian-made cells, which our price per watt does not allow for.
+    const subsidy = subsidyOn && isRes ? Math.min(size, 2) * 30000 + Math.min(Math.max(size - 2, 0), 1) * 18000 : 0;
     const annualGen = r.gen1;
     const annualSave = r.save1;
     const monthlySave = r.monthly;
@@ -81,7 +73,7 @@
     const co2 = r.co2;
     const trees = Math.round((annualGen * 0.82) / 21);
 
-    last = { bill, tariff, sun, costPer, isRes, subsidyOn, size, cost, subsidy, netCost,
+    last = { bill, tariff, sun, isRes, subsidyOn, size, cost, subsidy,
              annualGen, annualSave, monthlySave, payback, save25, flows, co2, trees, capped: r.capped,
              type: typeEl.options[typeEl.selectedIndex].text };
 
@@ -97,10 +89,10 @@
     const subEl = $("rSubsidy");
     if (subsidy > 0) {
       subEl.hidden = false;
-      subEl.innerHTML = "🏛️ Govt. subsidy applied: <b>−" + inr(subsidy) + "</b> &nbsp;→&nbsp; Net investment: <b>" + inr(netCost) + "</b><br>" +
+      subEl.innerHTML = "🏛️ PM Surya Ghar subsidy for this size: <b>" + inr(subsidy) + "</b>, not taken off above.<br>" +
         "The government paused new applications on 18 December 2026. We still take entries: <a href=\"" + quoteUrl + "\">leave your details</a>.";
-    } else if (subsidyNote) {
-      subEl.hidden = false; subEl.textContent = subsidyNote;
+    } else if (subsidyOn) {
+      subEl.hidden = false; subEl.textContent = "Govt. subsidy (PM Surya Ghar) applies to residential rooftop only.";
     } else { subEl.hidden = true; }
 
     $("rEco").innerHTML = "🌱 Equivalent to planting <b>" + trees.toLocaleString("en-IN") +
@@ -108,6 +100,7 @@
 
     const note = $("rAssume");
     if (note) note.textContent = (r.capped ? "The smallest practical system is 1 kWp; output beyond your own use is not counted as savings. " : "") + window.SolarModel.assumptions;
+    $("rPrice").textContent = window.SolarModel.priceNote(isRes);
     $("calcResults").hidden = false;
     const q = $("calcQuote");
     if (q) q.href = quoteUrl;
@@ -171,7 +164,7 @@
     const inputs = [
       ["Monthly bill", rs(d.bill)], ["Electricity tariff", "Rs " + d.tariff + " / unit"],
       ["Regional sunlight", d.sun + " kWh/kWp/day"], ["Property type", d.type],
-      ["Govt. subsidy", d.subsidy > 0 ? "Applied (now paused)" : (d.subsidyOn ? "Not applicable" : "Not applied")]
+      ["Govt. subsidy", d.subsidy > 0 ? "Paused, not included" : (d.subsidyOn ? "Not applicable" : "Not included")]
     ];
     let iy = y + 46;
     inputs.forEach(r => {
@@ -184,8 +177,8 @@
     f(C.green); doc.roundedRect(rx, y, halfW, pH, 9, 9, "F");
     font(9.5); t([214, 240, 228]); doc.text("RECOMMENDED SYSTEM", rx + 16, y + 26);
     font(30, "bold"); t(C.white); doc.text(d.size.toFixed(1) + " kWp", rx + 16, y + 60);
-    font(9); t([214, 240, 228]); doc.text("Estimated net investment", rx + 16, y + 84);
-    font(16, "bold"); t(C.white); doc.text(rsShort(d.netCost), rx + 16, y + 103);
+    font(9); t([214, 240, 228]); doc.text("Estimated investment, before GST", rx + 16, y + 84);
+    font(16, "bold"); t(C.white); doc.text(rsShort(d.cost), rx + 16, y + 103);
     font(9); t([214, 240, 228]); doc.text("Saves about " + rs(d.monthlySave) + " every month", rx + 16, y + 122);
     y += pH + 22;
 
@@ -204,8 +197,8 @@
 
     // breakdown table
     font(12, "bold"); t(C.ink); doc.text("Detailed Breakdown", M, y); y += 12;
-    const rows = [["System size", d.size.toFixed(1) + " kWp", 0], ["Gross investment", rs(d.cost), 0]];
-    if (d.subsidy > 0) { rows.push(["Govt. subsidy (PM Surya Ghar)", "- " + rs(d.subsidy), 0], ["Net investment", rs(d.netCost), 1]); }
+    const rows = [["System size", d.size.toFixed(1) + " kWp", 0], ["Investment at Rs " + window.SolarModel.COST_PER_KW / 1000 + " per watt, before GST", rs(d.cost), 0]];
+    if (d.subsidy > 0) rows.push(["PM Surya Ghar subsidy (paused, not included)", rs(d.subsidy), 0]);
     rows.push(["Annual generation", Math.round(d.annualGen).toLocaleString("en-IN") + " kWh", 0],
               ["Monthly savings", rs(d.monthlySave), 0], ["Annual savings", rs(d.annualSave), 0],
               ["Payback period", (d.payback === null ? "over 25 years" : d.payback.toFixed(1) + " years"), 0],
@@ -267,12 +260,12 @@
     // CTA
     f(C.green); doc.roundedRect(M, y, CW, 54, 9, 9, "F");
     t(C.white); font(13, "bold"); doc.text("Ready to go solar?", M + 18, y + 23);
-    font(9.5); t([214, 240, 228]); doc.text("Talk to our veteran-led team for a free site survey & exact quotation.", M + 18, y + 40);
+    font(9.5); t([214, 240, 228]); doc.text("Talk to our ex-army team for a free site survey & exact quotation.", M + 18, y + 40);
     font(10, "bold"); t([253, 224, 71]); doc.text("arraysingenieria@gmail.com", W - M - 18, y + 33, { align: "right" });
     y += 70;
 
     font(7.5, "italic"); t(C.mut);
-    const disc = "Assumptions: " + window.SolarModel.assumptions + " Disclaimer: This is an indicative estimate based on the inputs provided and standard assumptions (generation, tariff, " +
+    const disc = window.SolarModel.priceNote(d.isRes) + " " + window.SolarModel.assumptions + " Disclaimer: This is an indicative estimate based on the inputs provided and standard assumptions (generation, tariff, " +
       "component costs and PM Surya Ghar subsidy slabs). Actual system size, cost, subsidy and savings are subject to a detailed site " +
       "survey, shadow analysis, sanctioned load, net-metering policy and final component selection. This document is not a quotation." +
       (d.subsidy > 0 ? " Note on the subsidy: PM Surya Ghar stopped taking new applications on 18 December 2026. Count on it only if your application was accepted, or once new slots are announced. We still take entries from homes at arraysingenieria.com/free-solar-quote." : "");

@@ -12,6 +12,8 @@ Industries · Buildings and Business
 
 A data centre can use every unit its roof makes and still need thirty times more. The honest plan is on-site solar first, then green power from outside.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 ## What Solar Can and Cannot Do for a Data Centre
 
 In our example a 600 kWp roof supplies about 3% of the site. That is still worth having, because every unit is used and nothing is exported. But no roof will make a data centre green.
@@ -29,6 +31,8 @@ Best place: **Roof and car park; off-site for the rest**
 Watch for: **Live-site work, connection point**
 
 Our record: **300 MW SECI: piling and DC work**
+
+Our team: **All ex-army**
 
 ### What Size Suits You?
 
@@ -64,6 +68,19 @@ If the next hall will cover the car park, the array should not be there.
 
 Small arrays at weak-grid towers replace hours of diesel. Theft-proof fixings matter as much as the modules.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Mid-sized Data Centre
@@ -82,11 +99,11 @@ Limited by the space available
 
 Yearly output: **7.5 lakh units**
 
-Cost before GST: **Rs 3.6 to 3.8 crore**
+Cost before GST: **Rs 1.8 crore**
 
 Saving in year one: **Rs 60 lakh**
 
-Simple payback: **About 6.5 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -100,15 +117,19 @@ Limited by the space available
 
 Yearly output: **7.5 lakh units**
 
-Cost before GST: **Rs 3.1 crore**
+Cost before GST: **Rs 1.8 crore**
 
 Saving in year one: **Rs 59 lakh**
 
-Simple payback: **About 5.5 yearsWhat this shows.** Skip the net meter: nothing will ever be exported. Then put the main effort into the off-site contract.
+Simple payback: **About 3 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Skip the net meter: nothing will ever be exported. Then put the main effort into the off-site contract.
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=data-centres-telecom)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -194,7 +215,5 @@ Read Next
 - [CEEW: renewable power for India's data centres](https://www.ceew.in/node/4851)
 - [Power Industry Report, 8 Nov 2026: the ISTS waiver phase-out, 2025 to 2028](https://power.industry-report.net/2026/11/08/insight-ists-charges-waiver-phase-out-2025-2028-renewables/)
 - [EQ: Revised gazette notification on RCO, 27 September 2025](https://www.eqmagpro.com/revised-gazette-notification-on-rco-under-the-energy-conservation-act-2001-notified-on-27th-september-2025-eq/)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 22 Dec 2026.

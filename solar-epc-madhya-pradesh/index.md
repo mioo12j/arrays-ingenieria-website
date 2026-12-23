@@ -12,13 +12,15 @@ Where We Work
 
 Grid power at about Rs 8 a unit and strong sun make a good case here. The net-metering limit is the part to check.
 
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
 Photo: earthing work at one of our plants
 
 ## Solar in Madhya Pradesh Today
 
 Madhya Pradesh had 7,148 MW of solar on 30 November 2026: 5,497 MW on the ground and 1,453 MW on roofs.
 
-Mercom puts grid power for businesses at about Rs 8 a unit. At that price a plant used fully on site pays back in five to six years by our careful sums.
+Mercom puts grid power for businesses at about Rs 8 a unit. At that price a plant used fully on site pays back in about three years in our example.
 
 The Renewable Energy Policy of 2025 adds ten years without electricity duty.
 
@@ -37,6 +39,8 @@ Supplier: **Three regional DISCOMs: Indore, Bhopal and Jabalpur**
 Regulator: **MPERC**
 
 Energy agency: **MPUVNL**
+
+Our team: **All ex-army**
 
 ### Is Your Site Ready?
 
@@ -104,6 +108,19 @@ Pre-monsoon storms bring a lot of it. Arresters and surge protection belong in t
 
 Rats and squirrels like warm cable trays. Conduits get closed ends.
 
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
 Worked Example
 
 ## A Soya Plant at Dewas
@@ -122,11 +139,11 @@ Limited by the state's net-metering cap
 
 Yearly output: **6.6 lakh units**
 
-Cost before GST: **Rs 2.8 to 3 crore**
+Cost before GST: **Rs 1.5 crore**
 
 Saving in year one: **Rs 53 lakh**
 
-Simple payback: **About 6 years**
+Simple payback: **About 3 years**
 
 ### Behind the Meter
 
@@ -140,15 +157,19 @@ Limited by the daytime load
 
 Yearly output: **5.8 lakh units**
 
-Cost before GST: **Rs 2.1 crore**
+Cost before GST: **Rs 1.3 crore**
 
 Saving in year one: **Rs 46 lakh**
 
-Simple payback: **About 5 yearsWhat this shows.** Running all day and night, this plant uses every solar unit as it is made. A net meter adds little, and leaving it out saves the extra cost of modules with listed cells.
+Simple payback: **About 3 years**
+
+Our estimate is **Rs 30 per watt** before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Running all day and night, this plant uses every solar unit as it is made. A net meter adds little. Without one you may also use modules without listed cells, which usually cost less.
 
 How we worked it out
 
-The yield model gives Indore 1,553 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,320 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+The yield model gives Indore 1,553 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,320 units, because real roofs lose some to angle, dust and heat. The plant costs Rs 30,000 per kWp before GST. We use the same price for both plants, although modules with listed Indian cells, which a net-metered plant and any plant for a public owner need, usually cost more. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=madhya-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -211,7 +232,5 @@ Read Next
 - [Mercom India: Madhya Pradesh offers diverse solar solutions for C&I consumers](https://mercomindia.com/madhya-pradesh-offers-diverse-solar-solutions-for-ci-consumers)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
-- [SolarSquare: commercial and industrial rooftop solar prices, 2026](https://www.solarsquare.in/blog/commercial-and-industrial-rooftop-solar/)
-- [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
 
 For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.

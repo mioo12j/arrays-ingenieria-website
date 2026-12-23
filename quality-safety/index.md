@@ -1,8 +1,8 @@
 ---
 title: Quality, Safety & Environment (ISO) | Arrays Ingenieria
-description: ISO 9001, ISO 14001 and ISO 45001 certified: how Arrays Ingenieria's veteran-led teams build solar plants safely, to quality and with care for the site.
+description: ISO 9001, ISO 14001 and ISO 45001 certified: how Arrays Ingenieria's all ex-army team builds solar plants safely, to quality and with care for the site.
 url: https://arraysingenieria.com/quality-safety/
-last_updated: 2026-10-13
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -10,7 +10,7 @@ Quality, Safety & Environment
 
 # Built Right. Built Safe.
 
-Triple ISO certified and run by ex-servicemen: quality, safety and care for the site are how we work, not paperwork.
+Triple ISO certified, with an all ex-army team: quality, safety and care for the site are how we work, not paperwork.
 
 Certified
 
@@ -64,4 +64,4 @@ Recognised by Clients
 
 Certificates of appreciation from Jay Shree Tea, Super Smelters and Bharat Petroleum.
 
-[See Our Achievements](https://arraysingenieria.com/achievements/)[Our Veteran Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+[See Our Achievements](https://arraysingenieria.com/achievements/)[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)

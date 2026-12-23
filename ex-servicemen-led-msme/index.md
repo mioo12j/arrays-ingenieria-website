@@ -1,20 +1,20 @@
 ---
-title: Ex-Servicemen-Led Solar EPC MSME | Arrays Ingenieria
-description: Arrays Ingenieria is an ex-servicemen-led MSME founded by Lt. Gen. A.R. Prasad (Retd): Olive Green to Go Green, a second innings of national service.
+title: Ex-Servicemen Solar EPC Company in India | Arrays Ingenieria
+description: Our entire team is ex-army. Founded by Lt. Gen. A.R. Prasad (Retd), Arrays Ingenieria builds solar plants with army discipline: Olive Green to Go Green.
 url: https://arraysingenieria.com/ex-servicemen-led-msme/
-last_updated: 2026-11-14
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
-Ex-Servicemen-Led MSME
+Our Ex-Army Team
 
-# From Olive Green to Go Green
+# Our Entire Team Is Ex-Army: Olive Green to Go Green
 
-Arrays Ingenieria is an Udyam-registered MSME founded and led by veterans of the Indian Armed Forces. Building India's solar plants is our second innings of national service.
+Arrays Ingenieria is an Udyam-registered MSME, founded and led by a Lieutenant General and staffed entirely by ex-servicemen. Building India's solar plants is our second innings of national service.
 
 Who We Are
 
-## A veteran-led MSME, building India's solar plants
+## An all ex-army team, building India's solar plants
 
 Arrays Ingenieria was founded in 2018 by **Lieutenant General Ashish Ranjan Prasad (Retd)**, former Signal Officer-in-Chief of the Indian Army, after nearly four decades of military service. He set it up to give fellow veterans a **second innings**: a new mission, respectable work and a way to keep serving the nation.
 
@@ -30,7 +30,7 @@ Founded: **2018**
 
 Founder & CEO: **Lt. Gen. A.R. Prasad (Retd)**
 
-Led by: **Ex-servicemen**
+Our team: **All ex-army**
 
 MSME (Udyam)**UDYAM-DL-03-0023905**
 
@@ -38,7 +38,7 @@ CIN: **U45309DL2018PTC340544**
 
 Certified: **ISO 9001, 14001, 45001**
 
-## Work with veterans
+## Put us on your site
 
 Talk to our team about your next solar project.
 
@@ -52,9 +52,9 @@ On-grid solar plants in Assam's tea gardens
 
 Largest project: SECI, Koppal (piling)
 
-8
+100 %
 
-States where we have built
+Ex-Army Team
 
 3 ×ISO
 
@@ -62,7 +62,7 @@ Quality · Environment · Safety
 
 Military Values
 
-## How Veterans Run a Solar Site
+## How an Ex-Army Team Runs a Solar Site
 
 The habits of service life, applied to every plant we build.
 
@@ -173,9 +173,33 @@ Our founder on national TV
 - [TVAaj Tak](https://arraysingenieria.com/recognition/#national-tv)
 - [TVIndia TV](https://arraysingenieria.com/recognition/#national-tv)
 
+FAQ
+
+## About Our Team
+
+Is the whole Arrays Ingenieria team ex-army?
+
+Yes. Our entire team is ex-army. The company was founded in 2018 and is led by Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army.
+
+What does an ex-army team change on a solar site?
+
+You deal with one named site lead, who has direct access to our leadership. Work follows a written programme and a site safety plan. Every stage is inspected as the work goes up, and the plant is tested before it is switched on.
+
+Do you work for government and public-sector owners?
+
+Yes. We have worked on rooftop plants for government offices in Kolkata, Patna and Agartala, and on piling and DC installation at the 300 MW SECI project in Koppal, Karnataka. Gate passes, permits and method statements are familiar ground for an ex-army team.
+
+Is Arrays Ingenieria a registered MSME?
+
+Yes. Our Udyam registration is UDYAM-DL-03-0023905. We are also certified to ISO 9001, ISO 14001 and ISO 45001.
+
+What does "Olive Green to Go Green" mean?
+
+Olive green is the colour of the Indian Army's uniform. The motto describes our move from military service to building renewable-energy plants: a second innings of national service.
+
 Get Started
 
-## Put a Veteran Team on Your Project
+## Put an Ex-Army Team on Your Project
 
 EPC, installation & commissioning or civil works, anywhere in India.
 
