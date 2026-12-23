@@ -126,7 +126,7 @@ A union with dozens of chilling centres may use group net metering where the sta
 
 Storage rules
 
-A draft of November 2026 would ask for battery storage with rooftop systems above a threshold. Whether an ice bank could count is not stated.
+A draft of November 2026 would ask for battery storage with rooftop systems above a threshold, from April 2028. Whether an ice bank could count is not stated.
 
 Our Work
 

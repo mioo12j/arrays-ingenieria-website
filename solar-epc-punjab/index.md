@@ -199,8 +199,9 @@ Read Next
 ### Nearby states
 
 - [Solar EPC in Haryana](https://arraysingenieria.com/solar-epc-haryana/)
+- [Solar EPC in Himachal Pradesh](https://arraysingenieria.com/solar-epc-himachal-pradesh/)
+- [Solar EPC in Jammu, Kashmir and Ladakh](https://arraysingenieria.com/solar-epc-jammu-kashmir-and-ladakh/)
 - [Solar EPC in Rajasthan](https://arraysingenieria.com/solar-epc-rajasthan/)
-- [Solar EPC in Delhi NCR](https://arraysingenieria.com/solar-epc-delhi-ncr/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### What we do

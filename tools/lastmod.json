@@ -1,10 +1,10 @@
 {
  "about.html": [
-  "a0d493d2dcf5101f",
+  "e11d797d251918a4",
   "2026-12-23"
  ],
  "accelerated-depreciation-solar.html": [
-  "ee0f52e3270f6213",
+  "d9a0eec79f837690",
   "2026-12-23"
  ],
  "achievements.html": [
@@ -12,15 +12,15 @@
   "2026-11-14"
  ],
  "almm-list-ii-solar-cells.html": [
-  "c738f74a86ce8d2e",
+  "03513d7577aa31e3",
   "2026-12-23"
  ],
  "battery-storage-with-solar.html": [
-  "8553debc51d4851b",
+  "b973a30b74417b07",
   "2026-12-23"
  ],
  "capex-solar-epc.html": [
-  "664b2cc7f75aab41",
+  "ba9ce270692110d2",
   "2026-12-23"
  ],
  "capex-vs-opex-solar.html": [
@@ -44,7 +44,7 @@
   "2026-11-14"
  ],
  "faq.html": [
-  "c8846f8fcace7a65",
+  "bbac24ec5d6a6497",
   "2026-12-23"
  ],
  "free-solar-quote.html": [
@@ -56,7 +56,7 @@
   "2026-12-23"
  ],
  "green-energy-open-access.html": [
-  "640dae93dc133003",
+  "47d8320c639c4ea1",
   "2026-12-23"
  ],
  "gst-on-solar-india.html": [
@@ -64,11 +64,11 @@
   "2026-12-23"
  ],
  "how-it-works.html": [
-  "19edf3a5e0b05f9c",
+  "c69e53e522ae5a34",
   "2026-12-23"
  ],
  "index.html": [
-  "a9819d96098da62c",
+  "55addfd0c3f0878d",
   "2026-12-23"
  ],
  "india-solar-capacity-2026.html": [
@@ -80,7 +80,7 @@
   "2026-12-22"
  ],
  "insights.html": [
-  "5577258918b1e8d5",
+  "c117995dcd7c83c8",
   "2026-12-23"
  ],
  "leadership.html": [
@@ -92,7 +92,7 @@
   "2026-12-23"
  ],
  "net-metering-india.html": [
-  "bfff64a5c9236522",
+  "f652883d4d10c205",
   "2026-12-23"
  ],
  "pm-kusum-scheme.html": [
@@ -100,7 +100,7 @@
   "2026-12-23"
  ],
  "pm-surya-ghar-subsidy.html": [
-  "6341b95898803014",
+  "d71ed5ad0992fa85",
   "2026-12-23"
  ],
  "privacy-policy.html": [
@@ -192,11 +192,11 @@
   "2026-12-22"
  ],
  "renewable-consumption-obligation-carbon-market.html": [
-  "d4286488c5c093a5",
+  "60e6d40fecbe2cac",
   "2026-12-23"
  ],
  "rooftop-vs-ground-mount-solar.html": [
-  "5a6b03aa968ac914",
+  "d214debd1409c73f",
   "2026-12-23"
  ],
  "service-civil.html": [
@@ -204,15 +204,15 @@
   "2026-12-23"
  ],
  "service-epc.html": [
-  "96d12f293a3c3a64",
+  "2e8f87d64a1fcc27",
   "2026-12-23"
  ],
  "service-ground-mount.html": [
-  "a511daba80377939",
+  "dbeee56added4350",
   "2026-12-23"
  ],
  "service-om.html": [
-  "eda9716a6c7a4ca0",
+  "485b4660d9108db3",
   "2026-12-23"
  ],
  "service-piling.html": [
@@ -220,11 +220,11 @@
   "2026-12-23"
  ],
  "service-rooftop.html": [
-  "e094a64b4a582784",
+  "9713530e5141ceba",
   "2026-12-23"
  ],
  "solar-epc-andhra-pradesh.html": [
-  "d13e889678f882e8",
+  "b4ea5f09de8d612a",
   "2026-12-23"
  ],
  "solar-epc-assam.html": [
@@ -236,19 +236,31 @@
   "2026-12-23"
  ],
  "solar-epc-chhattisgarh.html": [
-  "6b6a2c23d0dc1429",
+  "3dec7d423fe5cc6e",
   "2026-12-23"
  ],
  "solar-epc-delhi-ncr.html": [
   "5dffd73bb50e9939",
   "2026-12-23"
  ],
+ "solar-epc-goa.html": [
+  "ccff3de08abe165e",
+  "2026-12-23"
+ ],
  "solar-epc-gujarat.html": [
-  "28eaa0ebd10fd511",
+  "cadee9683ec0aaa0",
   "2026-12-23"
  ],
  "solar-epc-haryana.html": [
-  "963a364ac426aca3",
+  "d9f09249d2698543",
+  "2026-12-23"
+ ],
+ "solar-epc-himachal-pradesh.html": [
+  "d71aacb6bdb4516e",
+  "2026-12-23"
+ ],
+ "solar-epc-jammu-kashmir-and-ladakh.html": [
+  "4eccdbb7d1c36711",
   "2026-12-23"
  ],
  "solar-epc-jharkhand.html": [
@@ -256,7 +268,7 @@
   "2026-12-23"
  ],
  "solar-epc-karnataka.html": [
-  "1a723007bb9d8044",
+  "3851d4f4d9a7fe89",
   "2026-12-23"
  ],
  "solar-epc-kerala.html": [
@@ -268,7 +280,7 @@
   "2026-12-23"
  ],
  "solar-epc-maharashtra.html": [
-  "fc9762e8dc9cffaf",
+  "6c339b560812a234",
   "2026-12-23"
  ],
  "solar-epc-north-east-india.html": [
@@ -280,7 +292,7 @@
   "2026-12-23"
  ],
  "solar-epc-punjab.html": [
-  "dccdf7a7f67b53c5",
+  "eebf505f166d2982",
   "2026-12-23"
  ],
  "solar-epc-rajasthan.html": [
@@ -288,11 +300,15 @@
   "2026-12-23"
  ],
  "solar-epc-tamil-nadu.html": [
-  "573ec606287e0773",
+  "e1f81f0e345717db",
   "2026-12-23"
  ],
  "solar-epc-telangana.html": [
   "ed90ac980cf2292f",
+  "2026-12-23"
+ ],
+ "solar-epc-union-territories.html": [
+  "4fa6245f3670bed7",
   "2026-12-23"
  ],
  "solar-epc-uttar-pradesh.html": [
@@ -300,7 +316,7 @@
   "2026-12-23"
  ],
  "solar-epc-uttarakhand.html": [
-  "8df6969ba646842f",
+  "4e5ef480c2f7bf51",
   "2026-12-23"
  ],
  "solar-epc-west-bengal.html": [
@@ -312,7 +328,7 @@
   "2026-12-23"
  ],
  "solar-for-assam-tea-estates-guide.html": [
-  "b7cbad227ab52d26",
+  "b89aad019f016c14",
   "2026-12-23"
  ],
  "solar-for-automotive-tyre-plants.html": [
@@ -328,7 +344,7 @@
   "2026-12-23"
  ],
  "solar-for-dairies.html": [
-  "65115865144665db",
+  "3f5adc3e5840395e",
   "2026-12-23"
  ],
  "solar-for-data-centres-telecom.html": [
@@ -340,7 +356,7 @@
   "2026-12-23"
  ],
  "solar-for-engineering-electronics.html": [
-  "7e3d02ecdde7527a",
+  "8f01bca22425bbb8",
   "2026-12-23"
  ],
  "solar-for-farms-agriculture.html": [
@@ -440,11 +456,11 @@
   "2026-12-23"
  ],
  "solar-installation-commissioning.html": [
-  "e44b6942fce4e87c",
+  "e24163f27970951e",
   "2026-12-23"
  ],
  "solar-om-module-cleaning.html": [
-  "f025ce3bed0e69c0",
+  "d3e3886fbe9b3ca0",
   "2026-12-23"
  ],
  "solar-plant-commissioning-checklist.html": [
@@ -452,7 +468,7 @@
   "2026-12-23"
  ],
  "solar-policy-update-december-2026.html": [
-  "9f45751be0ec7580",
+  "5c3017e987e89d76",
   "2026-12-23"
  ],
  "solar-quality-standards-bis-cea.html": [
@@ -460,11 +476,11 @@
   "2026-12-23"
  ],
  "solar-questionnaire.html": [
-  "f4881a3059ff0028",
+  "4426709490f593b9",
   "2026-12-23"
  ],
  "solar-schemes-india.html": [
-  "a46b0822e8b782d3",
+  "dc315777600aeade",
   "2026-12-23"
  ],
  "terms.html": [
@@ -500,7 +516,7 @@
   "2026-10-13"
  ],
  "where-we-work.html": [
-  "c9b022b28a8a60c3",
+  "1bc986454c0c6cbe",
   "2026-12-23"
  ]
 }

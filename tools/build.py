@@ -2942,7 +2942,8 @@ STATES_CHECKED = "2026-12-23"  # when the rules on the state pages were last che
 def state_glance(e):
     """The "At a Glance" box: installed solar, metering limit, yield, wind and who to apply to."""
     row = SD.SOLAR_MW.get(e.get("mw_key", e["name"]))
-    rows = [("Solar installed", SD.mw(row[4])), ("On roofs", SD.mw(row[1]))] if row else [("Solar installed", e["mw_text"])]
+    total = SD.mw(row[4]) if row and row[4] else f"At least {ST.ground_and_roof(e['name'])}" if row else e["mw_text"]
+    rows = [("Solar installed", total)] + ([("On roofs", SD.mw(row[1]))] if row else [])
     rows.append(("Net metering", ST.NM_SHORT[e["name"]]))
     if e["city"]:
         rows.append(("Modelled yield", f'{SD.YIELD[e["city"]]:,} units per kWp ({e["city"]})'))
@@ -2957,7 +2958,7 @@ def state_sun_text(e):
     if city:
         y = SD.YIELD[city]
         return (f"The yield model gives {city} {y:,} units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, {y * 0.85:,.0f} units, "
-                "because real roofs lose some to angle, dust and heat.")
+                "because real roofs lose some to angle, dust and heat." + (" " + e["city_note"] if e.get("city_note") else ""))
     return f'{e["city_note"]} That is about {e["sun"] * 365 * SD.MODEL["PR"]:,.0f} units a year for each kWp.'
 
 
@@ -2973,7 +2974,7 @@ def record_list(record):
 def render_state_page(e):
     img, alt = IMG[e["hero"]]
     name = e["name"]
-    of = 'the <span class="nobr">North-East</span>' if name == "North-East India" else name
+    of = {"North-East India": 'the <span class="nobr">North-East</span>', "Union Territories": "the Union Territories"}.get(name, name)
     quiz = f"/solar-questionnaire/?state={state_page(name)[len('solar-epc-'):-5]}"
     cases = "".join(case_card(next(p for p in PROJECTS if p["file"] == f), i) for i, f in enumerate(e["cases"]))
     if e.get("record"):
@@ -2990,7 +2991,7 @@ def render_state_page(e):
     by_file = {x["file"]: x for x in [IND.TEA] + IND.INDUSTRIES}
     row = SD.SOLAR_MW.get(e.get("mw_key", name))
     sources = list(e["sources"]) + ["mnre_state_oct" if row and row[5] == "oct" else "mnre_state"] + (["yield"] if e["city"] else []) + ["ci_price", "dcr_gap"]
-    near = "".join(f'<li><a href="{state_page(s)}">Solar EPC in {esc("the North-East" if s == "North-East India" else s)}</a></li>' for s in e["near"])
+    near = "".join(f'<li><a href="{state_page(s)}">Solar EPC in {esc(ST.IN_TEXT.get(s, s))}</a></li>' for s in e["near"])
     body = page_hero(img, alt, "Where We Work", e["h1"], e["lead"], [("Where We Work", "where-we-work.html"), (name, None)], ST.PHOTO[e["hero"]]) + f"""
 <section class="section">
   <div class="container detail-grid">
@@ -3059,7 +3060,8 @@ def render_state_page(e):
   </div>
 </section>"""
     title = html.unescape(re.sub(r"<[^>]+>", "", e["h1"]))
-    area = ([{"@type": "State", "name": n} for n in ("Meghalaya", "Tripura", "Manipur", "Mizoram", "Nagaland", "Arunachal Pradesh", "Sikkim")] if name == "North-East India"
+    parts = [n for n, _, p, *_ in ST.ALL_INDIA if p == name]  # a page for several states or territories names each of them
+    area = ([{"@type": "AdministrativeArea", "name": n, "containedInPlace": {"@type": "Country", "name": "India"}} for n in parts] if len(parts) > 1
             else {"@type": "AdministrativeArea" if name == "Delhi NCR" else "State", "name": name, "containedInPlace": {"@type": "Country", "name": "India"}})
     ld = [{"@context": "https://schema.org", "@type": "Service", "name": title, "serviceType": "Solar EPC, installation and commissioning",
            "description": e["desc"], "url": SITE_URL + page_url(state_page(name)), "image": f"{SITE_URL}/{img}", "areaServed": area},
@@ -3073,7 +3075,7 @@ def render_state_grid():
     for i, e in enumerate(x for x in ST.STATES if x.get("record")):
         items = "".join(f'<li>{f"""<a href="{f}">{t}</a>""" if f else t}</li>' for t, f in e["record"][:6])
         out.append(f'<article class="state-card reveal" data-d="{i % 3}"><h3><a href="{state_page(e["name"])}">{esc(e["name"])}</a></h3><ul>{items}</ul>'
-                   f'<a class="st-more" href="{state_page(e["name"])}">Rules and costs in {esc("the North-East" if e["name"] == "North-East India" else e["name"])} {ARROW_SVG}</a></article>')
+                   f'<a class="st-more" href="{state_page(e["name"])}">Rules and costs in {esc(ST.IN_TEXT.get(e["name"], e["name"]))} {ARROW_SVG}</a></article>')
     return '<div class="state-grid">' + "".join(out) + "</div>"
 
 
@@ -3082,16 +3084,14 @@ def render_state_table():
     rows = []
     for name, key, page, discom, regulator, agency in ST.ALL_INDIA:
         row = SD.SOLAR_MW.get(key)
-        total = SD.mw(row[4]).replace(" MW", "") if row and row[4] else "–"
+        total = SD.mw(row[4]).replace(" MW", "") if row and row[4] else SD.mw(row[0] + row[1]).replace(" MW", "") + "+" if row else "–"
         label = f'<a href="{state_page(page)}">{esc(name)}</a>' if page else esc(name)
         rows.append((label, total, discom, regulator, agency))
     table = art_block(("table", "Solar installed, suppliers and regulators, state by state", ["State or territory", "Solar, MW", "Who supplies you", "Regulator", "Energy agency"], rows, "wide num-2"))
-    more = "".join(f'<li><b>{esc(n)}.</b> {t} <a href="{src_list([k])[0][1]}" target="_blank" rel="noopener">Source</a></li>' for n, t, k in ST.ELSEWHERE)
     nov, octo = SD.MNRE_NOV, SD.MNRE_OCT
     return (f'{table}\n    <p class="table-note">Installed solar is from the renewable energy ministry\'s tables for <a href="{nov[1]}" target="_blank" rel="noopener">30 November 2026</a>, or '
-            f'<a href="{octo[1]}" target="_blank" rel="noopener">31 October 2026</a> where that was the latest we could read. A dash means we had no figure. The company that supplies you is named on your electricity bill. '
-            f'For the size limits in each state, see <a href="net-metering-india.html">our net-metering guide</a>.</p>\n'
-            f'    <h3 class="hs">News From Other States</h3><ul class="pub-list">{more}</ul>')
+            f'<a href="{octo[1]}" target="_blank" rel="noopener">31 October 2026</a> where that was the latest we could read. A plus sign means at least: off-grid solar was not in that table. A dash means we had no figure. The company that supplies you is named on your electricity bill. '
+            f'For the size limits in each state, see <a href="net-metering-india.html">our net-metering guide</a>.</p>')
 
 
 def write_generated_pages():

@@ -199,6 +199,7 @@ Read Next
 ### Nearby states
 
 - [Solar EPC in Gujarat](https://arraysingenieria.com/solar-epc-gujarat/)
+- [Solar EPC in Goa](https://arraysingenieria.com/solar-epc-goa/)
 - [Solar EPC in Madhya Pradesh](https://arraysingenieria.com/solar-epc-madhya-pradesh/)
 - [Solar EPC in Telangana](https://arraysingenieria.com/solar-epc-telangana/)
 - [Solar EPC in Karnataka](https://arraysingenieria.com/solar-epc-karnataka/)

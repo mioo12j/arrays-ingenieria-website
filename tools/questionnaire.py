@@ -52,7 +52,8 @@ FAQ = [
      "Because the rules now differ. A net-metered plant can be larger but must stay inside your state's limits and use listed cells. A private plant that exports nothing avoids both, "
      "but it should be no bigger than your daytime load."),
     ("Can I use it for a house?",
-     "It is made for businesses and institutions. For a house, the <a href=\"index.html#calculator\">savings calculator</a> on our home page is quicker."),
+     "It is made for businesses and institutions. For a house, the <a href=\"index.html#calculator\">savings calculator</a> on our home page is quicker. "
+     "PM Surya Ghar has paused new applications, but <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">you can still leave your details with us</a>."),
 ]
 
 # Rules on the sector pages that the result covers in its own words, or that need a figure the questionnaire does not ask for
@@ -104,8 +105,8 @@ def _state(name, page, page_url, sun_text):
         out["nm"] = f"{row[2]}. {row[3]}"
     if name in ST.BORDER:
         out["border"] = 1
-    if page == "North-East India":
-        out["hill"] = 1  # hill transport and small plants cost more: the region's worked example uses Rs 60,000 per kWp
+    if page in ("North-East India", "Jammu, Kashmir and Ladakh"):
+        out["hill"] = 1  # hill transport and small plants cost more: the worked examples on these pages use Rs 60,000 per kWp
     return out
 
 

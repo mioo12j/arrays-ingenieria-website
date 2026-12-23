@@ -44,7 +44,7 @@ Solar policy changes, November and December 2026
 | ALMM List-II for net-metering and open-access plants, with no blanket extension | MNRE memorandum, 16 December 2026 | Plants commissioned after 31 December 2026 | Specify List-II cells, or apply for protection by 15 January 2027 |
 | Private behind-the-meter captive plants confirmed outside ALMM | Same memorandum | Sites that use all their solar themselves | Compare a zero-export design with net metering |
 | PM Surya Ghar: new applications paused | 18 December 2026 | Homes and housing societies | Finish pending installations. Not applied yet? Leave your details with us and keep your papers ready |
-| Revised draft consumer rules: storage with rooftop solar | Draft of 23 November 2026, proposed from 1 April 2027 | Rooftop systems above a threshold | Do not treat it as law; ask for a storage-ready design |
+| Revised draft consumer rules: storage with rooftop solar | Draft of 23 November 2026; the storage part is proposed from 1 April 2028 | Rooftop systems above a threshold | Do not treat it as law; ask for a storage-ready design |
 | PM-KUSUM: last date for financial closure moved | MNRE notification, 25 November 2026 | Components A and C | Close finance by 31 December 2026; complete by 31 March 2027 |
 
 ## Three windows that close on 31 December 2026
@@ -102,7 +102,7 @@ Every state's DISCOMs, regulator and installed capacity are on [solar by state](
 - **Plant almost ready**Aim for a commissioning certificate dated on or before 31 December 2026. Line up the DISCOM inspection now.
 - **Modules on site, plant not finished**Apply for protection on the NISE portal by 15 January 2027. Keep invoices, delivery papers and the metering application together.
 - **At the quotation stage**Ask for two prices: a net-metered plant with List-II cells, and a behind-the-meter plant sized to your daytime load.
-- **Planning for mid-2027**Ask for space, cable routes and an inverter that can take a battery later, so that a storage rule would not mean rebuilding.
+- **Planning for 2027 and later**Ask for space, cable routes and an inverter that can take a battery later, so that a storage rule would not mean rebuilding.
 - **Home or housing society**If you have applied under PM Surya Ghar, finish the installation. If not, [leave your details with us](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar): we still take entries, so that your papers are ready for the next announced slot.
 
 Our [solar questionnaire](https://arraysingenieria.com/solar-questionnaire/) flags which of these rules apply to your sector and state, and gives an indicative plant size.
@@ -123,7 +123,7 @@ In a private behind-the-meter plant used only for your own consumption, yes: MNR
 
 Is battery storage compulsory with rooftop solar now?
 
-No national rule requires it. The revised draft consumer rules of 23 November 2026 propose it above a threshold, from 1 April 2027 if they are finalised. Some states act on their own: Chhattisgarh's regulator has set 20% storage for larger projects.
+No national rule requires it. The revised draft consumer rules of 23 November 2026 propose it above a threshold, from 1 April 2028 if they are finalised. Some states act on their own: Chhattisgarh's regulator has set 20% storage for larger projects.
 
 Did GST or depreciation on solar change in December 2026?
 
@@ -138,6 +138,7 @@ No. GST stays at 5% on solar equipment and a business that owns its plant can st
 - [SolarQuarter, 18 Dec 2026: MNRE pauses new PM Surya Ghar applications](https://solarquarter.com/2026/12/18/mnre-pauses-new-pm-surya-ghar-applications-as-1-crore-household-target-reached/)
 - [SolarQuarter, 24 Nov 2026: Ministry of Power proposes major changes to the electricity consumer rules](https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/)
 - [Energetica India: Power Ministry proposes 20 percent BESS for rooftop solar systems above 10 kW](https://www.energetica-india.net/news/power-ministry-proposes-20-percent-bess-mandate-for-rooftop-solar-systems-above-10-kw)
+- [TaiyangNews: India proposes battery storage for rooftop solar above 10 kW, from April 2028](https://taiyangnews.info/storage/india-proposes-battery-storage-rooftop-solar-above-10-kw)
 - [SolarQuarter, 28 Nov 2026: PM-KUSUM financial closure extended to 31 December 2026](https://solarquarter.com/2026/11/28/mnre-extends-pm-kusum-financial-closure-deadline-to-december-31-2026-sets-final-project-completion-date-for-march-2027/)
 - [Energetica India: BIS certification deadline for solar inverters above 200 kW extended to December 31](https://www.energetica-india.net/news/mnre-extends-bis-certification-deadline-for-above-200-kw-solar-inverters-till-december-31)
 - [Heaven Green Energy: DCR and non-DCR modules, the price gap in 2026](https://www.heavengreenenergy.com/blog/dcr-vs-non-dcr-solar-panels)
@@ -178,6 +179,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.6 min read · Updated 22 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Carbon & Compliance: **RCO, the Carbon Market and CBAM: What Green Power Rules Mean for Indian Industry**Four sets of rules now ask Indian industry about the power it uses. What the Renewable Consumption Obligation, the carbon market, the green steel rating and the EU's CBAM each measure, and where a solar plant helps and where it does not.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/)
+[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Carbon & Compliance: **RCO, the Carbon Market and CBAM: What Green Power Rules Mean for Indian Industry**Four sets of rules now ask Indian industry about the power it uses. What the Renewable Consumption Obligation, the carbon market, the green steel rating and the EU's CBAM each measure, and where a solar plant helps and where it does not.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

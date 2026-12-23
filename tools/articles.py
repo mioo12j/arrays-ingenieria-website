@@ -95,6 +95,8 @@ S = {
     "netmeter_2021": ("Mercom India: Net metering approved for rooftop solar up to 500 kW", "https://www.mercomindia.com/government-approves-net-metering-rooftop-solar"),
     "draft_nov": ("SolarQuarter, 24 Nov 2026: Ministry of Power proposes major changes to the electricity consumer rules", "https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/"),
     "draft_nov_bess": ("Energetica India: Power Ministry proposes 20 percent BESS for rooftop solar systems above 10 kW", "https://www.energetica-india.net/news/power-ministry-proposes-20-percent-bess-mandate-for-rooftop-solar-systems-above-10-kw"),
+    "draft_nov_pdf": ("Ministry of Power: revised draft amendment to the consumer rules, November 2026 (PDF)", "https://www.powermin.gov.in/static/uploads/2026/11/91cbea9d2d77a3f233f8cfce17c3329a.pdf"),
+    "draft_nov_2028": ("TaiyangNews: India proposes battery storage for rooftop solar above 10 kW, from April 2028", "https://taiyangnews.info/storage/india-proposes-battery-storage-rooftop-solar-above-10-kw"),
     "draft_nov_lex": ("Lexology: The revised draft consumer rules, November 2026", "https://www.lexology.com/library/detail.aspx?g=4e57dadf-c0d2-47ff-872d-fb43c0b2ee3a"),
     "draft_rules_2026": ("Mercom India: Government proposes amendments to Electricity (Rights of Consumers) Rules, March 2026", "https://www.mercomindia.com/government-proposes-amendments-to-electricity-consumer-rights-rules"),
     "draft_rules_resi": ("RESI India: Draft Electricity (Rights of Consumers) Amendment Rules, 2026", "https://www.resiindia.org/post/draft-electricity-rights-of-consumers-amendment-rules-2026-enabling-mandated-bess-for-500-kw-so"),
@@ -201,7 +203,7 @@ A(dict(
              [["ALMM List-II for net-metering and open-access plants, with no blanket extension", "MNRE memorandum, 16 December 2026", "Plants commissioned after 31 December 2026", "Specify List-II cells, or apply for protection by 15 January 2027"],
               ["Private behind-the-meter captive plants confirmed outside ALMM", "Same memorandum", "Sites that use all their solar themselves", "Compare a zero-export design with net metering"],
               ["PM Surya Ghar: new applications paused", "18 December 2026", "Homes and housing societies", "Finish pending installations. Not applied yet? <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">Leave your details with us</a> and keep your papers ready"],
-              ["Revised draft consumer rules: storage with rooftop solar", "Draft of 23 November 2026, proposed from 1 April 2027", "Rooftop systems above a threshold", "Do not treat it as law; ask for a storage-ready design"],
+              ["Revised draft consumer rules: storage with rooftop solar", "Draft of 23 November 2026; the storage part is proposed from 1 April 2028", "Rooftop systems above a threshold", "Do not treat it as law; ask for a storage-ready design"],
               ["PM-KUSUM: last date for financial closure moved", "MNRE notification, 25 November 2026", "Components A and C", "Close finance by 31 December 2026; complete by 31 March 2027"]]),
         ]),
         dict(h="Three windows that close on 31 December 2026", blocks=[
@@ -246,7 +248,7 @@ A(dict(
             ("steps", [("Plant almost ready", "Aim for a commissioning certificate dated on or before 31 December 2026. Line up the DISCOM inspection now."),
                        ("Modules on site, plant not finished", "Apply for protection on the NISE portal by 15 January 2027. Keep invoices, delivery papers and the metering application together."),
                        ("At the quotation stage", "Ask for two prices: a net-metered plant with List-II cells, and a behind-the-meter plant sized to your daytime load."),
-                       ("Planning for mid-2027", "Ask for space, cable routes and an inverter that can take a battery later, so that a storage rule would not mean rebuilding."),
+                       ("Planning for 2027 and later", "Ask for space, cable routes and an inverter that can take a battery later, so that a storage rule would not mean rebuilding."),
                        ("Home or housing society", "If you have applied under PM Surya Ghar, finish the installation. If not, <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">leave your details with us</a>: we still take entries, so that your papers are ready for the next announced slot.")]),
             "Our <a href=\"solar-questionnaire.html\">solar questionnaire</a> flags which of these rules apply to your sector and state, and gives an indicative plant size.",
             ("cta", "Want both options priced for your site? Send us your last 12 power bills."),
@@ -257,10 +259,10 @@ A(dict(
          ("Can I still use modules with imported cells after 31 December 2026?",
           "In a private behind-the-meter plant used only for your own consumption, yes: MNRE's memorandum keeps such plants outside the lists. In a net-metered or open-access plant commissioned after that date, no, unless you hold a protection certificate."),
          ("Is battery storage compulsory with rooftop solar now?",
-          "No national rule requires it. The revised draft consumer rules of 23 November 2026 propose it above a threshold, from 1 April 2027 if they are finalised. Some states act on their own: Chhattisgarh's regulator has set 20% storage for larger projects."),
+          "No national rule requires it. The revised draft consumer rules of 23 November 2026 propose it above a threshold, from 1 April 2028 if they are finalised. Some states act on their own: Chhattisgarh's regulator has set 20% storage for larger projects."),
          ("Did GST or depreciation on solar change in December 2026?",
           "No. GST stays at 5% on solar equipment and a business that owns its plant can still claim 40% depreciation on the written-down value.")],
-    sources=src("almm_dec", "almm_dec_pvt", "almm_dec_ktv", "surya_pause", "surya_pause_sq", "draft_nov", "draft_nov_bess", "kusum_fc", "qco_inv2", "dcr_gap", "dcr_gap2", "nm_ka", "nm_gj", "cg_bess", "nm_pb", "assam_aerc", "merc_draft", "mha_border"),
+    sources=src("almm_dec", "almm_dec_pvt", "almm_dec_ktv", "surya_pause", "surya_pause_sq", "draft_nov", "draft_nov_bess", "draft_nov_2028", "kusum_fc", "qco_inv2", "dcr_gap", "dcr_gap2", "nm_ka", "nm_gj", "cg_bess", "nm_pb", "assam_aerc", "merc_draft", "mha_border"),
     related=["almm-list-ii-solar-cells.html", "net-metering-india.html", "renewable-consumption-obligation-carbon-market.html"],
     cases=["project-super-smelters-1980kwp-rooftop-solar.html", "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-apar-industries-jharsuguda-1-2mwp-rooftop-solar.html"],
     services=["capex-solar-epc.html", "service-rooftop.html", "solar-installation-commissioning.html", "solar-schemes-india.html"],
@@ -788,7 +790,7 @@ A(dict(
 
 # ======================================================================== 7
 A(dict(
-    file="net-metering-india.html", short="Net metering in India", tag="Grid & Regulation", date="2026-10-02", updated=RECHECKED,
+    file="net-metering-india.html", short="Net metering in India", tag="Grid & Regulation", date="2026-10-02", updated=REVISED,
     old_ids=["net-metering"],
     title="Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules",
     seo_title="Net Metering in India 2026: Rules | Arrays Ingenieria",
@@ -798,7 +800,7 @@ A(dict(
     takeaways=["Under the Electricity (Rights of Consumers) Rules as amended in 2021, net metering is allowed up to <strong>500 kW or the sanctioned load</strong>, whichever is lower; above that, net billing or gross metering applies",
                "Your <strong>state regulator</strong> sets the detailed rules: settlement period, rate for surplus units, banking and charges",
                "Time-of-day tariffs make daytime solar hours cheaper and evening peaks dearer, which favours self-consumption",
-               "A <strong>revised draft of 23 November 2026</strong> proposes storage for rooftop systems above a threshold (10 kW where the state sets none) and lets states levy net-metering charges; the proposed start is 1 April 2027 and it is not final",
+               "A <strong>revised draft of 23 November 2026</strong> proposes storage for rooftop systems above a threshold (10 kW where the state sets none) and lets states levy net-metering charges. The rules would start on 1 April 2027 and the storage part a year later; none of it is final",
                "Approvals typically run: application, technical feasibility, agreement, installation, inspection, meter, synchronisation"],
     sections=[
         dict(h="Three ways a solar plant can connect", blocks=[
@@ -845,15 +847,15 @@ A(dict(
         ]),
         dict(h="The revised draft of November 2026: what is proposed", blocks=[
             "On <strong>23 November 2026</strong> the Ministry of Power published a revised draft amendment to the consumer rules. It replaces the draft of March "
-            "2026. Comments were invited until 23 December 2026 and the proposed start is <strong>1 April 2027</strong>. Among the proposals reported:",
+            "2026. Comments were invited until 23 December 2026 and the proposed start is <strong>1 April 2027</strong>, with a later date for storage. Among the proposals reported:",
             ("ul", ["Rooftop systems <strong>larger than the sanctioned load</strong> could be allowed.",
-                    "Systems above a threshold would need <strong>storage of at least 20% of the plant's daily generation</strong>, or another proportion the state commission sets. Where a state sets no threshold, it would be <strong>10 kW</strong>.",
+                    "From <strong>1 April 2028</strong>, systems above a threshold would need <strong>storage of at least 20% of the plant's daily generation</strong>, or another proportion the state commission sets. Where a state sets no threshold, it would be <strong>10 kW</strong>.",
                     "State commissions could levy <strong>net-metering charges</strong> above a threshold they fix, with small systems spared."]),
             ("note", "What 20% would mean for a factory",
              "Our arithmetic, for scale: a 500 kWp roof makes about 2,000 units on an average day, so 20% is a battery of about 400 kWh. That changes the cost of a "
              "plant, which is why the final wording matters."),
             ("warn", "Draft, not final",
-             "When we checked on 22 December 2026 these were proposals. The final rules, and your state's regulations under them, decide what applies and whether plants "
+             "When we checked on 23 December 2026 these were proposals. The final rules, and your state's regulations under them, decide what applies and whether plants "
              "already connected are spared. A plant that sends nothing to the grid is a separate case: ask us to size both options."),
         ]),
         dict(h="Step by step: getting a net-metered connection", blocks=[
@@ -874,12 +876,12 @@ A(dict(
          ("What is the difference between net metering and net billing?",
           "Net metering offsets exported units against imported units one for one. Net billing bills imports at your tariff and credits exports at a separate, usually lower, rate."),
          ("Are there new net-metering rules in 2026?",
-          "Not yet. The Ministry of Power published a revised draft on 23 November 2026, with a proposed start of 1 April 2027. It proposes storage of at least 20% of daily generation above a threshold (10 kW where the state sets none) and lets state commissions levy net-metering charges on larger systems."),
+          "Not yet. The Ministry of Power published a revised draft on 23 November 2026, with a proposed start of 1 April 2027. From 1 April 2028 it would ask for storage of at least 20% of daily generation above a threshold (10 kW where the state sets none). It also lets state commissions levy net-metering charges on larger systems."),
          ("Do modules for a net-metered plant have to be ALMM-listed?",
           "Yes. A net-metered plant needs ALMM List-I modules, and if it is commissioned after 31 December 2026 the cells must be on List-II as well."),
          ("How long does net-metering approval take?",
           "It depends on the state and capacity. The national rules set maximum timelines for DISCOMs; in practice allow several weeks, longer where the Electrical Inspector must inspect.")],
-    sources=src("netmeter_2021", "draft_nov", "draft_nov_bess", "draft_nov_lex", "nm_mh", "nm_gj", "nm_ka", "nm_hr", "nm_dl"),
+    sources=src("netmeter_2021", "draft_nov_pdf", "draft_nov", "draft_nov_bess", "draft_nov_2028", "draft_nov_lex", "nm_mh", "nm_gj", "nm_ka", "nm_hr", "nm_dl"),
     related=["green-energy-open-access.html", "battery-storage-with-solar.html", "solar-plant-commissioning-checklist.html"],
     cases=["project-barpatra-tea-estate-230kw-solar.html", "project-tcpl-vaishali-319kwp-rooftop-solar.html"],
     services=["capex-solar-epc.html", "service-rooftop.html"],
@@ -1519,7 +1521,7 @@ A(dict(
 
 # ======================================================================= 16
 A(dict(
-    file="battery-storage-with-solar.html", short="Battery storage with solar", tag="Storage", date=UPDATED, updated=RECHECKED,
+    file="battery-storage-with-solar.html", short="Battery storage with solar", tag="Storage", date=UPDATED, updated=REVISED,
     title="Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays",
     seo_title="Battery Storage with Solar in India | Arrays Ingenieria",
     desc="Battery storage with solar in India: the 2-hour storage rule in tenders, VGF for BESS, ISTS waiver terms, the draft 20% rule for rooftops and when it pays.",
@@ -1528,7 +1530,7 @@ A(dict(
     takeaways=["A February 2025 Power Ministry advisory asks for <strong>two-hour co-located storage equal to 10% of solar capacity</strong> in future solar tenders",
                "Viability gap funding (VGF) supports battery storage; a second tranche of about <strong>Rs 5,400 crore</strong> was announced in 2025",
                "Co-located battery projects commissioned by <strong>30 June 2028</strong> keep an ISTS charges waiver under the 2025 amendment",
-               "The <strong>revised draft consumer rules of November 2026</strong> propose storage of at least 20% of daily generation for rooftop systems above a threshold, 10 kW where the state sets none",
+               "The <strong>revised draft consumer rules of November 2026</strong> propose storage of at least 20% of daily generation for rooftop systems above a threshold, 10 kW where the state sets none, from <strong>1 April 2028</strong>",
                "For C&I owners, storage pays where evening tariffs are high, diesel back-up is costly or export is restricted"],
     sections=[
         dict(h="Why storage is arriving now", blocks=[
@@ -1541,7 +1543,7 @@ A(dict(
              [["Co-located storage in solar tenders", "Two-hour storage equal to 10% of the solar capacity in future tenders by implementing agencies and states", "Ministry of Power advisory, February 2025; applies to future tenders, not existing projects or PM Surya Ghar"],
               ["Viability gap funding for BESS", "Central support to make grid batteries viable", "Second tranche of about Rs 5,400 crore announced in 2025"],
               ["ISTS charges waiver", "Waiver for co-located BESS commissioned by 30 June 2028 (where power is consumed outside the host state), and for pumped storage awarded by that date", "Amended in June 2025"],
-              ["Storage with rooftop solar", "Storage of at least 20% of daily generation, or a proportion the state commission sets, above a threshold (10 kW by default)", "Proposed in the revised draft consumer rules of 23 November 2026; proposed start 1 April 2027; not final"],
+              ["Storage with rooftop solar", "Storage of at least 20% of daily generation, or a proportion the state commission sets, above a threshold (10 kW by default)", "Proposed in the revised draft consumer rules of 23 November 2026; this part would start on 1 April 2028; not final"],
               ["Chhattisgarh", "20% storage for larger projects and a 30% cap on banking", "CSERC's Third Amendment, 2026; takes effect when published in the gazette"]]),
             ("warn", "Advisory, draft and final",
              "Some of these are advisories or drafts. Tender documents and final notifications decide what is binding for a given project."),
@@ -1562,14 +1564,14 @@ A(dict(
         ]),
     ],
     faq=[("Is battery storage mandatory with solar in India?",
-          "Not for most existing or private projects. A February 2025 advisory asks for two-hour storage equal to 10% of capacity in future solar tenders, and the revised draft consumer rules of November 2026 propose storage of at least 20% of daily generation for rooftop systems above a threshold. That draft is not final."),
+          "Not for most existing or private projects. A February 2025 advisory asks for two-hour storage equal to 10% of capacity in future solar tenders, and the revised draft consumer rules of November 2026 propose storage of at least 20% of daily generation for rooftop systems above a threshold, from 1 April 2028. That draft is not final."),
          ("How big a battery would the draft 20% rule need?",
           "As a rough guide, a 100 kWp plant makes about 400 units on an average day, so 20% is about 80 kWh of storage. The final rules and your state commission would fix the exact figure."),
          ("What is VGF for battery storage?",
           "Viability gap funding: central support that covers part of the cost of grid battery projects to make them viable. A second tranche of about Rs 5,400 crore was announced in 2025."),
          ("Does a factory need a battery with rooftop solar?",
           "Usually not. A plant sized to daytime load gives the fastest payback. Storage pays where evening tariffs are high, diesel back-up is costly or exports are restricted.")],
-    sources=src("ess_pv", "ess_mop", "ess_market", "bess_2025", "draft_nov", "draft_nov_bess", "cg_bess", "qco"),
+    sources=src("ess_pv", "ess_mop", "ess_market", "bess_2025", "draft_nov_pdf", "draft_nov", "draft_nov_bess", "draft_nov_2028", "cg_bess", "qco"),
     related=["net-metering-india.html", "green-energy-open-access.html", "india-solar-capacity-2026.html"],
     cases=["project-jayshree-tea-1mw-solar-assam.html"],
     services=["capex-solar-epc.html", "service-ground-mount.html"],

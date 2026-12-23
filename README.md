@@ -19,8 +19,8 @@ addresses (`/about.html`, `/privacy.html`) 301 to the new ones.
 |---|---|
 | `project-*/` case studies, `faq/`, `clients/`, `solar-glossary/` | `tools/content.py` |
 | Solar guides and `insights/` | `tools/articles.py` |
-| `solar-for-*/`, one page per industry | `tools/industries.py` |
-| `solar-epc-*/`, one page per state, and the all-India table on `where-we-work/` | `tools/states.py` |
+| `solar-for-*/`, one page per industry (for tea estates only the lower half of the page: `TEA`) | `tools/industries.py` |
+| `solar-epc-*/`, one page per state (the smaller states and territories share a page), and the all-India table on `where-we-work/` | `tools/states.py` |
 | `solar-questionnaire/` | `tools/questionnaire.py`, `assets/js/questionnaire.js` |
 | `gallery/` | `GALLERY` in `tools/build.py` |
 | Which industry and state pages the services, guides, case studies and home page lead to | `tools/explore.py` |

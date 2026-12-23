@@ -23,14 +23,14 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 6 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 23 Dec 2026 · 7 min read
 
 **Key takeaways**
 
 - Under the Electricity (Rights of Consumers) Rules as amended in 2021, net metering is allowed up to **500 kW or the sanctioned load**, whichever is lower; above that, net billing or gross metering applies
 - Your **state regulator** sets the detailed rules: settlement period, rate for surplus units, banking and charges
 - Time-of-day tariffs make daytime solar hours cheaper and evening peaks dearer, which favours self-consumption
-- A **revised draft of 23 November 2026** proposes storage for rooftop systems above a threshold (10 kW where the state sets none) and lets states levy net-metering charges; the proposed start is 1 April 2027 and it is not final
+- A **revised draft of 23 November 2026** proposes storage for rooftop systems above a threshold (10 kW where the state sets none) and lets states levy net-metering charges. The rules would start on 1 April 2027 and the storage part a year later; none of it is final
 - Approvals typically run: application, technical feasibility, agreement, installation, inspection, meter, synchronisation
 
 ## Three ways a solar plant can connect
@@ -83,7 +83,12 @@ Net-metering limits for commercial and industrial plants, state by state, Decemb
 | Madhya Pradesh | 500 kW, by installers' guides | Rules amended in June 2026. Confirm the limit. Source 1, Source 2 |
 | Chhattisgarh | 500 kW, as reported | Within the sanctioned load. Storage and banking rules changed in December 2026. Source 1, Source 2 |
 | Meghalaya | 500 kW | Storage needed above 10 kW. Source 1, Source 2 |
-| Goa | Under 500 kWp | By the joint commission's regulation of 2025. Source |
+| Goa | Under 500 kWp | By the joint commission's change of 2025. Larger plants get net billing. Source |
+| Puducherry | 500 kWp | By the electricity department's guidelines of January 2024. Source |
+| Chandigarh | Under 500 kWp | The joint commission's rules cover Goa and the union territories. Source |
+| Dadra and Nagar Haveli and Daman and Diu | Under 500 kWp | The joint commission's rules cover Goa and the union territories. Source |
+| Jammu and Kashmir | 500 kW, as reported | Within the sanctioned load. Units from 9 am to 5 pm cost larger users 20% less since September 2026, so solar saves less than the average rate suggests. Source 1, Source 2 |
+| Himachal Pradesh | 80% of contract demand | 30% of connected load for users without a demand charge. No separate agreement since August 2026. Source 1, Source 2 |
 | Uttar Pradesh | Reports differ: 2 MW or 500 kW | Get your DISCOM's answer in writing. Source |
 | West Bengal | Reports differ | Net metering, net billing or gross metering since July 2025. Source |
 | Assam | Existing rules continue | The DISCOM asked to keep it for homes only. Refused for now, August 2026. Source |
@@ -108,10 +113,10 @@ Reported rates for surplus rooftop units, 2026-27
 
 ## The revised draft of November 2026: what is proposed
 
-On **23 November 2026** the Ministry of Power published a revised draft amendment to the consumer rules. It replaces the draft of March 2026. Comments were invited until 23 December 2026 and the proposed start is **1 April 2027**. Among the proposals reported:
+On **23 November 2026** the Ministry of Power published a revised draft amendment to the consumer rules. It replaces the draft of March 2026. Comments were invited until 23 December 2026 and the proposed start is **1 April 2027**, with a later date for storage. Among the proposals reported:
 
 - Rooftop systems **larger than the sanctioned load** could be allowed.
-- Systems above a threshold would need **storage of at least 20% of the plant's daily generation**, or another proportion the state commission sets. Where a state sets no threshold, it would be **10 kW**.
+- From **1 April 2028**, systems above a threshold would need **storage of at least 20% of the plant's daily generation**, or another proportion the state commission sets. Where a state sets no threshold, it would be **10 kW**.
 - State commissions could levy **net-metering charges** above a threshold they fix, with small systems spared.
 
 **What 20% would mean for a factory**
@@ -120,7 +125,7 @@ Our arithmetic, for scale: a 500 kWp roof makes about 2,000 units on an average 
 
 **Draft, not final**
 
-When we checked on 22 December 2026 these were proposals. The final rules, and your state's regulations under them, decide what applies and whether plants already connected are spared. A plant that sends nothing to the grid is a separate case: ask us to size both options.
+When we checked on 23 December 2026 these were proposals. The final rules, and your state's regulations under them, decide what applies and whether plants already connected are spared. A plant that sends nothing to the grid is a separate case: ask us to size both options.
 
 ## Step by step: getting a net-metered connection
 
@@ -153,7 +158,7 @@ Net metering offsets exported units against imported units one for one. Net bill
 
 Are there new net-metering rules in 2026?
 
-Not yet. The Ministry of Power published a revised draft on 23 November 2026, with a proposed start of 1 April 2027. It proposes storage of at least 20% of daily generation above a threshold (10 kW where the state sets none) and lets state commissions levy net-metering charges on larger systems.
+Not yet. The Ministry of Power published a revised draft on 23 November 2026, with a proposed start of 1 April 2027. From 1 April 2028 it would ask for storage of at least 20% of daily generation above a threshold (10 kW where the state sets none). It also lets state commissions levy net-metering charges on larger systems.
 
 Do modules for a net-metered plant have to be ALMM-listed?
 
@@ -166,8 +171,10 @@ It depends on the state and capacity. The national rules set maximum timelines f
 ## Sources
 
 - [Mercom India: Net metering approved for rooftop solar up to 500 kW](https://www.mercomindia.com/government-approves-net-metering-rooftop-solar)
+- [Ministry of Power: revised draft amendment to the consumer rules, November 2026 (PDF)](https://www.powermin.gov.in/static/uploads/2026/11/91cbea9d2d77a3f233f8cfce17c3329a.pdf)
 - [SolarQuarter, 24 Nov 2026: Ministry of Power proposes major changes to the electricity consumer rules](https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/)
 - [Energetica India: Power Ministry proposes 20 percent BESS for rooftop solar systems above 10 kW](https://www.energetica-india.net/news/power-ministry-proposes-20-percent-bess-mandate-for-rooftop-solar-systems-above-10-kw)
+- [TaiyangNews: India proposes battery storage for rooftop solar above 10 kW, from April 2028](https://taiyangnews.info/storage/india-proposes-battery-storage-rooftop-solar-above-10-kw)
 - [Lexology: The revised draft consumer rules, November 2026](https://www.lexology.com/library/detail.aspx?g=4e57dadf-c0d2-47ff-872d-fb43c0b2ee3a)
 - [MSEDCL: Tariff order, Case No. 75 of 2025, 25 March 2026 (PDF)](https://www.mahadiscom.in/wp-content/uploads/2026/07/Tariff-Order_Case-No.-75-of-2025-dated-25th-March-2026.pdf)
 - [Gujarat rooftop solar rules 2026 for factories (SustVest)](https://sustvest.com/blog/gujarat-rooftop-solar-rules-2026-factories)
@@ -175,7 +182,7 @@ It depends on the state and capacity. The national rules set maximum timelines f
 - [Mercom India: Haryana regulator rejects plea to raise the net-metering limit](https://www.mercomindia.com/haryana-regulator-rejects-plea-to-raise-net-metering-limit-for-solar-project)
 - [Delhi Solar Portal: Delhi Solar Policy, for more information (PDF)](https://solar.delhi.gov.in/public/assets/solar/for-more-information.pdf)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 23 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is an ex-servicemen-led solar EPC and installation & commissioning company working Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -203,6 +210,6 @@ Keep Reading
 
 ## Related Guides
 
-[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)[Storage: **Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays**Storage is becoming part of India's solar story. The two-hour co-located storage advisory for tenders, the viability gap funding for batteries, transmission waivers, the draft rule for large prosumers, and when a battery makes sense for a business.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/battery-storage-with-solar/)[Installation & Commissioning: **Solar Plant Installation and Commissioning: The Complete Step-by-Step Checklist**What actually happens between the purchase order and the day a solar plant goes live. Every stage of installation and commissioning, the tests that prove the plant is safe, and the documents you should receive at handover.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-plant-commissioning-checklist/)
+[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)[Storage: **Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays**Storage is becoming part of India's solar story. The two-hour co-located storage advisory for tenders, the viability gap funding for batteries, transmission waivers, the draft rule for large prosumers, and when a battery makes sense for a business.3 min read · Updated 23 Dec 2026](https://arraysingenieria.com/battery-storage-with-solar/)[Installation & Commissioning: **Solar Plant Installation and Commissioning: The Complete Step-by-Step Checklist**What actually happens between the purchase order and the day a solar plant goes live. Every stage of installation and commissioning, the tests that prove the plant is safe, and the documents you should receive at handover.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/solar-plant-commissioning-checklist/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

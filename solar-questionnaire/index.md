@@ -98,4 +98,4 @@ Because the rules now differ. A net-metered plant can be larger but must stay in
 
 Can I use it for a house?
 
-It is made for businesses and institutions. For a house, the [savings calculator](https://arraysingenieria.com/#calculator) on our home page is quicker.
+It is made for businesses and institutions. For a house, the [savings calculator](https://arraysingenieria.com/#calculator) on our home page is quicker. PM Surya Ghar has paused new applications, but [you can still leave your details with us](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar).

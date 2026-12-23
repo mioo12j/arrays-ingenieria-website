@@ -10,7 +10,7 @@ Rules for this file, the same as for industries.py:
     Figures quoted in "take" must match the output of `python3 tools/states.py`.
 
 Entry fields: name, region, title (50-60 characters), desc (135-155), h1, lead, hero (key of IMG in articles.py), city (key of YIELD),
-city_note, sun (only without a city), wind, discom, regulator, agency, mw_key or mw_text (when the name is not a key of SOLAR_MW),
+city_note (why another city or a set number of sun hours stands in), sun (only without a city), wind, discom, regulator, agency, mw_key or mw_text (when the name is not a key of SOLAR_MW),
 today [paragraphs], record [(text, project file or "")] or serve (heading, [paragraphs]), cases [project files],
 rules [(title, text)], site [(title, text)], industries [(file, line)], example (who, text, fit, take, and if needed city and labels),
 faq [(question, answer)], guides [files], near [state names], sources [keys].
@@ -122,6 +122,33 @@ SRC = {
     "dl_nm": ("SolarQuarter, 20 Jul 2026: Delhi's 2026 net-metering guidelines to speed up connections", SQ + "2026/07/20/delhi-unveils-derc-net-metering-guidelines-2026-to-fast-track-rooftop-solar-connections-in-delhi/"),
     "dl_vnm": ("SolarQuarter, 20 Jan 2026: DERC extends virtual net metering to all consumers", SQ + "2026/01/20/derc-seventh-amendment-expands-virtual-net-metering-2025-and-cuts-solar-adoption-costs-in-delhi/"),
     "goa_500": ("The Goan, Jul 2025: New JERC regulation limits net metering in Goa to plants under 500 kWp", "https://www.thegoan.net/goa-news/%EF%BB%BFnew-jerc-regulation-may-dim-goas-solar-power-prospects/126725.html"),
+    "hp_guide": ("HPSEBL: Guidelines for rooftop solar plants, with the size limits (PDF, HIMURJA)", "https://himurja.hp.gov.in/wp-content/uploads/2018/09/Guidelines-for-Solar-Power-Plant-Roof-Top-by-HPSEBL.pdf"),
+    "hp_tariff": ("PSU Watch: Himachal cuts the power tariff by one paisa a unit for all consumers", "https://psuwatch.com/newsupdates/himachal-cuts-power-tariff-by-one-paisa-per-unit-for-all-consumers"),
+    "hp_subsidy": ("KNN India: Himachal power board and the end of the industry subsidy", "https://knnindia.co.in/news/newsdetails/state/himachal-pradesh/himachal-power-board-faces-backlash-over-premature-subsidy-withdrawal-for-industries"),
+    "hp_baddi": ("Mercom India: A pharma firm in Baddi turns to rooftop solar", "https://www.mercomindia.com/pharma-firm-eyes-yearly-savings-of-%E2%82%B911-5-million-with-rooftop-solar-leasing"),
+    "hp_health": ("Mercom India: Himachal Pradesh to install rooftop solar at health institutions", "https://mercomindia.com/himachal-pradesh-to-install-rooftop-solar-systems-at-health-institutions"),
+    "goa_gross": ("SolarQuarter, 3 Oct 2024: JERC amends the solar rules for Goa and the union territories", SQ + "2024/10/03/jerc-introduces-amendments-to-solar-pv-grid-regulations-2024-for-enhanced-solar-adoption-in-goa-and-union-territories/"),
+    "goa_order": ("Goa Electricity Department: Tariff order in force from 1 October 2025 (PDF)", "https://goaelectricity.gov.in/Regulations/TARIFF%20ORDER%20w.e.f%201st%20October%202025.pdf"),
+    "goa_load": ("The Goan: Excess load usage to attract a penalty, power department warns", "https://www.thegoan.net/goa-news/excess-load-usage-to-attract-penalty-power-dept-warns/141286.html"),
+    "goa_target": ("The Goan: Goa sets a target of 21,200 rooftop solar systems by 2027", "https://www.thegoan.net/goa-news/govt-sets-target-to-install-21200-rooftop-solar-systems-by-2027/131276.html"),
+    "goa_subsidy": ("Saur Energy: Goa rolls out a state subsidy for rooftop solar", "https://www.saurenergy.com/solar-energy-news/goa-rolls-out-state-subsidy-scheme-to-boost-rooftop-solar-adoption-12266623"),
+    "goa_taj": ("Construction World: 500 kW solar plant at Taj Fort Aguada", "https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/ihcl-installs-500-kw-solar-plant-at-taj-fort-aguada/101255"),
+    "goa_exotica": ("Tata Power: 265 kWp of rooftop solar at Taj Exotica, Goa", "https://www.tatapower.com/case-study/taj-exotica-goa-powers-sustainable-hospitality-with-265-kWp-rooftop-solar"),
+    "jk_rates": ("Kashmir Life: New electricity rates in Jammu and Kashmir from 1 September 2026", "https://kashmirlife.net/new-electricity-rates-to-apply-across-jammu-kashmir-from-september-1-448635/"),
+    "jk_tod": ("Daily Excelsior: Time-of-day rebates and surcharges in the new power tariff", "https://www.dailyexcelsior.com/understanding-tod-rebates-and-surcharges-in-jks-new-power-tariff/"),
+    "jk_500": ("GreenOn Energy: Net metering in Jammu, Kashmir and Ladakh", "https://greenonenergy.in/net-metering-jammu-kashmir-and-ladakh/"),
+    "jk_fcik": ("Greater Kashmir: Chamber of industries calls for rooftop solar across industrial estates", "https://www.greaterkashmir.com/business/fcik-calls-for-industrial-rooftop-solar-by-leveraging-central-schemes/"),
+    "la_draft": ("Saur Energy: Ladakh floats a draft rooftop policy for commercial users", "https://www.saurenergy.com/solar-energy-news/ladakh-floats-draft-rooftop-solar-policy-for-commercial-prosumers"),
+    "la_first": ("Reach Ladakh: First commercial rooftop solar plant in Leh", "https://reachladakh.com/news/social-news/administrative-secretary-inaugurates-first-commercial-rooftop-solar-installation-in-leh"),
+    "py_guide": ("Puducherry Electricity Department: Revised guidelines for rooftop solar, January 2024 (PDF)", "https://electricity.py.gov.in/sites/default/files/4.%20Revised%20Guidelines%2030012024.pdf"),
+    "dd_policy": ("Dadra and Nagar Haveli and Daman and Diu: Renewable Energy Policy, 2024 (gazette, PDF)", "https://www.dded.gov.in/downloads/1707979092084ExtraOrdinaryNo.12.pdf"),
+    "dd_plan": ("Electricity Department, Daman and Diu: business plan, with the 2017 rooftop rule for large users (PDF)", "https://dded.gov.in/downloads/1692182016919businessplanforMYTcontrol_1.PDF"),
+    "dd_torrent": ("SolarQuarter, 1 Apr 2022: Torrent Power takes over distribution in Dadra and Nagar Haveli and Daman and Diu", SQ + "2022/04/01/torrent-power-announced-formal-takeover-of-power-distribution-operations-in-the-union-territory-of-dadra-nagar-haveli-daman-and-diu/"),
+    "ch_govt": ("The Tribune: Solar now powers all 6,624 government buildings in Chandigarh", "https://www.tribuneindia.com/news/chandigarh/solar-energy-now-powers-all-6624-govt-buildings-in-ut"),
+    "ch_8000": ("The Tribune: Chandigarh eyes solar plants on 8,000 private houses", "https://www.tribuneindia.com/news/chandigarh/chandigarh-administration-eyes-solar-plants-at-8k-private-houses-by-march-next/"),
+    "ch_homes": ("The Tribune: Over 4,000 houses in Chandigarh still without the solar plant they need", "https://www.tribuneindia.com/news/chandigarh/chandigarh-8-years-on-over-4k-houses-sans-solar-power-plants"),
+    "ch_rates": ("NewsBytes: Chandigarh's electricity rates from 1 November 2025", "https://www.newsbytesapp.com/news/india/chandigarhs-electricity-rates-to-change-from-november-1-heres-how/tldr"),
+    "ut_pib": ("Ministry of Power, 15 Dec 2026: review of five union territories (PIB)", "https://pib.gov.in/PressReleasePage.aspx?PRID=2349929"),
     "hp_nm": ("SolarQuarter, 26 Aug 2026: HPERC simplifies rooftop solar approvals", SQ + "2026/08/26/hperc-simplifies-rooftop-solar-approvals-under-pm-surya-ghar-scheme-in-himachal-pradesh/"),
     "jk_draft": ("SolarQuarter, 1 Dec 2026: Jammu and Kashmir drafts a renewable energy policy", SQ + "2026/12/01/jammu-and-kashmir-drafts-renewable-energy-policy-2026-targeting-3300-mw-solar-wind-and-hybrid-capacity-by-2040/"),
 }
@@ -133,7 +160,8 @@ PHOTO = {
     "fencing": "fencing for the 14.36 MW plant at Noida International Airport", "carport": "solar carport at Tata Motors, Pantnagar",
     "rooftop": "a rooftop plant by our team", "earthing": "earthing work at one of our plants", "balaji": "Balaji Action, Sitarganj, Uttarakhand",
     "groundbreaking": "ground-breaking at one of our sites", "commissioning": "commissioning day at one of our plants",
-    "harmutty": "Harmutty Tea Estate, Assam",
+    "harmutty": "Harmutty Tea Estate, Assam", "noamundi": "a flat roof at Tata Steel, Noamundi, Jharkhand", "towkok": "Towkok Tea Estate, Assam",
+    "bp_modules": "Borpatra Tea Estate, Assam",
 }
 
 REGIONS = [("east", "East and North-East"), ("north", "North"), ("west", "West and Centre"), ("south", "South")]
@@ -149,6 +177,11 @@ def roof(s):
 
 def ground(s):
     return SD.mw(SD.SOLAR_MW[s][0])
+
+
+def ground_and_roof(s):
+    """Grid plants only: for places whose total, with off-grid solar, was not in the table we could read. Say "at least"."""
+    return SD.mw(SD.SOLAR_MW[s][0] + SD.SOLAR_MW[s][1])
 
 
 def on(s):
@@ -524,7 +557,7 @@ dict(
          ("Do panels survive hail?", "The certification test fires 25 mm ice balls at the glass. Bigger stones can still crack it, so insurance and spares are part of the plan."),
          ("Can you build in the hills?", "Yes, after a site visit. Road access, slope and the skyline decide the cost more than the panels do.")],
     guides=["net-metering-india.html", "almm-list-ii-solar-cells.html", "solar-plant-commissioning-checklist.html"],
-    near=["Uttar Pradesh", "Haryana", "Delhi NCR"],
+    near=["Uttar Pradesh", "Himachal Pradesh", "Haryana", "Delhi NCR"],
     sources=["nm_uk", "uk_cap", "uk_tariff", "wind"]),
 
 dict(
@@ -569,7 +602,7 @@ dict(
          ("Is gross metering a way to go bigger?", "It is allowed, but you sell at the set rate and buy at your own tariff. If your factory can use the power, using it is worth more."),
          ("Did you build the whole plant at Hisar?", "No. At DCM Textile our scope covered civil works, piling, rooftop installation, a canopy, earthing, the Electrical Inspector's approval and module cleaning, across three plants.")],
     guides=["net-metering-india.html", "solar-om-module-cleaning.html", "capex-vs-opex-solar.html"],
-    near=["Delhi NCR", "Punjab", "Rajasthan", "Uttar Pradesh"],
+    near=["Delhi NCR", "Punjab", "Himachal Pradesh", "Rajasthan", "Uttar Pradesh"],
     sources=["nm_hr", "hr_svsu", "hr_oa", "hr_sur", "wind"]),
 
 dict(
@@ -661,8 +694,97 @@ dict(
          ("Can a furnace unit with a 2 MW load get net metering?", "Only for up to 500 kWp. Net billing is tied to your load instead, so a larger plant is possible, but exports are paid at a lower rate than your tariff."),
          ("How much does fog cost us in a year?", "Less than people fear. The model we use already gives Ludhiana about the same yearly yield as Delhi, with winter included.")],
     guides=["net-metering-india.html", "solar-om-module-cleaning.html", "accelerated-depreciation-solar.html"],
-    near=["Haryana", "Rajasthan", "Delhi NCR"],
+    near=["Haryana", "Himachal Pradesh", "Jammu, Kashmir and Ladakh", "Rajasthan"],
     sources=["pb_3rd", "nm_pb", "pb_digital", "mha_border", "mha_tribune", "wind"]),
+
+dict(
+    name="Himachal Pradesh", region="north", hero="noamundi", city="Chandigarh", wind="Shimla 39, Chandigarh 47 m/s",
+    title="Solar EPC Company for Himachal Pradesh | Arrays Ingenieria",
+    desc="Solar for factories, hotels and cold stores in Himachal Pradesh: the 80% size limit, the 2026 tariff, snow and hill sites, and an example from Baddi.",
+    h1="Solar EPC Company for <span class='text-sun'>Himachal Pradesh</span>",
+    lead="A medicine belt at Baddi, apple stores in the hills, and a size limit tied to your contract demand.",
+    discom="HPSEBL", regulator="HPERC", agency="HIMURJA",
+    today=[
+        f"Himachal Pradesh had {tot('Himachal Pradesh')} of solar on {on('Himachal Pradesh')}, but only {roof('Himachal Pradesh')} of it is on roofs. Hydro power has always come first here.",
+        "Most factories stand in the low hills of the south: Baddi, Barotiwala, Nalagarh, Paonta Sahib and Una. Sun, wind and heat there are closer to Chandigarh's than to Shimla's.",
+        "Industry lost a concession of Re 1 a unit in the autumn of 2024, so a unit from your own roof is now worth more. One medicine maker in Baddi has leased a rooftop plant of 1.1 MW, built by others."],
+    serve=("How we would serve you in Himachal Pradesh", [
+        "We have not built in Himachal Pradesh yet. Our nearest work is on factory roofs in the Uttarakhand foothills, at Sitarganj and Pantnagar.",
+        "For a plant in Baddi we would start with a roof survey and a year of your bills. One contract then covers supply, structure, installation and HPSEBL's papers."]),
+    cases=["project-balaji-action-sitarganj-4mwp-solar.html", "project-apar-industries-jharsuguda-1-2mwp-rooftop-solar.html"],
+    rules=[
+        ("The size limit", "HPSEBL's guidelines allow up to 80% of your contract demand if you pay a demand charge. If you do not, the limit is 30% of your connected load. They rest on rules from 2015, so ask whether the figures still hold."),
+        ("Less paper", "On 19 August 2026 the regulator decided to drop the separate net-metering agreement. Its terms become part of the online application once the change is in the gazette."),
+        ("The tariff", "From 1 April 2026 a unit costs Rs 5.71 for industry up to 20 kVA, Rs 5.60 up to 100 kVA, and Rs 5.45 to Rs 5.55 for large plants at 66 kV and above. Users who pay a demand charge are billed in kVAh, so a poor power factor costs them money."),
+        ("Near the border", "Within 50 km of the border a new solar project needs Home Ministry clearance. That can reach parts of Kinnaur and Lahaul-Spiti. The factory belt in the south is far outside it.")],
+    site=[
+        ("Snow", "In the high valleys we set a steeper tilt so that snow slides off, and check the roof for snow and panels together."),
+        ("Hill roads", "Not every road takes a long truck or a crane. We plan smaller loads, and lift by hand or winch where we have to."),
+        ("Clean rooms below", "Many Baddi roofs cover sterile production. We clamp to the seams, drill nothing above a clean room and agree working hours with your quality team."),
+        ("Two kinds of wind", "The wind code gives 39 m/s for Shimla and 47 m/s for Chandigarh, next to the factory belt. We design for the site, not for the state."),
+        ("Slopes", "Monsoon rain runs fast here. A plant on a slope needs drains above it, and piles or footings made for that slope."),
+        ("Earthquakes", "The whole state is earthquake country. We check structures and anchors for that as well as for wind.")],
+    industries=[("solar-for-pharma-chemicals.html", "Medicine plants in the Baddi belt."),
+                ("solar-for-cold-storage.html", "Apple stores in the Shimla hills."),
+                ("solar-for-hotels-resorts.html", "Hotels in Shimla, Manali and Dharamshala."),
+                ("solar-for-food-beverage-fmcg.html", "Juice, dairy and packaged food."),
+                ("solar-for-hospitals.html", "The state wants solar on its health buildings."),
+                ("solar-for-cement-ceramics-glass.html", "Cement works at Darlaghat and Barmana.")],
+    example=dict(who="A medicine plant in Baddi",
+        text="It buys 1 lakh units a month at about Rs 5.60 and works three shifts, 26 days a month. It has 4,000 square metres of sheet roof and a contract demand of 500 kVA, so the limit is about 400 kW.",
+        fit=dict(units_month=100000, tariff=5.60, pattern="all", days=26, area_m2=4000, load_kw=400),
+        take="Himachal's rates are low, so both plants take about eight years to pay back. In our Bihar example it is closer to six. The 80% rule sets the size of the larger plant, not the roof."),
+    faq=[("Is solar worth it where power is this cheap?", "Often, but it pays back more slowly than in a state with dearer power. It suits an owner who plans to stay: panels are made for 25 years or more."),
+         ("How big a plant may our factory build?", "Up to 80% of your contract demand by HPSEBL's guidelines, with its consent first. A plant that never exports is a separate question. Send us a bill and we will work out both."),
+         ("Do panels work in the cold?", "Better than in the heat. What costs output is snow on the glass, and hills that hide the sun in the morning and evening. We map both before we promise a figure.")],
+    guides=["net-metering-india.html", "rooftop-vs-ground-mount-solar.html", "accelerated-depreciation-solar.html"],
+    near=["Punjab", "Haryana", "Uttarakhand", "Jammu, Kashmir and Ladakh"],
+    sources=["hp_guide", "hp_nm", "hp_tariff", "hp_subsidy", "hp_baddi", "hp_health", "mha_border", "wind"]),
+
+dict(
+    name="Jammu, Kashmir and Ladakh", region="north", hero="towkok", city="Srinagar", wind="Srinagar 39 m/s",
+    mw_text=f"J&amp;K {ground_and_roof('Jammu & Kashmir')}, Ladakh {tot('Ladakh')}",
+    title="Solar EPC for Jammu, Kashmir & Ladakh | Arrays Ingenieria",
+    desc="Solar for hotels, hospitals and industry in Jammu, Kashmir and Ladakh: size limits, cheaper daytime units, snow, height and a worked example for a hotel.",
+    h1="Solar EPC Company for <span class='text-sun'>Jammu, Kashmir and Ladakh</span>",
+    lead="Strong sun, heavy snow, and since September 2026 a tariff that is lowest while the sun shines. The sums are different here, so we show them.",
+    discom="JPDCL, KPDCL, Ladakh Power Development Department", regulator="JERC (J&amp;K and Ladakh)", agency="JAKEDA, LREDA, KREDA",
+    today=[
+        f"Jammu and Kashmir had at least {ground_and_roof('Jammu & Kashmir')} of solar on {on('Jammu & Kashmir')}, nearly all of it on roofs. Ladakh had {tot('Ladakh')} on {on('Ladakh')}.",
+        "Rates rose by 6.83% on average on 1 September 2026, and by more than 9% for industry. A hotel or shop on three phases now pays Rs 6.15 a unit.",
+        "The industries of Kashmir have asked for rooftop solar across their estates, and Leh got its first commercial rooftop plant in April 2026, built by others."],
+    serve=("How we would serve you in Jammu, Kashmir and Ladakh", [
+        "We have not built in these two territories yet. We are led by ex-servicemen, and our nearest work is in the Uttarakhand foothills and across Assam.",
+        "We would visit before we quote. Equipment is chosen for the height and the cold, the roof is checked for snow, and work is planned for the months when the roads are open."]),
+    cases=["project-balaji-action-sitarganj-4mwp-solar.html", "project-harmutty-tea-estate-400kwp-solar.html"],
+    rules=[
+        ("The size limit", "Reports of the joint commission's rules put net metering at up to 500 kW, within your sanctioned load, and net billing at up to 1 MW. Get the figure in writing from your supplier."),
+        ("Cheaper by day, dearer at the peak", "Since 1 September 2026 users above 10 kW get 20% off from 9 am to 5 pm. Industry and commerce pay 20% more from 6 to 9 am and from 5 to 10 pm."),
+        ("Ladakh", "A draft of June 2025 would let commercial users build up to 80% of their sanctioned load, and share plants of 5 to 500 kWp. In April 2026 a wider policy was still waiting for approval."),
+        ("Near the border", "Within 50 km of the border, the Line of Control or the Line of Actual Control, a new solar project needs Home Ministry clearance. That takes in Jammu city and large parts of both territories. Reports do not say how it applies to rooftops, so ask first.")],
+    site=[
+        ("Snow", "Snow on a roof can weigh more than the panels under it. We check the roof for both, set a steep tilt and leave room for the snow to slide."),
+        ("Cold raises the voltage", "A panel's voltage climbs as it gets colder. A string that is right for Jammu can be too long for a winter morning in Leh, so we size it for the coldest day."),
+        ("Thin air", "Above about 2,000 metres, equipment cools less well. Inverters and switchgear have to be rated for the height."),
+        ("The road season", "Winter closes the high passes. Material for Ladakh has to be on site before then, spares included."),
+        ("Two winters", "Winter in the Valley is grey, winter in Ladakh is clear. The same panel gives more in Leh than in Srinagar."),
+        ("Power cuts", "A grid-tied plant stops when the grid does. Where winter cuts are long, we price a battery or a generator link from the start.")],
+    industries=[("solar-for-hotels-resorts.html", "Hotels in Srinagar, Gulmarg, Pahalgam and Leh."),
+                ("solar-for-cold-storage.html", "Apple stores in the Valley."),
+                ("solar-for-hospitals.html", "Hospitals that cannot lose power in winter."),
+                ("solar-for-government-psu-defence.html", "Government and defence buildings."),
+                ("solar-for-food-beverage-fmcg.html", "Fruit, walnut and spice packers."),
+                ("solar-for-schools-universities.html", "Schools, colleges and campuses.")],
+    example=dict(who="A hotel in Srinagar",
+        text="It buys 30,000 units a month on a three-phase commercial connection. The rate is Rs 6.15, but Rs 4.92 from 9 am to 5 pm, and that is what a solar unit saves. It has 1,200 square metres of sheet roof and a 150 kW sanctioned load.",
+        fit=dict(units_month=30000, tariff=4.92, pattern="all", days=30, area_m2=1200, load_kw=150, cap_kw=500, cost_per_kwp=60000),
+        take="Solar replaces the cheapest units of the day, so payback takes ten to eleven years. It is shorter for a hotel that runs a generator in power cuts, or one that stores solar power for the evening, when a unit costs Rs 7.38."),
+    faq=[("Does snow damage the panels?", "Not if they are chosen for it. Good panels are tested for heavy loads, and the frame, the clamps and the roof have to match. Snow that lies on the glass does stop the output until it slides off."),
+         ("Is a battery worth it here?", "More often than in most states. For business users a unit is 20% cheaper around noon and 20% dearer in the evening, so power stored at noon is worth half as much again at seven."),
+         ("Can you work in Ladakh?", "Yes, after a visit. The plan has to fit the road season, and everything is ordered for the height and the cold.")],
+    guides=["battery-storage-with-solar.html", "net-metering-india.html", "rooftop-vs-ground-mount-solar.html"],
+    near=["Himachal Pradesh", "Punjab"],
+    sources=["jk_500", "jk_rates", "jk_tod", "jk_fcik", "jk_draft", "la_draft", "la_first", "mha_border", "mha_tribune", "mnre_state_oct", "wind"]),
 
 dict(
     name="Rajasthan", region="north", hero="earthing", city="Jaipur", wind="Ajmer, 47 m/s",
@@ -752,7 +874,7 @@ dict(
          ("Will we have to buy a battery?", "Only if your contracted demand is above 100 kW and you want more solar than that demand. Then half of the extra capacity needs two hours of storage."),
          ("Why choose a contractor from outside Gujarat?", "For one roof in Ahmedabad a good local installer may suit you better. We make sense when you have sites in several states, or when a developer needs foundations and civil works.")],
     guides=["battery-storage-with-solar.html", "net-metering-india.html", "almm-list-ii-solar-cells.html"],
-    near=["Rajasthan", "Maharashtra", "Madhya Pradesh"],
+    near=["Rajasthan", "Maharashtra", "Madhya Pradesh", "Union Territories"],
     sources=["gj_regs", "gj_4mw", "gj_1mw", "gj_bess", "gj_pen", "mha_border", "mha_tribune", "wind"]),
 
 dict(
@@ -798,8 +920,53 @@ dict(
          ("Can we have open access and a rooftop plant together?", "Yes. The regulator has said so more than once. Tell both the DISCOM and your open-access seller, so that the units are counted properly."),
          ("Should we build before the storage rule is final?", "If your plant is above 100 kW and the case works without a battery, an approval under today's rules is worth having. The final rule should say how approved plants are treated.")],
     guides=["battery-storage-with-solar.html", "net-metering-india.html", "green-energy-open-access.html"],
-    near=["Gujarat", "Madhya Pradesh", "Telangana", "Karnataka"],
+    near=["Gujarat", "Goa", "Madhya Pradesh", "Telangana", "Karnataka"],
     sources=["nm_mh5", "mh_bank", "mh_stay", "nm_mh", "mh_282", "mh_oa", "merc_draft", "mh_draft2", "wind"]),
+
+dict(
+    name="Goa", region="west", hero="bp_modules", city="Mumbai", wind="Panaji 39 m/s",
+    city_note="The yield table has no city in Goa, so we took Mumbai, the nearest one on the coast.",
+    title="Solar EPC Company for Goa, India | Arrays Ingenieria",
+    desc="Solar for hotels, medicine plants and offices in Goa: net metering under 500 kWp, the tariff order, salt air and monsoon design, and a hotel example.",
+    h1="Solar EPC Company for <span class='text-sun'>Goa</span>",
+    lead="Hotels that run all day, medicine plants inland, and a coast that is hard on steel. Here the small details decide how long a plant lasts.",
+    discom="Goa Electricity Department", regulator="JERC (Goa and UTs)", agency="GEDA",
+    today=[
+        f"Goa had at least {ground_and_roof('Goa')} of solar on {on('Goa')}, and {roof('Goa')} of it is on roofs. Land is scarce and dear, so roofs and car parks are the place to build.",
+        "The state wants 21,200 rooftop systems by 2027 and has asked its energy agency to promote them on hotels and other large buildings.",
+        "Hotels have shown that it works. Taj Exotica runs 265 kWp on its roofs and Taj Fort Aguada has a 500 kW plant, both built by others."],
+    serve=("How we would serve you in Goa", [
+        "We have not built in Goa yet. We know long monsoons and humid air from Assam, and roofs over running factories from Durgapur, Jamuria and Jharsuguda.",
+        "We would start with one building, get the Electricity Department's answer on metering in writing, and use coastal-grade fixings from the first bolt."]),
+    cases=["project-harmutty-tea-estate-400kwp-solar.html", "project-super-smelters-1980kwp-rooftop-solar.html"],
+    rules=[
+        ("The size limit", "Since the joint commission's change of 2025, net metering is for plants under 500 kWp. Larger plants are paid a set rate for what they export, which is called net billing."),
+        ("Gross metering", "Since August 2024 you may also sell all your solar power to the grid at a set rate. If you use power by day, net metering is usually worth more."),
+        ("The tariff", "A five-year order has applied since 1 October 2025. Large industry pays by time of day, and going over your contracted load now brings a penalty. Solar cuts the units you buy, but do not count on it to cut your demand charge."),
+        ("Homes", "The state adds its own subsidy for homes with plants of up to 10 kWp. The central scheme, PM Surya Ghar, has paused new applications, and <a href='pm-surya-ghar-subsidy.html'>we still take entries</a>.")],
+    site=[
+        ("Salt air", "Most of Goa is a short drive from the sea. We ask for thicker galvanising, stainless fasteners and panels tested for salt mist."),
+        ("The monsoon", "June to September is for design and paperwork. Roof work waits for dry weather, and every opening is sealed and tested with water."),
+        ("Laterite", "The red rock is hard on top and can hide hollows. We test the ground before we choose between piles and concrete footings."),
+        ("Tiled houses", "Many hotels and offices are in old tiled houses. A terrace, an outbuilding or a carport is often a better place than the tiles."),
+        ("Guests", "At a hotel we keep noisy work away from mornings and evenings, and cranes out of the busiest weeks."),
+        ("Beach rules", "Coastal-zone and town-planning rules limit what may stand on the ground near the shore. A roof or a car park avoids most of that.")],
+    industries=[("solar-for-hotels-resorts.html", "Beach hotels and resorts."),
+                ("solar-for-pharma-chemicals.html", "Medicine plants at Verna and Kundaim."),
+                ("solar-for-food-beverage-fmcg.html", "Breweries, cashew and fish plants."),
+                ("solar-for-engineering-electronics.html", "Shipyards and workshops."),
+                ("solar-for-offices-malls-retail.html", "Offices and malls in Panaji and Margao."),
+                ("solar-for-mines-minerals.html", "Ore sites and jetties inland.")],
+    example=dict(who="A hotel near Panaji",
+        text="It never closes and buys 60,000 units a month. We have assumed Rs 6 a unit, so put in the rate on your own bill. It has 2,000 square metres of flat terrace and a 300 kW sanctioned load.",
+        fit=dict(units_month=60000, tariff=6.0, pattern="all", days=30, area_m2=2000, surface="rcc", load_kw=300, cap_kw=500),
+        take="The terrace is the limit, because rows on a flat roof need space between them. The smaller plant uses all its power on the spot and pays back about a year sooner. A carport over the parking could add to either."),
+    faq=[("Our busy season is winter. Does solar still fit?", "Yes. From November to May Goa is dry and sunny, which is when most guests come. The weak months for sun are the weak months for guests."),
+         ("Will the sea air ruin the plant?", "Not if it is built for it. Ask any bidder for the salt-mist test of the panels, the zinc thickness of the steel and the grade of the bolts. We put all three in the quotation."),
+         ("Can a hotel use net metering?", "Yes, for a plant under 500 kWp, which covers most hotels. A larger one can still be built for your own use, with exports paid at a set rate.")],
+    guides=["net-metering-india.html", "solar-om-module-cleaning.html", "battery-storage-with-solar.html"],
+    near=["Maharashtra", "Karnataka", "Union Territories"],
+    sources=["goa_500", "goa_gross", "goa_order", "goa_load", "goa_target", "goa_subsidy", "goa_exotica", "goa_taj", "wind"]),
 
 dict(
     name="Madhya Pradesh", region="west", hero="earthing", city="Indore", wind="",
@@ -930,7 +1097,7 @@ dict(
          ("What did you do at Koppal?", "Pile foundations first. From July 2025 the DC side as well: modules on trackers, string combiner boxes, cable trenches and terminations."),
          ("Can modules with ordinary cells still earn an export tariff?", "Karnataka has published a rate for them, Rs 2.34 a unit. The national rule on listed cells applies as well, so check both before you buy. <a href='almm-list-ii-solar-cells.html'>Read about List-II</a>.")],
     guides=["net-metering-india.html", "almm-list-ii-solar-cells.html", "green-energy-open-access.html"],
-    near=["Maharashtra", "Telangana", "Andhra Pradesh", "Tamil Nadu", "Kerala"],
+    near=["Maharashtra", "Goa", "Telangana", "Andhra Pradesh", "Tamil Nadu", "Kerala"],
     sources=["ka_1mw", "ka_regs", "ka_tariff", "ka_draft", "ka_cost", "nm_ka", "wind"]),
 
 dict(
@@ -976,7 +1143,7 @@ dict(
          ("Do we pay the network charge on units we use ourselves?", "For net feed-in plants, yes: it is counted on everything the plant makes. MSMEs pay half."),
          ("Can a mill go beyond 999 kW?", "Not under net feed-in. Larger mills use captive or open-access plants on land, with wheeling and surcharges to add.")],
     guides=["net-metering-india.html", "green-energy-open-access.html", "capex-vs-opex-solar.html"],
-    near=["Karnataka", "Kerala", "Andhra Pradesh"],
+    near=["Karnataka", "Kerala", "Andhra Pradesh", "Union Territories"],
     sources=["tn_guide", "tn_charge", "tn_msme", "tn_fy27", "tn_sur", "wind"]),
 
 dict(
@@ -1112,6 +1279,52 @@ dict(
     guides=["battery-storage-with-solar.html", "net-metering-india.html", "solar-om-module-cleaning.html"],
     near=["Tamil Nadu", "Karnataka"],
     sources=["kl_regs", "kl_stay", "kl_court", "kl_new"]),
+
+dict(
+    name="Union Territories", region="south", hero="supersmelters", city="Chandigarh", wind="Chandigarh 47, Puducherry 50, Port Blair 44 m/s",
+    mw_text=f"Chandigarh {tot('Chandigarh')}, Puducherry {tot('Puducherry')}, Lakshadweep {tot('Lakshadweep')}",
+    title="Solar for Daman, Puducherry & Chandigarh | Arrays Ingenieria",
+    desc="Solar for factories and offices in Silvassa, Daman, Diu, Puducherry, Chandigarh and the islands: one regulator, a 500 kWp limit and a worked example.",
+    h1="Solar EPC Company for <span class='text-sun'>the Union Territories</span>",
+    lead="Silvassa, Daman and Diu, Puducherry, Chandigarh and the islands: one regulator, and four very different kinds of site.",
+    discom="DNHDDPDCL (Torrent Power), CPDL, and the electricity departments of Puducherry, Andaman and Nicobar, and Lakshadweep", regulator="JERC (Goa and UTs)",
+    agency="CREST in Chandigarh, REAP in Puducherry, elsewhere the electricity department",
+    today=[
+        f"Chandigarh had {tot('Chandigarh')} of solar and Puducherry {tot('Puducherry')} on {on('Chandigarh')}, nearly all of it on roofs. All 6,624 government buildings in Chandigarh have solar, and private houses come next.",
+        "In Dadra and Nagar Haveli and Daman and Diu, about 95% of the demand for power comes from industry. Large users there were told in 2017 to put solar on their roofs, so many a factory already has a small plant that could grow.",
+        "<a href='solar-epc-delhi-ncr.html'>Delhi</a> and <a href='solar-epc-jammu-kashmir-and-ladakh.html'>Jammu, Kashmir and Ladakh</a> have pages of their own."],
+    serve=("How we would serve you in the union territories", [
+        "We have not built in these territories yet. For a factory in Silvassa or Daman the work is what we did on the roofs at Jharsuguda, Durgapur and Jamuria. For Chandigarh, our Greater Noida office is the closest.",
+        "On the islands everything comes by ship. We would visit first and show the freight as a line of its own in the quotation."]),
+    cases=["project-apar-industries-jharsuguda-1-2mwp-rooftop-solar.html", "project-srmb-steel-durgapur-rooftop-solar.html"],
+    rules=[
+        ("One regulator, one limit", "The joint commission for Goa and the union territories makes the rules for all of them. Since its change of 2025, net metering is for plants under 500 kWp. Gross metering, where you sell all your solar power, was added in August 2024."),
+        ("Silvassa, Daman and Diu", "The territory has had its own renewable energy policy since February 2024. The one before it, of 2017, told high-tension users to cover 5% of their contract demand with rooftop solar. Ask the distribution company, run by Torrent Power since 2022, what applies to you now."),
+        ("Puducherry", "The electricity department's guidelines of January 2024 allow net metering up to 500 kWp. Registration costs Rs 500 plus GST."),
+        ("Chandigarh", "Houses on plots of 500 square yards or more need a rooftop plant, and the rule has been widened to smaller plots. Since 1 November 2025 shops and offices pay Rs 4.55 to Rs 6.60 a unit, depending on use.")],
+    site=[
+        ("Fumes", "Chemical and plastics units around Silvassa and Daman give off fumes that eat thin zinc. We ask about your process before we choose the coating."),
+        ("Shared sheds", "Small units often share a roof or a wall. We need the owner's consent in writing before the survey, not after it."),
+        ("Cyclones and salt", "Puducherry is a 50 m/s city in the wind code. There, at Diu and on the islands, clamps sit closer together and every fixing is coastal grade."),
+        ("Winter fog", "Fog cuts output in Chandigarh in December and January. We count that in the yearly figure we give you."),
+        ("Diesel grids", "On the islands much of the power comes from diesel, so solar saves fuel. The grids are small, and often need a battery to stay steady."),
+        ("Sea freight", "Panels for Port Blair (now Sri Vijaya Puram) or Kavaratti travel by ship. We pack for damp and send the spares with the plant.")],
+    industries=[("solar-for-plastics-rubber.html", "Moulding units in Daman and Silvassa."),
+                ("solar-for-textile-mills.html", "Yarn and fabric units around Silvassa."),
+                ("solar-for-engineering-electronics.html", "Cable and wire makers."),
+                ("solar-for-pharma-chemicals.html", "Medicine plants in Daman and Puducherry."),
+                ("solar-for-offices-malls-retail.html", "Offices and shops in Chandigarh."),
+                ("solar-for-schools-universities.html", "Colleges in Puducherry and Chandigarh.")],
+    example=dict(who="An office block in Chandigarh",
+        text="It buys 25,000 units a month at Rs 6.60, the top commercial rate, and is closed on Sundays. It has 1,500 square metres of flat roof and a 180 kW sanctioned load.",
+        fit=dict(units_month=25000, tariff=6.60, pattern="day", days=25, area_m2=1500, surface="rcc", load_kw=180, cap_kw=500),
+        take="Both plants are close in size and pay back in about seven years. The net meter earns its keep on Sundays, when an empty office would waste what the roof makes."),
+    faq=[("Do Gujarat's rules apply in Silvassa and Daman?", "No. The territory has its own regulator, its own distribution company and its own tariff. Gujarat's limit of 1 MW stops at the border."),
+         ("We have units in Vapi and in Daman. Can one plant serve both?", "Not through net metering, because the two sites fall under different regulators. Each needs its own rooftop plant, or both can buy green power through open access."),
+         ("Factory power in the territory is cheap. Does solar still pay?", "It takes longer than in Gujarat or Maharashtra. Buyers' green targets are often the other half of the reason. We run the sums on your own bill and tell you if the answer is no.")],
+    guides=["net-metering-india.html", "green-energy-open-access.html", "renewable-consumption-obligation-carbon-market.html"],
+    near=["Gujarat", "Punjab", "Tamil Nadu", "Goa"],
+    sources=["goa_500", "goa_gross", "dd_policy", "dd_plan", "dd_torrent", "py_guide", "ch_govt", "ch_8000", "ch_homes", "ch_rates", "ut_pib", "wind"]),
 ]
 
 
@@ -1134,7 +1347,12 @@ NET_METERING = [
     ("Madhya Pradesh", "Madhya Pradesh", "500 kW, by installers' guides", "Rules amended in June 2026. Confirm the limit.", ["mp_500", "mp_amend"]),
     ("Chhattisgarh", "Chhattisgarh", "500 kW, as reported", "Within the sanctioned load. Storage and banking rules changed in December 2026.", ["cg_500", "cg_bess"]),
     ("Meghalaya", "North-East India", "500 kW", "Storage needed above 10 kW.", ["ml_500", "ml_bess"]),
-    ("Goa", "", "Under 500 kWp", "By the joint commission's regulation of 2025.", ["goa_500"]),
+    ("Goa", "Goa", "Under 500 kWp", "By the joint commission's change of 2025. Larger plants get net billing.", ["goa_500"]),
+    ("Puducherry", "Union Territories", "500 kWp", "By the electricity department's guidelines of January 2024.", ["py_guide"]),
+    ("Chandigarh", "Union Territories", "Under 500 kWp", "The joint commission's rules cover Goa and the union territories.", ["goa_500"]),
+    ("Dadra and Nagar Haveli and Daman and Diu", "Union Territories", "Under 500 kWp", "The joint commission's rules cover Goa and the union territories.", ["goa_500"]),
+    ("Jammu and Kashmir", "Jammu, Kashmir and Ladakh", "500 kW, as reported", "Within the sanctioned load. Units from 9 am to 5 pm cost larger users 20% less since September 2026, so solar saves less than the average rate suggests.", ["jk_500", "jk_tod"]),
+    ("Himachal Pradesh", "Himachal Pradesh", "80% of contract demand", "30% of connected load for users without a demand charge. No separate agreement since August 2026.", ["hp_guide", "hp_nm"]),
     ("Uttar Pradesh", "Uttar Pradesh", "Reports differ: 2 MW or 500 kW", "Get your DISCOM's answer in writing.", ["up_2mw"]),
     ("West Bengal", "West Bengal", "Reports differ", "Net metering, net billing or gross metering since July 2025.", ["wb_rules"]),
     ("Assam", "Assam", "Existing rules continue", "The DISCOM asked to keep it for homes only. Refused for now, August 2026.", ["assam_aerc"]),
@@ -1144,6 +1362,7 @@ NET_METERING = [
 NM_SHORT = {page: limit for _, page, limit, _, _ in NET_METERING if page}
 NM_SHORT["North-East India"] = "Meghalaya 500 kW, others vary"
 NM_SHORT["Delhi NCR"] = "Three states' rules apply"
+NM_SHORT["Union Territories"] = "Under 500 kWp"
 
 # ---------------------------------------------------------------- every state and union territory ----
 # (name, key of SOLAR_MW, page name or "", DISCOMs, regulator, nodal agency). DISCOM and agency names are as commonly used.
@@ -1153,10 +1372,10 @@ ALL_INDIA = [
     ("Assam", "Assam", "Assam", "APDCL", "AERC", "AEDA"),
     ("Bihar", "Bihar", "Bihar", "NBPDCL, SBPDCL", "BERC", "BREDA"),
     ("Chhattisgarh", "Chhattisgarh", "Chhattisgarh", "CSPDCL", "CSERC", "CREDA"),
-    ("Goa", "Goa", "", "Goa Electricity Department", "JERC (Goa and UTs)", "GEDA"),
+    ("Goa", "Goa", "Goa", "Goa Electricity Department", "JERC (Goa and UTs)", "GEDA"),
     ("Gujarat", "Gujarat", "Gujarat", "UGVCL, DGVCL, MGVCL, PGVCL, Torrent Power", "GERC", "GEDA"),
     ("Haryana", "Haryana", "Haryana", "UHBVN, DHBVN", "HERC", "HAREDA"),
-    ("Himachal Pradesh", "Himachal Pradesh", "", "HPSEBL", "HPERC", "HIMURJA"),
+    ("Himachal Pradesh", "Himachal Pradesh", "Himachal Pradesh", "HPSEBL", "HPERC", "HIMURJA"),
     ("Jharkhand", "Jharkhand", "Jharkhand", "JBVNL, Tata Steel UISL, DVC", "JSERC", "JREDA"),
     ("Karnataka", "Karnataka", "Karnataka", "BESCOM, HESCOM, GESCOM, MESCOM, CESC Mysuru", "KERC", "KREDL"),
     ("Kerala", "Kerala", "Kerala", "KSEB", "KSERC", "ANERT"),
@@ -1176,23 +1395,15 @@ ALL_INDIA = [
     ("Uttar Pradesh", "Uttar Pradesh", "Uttar Pradesh", "PVVNL, MVVNL, DVVNL, PuVVNL, KESCO, NPCL", "UPERC", "UPNEDA"),
     ("Uttarakhand", "Uttarakhand", "Uttarakhand", "UPCL", "UERC", "UREDA"),
     ("West Bengal", "West Bengal", "West Bengal", "WBSEDCL, CESC, DVC", "WBERC", "WBREDA"),
-    ("Andaman and Nicobar Islands", "", "", "Electricity Department", "JERC (Goa and UTs)", "Electricity Department"),
-    ("Chandigarh", "Chandigarh", "", "CPDL", "JERC (Goa and UTs)", "CREST"),
-    ("Dadra and Nagar Haveli and Daman and Diu", "", "", "DNHDDPDCL", "JERC (Goa and UTs)", "Electricity Department"),
+    ("Andaman and Nicobar Islands", "", "Union Territories", "Electricity Department", "JERC (Goa and UTs)", "Electricity Department"),
+    ("Chandigarh", "Chandigarh", "Union Territories", "CPDL", "JERC (Goa and UTs)", "CREST"),
+    ("Dadra and Nagar Haveli and Daman and Diu", "", "Union Territories", "DNHDDPDCL", "JERC (Goa and UTs)", "Electricity Department"),
     ("Delhi", "Delhi", "Delhi NCR", "BRPL, BYPL, Tata Power-DDL, NDMC", "DERC", "EE&amp;REM Centre"),
-    ("Jammu and Kashmir", "Jammu & Kashmir", "", "JPDCL, KPDCL", "JERC (J&amp;K and Ladakh)", "JAKEDA"),
-    ("Ladakh", "Ladakh", "", "Ladakh Power Development Department", "JERC (J&amp;K and Ladakh)", "LREDA, KREDA"),
-    ("Lakshadweep", "Lakshadweep", "", "Electricity Department", "JERC (Goa and UTs)", "Electricity Department"),
-    ("Puducherry", "Puducherry", "", "Electricity Department", "JERC (Goa and UTs)", "REAP"),
+    ("Jammu and Kashmir", "Jammu & Kashmir", "Jammu, Kashmir and Ladakh", "JPDCL, KPDCL", "JERC (J&amp;K and Ladakh)", "JAKEDA"),
+    ("Ladakh", "Ladakh", "Jammu, Kashmir and Ladakh", "Ladakh Power Development Department", "JERC (J&amp;K and Ladakh)", "LREDA, KREDA"),
+    ("Lakshadweep", "Lakshadweep", "Union Territories", "Electricity Department", "JERC (Goa and UTs)", "Electricity Department"),
+    ("Puducherry", "Puducherry", "Union Territories", "Electricity Department", "JERC (Goa and UTs)", "REAP"),
 ]
-# News from places without a page of their own.
-ELSEWHERE = [
-    ("Himachal Pradesh", "Since the fourth amendment of 2026 a rooftop plant no longer needs a separate net-metering agreement.", "hp_nm"),
-    ("Goa", "Net metering is for plants under 500 kWp.", "goa_500"),
-    ("Jammu and Kashmir", "A draft renewable policy of December 2026 aims at 3,300 MW of solar, wind and hybrid plants by 2040.", "jk_draft"),
-]
-
-
 # What the questionnaire's sums use for a net-metered plant: (limit in kW, share of the sanctioned load it may reach).
 # None means no figure we can vouch for: the sum then follows the sanctioned load alone, and the result says so.
 # Keep in step with NET_METERING above; build.py stops if a state is in one table and not in the other.
@@ -1200,6 +1411,7 @@ NM_CAP = {
     "Maharashtra": (5000, 1), "Rajasthan": (1000, None), "Karnataka": (1000, 1), "Gujarat": (1000, 1), "Uttarakhand": (1000, 1), "Bihar": (1000, 1),
     "Jharkhand": (1000, 1), "Tamil Nadu": (999, 1), "Haryana": (500, 1), "Punjab": (500, 1), "Telangana": (500, .8), "Andhra Pradesh": (500, 1),
     "Odisha": (500, 1), "Madhya Pradesh": (500, 1), "Chhattisgarh": (500, 1), "Meghalaya": (500, 1), "Goa": (500, 1),
+    "Puducherry": (500, 1), "Chandigarh": (500, 1), "Dadra and Nagar Haveli and Daman and Diu": (500, 1), "Jammu and Kashmir": (500, 1), "Himachal Pradesh": (None, .8),
     "Uttar Pradesh": (None, 1), "West Bengal": (None, 1), "Assam": (None, 1), "Kerala": (None, 1), "Delhi": (None, 1),
 }
 NATIONAL_CAP = (500, 1)  # the 2021 consumer rules: 500 kW or the sanctioned load, whichever is lower
@@ -1207,6 +1419,10 @@ NATIONAL_CAP = (500, 1)  # the 2021 consumer rules: 500 kW or the sanctioned loa
 # States with places within 50 km of an international border, the LoC or the LAC, where the Home Ministry's guidelines of August 2026 apply
 BORDER = {"Gujarat", "Rajasthan", "Punjab", "Jammu and Kashmir", "Ladakh", "Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Bihar", "West Bengal",
           "Sikkim", "Assam", "Arunachal Pradesh", "Nagaland", "Manipur", "Mizoram", "Tripura", "Meghalaya"}
+
+
+# how a page's name reads after "in"
+IN_TEXT = {"North-East India": "the North-East", "Union Territories": "the Union Territories"}
 
 
 def page(name):

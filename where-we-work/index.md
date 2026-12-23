@@ -129,7 +129,7 @@ Solar installed, suppliers and regulators, state by state
 | Assam | 936 | APDCL | AERC | AEDA |
 | Bihar | 614 | NBPDCL, SBPDCL | BERC | BREDA |
 | Chhattisgarh | 2,462 | CSPDCL | CSERC | CREDA |
-| Goa | – | Goa Electricity Department | JERC (Goa and UTs) | GEDA |
+| Goa | 103+ | Goa Electricity Department | JERC (Goa and UTs) | GEDA |
 | Gujarat | 37,108 | UGVCL, DGVCL, MGVCL, PGVCL, Torrent Power | GERC | GEDA |
 | Haryana | 2,996 | UHBVN, DHBVN | HERC | HAREDA |
 | Himachal Pradesh | 390 | HPSEBL | HPERC | HIMURJA |
@@ -156,18 +156,12 @@ Solar installed, suppliers and regulators, state by state
 | Chandigarh | 102 | CPDL | JERC (Goa and UTs) | CREST |
 | Dadra and Nagar Haveli and Daman and Diu | – | DNHDDPDCL | JERC (Goa and UTs) | Electricity Department |
 | Delhi | 492 | BRPL, BYPL, Tata Power-DDL, NDMC | DERC | EE&REM Centre |
-| Jammu and Kashmir | – | JPDCL, KPDCL | JERC (J&K and Ladakh) | JAKEDA |
+| Jammu and Kashmir | 245+ | JPDCL, KPDCL | JERC (J&K and Ladakh) | JAKEDA |
 | Ladakh | 19.6 | Ladakh Power Development Department | JERC (J&K and Ladakh) | LREDA, KREDA |
 | Lakshadweep | 9.7 | Electricity Department | JERC (Goa and UTs) | Electricity Department |
 | Puducherry | 94.7 | Electricity Department | JERC (Goa and UTs) | REAP |
 
-Installed solar is from the renewable energy ministry's tables for [30 November 2026](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf), or [31 October 2026](https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf) where that was the latest we could read. A dash means we had no figure. The company that supplies you is named on your electricity bill. For the size limits in each state, see [our net-metering guide](https://arraysingenieria.com/net-metering-india/).
-
-### News From Other States
-
-- **Himachal Pradesh.** Since the fourth amendment of 2026 a rooftop plant no longer needs a separate net-metering agreement. [Source](https://solarquarter.com/2026/08/26/hperc-simplifies-rooftop-solar-approvals-under-pm-surya-ghar-scheme-in-himachal-pradesh/)
-- **Goa.** Net metering is for plants under 500 kWp. [Source](https://www.thegoan.net/goa-news/%EF%BB%BFnew-jerc-regulation-may-dim-goas-solar-power-prospects/126725.html)
-- **Jammu and Kashmir.** A draft renewable policy of December 2026 aims at 3,300 MW of solar, wind and hybrid plants by 2040. [Source](https://solarquarter.com/2026/12/01/jammu-and-kashmir-drafts-renewable-energy-policy-2026-targeting-3300-mw-solar-wind-and-hybrid-capacity-by-2040/)
+Installed solar is from the renewable energy ministry's tables for [30 November 2026](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf), or [31 October 2026](https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf) where that was the latest we could read. A plus sign means at least: off-grid solar was not in that table. A dash means we had no figure. The company that supplies you is named on your electricity bill. For the size limits in each state, see [our net-metering guide](https://arraysingenieria.com/net-metering-india/).
 
 Our work in the news
 

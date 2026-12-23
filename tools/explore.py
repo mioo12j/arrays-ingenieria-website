@@ -11,21 +11,21 @@ MIN_LINKS = 2
 # service or page: (what goes in front of "by industry", six industries, states)
 SERVICES = {
     "service-rooftop.html": ("Rooftop Solar", ["steel-plants", "textile-mills", "warehouses-logistics", "food-beverage-fmcg", "schools-universities", "housing-societies"],
-                             ["West Bengal", "Bihar", "Odisha", "Uttarakhand", "Maharashtra", "Delhi NCR", "Telangana", "Kerala"]),
+                             ["West Bengal", "Bihar", "Odisha", "Uttarakhand", "Maharashtra", "Delhi NCR", "Telangana", "Kerala", "Goa", "Union Territories"]),
     "service-ground-mount.html": ("Ground-Mount Solar", ["tea-estates", "mines-minerals", "cement-ceramics-glass", "farms-agriculture", "water-utilities", "rice-flour-oil-sugar-mills"],
-                                  ["Assam", "North-East India", "Rajasthan", "Gujarat", "Madhya Pradesh", "Andhra Pradesh", "Uttarakhand", "Chhattisgarh"]),
+                                  ["Assam", "North-East India", "Rajasthan", "Gujarat", "Madhya Pradesh", "Andhra Pradesh", "Uttarakhand", "Chhattisgarh", "Jammu, Kashmir and Ladakh"]),
     "service-epc.html": ("Turnkey Solar EPC", ["msme-factories", "engineering-electronics", "pharma-chemicals", "cold-storage", "hospitals", "offices-malls-retail"],
-                         ["Uttar Pradesh", "West Bengal", "Punjab", "Haryana", "Tamil Nadu", "Maharashtra", "Karnataka", "Telangana"]),
+                         ["Uttar Pradesh", "West Bengal", "Punjab", "Haryana", "Tamil Nadu", "Maharashtra", "Karnataka", "Telangana", "Himachal Pradesh", "Goa"]),
     "service-piling.html": ("Solar Piling", ["developers-utility-scale", "automotive-tyre-plants", "mines-minerals", "airports-railways-ports", "water-utilities", "cement-ceramics-glass"],
                             ["Karnataka", "Jharkhand", "Bihar", "Rajasthan", "Gujarat", "Andhra Pradesh", "Madhya Pradesh", "Uttarakhand"]),
     "service-civil.html": ("Solar Civil Works", ["developers-utility-scale", "airports-railways-ports", "government-psu-defence", "textile-mills", "data-centres-telecom", "warehouses-logistics"],
                            ["Uttar Pradesh", "Haryana", "Jharkhand", "Bihar", "Rajasthan", "Gujarat", "Karnataka", "Tamil Nadu"]),
     "service-om.html": ("Solar O&amp;M", ["plywood-wood-panels", "paper-printing-packaging", "dairies", "hotels-resorts", "temples-trusts", "petrol-pumps-ev-charging"],
-                        ["Haryana", "Punjab", "Delhi NCR", "Rajasthan", "Chhattisgarh", "West Bengal", "Uttar Pradesh", "Assam"]),
+                        ["Haryana", "Punjab", "Delhi NCR", "Rajasthan", "Chhattisgarh", "West Bengal", "Uttar Pradesh", "Assam", "Goa"]),
     "capex-solar-epc.html": ("CAPEX Solar", ["plastics-rubber", "textile-mills", "msme-factories", "rice-flour-oil-sugar-mills", "petrol-pumps-ev-charging", "hospitals"],
-                             ["Maharashtra", "Gujarat", "Tamil Nadu", "Karnataka", "Uttar Pradesh", "West Bengal", "Haryana", "Assam"]),
+                             ["Maharashtra", "Gujarat", "Tamil Nadu", "Karnataka", "Uttar Pradesh", "West Bengal", "Haryana", "Assam", "Himachal Pradesh", "Union Territories"]),
     "solar-installation-commissioning.html": ("Solar I&amp;C", ["developers-utility-scale", "tea-estates", "steel-plants", "engineering-electronics", "government-psu-defence", "schools-universities"],
-                                              ["Assam", "North-East India", "Odisha", "West Bengal", "Uttarakhand", "Rajasthan", "Gujarat", "Karnataka"]),
+                                              ["Assam", "North-East India", "Odisha", "West Bengal", "Uttarakhand", "Rajasthan", "Gujarat", "Karnataka", "Himachal Pradesh", "Jammu, Kashmir and Ladakh"]),
 }
 
 # the home page, and pages that serve every reader

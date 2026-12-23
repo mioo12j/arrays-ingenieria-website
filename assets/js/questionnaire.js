@@ -182,7 +182,7 @@
       else add("check", "Funding", "Compare buying with paying per unit before you ask for prices.", D.links.capex);
 
       if (a.start === "soon") add("check", "Start date", "Net-metering approval often takes several weeks. Apply before you order.");
-      else if (a.start === "late") add("check", "Start date", "A draft rule would ask for storage with larger rooftop plants from April 2027. Check it again before you sign.", D.links.nm);
+      else if (a.start === "late") add("check", "Start date", "A draft rule would ask for storage with larger rooftop plants from April 2028. Check it again before you sign.", D.links.nm);
     }
     const n = a.papers.length, all = papers(a).length;
     if (n === all) add("ok", "Papers", "You have them all.");

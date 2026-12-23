@@ -122,7 +122,7 @@ In most states a net-metered plant cannot exceed it. Raising the load lets you b
 
 Storage proposal
 
-A draft of November 2026 would ask for storage with rooftop systems above a threshold from April 2027. It is not final. We leave space and cable routes for a battery.
+A draft of November 2026 would ask for storage with rooftop systems above a threshold from April 2028. It is not final. We leave space and cable routes for a battery.
 
 Electrical inspector
 
