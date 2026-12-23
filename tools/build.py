@@ -3444,6 +3444,14 @@ def escape_bare_amps(text):
     return "".join(p if i % 2 else BARE_AMP.sub("&amp;", p) for i, p in enumerate(parts))
 
 
+def keep_emails(text):
+    """Cloudflare's email obfuscation turns mailto links into /cdn-cgi/ addresses that need a script and look like dead links to
+    crawlers. These comments switch it off for the page; the address is public in llms.txt and the structured data anyway."""
+    text = text.replace("<!--email_off-->\n", "").replace("<!--/email_off-->\n", "")
+    text = re.sub(r"(<body\b[^>]*>\n?)", lambda m: m.group(1).rstrip("\n") + "\n<!--email_off-->\n", text, count=1)
+    return text.replace("</body>", "<!--/email_off-->\n</body>", 1)
+
+
 def process_page(fname):
     path = page_path(fname)
     text = open(path, encoding="utf8").read()
@@ -3538,7 +3546,7 @@ def process_page(fname):
     if fname == "404.html":
         text = re.sub(r'(src|href)="(?!https?:|mailto:|tel:|/|#|data:)([^"]+)"', r'\1="/\2"', text)
 
-    open(path, "w", encoding="utf8").write(escape_bare_amps(text))
+    open(path, "w", encoding="utf8").write(keep_emails(escape_bare_amps(text)))
 
 
 # -------------------------------------------------------- site files ----
