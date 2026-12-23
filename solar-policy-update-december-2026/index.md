@@ -103,7 +103,7 @@ Every state's DISCOMs, regulator and installed capacity are on [solar by state](
 - **Planning for mid-2027**Ask for space, cable routes and an inverter that can take a battery later, so that a storage rule would not mean rebuilding.
 - **Home or housing society**If you have applied under PM Surya Ghar, finish the installation. If not, keep your papers ready for the next announced slot.
 
-Our [solar questionnaire](https://arraysingenieria.comsolar-questionnaire.html) flags which of these rules apply to your sector and state, and gives an indicative plant size.
+Our [solar questionnaire](https://arraysingenieria.com/solar-questionnaire/) flags which of these rules apply to your sector and state, and gives an indicative plant size.
 
 Want both options priced for your site? Send us your last 12 power bills.
 

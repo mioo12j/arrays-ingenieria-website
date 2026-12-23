@@ -2,7 +2,7 @@
 title: Privacy Policy (DPDP, GDPR, CCPA) | Arrays Ingenieria
 description: How Arrays Ingenieria Pvt. Ltd. handles the details you send through our contact form: what we collect, why, how long we keep it, and your rights.
 url: https://arraysingenieria.com/privacy-policy/
-last_updated: 2026-10-11
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -10,9 +10,9 @@ Legal
 
 # Privacy Policy
 
-What we collect through our contact form, why, who processes it, how long we keep it, your rights under India's DPDP Act, the GDPR and the CCPA, and our Grievance Officer.
+What we collect through our forms, why, who processes it, how long we keep it, your rights under India's DPDP Act, the GDPR and the CCPA, and our Grievance Officer.
 
-Last updated: 11 October 2026
+Last updated: 23 December 2026
 
 ## 1. Who we are
 
@@ -28,6 +28,8 @@ We collect personal data only when you choose to contact us. Our contact form as
 
 Our [free solar quote](https://arraysingenieria.com/free-solar-quote/) form also asks about your project, so we can prepare a proposal: who the plant is for, the services you need, how you would like to pay for it, the site's state, city, type and area, your monthly electricity bill and tariff, grid connection, sanctioned load and diesel generators, when you want to start, how it will be funded, your role, your company, how and when you prefer to be contacted, and how you heard about us. It also records which website or campaign link brought you to the form (for example a Google search), and an indicative plant size and savings estimate worked out in your browser from your bill. On the quote form the required answers are: who the plant is for; at least one service; the state and city or district of the site; when you want to start; and your name, phone and email. For a new solar plant we also require how you would like to pay for it and your monthly electricity bill, because we cannot size a plant or estimate savings without them. For operation and maintenance, piling, civil or installation-only requests we do not ask for your bill or payment choice; we ask instead for a short description of the plant and the work. Everything else on the form is optional.
 
+Our [solar questionnaire](https://arraysingenieria.com/solar-questionnaire/) asks about a site: the kind of business, the state, who owns the site, the roof or land and its condition, the units, bill, tariff and sanctioned load, the working hours, what is already installed, your aims, funding and start date, and which papers you have. The result is worked out in your browser, and we receive nothing while you answer. If you then fill in the form under the result and press **Send My Answers**, we receive your answers, the result, your name, mobile number and email address (required), your company and message (optional), and which website or campaign link brought you to the page.
+
 If you email us directly, we receive your email address and whatever your email contains. We do not run user accounts, advertising or tracking of individuals. We use Cloudflare Web Analytics to count page visits in aggregate; it sets no cookies and does not identify you. Like every website host, our host keeps short-lived technical server logs (such as IP address, browser type and the page requested) to deliver the site and keep it secure.
 
 ## 3. Why we use it
@@ -38,7 +40,7 @@ We use your details **only to answer your enquiry**: to reply, discuss your proj
 
 We use three service providers (data processors). Each handles your data only to provide its service to us:
 
-- **FormSubmit** (formsubmit.co) receives what you type into the contact form and the free solar quote form and forwards it to our mailbox. See the [FormSubmit privacy policy](https://formsubmit.co/privacy.pdf).
+- **FormSubmit** (formsubmit.co) receives what you send through the contact form, the free solar quote form and the solar questionnaire, and forwards it to our mailbox. See the [FormSubmit privacy policy](https://formsubmit.co/privacy.pdf).
 - **Google** (Gmail) hosts our mailbox, [arraysingenieria@gmail.com](mailto:arraysingenieria@gmail.com), where enquiries are stored.
 - **Cloudflare** (Cloudflare Pages) hosts and delivers this website and keeps the technical server logs described above. See the [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/).
 

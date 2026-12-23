@@ -39,7 +39,7 @@ SITE_URL = "https://arraysingenieria.com"
 KNOWN_HOSTS = re.compile(r"https?://(?:(?:www\.)?arraysingenieria\.(?:com|netlify\.app)|arrays-9mj\.pages\.dev|arraysingenieria\.pages\.dev)")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JS_SOURCES = ("components", "main", "calculator", "india-map-data", "quote")
+JS_SOURCES = ("components", "main", "calculator", "india-map-data", "quote", "questionnaire")
 
 
 def _asset_version():
@@ -134,6 +134,7 @@ from articles import ARTICLES, IMG, S as ART_SRC  # noqa: E402  long-form guides
 import industries as IND  # noqa: E402  one page per industry
 import states as ST  # noqa: E402  one page per state, and the all-India table
 import solar_data as SD  # noqa: E402  installed solar, city yields and the sizing sums
+import questionnaire as QZ  # noqa: E402  the solar questionnaire: papers, planning tables and the figures its script uses
 import profile as PROFILE  # noqa: E402  founder & CEO profile page
 
 PAGES.update({
@@ -176,6 +177,9 @@ PAGES.update({
     "free-solar-quote.html": dict(path="/free-solar-quote.html", crumb="Free Solar Quote",
         title="Get a Free Solar Quote | Arrays Ingenieria Solar EPC",
         desc="Free, no-obligation solar quote from Arrays Ingenieria: CAPEX solar EPC, installation & commissioning and civil works. Three quick questions, one engineer."),
+    "solar-questionnaire.html": dict(path="/solar-questionnaire.html", crumb="Solar Questionnaire",
+        title="Solar Questionnaire: Is Your Site Ready? | Arrays Ingenieria",
+        desc="Answer six short steps and see the solar plant your factory, farm or building could take, what limits it, which rules apply and what to fix first."),
     "contact.html": dict(path="/contact.html", crumb="Contact",
         title="Contact Arrays Ingenieria | Solar EPC, Greater Noida",
         desc="Contact Arrays Ingenieria for solar EPC, installation & commissioning or civil works. Corporate office Greater Noida, branch office Madhubani, Bihar."),
@@ -1396,6 +1400,7 @@ def page_hero(img, alt, eyebrow, h1, lead, crumbs, photo=""):
     """photo: a short line that says where the picture was taken, for pages about another place."""
     trail = '<a href="/">Home</a>' + "".join(
         f'<span>/</span><a href="{href}">{esc(name)}</a>' if href else f"<span>/</span>{esc(name)}" for name, href in crumbs)
+    credit = f'\n  <p class="page-hero__photo">Photo: {photo}</p>' if photo else ""
     return f"""<section class="page-hero">
   <div class="page-hero__bg"><img src="{img}" alt="{esc(alt)}" /></div>
   <div class="container">
@@ -1403,8 +1408,7 @@ def page_hero(img, alt, eyebrow, h1, lead, crumbs, photo=""):
     <h1>{h1}</h1>
     <p>{lead}</p>
     <nav class="breadcrumb" aria-label="Breadcrumb">{trail}</nav>
-  </div>{f"""
-  <p class="page-hero__photo">Photo: {photo}</p>""" if photo else ""}
+  </div>{credit}
 </section>"""
 
 
@@ -2008,18 +2012,30 @@ QUOTE_STATES = ["Assam", "Arunachal Pradesh", "Meghalaya", "Tripura", "Mizoram",
                 "Andaman & Nicobar Islands", "Dadra & Nagar Haveli and Daman & Diu", "Lakshadweep"]
 
 
+def q_cards(name, items, cls="q-opt", typ="radio", req=True):
+    """Answer cards of the quote and questionnaire forms. An item is (value, inner HTML) or (value, inner HTML, key for the script)."""
+    must = " required" if req and typ == "radio" else ""
+    key = lambda k: f' data-key="{k[0]}"' if k else ""
+    return "".join(f'<label class="{cls}"><input type="{typ}" name="{name}" value="{esc(v)}"{key(k)}{must} /><span class="q-opt__box">{b}</span></label>'
+                   for v, b, *k in items)
+
+
+def q_options(opts):
+    return '<option value="">Select…</option>' + "".join(f"<option>{esc(x)}</option>" for x in opts)
+
+
+def q_select(prefix, name, label, options, req=False, hint=""):
+    """A drop-down with its label. options: ready-made <option> tags, see q_options()."""
+    return (f'<div class="field"><label for="{prefix}-{name}">{label}{" *" if req else ""}</label><select id="{prefix}-{name}" name="{name}"'
+            f'{" required" if req else ""}>{options}</select>{hint}</div>')
+
+
 def render_quote_page():
     hero = "assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg"
+    cards = q_cards
 
-    def cards(name, items, cls="q-opt", typ="radio", req=True):
-        return "".join(
-            f'<label class="{cls}"><input type="{typ}" name="{name}" value="{esc(v)}"{" required" if req and typ == "radio" else ""} />'
-            f'<span class="q-opt__box">{b}</span></label>' for v, b in items)
-
-    def sel(name, label, opts, req=False, hint=""):
-        o = "".join(f"<option>{esc(x)}</option>" for x in opts)
-        return (f'<div class="field"><label for="q-{name}">{label}{" *" if req else ""}</label><select id="q-{name}" name="{name}"'
-                f'{" required" if req else ""}><option value="">Select…</option>{o}</select>{hint}</div>')
+    def sel(name, label, opts, req=False):
+        return q_select("q", name, label, q_options(opts), req)
 
     seg_cards = cards("segment", [(t, f'<span class="q-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
                                      f'stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{ic}</svg></span>'
@@ -2195,6 +2211,224 @@ def render_quote_page():
            "url": SITE_URL + page_url("free-solar-quote.html"), "about": {"@id": SITE_URL + "/#organization"},
            "potentialAction": {"@type": "QuoteAction", "agent": {"@type": "Person"}, "object": {"@id": SITE_URL + "/#organization"}}}]
     return page_shell("quote", body, hero, "Arrays Ingenieria: the 595 kWp Koomber solar plant inaugurated by the Chief Minister of Assam", ld)
+
+
+def render_questionnaire_page():
+    """The solar questionnaire. The result is worked out in the browser by assets/js/questionnaire.js from the JSON block at the foot of the form."""
+    hero, alt = IMG["industrial"]
+
+    def pills(name, items):
+        return '<div class="q-opts q-opts--pills">' + q_cards(name, [(v, f"<b>{esc(v)}</b>", k) for k, v in items], "q-opt q-pill", req=False) + "</div>"
+
+    def boxes(name, items):
+        return '<div class="q-opts">' + q_cards(name, [(v, f"<b>{esc(v)}</b>", k) for k, v in items], "q-opt q-chk", "checkbox") + "</div>"
+
+    def choice(name, items, cls="q-opts"):
+        return f'<div class="{cls}">' + q_cards(name, [(v, f"<b>{esc(v)}</b><small>{esc(d)}</small>", k) for k, v, d in items], req=False) + "</div>"
+
+    def nav(label="Continue", back=True):
+        return ('<div class="q-nav">' + ('<button type="button" class="btn btn--outline" data-back>Back</button>' if back else "<span></span>")
+                + f'<button type="button" class="btn btn--sun" data-next>{label} {ARROW_SVG}</button></div>')
+
+    sectors = '<option value="">Select…</option>' + "".join(
+        f'<optgroup label="{esc(label)}">' + "".join(f'<option data-key="{QZ.key(e["file"])}">{esc(e["short"])}</option>' for e in [IND.TEA] + IND.INDUSTRIES if e["group"] == g) + "</optgroup>"
+        for g, label in IND.GROUPS) + '<option data-key="other">Something else</option>'
+    note = {k: example_note(dict(cost_per_kwp=0, public=public), "{SUN}") for k, public in (("private", False), ("public", True))}
+    assert all(t.count("Rs 0 per kWp") == 1 for t in note.values()), "example_note() changed: the questionnaire fills in the cost per kWp"
+    data = QZ.data(page_url, page_label, state_sun_text, {k: t.replace("Rs 0 per kWp", "Rs {COST} per kWp") for k, t in note.items()})
+    card = ex_card("", "", *([""] * 7))
+    block = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+    m2 = SD.M2_PER_KWP
+    space = art_block(("table", "Shade-free space a plant needs", ["Where", "For 1 kWp", "For 100 kWp"],
+                       [[label, f"{m2[k]} sq m (about {round(m2[k] * 10.764, -1):.0f} sq ft)", f"{m2[k] * 100:,} sq m" + (" (about 0.45 acre)" if k == "ground" else "")]
+                        for k, label in (("sheet", "Metal-sheet roof"), ("rcc", "Flat concrete roof"), ("ground", "Open land"), ("carport", "Car park"))]))
+    hours = art_block(("table", "Share of a working day's units used in the main solar hours", ["Working pattern", "Share we assume"],
+                       [[label, f"{SD.DAY_SHARE[k]:.0%}"] for k, label, _ in QZ.PATTERNS]))
+    papers = "".join(art_block(("table", caption, ["Paper", "Why it is needed"], [[esc(name), esc(why)] for _, name, why in rows]))
+                     for caption, rows in (("For a plant on your own site", QZ.PAPERS), ("For developers and EPC companies", QZ.PAPERS_DEV)))
+
+    body = page_hero(hero, alt, "Solar Questionnaire · About 3 Minutes", 'Is Your Site <span class="text-sun">Ready for Solar?</span>',
+                     "Answer six short steps. See how big a plant your site could take, what limits it and what to fix first.", [("Solar Questionnaire", None)]) + f"""
+
+<section class="section quote-section" id="questionnaire">
+  <div class="container quote-grid" id="qzGrid">
+    <form class="form-card quote-form reveal" id="qzForm" action="https://formsubmit.co/arraysingenieria@gmail.com" method="POST"
+          data-endpoint="https://formsubmit.co/ajax/arraysingenieria@gmail.com">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <input type="hidden" name="_subject" value="Solar questionnaire, Arrays Ingenieria website" />
+      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_template" value="table" />
+      <noscript><p class="q-proof">JavaScript is off in your browser, so the result cannot be worked out here. Answer what you can and send it: an engineer will work it out for you.</p></noscript>
+
+      <div class="q-top">
+        <div class="q-bar" aria-hidden="true"><span class="q-bar__fill"></span></div>
+        <p class="q-count"><span class="q-steptxt">Step 1 of 6</span></p>
+      </div>
+
+      <fieldset class="q-step">
+        <legend>What kind of site is it?</legend>
+        <div class="field-row">
+          {q_select("z", "sector", "What happens there?", sectors, True)}
+          {q_select("z", "state", "State or territory", q_options(name for name, *_ in ST.ALL_INDIA), True)}
+        </div>
+        <p class="q-label">Who owns the site?</p>
+        {pills("owner", [("private", "Private company or person"), ("public", "Government or PSU"), ("trust", "Trust, society or institution")])}
+        {nav(back=False)}
+      </fieldset>
+
+      <fieldset class="q-step">
+        <legend>Where would the panels go?</legend>
+        {choice("surface", [("sheet", "Metal-sheet roof", "Sheds, mills and warehouses"), ("rcc", "Concrete roof", "Flat RCC roofs"),
+                            ("ground", "Open land", "Panels on the ground"), ("carport", "Car park", "Panels as the shade")])}
+        <div class="field qz-gap"><label for="z-area">Free space without shade</label><div class="q-inline"><input type="number" id="z-area" name="free_space" min="1" step="any" inputmode="decimal" placeholder="e.g. 30000" /><select id="z-area-unit" name="space_unit" aria-label="Unit of the space"><option data-m2="0.09290304">sq ft</option><option data-m2="1">sq m</option><option data-m2="4046.856">acres</option></select></div><p class="qz-hint">A guess is fine. Leave it blank if you do not know.</p></div>
+        <div data-when="surface=sheet,rcc"><p class="q-label">How old is the roof?</p>
+          {pills("roof_age", [("new", "Under 10 years"), ("mid", "10 to 20 years"), ("old", "Over 20 years"), ("", "Not sure")])}</div>
+        <div data-when="surface=sheet"><p class="q-label">Is any of this true of the roof?</p>
+          {boxes("roof_condition", [("asbestos", "Asbestos-cement sheets"), ("leaks", "It leaks"), ("weak", "Rust or sagging")])}</div>
+        <div data-when="surface=rcc"><p class="q-label">Is any of this true of the roof?</p>
+          {boxes("roof_condition", [("leaks", "It leaks"), ("cracks", "Cracks or exposed steel")])}</div>
+        <div data-when="surface=ground"><p class="q-label">Where does the land stand?</p>
+          {pills("land", [("clear", "Ours, cleared for this use"), ("farm", "Ours, still farm land"), ("lease", "Leased"), ("open", "Not settled yet")])}</div>
+        <div data-when="surface=sheet,rcc,carport"><p class="q-label">Do you own the property?</p>
+          {pills("property", [("own", "Yes"), ("long", "Leased, over 15 years left"), ("short", "Leased, under 15 years left")])}</div>
+        {nav()}
+      </fieldset>
+
+      <fieldset class="q-step" data-users-only>
+        <legend>How much power do you use?</legend>
+        <p class="q-sub">Your electricity bill has all of this. Units or the bill amount is enough.</p>
+        <div class="field-row">
+          <div class="field"><label for="z-units">Units a month</label><div class="q-inline"><input type="number" id="z-units" name="units_a_month" min="1" step="any" inputmode="decimal" placeholder="e.g. 60000" /><span class="q-unit">units</span></div></div>
+          <div class="field"><label for="z-bill">Or the monthly bill</label><div class="q-inline q-money"><span class="q-unit">Rs</span><input type="number" id="z-bill" name="monthly_bill" min="1" step="any" inputmode="decimal" placeholder="e.g. 450000" /></div></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="z-tariff">Rate per unit</label><div class="q-inline q-money"><span class="q-unit">Rs</span><input type="number" id="z-tariff" name="tariff" min="1" max="30" step="any" inputmode="decimal" placeholder="8" /></div><p class="qz-hint">Leave it blank and we use Rs 8.</p></div>
+          <div class="field"><label for="z-load">Sanctioned load or contract demand</label><div class="q-inline"><input type="number" id="z-load" name="sanctioned_load" min="1" step="any" inputmode="decimal" placeholder="e.g. 400" /><select id="z-load-unit" name="load_unit" aria-label="Unit of the load"><option data-kw="1">kW</option><option data-kw="0.9">kVA</option></select></div></div>
+        </div>
+        {nav()}
+      </fieldset>
+
+      <fieldset class="q-step" data-users-only>
+        <legend>When do you use it?</legend>
+        <p class="q-sub" data-usual hidden></p>
+        {choice("hours", QZ.PATTERNS)}
+        <p class="q-label">How many days a week?</p>
+        {pills("days_a_week", [("22", "5 days"), ("26", "6 days"), ("30", "7 days")])}
+        <p class="q-label">How often does the power go?</p>
+        {pills("power_cuts", [("rare", "Rarely"), ("some", "Some weeks"), ("often", "Most days")])}
+        <p class="q-label">What is on site already?</p>
+        {boxes("on_site", [("dg", "Diesel generator"), ("battery", "Battery storage"), ("solar", "A solar plant")])}
+        {nav()}
+      </fieldset>
+
+      <fieldset class="q-step" data-users-only>
+        <legend>What do you want from solar?</legend>
+        {boxes("goals", [("bill", "A lower bill"), ("backup", "Power during cuts"), ("carbon", "To meet a renewable or carbon rule"), ("buyers", "Buyers ask for green power")])}
+        <p class="q-label">How would you pay for it?</p>
+        {pills("funding", [("own", "Our own money"), ("loan", "A loan"), ("subsidy", "With a subsidy"), ("opex", "No upfront payment"), ("open", "Not decided")])}
+        <p class="q-label">When would you start?</p>
+        {pills("start", [("soon", "Within 3 months"), ("mid", "In 3 to 6 months"), ("late", "In 6 to 12 months"), ("look", "Just looking")])}
+        {nav()}
+      </fieldset>
+
+      <fieldset class="q-step">
+        <legend>Which papers do you have?</legend>
+        <p class="q-sub">Tick what you could send this week.</p>
+        <div data-users-only>{boxes("papers", [(k, name) for k, name, _ in QZ.PAPERS])}</div>
+        <div data-developers-only><p class="q-label">For developers and EPC companies</p>{boxes("papers", [(k, name) for k, name, _ in QZ.PAPERS_DEV])}</div>
+        {nav("Show My Result")}
+      </fieldset>
+
+      <div class="qz-result" id="qzResult" hidden>
+        <div class="qz-head"><p class="eyebrow">Your Result</p><h2 id="qzTitle" tabindex="-1">Your Result</h2><p class="qz-basis" data-r="basis"></p><ul class="qz-count" data-r="count"></ul>
+          <p class="qz-print">Arrays Ingenieria Pvt. Ltd. · arraysingenieria.com/solar-questionnaire/ · arraysingenieria@gmail.com</p></div>
+        <div data-r="plants"><div class="ex-grid" data-r="cards"></div>
+          <div class="ex-notes"><p class="ex-take"><b>What this means.</b> <span data-r="take"></span></p>
+          <details class="ex-how"><summary>How we worked it out</summary><p data-r="how"></p></details></div></div>
+        <h3>Is the Site Ready?</h3>
+        <ul class="qz-checks" data-r="checks"></ul>
+        <h3>Rules That Apply</h3>
+        <dl class="rule-list" data-r="rules"></dl>
+        <h3>Papers to Collect</h3>
+        <ul class="qz-papers" data-r="papers"></ul>
+        <h3>Read Next</h3>
+        <ul class="qz-links" data-r="links"></ul>
+        <div class="qz-tools"><button type="button" class="btn btn--outline" data-print>Print</button><button type="button" class="btn btn--outline" data-copy>Copy as Text</button><button type="button" class="btn btn--outline" data-edit>Change My Answers</button><button type="button" class="btn btn--outline" data-restart>Start Again</button></div>
+        <p class="art-disclaimer qz-note">For planning only. Rules, tariffs and prices change: confirm them with your DISCOM and your tax adviser before you commit. Rules checked {fmt_date(QZ.CHECKED)}.</p>
+      </div>
+
+      <fieldset class="qz-send" id="qzSend">
+        <legend>Want an engineer to look at this?</legend>
+        <p class="q-sub">Send us your answers and the result. Until you press the button, nothing has left your browser.</p>
+        <div class="field-row">
+          <div class="field"><label for="z-name">Full name *</label><input type="text" id="z-name" name="name" autocomplete="name" maxlength="100" required /></div>
+          <div class="field"><label for="z-company">Company or site name</label><input type="text" id="z-company" name="company" autocomplete="organization" maxlength="120" /></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="z-phone">Mobile number *</label><input type="tel" id="z-phone" name="phone" placeholder="+91 " autocomplete="tel" inputmode="tel" pattern="[0-9+\\(\\)\\s\\-]{{7,20}}" title="Phone number: 7 to 20 digits, spaces, +, - or brackets" maxlength="20" required /></div>
+          <div class="field"><label for="z-email">Email *</label><input type="email" id="z-email" name="email" autocomplete="email" maxlength="254" required /></div>
+        </div>
+        <div class="field"><label for="z-message">Anything else? (optional)</label><textarea id="z-message" name="message" maxlength="2000" placeholder="City, deadlines, existing plant…"></textarea></div>
+        <input type="hidden" name="result" value="" />
+        <input type="hidden" name="source" value="" />
+        <p class="form-consent">By sending this form, you agree to our <a href="/privacy-policy/">Privacy Policy</a>. We use your details only to answer you and never add you to a mailing list.</p>
+        <button type="submit" class="btn btn--sun">Send My Answers {ARROW_SVG}</button>
+        <div class="form-status" id="qzStatus" role="status"></div>
+      </fieldset>
+
+      <div class="q-done" id="qzDone" hidden>
+        <span class="q-done__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+        <h2 tabindex="-1">Thank you<span data-done-name></span>. Your answers are with us.</h2>
+        <p>An engineer will read them and contact you about the next step.</p>
+      </div>
+      <template id="qzCard">{card}</template>
+      <script type="application/json" id="qzData">{block}</script>
+    </form>
+
+    <aside class="quote-trust reveal" data-d="1">
+      <ul class="qt-points">
+        <li><b>A plant size</b>One with a net meter, and one that never exports.</li>
+        <li><b>What limits it</b>Your space, your load, the state's rule or your own use.</li>
+        <li><b>What to fix first</b>Roof, papers and approvals, in order.</li>
+        <li><b>The rules that apply</b>For your state, your industry and who owns the site.</li>
+        <li><b>Private until you send it</b>The result is worked out in your browser.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--soft qz-static">
+  <div class="container narrow">
+    <div class="section-head center reveal"><span class="eyebrow">Behind the Result</span><h2>How the <span class="text-grad">Sums Work</span></h2></div>
+    <p>The plant with a net meter aims at {SD.MODEL["COVERAGE"]:.0%} of your yearly units. It stops sooner if the space, the sanctioned load or the state's limit runs out first.</p>
+    <p>The plant behind the meter is sized so that its midday output stays within your average daytime load. It never exports, so only working days count.</p>
+    <p>These are planning figures. A site survey replaces them with measurements. The pages for each <a href="industries.html">industry</a> and each <a href="where-we-work.html#states">state</a> show the same sums on a worked example.</p>
+    {space}
+    {hours}
+  </div>
+</section>
+
+<section class="section qz-static">
+  <div class="container narrow">
+    <div class="section-head center reveal"><span class="eyebrow">Get Ready</span><h2>Papers Worth <span class="text-grad">Collecting Now</span></h2><p>With these in one folder, a proposal and an application both move faster.</p></div>
+    {papers}
+  </div>
+</section>
+
+<section class="section section--soft qz-static">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>About the <span class="text-grad">Questionnaire</span></h2></div>
+    {faq_list(QZ.FAQ)}
+  </div>
+</section>
+<script src="assets/js/questionnaire.js?v={ASSET_VERSION}"></script>"""
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Solar Questionnaire", "url": SITE_URL + page_url("solar-questionnaire.html"),
+           "description": PAGES["solar-questionnaire.html"]["desc"], "applicationCategory": "BusinessApplication", "operatingSystem": "Any",
+           "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "inLanguage": "en-IN",
+           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "provider": {"@id": SITE_URL + "/#organization"}},
+          faq_ld(QZ.FAQ)]
+    return page_shell("questionnaire", body, hero, alt, ld)
 
 
 # ------------------------------------------------------- watch pages ----
@@ -2375,22 +2609,30 @@ LIMITS = {"cap": "the state's net-metering cap", "load": "the sanctioned load", 
           "daytime": "the daytime load", "units": "the units you use"}
 
 
-def example_cards(fit_args, labels=("With a Net Meter", "Surplus goes to the grid and earns credit")):
+NET_METER = ("With a Net Meter", "Surplus goes to the grid and earns credit")
+BEHIND_METER = ("Behind the Meter", "No export: every unit is used on site")
+
+
+def ex_card(title, sub, size, limit, share, output, cost, saving, payback, meter=0):
+    """One plant of a worked example. The questionnaire uses the same card as a template that its script fills in."""
+    return f"""<div class="ex-card"><h3>{title}</h3><p class="ex-sub">{sub}</p>
+        <p class="ex-size">{size} <span>kWp</span></p><p class="ex-limit">Limited by {limit}</p>
+        <p class="ex-share"><b>{share}</b> of the year's units</p><div class="ex-meter" aria-hidden="true"><span style="width:{meter}%"></span></div>
+        <div class="spec"><span>Yearly output</span><b>{output}</b></div>
+        <div class="spec"><span>Cost before GST</span><b>{cost}</b></div>
+        <div class="spec"><span>Saving in year one</span><b>{saving}</b></div>
+        <div class="spec"><span>Simple payback</span><b>{payback}</b></div></div>"""
+
+
+def example_cards(fit_args, labels=NET_METER):
     """The two-way worked example: with a net meter, and behind the meter without export. Sums in solar_data.fit()."""
     r = SD.fit(**fit_args)
     out = []
-    for key, title, sub in (("nm", *labels),
-                            ("btm", "Behind the Meter", "No export: every unit is used on site")):
+    for key, labels in (("nm", labels), ("btm", BEHIND_METER)):
         x = r[key]
         share = round(x["share"] * 100)
-        lo, hi = x["cost_range"]
-        out.append(f"""<div class="ex-card"><h3>{title}</h3><p class="ex-sub">{sub}</p>
-        <p class="ex-size">{x["size"]:,.0f} <span>kWp</span></p><p class="ex-limit">Limited by {LIMITS[x["limit"]]}</p>
-        <p class="ex-share"><b>{share}%</b> of the year's units</p><div class="ex-meter" aria-hidden="true"><span style="width:{max(share, 1)}%"></span></div>
-        <div class="spec"><span>Yearly output</span><b>{lakh(x["gen"])}</b></div>
-        <div class="spec"><span>Cost before GST</span><b>{rs(lo, hi)}</b></div>
-        <div class="spec"><span>Saving in year one</span><b>{rs(x["saving"])}</b></div>
-        <div class="spec"><span>Simple payback</span><b>About {half(x["payback"])} years</b></div></div>""")
+        out.append(ex_card(*labels, f'{x["size"]:,.0f}', LIMITS[x["limit"]], f"{share}%", lakh(x["gen"]), rs(*x["cost_range"]), rs(x["saving"]),
+                           f'About {half(x["payback"])} years', max(share, 1)))
     return '<div class="ex-grid reveal">' + "".join(out) + "</div>"
 
 
@@ -2579,15 +2821,17 @@ def state_glance(e):
     return "".join(f'<div class="spec"><span>{k}</span><b>{v}</b></div>' for k, v in rows)
 
 
-def state_example_note(e):
+def state_sun_text(e):
     city = e["example"].get("city") or e["city"]
     if city:
         y = SD.YIELD[city]
-        sun = (f"The yield model gives {city} {y:,} units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, {y * 0.85:,.0f} units, "
-               "because real roofs lose some to angle, dust and heat.")
-    else:
-        sun = f'{e["city_note"]} That is about {e["sun"] * 365 * SD.MODEL["PR"]:,.0f} units a year for each kWp.'
-    return example_note(ST.example_args(e), sun)
+        return (f"The yield model gives {city} {y:,} units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, {y * 0.85:,.0f} units, "
+                "because real roofs lose some to angle, dust and heat.")
+    return f'{e["city_note"]} That is about {e["sun"] * 365 * SD.MODEL["PR"]:,.0f} units a year for each kWp.'
+
+
+def state_example_note(e):
+    return example_note(ST.example_args(e), state_sun_text(e))
 
 
 def record_list(record):
@@ -2731,7 +2975,7 @@ def write_generated_pages():
     for e in ST.STATES:
         write_page(state_page(e["name"]), render_state_page(e))
     write_page(PROFILE.FILE, render_profile_page())
-    for fname, render in (("free-solar-quote.html", render_quote_page), ("faq.html", render_faq_page), ("solar-glossary.html", render_glossary_page), ("insights.html", render_insights_page),
+    for fname, render in (("free-solar-quote.html", render_quote_page), ("solar-questionnaire.html", render_questionnaire_page), ("faq.html", render_faq_page), ("solar-glossary.html", render_glossary_page), ("insights.html", render_insights_page),
                           ("clients.html", render_clients_page)):
         write_page(fname, render())
 

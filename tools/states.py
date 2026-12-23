@@ -1191,6 +1191,22 @@ ELSEWHERE = [
 ]
 
 
+# What the questionnaire's sums use for a net-metered plant: (limit in kW, share of the sanctioned load it may reach).
+# None means no figure we can vouch for: the sum then follows the sanctioned load alone, and the result says so.
+# Keep in step with NET_METERING above; build.py stops if a state is in one table and not in the other.
+NM_CAP = {
+    "Maharashtra": (5000, 1), "Rajasthan": (1000, None), "Karnataka": (1000, 1), "Gujarat": (1000, 1), "Uttarakhand": (1000, 1), "Bihar": (1000, 1),
+    "Jharkhand": (1000, 1), "Tamil Nadu": (999, 1), "Haryana": (500, 1), "Punjab": (500, 1), "Telangana": (500, .8), "Andhra Pradesh": (500, 1),
+    "Odisha": (500, 1), "Madhya Pradesh": (500, 1), "Chhattisgarh": (500, 1), "Meghalaya": (500, 1), "Goa": (500, 1),
+    "Uttar Pradesh": (None, 1), "West Bengal": (None, 1), "Assam": (None, 1), "Kerala": (None, 1), "Delhi": (None, 1),
+}
+NATIONAL_CAP = (500, 1)  # the 2021 consumer rules: 500 kW or the sanctioned load, whichever is lower
+
+# States with places within 50 km of an international border, the LoC or the LAC, where the Home Ministry's guidelines of August 2026 apply
+BORDER = {"Gujarat", "Rajasthan", "Punjab", "Jammu and Kashmir", "Ladakh", "Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Bihar", "West Bengal",
+          "Sikkim", "Assam", "Arunachal Pradesh", "Nagaland", "Manipur", "Mizoram", "Tripura", "Meghalaya"}
+
+
 def page(name):
     """File of a state page: 'Uttar Pradesh' -> solar-epc-uttar-pradesh.html"""
     return "solar-epc-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") + ".html"
