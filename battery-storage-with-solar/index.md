@@ -2,7 +2,7 @@
 title: Battery Storage with Solar in India | Arrays Ingenieria
 description: Battery storage with solar in India: the 2-hour storage rule in tenders, VGF for BESS, ISTS waiver terms, the draft 20% rule for rooftops and when it pays.
 url: https://arraysingenieria.com/battery-storage-with-solar/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -118,6 +118,6 @@ Keep Reading
 
 ## Related Guides
 
-[Market Update: **India's Solar Capacity in 2026: 180 GW and What It Means for Your Business**MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.5 min read · Updated 22 Dec 2026](https://arraysingenieria.com/india-solar-capacity-2026/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)
+[Market Update: **India's Solar Capacity in 2026: 180 GW and What It Means for Your Business**MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.5 min read · Updated 22 Dec 2026](https://arraysingenieria.com/india-solar-capacity-2026/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.6 min read · Updated 22 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

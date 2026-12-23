@@ -129,9 +129,10 @@ PAGES = {
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import (PROJECTS, FAQ, GLOSSARY, CLIENTS, LEADER_QUOTES, NATIONAL_FACTS, SCHEMES, TIMELINE,  # noqa: E402
-                     PANCHAMRIT, PANCHAMRIT_URL, STATES, KOOMBER_ALBUM, BORPATRA_ALBUM, INSIGHTS, TRACK_RECORD)
+                     PANCHAMRIT, PANCHAMRIT_URL, KOOMBER_ALBUM, BORPATRA_ALBUM, INSIGHTS, TRACK_RECORD)
 from articles import ARTICLES, IMG, S as ART_SRC  # noqa: E402  long-form guides, one page each
 import industries as IND  # noqa: E402  one page per industry
+import states as ST  # noqa: E402  one page per state, and the all-India table
 import solar_data as SD  # noqa: E402  installed solar, city yields and the sizing sums
 import profile as PROFILE  # noqa: E402  founder & CEO profile page
 
@@ -170,8 +171,8 @@ PAGES.update({
         title="Quality, Safety & Environment (ISO) | Arrays Ingenieria",
         desc="ISO 9001, ISO 14001 and ISO 45001 certified: how Arrays Ingenieria's veteran-led teams build solar plants safely, to quality and with care for the site."),
     "where-we-work.html": dict(path="/where-we-work.html", crumb="Where We Work",
-        title="Where We Work: Solar Projects by State | Arrays Ingenieria",
-        desc="Arrays Ingenieria's solar projects across Assam, West Bengal, Bihar, Jharkhand, Uttar Pradesh, Uttarakhand, Haryana and Karnataka, state by state."),
+        title="Solar EPC in Every Indian State | Arrays Ingenieria",
+        desc="Solar EPC across India: our projects by state, a page of rules, sunshine and costs for each main state, and the DISCOM and regulator for all 36."),
     "free-solar-quote.html": dict(path="/free-solar-quote.html", crumb="Free Solar Quote",
         title="Get a Free Solar Quote | Arrays Ingenieria Solar EPC",
         desc="Free, no-obligation solar quote from Arrays Ingenieria: CAPEX solar EPC, installation & commissioning and civil works. Three quick questions, one engineer."),
@@ -188,6 +189,13 @@ for _a in ARTICLES:
                              kind="article", published=_a["date"], modified=_a["updated"], section=_a["tag"])
 for _e in IND.INDUSTRIES:
     PAGES[_e["file"]] = dict(path="/" + _e["file"], crumb=_e["short"], parent="industries", title=_e["title"], desc=_e["desc"], kind="industry")
+
+
+state_page = ST.page
+
+
+for _e in ST.STATES:
+    PAGES[state_page(_e["name"])] = dict(path="/" + state_page(_e["name"]), crumb=_e["name"], parent="where", title=_e["title"], desc=_e["desc"], kind="state")
 
 
 def write_page(fname, html_text):
@@ -212,7 +220,7 @@ for _f, _m in PAGES.items():
         _m["path"] = page_url(_f)
 PARENTS = {"about": ("About", "/about/"), "services": ("Services", "/#services"), "projects": ("Projects", "/projects/"),
            "industries": ("Industries", "/industries/"), "insights": ("Insights", "/insights/"),
-           "gallery": ("Photo & Video Gallery", "/gallery/")}
+           "gallery": ("Photo & Video Gallery", "/gallery/"), "where": ("Where We Work", "/where-we-work/")}
 SERVICE_PAGES = [p for p in PAGES if p.startswith("service-")]
 for _p in SERVICE_PAGES:
     PAGES[_p].setdefault("parent", "services")
@@ -1345,6 +1353,8 @@ BLOCKS = {
     "koomber-videos": render_koomber_videos,
     "press-official": render_official,
     "industries": lambda: render_industry_grid(),
+    "states": lambda: render_state_grid(),
+    "state-table": lambda: render_state_table(),
     "panchamrit": render_panchamrit,
 }
 
@@ -1382,7 +1392,8 @@ def page_shell(page_key, body, og_image, og_alt, ld=None, extra_head=""):
 """
 
 
-def page_hero(img, alt, eyebrow, h1, lead, crumbs):
+def page_hero(img, alt, eyebrow, h1, lead, crumbs, photo=""):
+    """photo: a short line that says where the picture was taken, for pages about another place."""
     trail = '<a href="/">Home</a>' + "".join(
         f'<span>/</span><a href="{href}">{esc(name)}</a>' if href else f"<span>/</span>{esc(name)}" for name, href in crumbs)
     return f"""<section class="page-hero">
@@ -1392,7 +1403,8 @@ def page_hero(img, alt, eyebrow, h1, lead, crumbs):
     <h1>{h1}</h1>
     <p>{lead}</p>
     <nav class="breadcrumb" aria-label="Breadcrumb">{trail}</nav>
-  </div>
+  </div>{f"""
+  <p class="page-hero__photo">Photo: {photo}</p>""" if photo else ""}
 </section>"""
 
 
@@ -1684,10 +1696,10 @@ def art_block(b):
     if kind in ("ul", "ol"):
         return f"\n        <{kind} class=\"art-list\">" + "".join(f"<li>{x}</li>" for x in b[1]) + f"</{kind}>"
     if kind == "table":
-        _, caption, head, rows = b
+        _, caption, head, rows, *cls = b
         th = "".join(f'<th scope="col">{h}</th>' for h in head)
         trs = "".join("<tr>" + "".join((f'<th scope="row">{c}</th>' if i == 0 else f"<td>{c}</td>") for i, c in enumerate(r)) + "</tr>" for r in rows)
-        return (f'\n        <div class="art-table" tabindex="0" role="region" aria-label="{esc(re.sub("<[^>]+>", "", caption))}"><table>'
+        return (f'\n        <div class="{" ".join(["art-table"] + cls)}" tabindex="0" role="region" aria-label="{esc(re.sub("<[^>]+>", "", caption))}"><table>'
                 f"<caption>{caption}</caption><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table></div>")
     if kind == "note":
         _, title, text = b
@@ -2363,11 +2375,11 @@ LIMITS = {"cap": "the state's net-metering cap", "load": "the sanctioned load", 
           "daytime": "the daytime load", "units": "the units you use"}
 
 
-def example_cards(fit_args):
+def example_cards(fit_args, labels=("With a Net Meter", "Surplus goes to the grid and earns credit")):
     """The two-way worked example: with a net meter, and behind the meter without export. Sums in solar_data.fit()."""
     r = SD.fit(**fit_args)
     out = []
-    for key, title, sub in (("nm", "With a Net Meter", "Surplus goes to the grid and earns credit"),
+    for key, title, sub in (("nm", *labels),
                             ("btm", "Behind the Meter", "No export: every unit is used on site")):
         x = r[key]
         share = round(x["share"] * 100)
@@ -2382,18 +2394,26 @@ def example_cards(fit_args):
     return '<div class="ex-grid reveal">' + "".join(out) + "</div>"
 
 
-def example_note(fit_args):
+def example_note(fit_args, sun_text="We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year."):
     cost = fit_args.get("cost_per_kwp", 48000)
     who = "The extra cost applies to both plants here, because a public owner needs listed cells either way." if fit_args.get("public") else \
           "A private plant that exports nothing does not need them."
-    return (f"We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs {cost:,} per kWp before GST, plus Rs 8,000 to 11,000 "
+    return (f"{sun_text} The plant costs Rs {cost:,} per kWp before GST, plus Rs 8,000 to 11,000 "
             f"per kWp for modules with listed Indian cells. {who} Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday "
             "output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. "
             "Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.")
 
 
 def src_list(keys):
-    return [IND.SRC.get(k) or ART_SRC[k] for k in keys]
+    return [ST.SRC.get(k) or IND.SRC.get(k) or ART_SRC[k] for k in keys]
+
+
+def source_block(keys, checked):
+    """Numbered sources (each once) and the planning note at the foot of an industry or state page."""
+    items = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in src_list(list(dict.fromkeys(keys))))
+    return (f'<div class="src-block"><h3 id="sources">Sources</h3><ol class="art-sources">{items}</ol>\n    <p class="art-disclaimer">For planning only. Rules, tariffs '
+            "and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. "
+            f"Checked {fmt_date(checked)}.</p></div>")
 
 
 def link_list(files):
@@ -2418,10 +2438,6 @@ def faq_list(faq):
 
 def rule_list(rules):
     return '<dl class="rule-list reveal">' + "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rules) + "</dl>"
-
-
-def state_page(name):
-    return "solar-epc-" + art_slug(name) + ".html"
 
 
 def industry_key(e):
@@ -2470,12 +2486,6 @@ def render_industry_page(e):
   </div>
 </section>"""
     sources = list(e["sources"]) + (["ci_price", "dcr_gap"] if ex else [])
-    seen, uniq = set(), []
-    for k in sources:
-        if k not in seen:
-            seen.add(k)
-            uniq.append(k)
-    srcs = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in src_list(uniq))
     body = page_hero(img, alt, f"Industries · {group}", e["h1"], e["lead"], [("Industries", "industries.html"), (e["short"], None)]) + f"""
 <section class="section">
   <div class="container detail-grid">
@@ -2526,8 +2536,7 @@ def render_industry_page(e):
     <div class="section-head center reveal"><span class="eyebrow">Read Next</span><h2>Guides, Industries <span class="text-grad">and States</span></h2></div>
     {more_block([("Guides", link_list(e["guides"])), ("Similar industries", link_list(e["related"]) + '<li><a href="industries.html">All industries</a></li>'),
                  ("State by state", link_list([state_page(s) for s in e["states"]]) + '<li><a href="where-we-work.html#states">Every state and union territory</a></li>')])}
-    <div class="src-block"><h3 id="sources">Sources</h3><ol class="art-sources">{srcs}</ol>
-    <p class="art-disclaimer">For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked {fmt_date(CHECKED)}.</p></div>
+    {source_block(sources, CHECKED)}
   </div>
 </section>"""
     name = html.unescape(re.sub(r"<[^>]+>", "", e["h1"]))
@@ -2539,15 +2548,175 @@ def render_industry_page(e):
     return page_shell("industries", body, img, alt, ld)
 
 
+def ind_card(e, text=None):
+    icon = f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{IND.ICONS[e["icon"]]}</svg>'
+    return f'<a class="ind-card" href="{e["file"]}"><span class="ic">{icon}</span><span><b>{esc(e["short"])}</b><span>{text or e["card"]}</span></span></a>'
+
+
 def render_industry_grid():
     """The hub on /industries/: every sector, grouped, each card a link."""
-    icon = lambda k: f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{IND.ICONS[k]}</svg>'
     out = ['<nav class="sc-nav" aria-label="Industry groups">' + "".join(f'<a href="#{k}">{esc(n)}</a>' for k, n in IND.GROUPS) + "</nav>"]
     for k, n in IND.GROUPS:
         items = ([IND.TEA] if k == "food" else []) + [e for e in IND.INDUSTRIES if e["group"] == k]
-        out.append(f'<section class="ind-group" id="{k}"><h3>{esc(n)}</h3><div class="ind-grid">' + "".join(
-            f'<a class="ind-card" href="{e["file"]}"><span class="ic">{icon(e["icon"])}</span><span><b>{esc(e["short"])}</b><span>{e["card"]}</span></span></a>' for e in items) + "</div></section>")
+        out.append(f'<section class="ind-group" id="{k}"><h3>{esc(n)}</h3><div class="ind-grid">' + "".join(ind_card(e) for e in items) + "</div></section>")
     return "\n".join(out)
+
+
+# --------------------------------------------------------- state pages ----
+STATES_CHECKED = "2026-12-23"  # when the rules on the state pages were last checked
+
+
+def state_glance(e):
+    """The "At a Glance" box: installed solar, metering limit, yield, wind and who to apply to."""
+    row = SD.SOLAR_MW.get(e.get("mw_key", e["name"]))
+    rows = [("Solar installed", SD.mw(row[4])), ("On roofs", SD.mw(row[1]))] if row else [("Solar installed", e["mw_text"])]
+    rows.append(("Net metering", ST.NM_SHORT[e["name"]]))
+    if e["city"]:
+        rows.append(("Modelled yield", f'{SD.YIELD[e["city"]]:,} units per kWp ({e["city"]})'))
+    if e["wind"]:
+        rows.append(("Wind code", e["wind"]))
+    rows += [("Supplier", e["discom"]), ("Regulator", e["regulator"]), ("Energy agency", e["agency"])]
+    return "".join(f'<div class="spec"><span>{k}</span><b>{v}</b></div>' for k, v in rows)
+
+
+def state_example_note(e):
+    city = e["example"].get("city") or e["city"]
+    if city:
+        y = SD.YIELD[city]
+        sun = (f"The yield model gives {city} {y:,} units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, {y * 0.85:,.0f} units, "
+               "because real roofs lose some to angle, dust and heat.")
+    else:
+        sun = f'{e["city_note"]} That is about {e["sun"] * 365 * SD.MODEL["PR"]:,.0f} units a year for each kWp.'
+    return example_note(ST.example_args(e), sun)
+
+
+def record_list(record):
+    return '<ul class="detail-list record-list reveal">' + "".join(
+        f'<li><span class="tick"></span><span>{f"""<a href="{f}">{t}</a>""" if f else t}</span></li>' for t, f in record) + "</ul>"
+
+
+def render_state_page(e):
+    img, alt = IMG[e["hero"]]
+    name = e["name"]
+    of = 'the <span class="nobr">North-East</span>' if name == "North-East India" else name
+    quiz = f"/solar-questionnaire/?state={state_page(name)[len('solar-epc-'):-5]}"
+    cases = "".join(case_card(next(p for p in PROJECTS if p["file"] == f), i) for i, f in enumerate(e["cases"]))
+    if e.get("record"):
+        work = f"""<div class="section-head center reveal"><span class="eyebrow">Our Work</span><h2>What We Have Done <span class="text-grad">in {of}</span></h2></div>
+    {record_list(e["record"])}
+    <div class="case-grid">{cases}</div>"""
+    else:
+        head, paras = e["serve"]
+        work = f"""<div class="section-head center reveal"><span class="eyebrow">Our Work</span><h2>{two_tone(head)}</h2></div>
+    <div class="serve-text reveal">{"".join(f"<p>{p}</p>" for p in paras)}</div>
+    <div class="section-head center reveal"><h3>Closest Work So Far</h3></div>
+    <div class="case-grid">{cases}</div>"""
+    ex = e["example"]
+    by_file = {x["file"]: x for x in [IND.TEA] + IND.INDUSTRIES}
+    row = SD.SOLAR_MW.get(e.get("mw_key", name))
+    sources = list(e["sources"]) + ["mnre_state_oct" if row and row[5] == "oct" else "mnre_state"] + (["yield"] if e["city"] else []) + ["ci_price", "dcr_gap"]
+    near = "".join(f'<li><a href="{state_page(s)}">Solar EPC in {esc("the North-East" if s == "North-East India" else s)}</a></li>' for s in e["near"])
+    body = page_hero(img, alt, "Where We Work", e["h1"], e["lead"], [("Where We Work", "where-we-work.html"), (name, None)], ST.PHOTO[e["hero"]]) + f"""
+<section class="section">
+  <div class="container detail-grid">
+    <div class="detail-body reveal">
+      <h2>Solar in {of} Today</h2>
+      {"".join(f"<p>{p}</p>" for p in e["today"])}
+    </div>
+    <aside class="detail-aside reveal" data-d="1">
+      <div class="aside-card"><h3 class="aside-h">At a Glance</h3>{state_glance(e)}</div>
+      <div class="aside-card cta"><h3 class="aside-h">Is Your Site Ready?</h3><p>Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.</p><a class="btn btn--sun" href="{quiz}">Start the Questionnaire</a></div>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    {work}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head center reveal"><span class="eyebrow">Checked December 2026</span><h2>Solar Rules <span class="text-grad">in {of}</span></h2></div>
+    {rule_list(e["rules"])}
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">On Site</span><h2>What We Plan For <span class="text-grad">in {of}</span></h2></div>
+    <div class="pd-grid">{"".join(f'<div class="pd-card reveal" data-d="{i % 3}"><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(e["site"]))}</div>
+  </div>
+</section>
+
+<section class="section" id="example">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Worked Example</span><h2>{two_tone(ex["who"])}</h2><p>{ex["text"]}</p></div>
+    {example_cards(ST.example_args(e), *([ex["labels"]] if ex.get("labels") else []))}
+    <div class="ex-notes reveal"><p class="ex-take"><b>What this shows.</b> {ex["take"]}</p>
+    <details class="ex-how"><summary>How we worked it out</summary><p>{state_example_note(e)}</p></details></div>
+    <div class="section-cta reveal"><a class="btn btn--sun" href="{quiz}">Check Your Own Site {ARROW_SVG}</a><a class="btn btn--outline" href="free-solar-quote.html">Get a Free Quote</a></div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Industries</span><h2>Who Uses Solar <span class="text-grad">in {of}</span></h2></div>
+    <div class="ind-grid reveal">{"".join(ind_card(by_file[f], line) for f, line in e["industries"])}</div>
+    <div class="section-cta reveal"><a class="btn btn--outline" href="industries.html">All Industries {ARROW_SVG}</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>Questions We <span class="text-grad">Are Asked</span></h2></div>
+    {faq_list(e["faq"])}
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Read Next</span><h2>Guides, States <span class="text-grad">and Services</span></h2></div>
+    {more_block([("Guides", link_list(e["guides"])), ("Nearby states", near + '<li><a href="where-we-work.html#states">Every state and union territory</a></li>'),
+                 ("What we do", link_list(["service-rooftop.html", "service-ground-mount.html", "service-piling.html", "solar-installation-commissioning.html"]))])}
+    {source_block(sources, STATES_CHECKED)}
+  </div>
+</section>"""
+    title = html.unescape(re.sub(r"<[^>]+>", "", e["h1"]))
+    area = ([{"@type": "State", "name": n} for n in ("Meghalaya", "Tripura", "Manipur", "Mizoram", "Nagaland", "Arunachal Pradesh", "Sikkim")] if name == "North-East India"
+            else {"@type": "AdministrativeArea" if name == "Delhi NCR" else "State", "name": name, "containedInPlace": {"@type": "Country", "name": "India"}})
+    ld = [{"@context": "https://schema.org", "@type": "Service", "name": title, "serviceType": "Solar EPC, installation and commissioning",
+           "description": e["desc"], "url": SITE_URL + page_url(state_page(name)), "image": f"{SITE_URL}/{img}", "areaServed": area},
+          faq_ld(e["faq"])]
+    return page_shell("where", body, img, alt, ld)
+
+
+def render_state_grid():
+    """Where We Work: a card for each state with work on record, linked to its page."""
+    out = []
+    for i, e in enumerate(x for x in ST.STATES if x.get("record")):
+        items = "".join(f'<li>{f"""<a href="{f}">{t}</a>""" if f else t}</li>' for t, f in e["record"][:6])
+        out.append(f'<article class="state-card reveal" data-d="{i % 3}"><h3><a href="{state_page(e["name"])}">{esc(e["name"])}</a></h3><ul>{items}</ul>'
+                   f'<a class="st-more" href="{state_page(e["name"])}">Rules and costs in {esc("the North-East" if e["name"] == "North-East India" else e["name"])} {ARROW_SVG}</a></article>')
+    return '<div class="state-grid">' + "".join(out) + "</div>"
+
+
+def render_state_table():
+    """Every state and union territory: installed solar, supplier, regulator and agency, with links to the pages we have."""
+    rows = []
+    for name, key, page, discom, regulator, agency in ST.ALL_INDIA:
+        row = SD.SOLAR_MW.get(key)
+        total = SD.mw(row[4]).replace(" MW", "") if row and row[4] else "–"
+        label = f'<a href="{state_page(page)}">{esc(name)}</a>' if page else esc(name)
+        rows.append((label, total, discom, regulator, agency))
+    table = art_block(("table", "Solar installed, suppliers and regulators, state by state", ["State or territory", "Solar, MW", "Who supplies you", "Regulator", "Energy agency"], rows, "wide num-2"))
+    more = "".join(f'<li><b>{esc(n)}.</b> {t} <a href="{src_list([k])[0][1]}" target="_blank" rel="noopener">Source</a></li>' for n, t, k in ST.ELSEWHERE)
+    nov, octo = SD.MNRE_NOV, SD.MNRE_OCT
+    return (f'{table}\n    <p class="table-note">Installed solar is from the renewable energy ministry\'s tables for <a href="{nov[1]}" target="_blank" rel="noopener">30 November 2026</a>, or '
+            f'<a href="{octo[1]}" target="_blank" rel="noopener">31 October 2026</a> where that was the latest we could read. A dash means we had no figure. The company that supplies you is named on your electricity bill. '
+            f'For the size limits in each state, see <a href="net-metering-india.html">our net-metering guide</a>.</p>\n'
+            f'    <h3 class="hs">News From Other States</h3><ul class="pub-list">{more}</ul>')
 
 
 def write_generated_pages():
@@ -2559,6 +2728,8 @@ def write_generated_pages():
         write_page(a["file"], render_article_page(a))
     for e in IND.INDUSTRIES:
         write_page(e["file"], render_industry_page(e))
+    for e in ST.STATES:
+        write_page(state_page(e["name"]), render_state_page(e))
     write_page(PROFILE.FILE, render_profile_page())
     for fname, render in (("free-solar-quote.html", render_quote_page), ("faq.html", render_faq_page), ("solar-glossary.html", render_glossary_page), ("insights.html", render_insights_page),
                           ("clients.html", render_clients_page)):

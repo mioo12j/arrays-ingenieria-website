@@ -2,7 +2,7 @@
 title: Solar for Paper and Packaging Plants | Arrays Ingenieria
 description: Solar for paper mills, corrugation, printing and packaging units: working with a turbine, fire risk, plant size, carbon rules and published savings.
 url: https://arraysingenieria.com/solar-for-paper-printing-packaging/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -108,7 +108,7 @@ Simple payback: **About 6 yearsWhat this shows.** Payback is about the same eith
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=paper-printing-packaging)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -183,6 +183,10 @@ Read Next
 
 ### State by state
 
+- [Uttar Pradesh](https://arraysingenieria.com/solar-epc-uttar-pradesh/)
+- [Gujarat](https://arraysingenieria.com/solar-epc-gujarat/)
+- [Tamil Nadu](https://arraysingenieria.com/solar-epc-tamil-nadu/)
+- [Uttarakhand](https://arraysingenieria.com/solar-epc-uttarakhand/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### Sources

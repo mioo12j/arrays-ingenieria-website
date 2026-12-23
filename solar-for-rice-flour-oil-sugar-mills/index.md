@@ -2,7 +2,7 @@
 title: Solar for Rice, Flour, Oil & Sugar Mills | Arrays Ingenieria
 description: Solar for rice, flour, oil and sugar mills: sizing for a seasonal load, off-season units, husk dust, hexane zones and what other Indian mills have built.
 url: https://arraysingenieria.com/solar-for-rice-flour-oil-sugar-mills/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -108,7 +108,7 @@ Simple payback: **About 7.5 yearsWhat this shows.** Net metering is clearly bett
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=rice-flour-oil-sugar-mills)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -183,6 +183,10 @@ Read Next
 
 ### State by state
 
+- [Chhattisgarh](https://arraysingenieria.com/solar-epc-chhattisgarh/)
+- [Bihar](https://arraysingenieria.com/solar-epc-bihar/)
+- [West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)
+- [Haryana](https://arraysingenieria.com/solar-epc-haryana/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### Sources

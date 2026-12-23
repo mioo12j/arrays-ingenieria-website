@@ -2,7 +2,7 @@
 title: Solar Power for Hotels and Resorts | Arrays Ingenieria
 description: Solar for hotels, resorts and banquet halls: small roofs, pergolas and carports, hot water in solar hours, coastal corrosion and what one eco resort saves.
 url: https://arraysingenieria.com/solar-for-hotels-resorts/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -108,7 +108,7 @@ Simple payback: **About 4.5 yearsWhat this shows.** A hotel that never closes ga
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=hotels-resorts)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -182,6 +182,10 @@ Read Next
 
 ### State by state
 
+- [Rajasthan](https://arraysingenieria.com/solar-epc-rajasthan/)
+- [Uttarakhand](https://arraysingenieria.com/solar-epc-uttarakhand/)
+- [Kerala](https://arraysingenieria.com/solar-epc-kerala/)
+- [Delhi NCR](https://arraysingenieria.com/solar-epc-delhi-ncr/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### Sources

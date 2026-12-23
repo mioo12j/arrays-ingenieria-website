@@ -921,9 +921,9 @@ h1, h2, h3, h4 { font-family: var(--head); color: var(--ink); line-height: 1.15;
 .detail-aside { position:sticky; top:100px; display:grid; gap:20px; }
 .aside-card { background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:26px; box-shadow:var(--shadow-sm); }
 .aside-card h4, .aside-card .hs { font-size:17px; margin-bottom:14px; }
-.aside-card .spec { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px dashed var(--line); font-size:14px; }
+.aside-card .spec { display:flex; justify-content:space-between; gap:14px; padding:10px 0; border-bottom:1px dashed var(--line); font-size:14px; }
 .aside-card .spec:last-child { border-bottom:0; }
-.aside-card .spec span { color:var(--muted); } .aside-card .spec b { font-family:var(--head); color:var(--ink); }
+.aside-card .spec span { color:var(--muted); flex:none; } .aside-card .spec b { font-family:var(--head); color:var(--ink); text-align:right; }
 .aside-card.cta { background: var(--grad-green); color:#fff; text-align:center; }
 .aside-card.cta h4, .aside-card.cta .hs { color:#fff; } .aside-card.cta p { color:#e3f5ec; font-size:14px; margin-bottom:16px; }
 .detail-photos { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:40px; }
@@ -1324,6 +1324,7 @@ blockquote.cp-quote.reveal { background: #fffaf0; }
 .project .case-link { display: inline-block; margin-top: 8px; padding: 5px 12px; border-radius: 50px; background: var(--gold-400); color: #3d2c00; font-family: var(--head); font-weight: 700; font-size: 12px; text-decoration: none; position: relative; z-index: 2; }
 .project .case-link:hover { background: #fff; }
 .case-grid:has(> .case-card:only-child) { grid-template-columns: minmax(0, 380px); justify-content: center; }
+@media (min-width: 981px) { .case-grid:has(> .case-card:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 380px)); justify-content: center; } }
 
 /* ===========================================================
    Leaders' quotes, national facts, schemes, values, timeline
@@ -2461,4 +2462,26 @@ main > .section--dark + .section--dark { padding-top: 0; }
   .ex-grid, .ind-grid { grid-template-columns: 1fr; }
   .rule-list > div { grid-template-columns: 1fr; padding: 16px 18px; }
   .ind-card { padding: 14px; }
+}
+/* the tick itself, for list items whose .tick span is empty */
+.tick:empty { background: var(--bg-mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23047857' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center / 14px no-repeat; }
+.page-hero .page-hero__photo { position: absolute; right: 24px; bottom: 12px; max-width: 60%; margin: 0; font-size: 12.5px; line-height: 1.4; text-align: right; color: #cfe6dc; }
+.record-list { grid-template-columns: 1fr 1fr; gap: 14px 34px; max-width: 980px; margin: 0 auto 34px; }
+.record-list li { font-size: 16px; line-height: 1.55; }
+.record-list a { color: var(--green-700); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.serve-text { max-width: 760px; margin: 0 auto 34px; display: grid; gap: 14px; font-size: 17px; line-height: 1.7; }
+.serve-text + .section-head { margin-bottom: 20px; }
+.state-card h3 a { color: var(--ink); }
+.state-card ul { padding-left: 0; }
+.state-card .st-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; padding: 6px 0; font-size: 14.5px; }
+.state-card .st-more svg { width: 16px; height: 16px; flex: none; }
+.nobr { white-space: nowrap; }
+.art-table.wide table { min-width: 860px; }
+.art-table.num-2 th:nth-child(2), .art-table.num-2 td:nth-child(2) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.table-note { margin: 0 0 22px; font-size: 14.5px; line-height: 1.65; color: var(--muted); }
+.table-note a, .art-table a { color: var(--green-700); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.india-svg a { cursor: pointer; }
+@media (max-width: 680px) {
+  .page-hero .page-hero__photo { position: static; max-width: none; margin-top: 18px; padding: 0 16px; text-align: left; }
+  .record-list { grid-template-columns: 1fr; }
 }

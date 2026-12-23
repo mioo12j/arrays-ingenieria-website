@@ -2,7 +2,7 @@
 title: Solar for Temples, Trusts and Ashrams | Arrays Ingenieria
 description: Solar for temples, gurudwaras, ashrams and charitable trusts: where to put panels, heritage permission, donated plants, many meters and Indian examples.
 url: https://arraysingenieria.com/solar-for-temples-trusts/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -108,7 +108,7 @@ Simple payback: **About 5.5 yearsWhat this shows.** With a net meter, one roof c
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=temples-trusts)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -187,6 +187,10 @@ Read Next
 
 ### State by state
 
+- [Uttar Pradesh](https://arraysingenieria.com/solar-epc-uttar-pradesh/)
+- [Rajasthan](https://arraysingenieria.com/solar-epc-rajasthan/)
+- [Tamil Nadu](https://arraysingenieria.com/solar-epc-tamil-nadu/)
+- [Odisha](https://arraysingenieria.com/solar-epc-odisha/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### Sources

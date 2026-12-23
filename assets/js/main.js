@@ -522,7 +522,12 @@ async function formAccepted(res) {
   if (!window.INDIA_MAP) return;
   {
     const data = window.INDIA_MAP;
-    const presence = new Set(["hr","dl","rj","ut","up","br","jh","wb","or","as","ka"]);
+    const presence = new Set(["hr","dl","rj","ut","up","br","jh","wb","or","as","ka","ct","tr"]);
+    // map id -> state page (/solar-epc-<name>/); places without a page of their own open the all-India table
+    const statePage = { as: "assam", wb: "west-bengal", br: "bihar", jh: "jharkhand", or: "odisha", up: "uttar-pradesh", ut: "uttarakhand",
+      hr: "haryana", dl: "delhi-ncr", pb: "punjab", rj: "rajasthan", gj: "gujarat", mh: "maharashtra", mp: "madhya-pradesh", ct: "chhattisgarh",
+      ka: "karnataka", tn: "tamil-nadu", tg: "telangana", ap: "andhra-pradesh", kl: "kerala",
+      ml: "north-east-india", tr: "north-east-india", mn: "north-east-india", mz: "north-east-india", nl: "north-east-india", ar: "north-east-india", sk: "north-east-india" };
     const offices = [
       { x: 193, y: 215, type: "hq",     title: "Corporate Office", place: "Greater Noida, UP", side: "left" },
       { x: 373, y: 261, type: "branch", title: "Branch Office",    place: "Madhubani, Bihar",  side: "right" }
@@ -545,7 +550,12 @@ async function formAccepted(res) {
       const title = document.createElementNS(ns, "title");
       title.textContent = s.name;
       p.appendChild(title);
-      svg.appendChild(p);
+      // the same links are in the cards and the table below, so the map stays out of the keyboard's tab order
+      const link = document.createElementNS(ns, "a");
+      link.setAttribute("href", statePage[s.id] ? "/solar-epc-" + statePage[s.id] + "/" : "/where-we-work/#states");
+      link.setAttribute("tabindex", "-1");
+      link.appendChild(p);
+      svg.appendChild(link);
     });
 
     // office connectors + 3D pins

@@ -2,7 +2,7 @@
 title: Solar Policy Update December 2026 | Arrays Ingenieria
 description: India's solar rules in December 2026: ALMM List-II from 1 January, the PM Surya Ghar pause, draft storage rules, PM-KUSUM dates and what to do next.
 url: https://arraysingenieria.com/solar-policy-update-december-2026/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -165,6 +165,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Carbon & Compliance: **RCO, the Carbon Market and CBAM: What Green Power Rules Mean for Indian Industry**Four sets of rules now ask Indian industry about the power it uses. What the Renewable Consumption Obligation, the carbon market, the green steel rating and the EU's CBAM each measure, and where a solar plant helps and where it does not.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/)
+[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.6 min read · Updated 22 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Carbon & Compliance: **RCO, the Carbon Market and CBAM: What Green Power Rules Mean for Indian Industry**Four sets of rules now ask Indian industry about the power it uses. What the Renewable Consumption Obligation, the carbon market, the green steel rating and the EU's CBAM each measure, and where a solar plant helps and where it does not.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

@@ -7,7 +7,8 @@ RECHECKED only after its figures have really been looked at again. Where only a 
   "plain string"                      a paragraph (inline HTML allowed, internal links as page.html)
   ("h3", text)                        a sub-heading
   ("ul", [items]) / ("ol", [items])   lists
-  ("table", caption, [head], [rows])  a responsive table (first cell of each row is the row header)
+  ("table", caption, [head], [rows])  a responsive table (first cell of each row is the row header); a fifth item adds
+                                      classes: "wide" for many columns, "num-2" to right-align the second one
   ("note", title, text) / ("warn", title, text)   call-out boxes
   ("fig", src, alt, caption)          a photo (opens in the photo viewer)
   ("yt", coverage_id)                 a YouTube report from COVERAGE (click to play)
@@ -18,6 +19,7 @@ RECHECKED only after its figures have really been looked at again. Where only a 
 """
 
 from solar_data import state_table  # noqa: E402  state-wise MNRE figures, shared with the state pages
+import states as ST  # noqa: E402  net-metering limits by state, shared with the state pages
 
 UPDATED = "2026-10-11"
 RECHECKED = "2026-12-22"
@@ -157,6 +159,17 @@ S = {
 
 def src(*keys):
     return [S[k] for k in keys]
+
+
+def _ref(*keys):
+    """Link or links to a source from inside a table."""
+    urls = [(ST.SRC.get(k) or S[k])[1] for k in keys]
+    word = lambda i: "Source" if len(urls) == 1 else f"Source {i}"
+    return ", ".join(f'<a href="{u}" target="_blank" rel="noopener">{word(i)}</a>' for i, u in enumerate(urls, 1))
+
+
+def _nm_rows():
+    return [[f'<a href="{ST.page(page)}">{state}</a>' if page else state, limit, f"{note} {_ref(*keys)}"] for state, page, limit, note, keys in ST.NET_METERING]
 
 
 ARTICLES = []
@@ -769,7 +782,7 @@ A(dict(
     old_ids=["net-metering"],
     title="Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules",
     seo_title="Net Metering in India 2026: Rules | Arrays Ingenieria",
-    desc="Net metering, net billing and gross metering in India: the 500 kW rule, state limits, time-of-day tariffs, the November 2026 draft and approval steps.",
+    desc="Net-metering limits state by state, checked December 2026, with net billing, time-of-day tariffs, what a surplus earns and the November 2026 draft.",
     summary="How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.",
     hero=IMG["bp_acdb"], keywords=["net metering India", "net metering 500 kW", "net billing gross metering", "ToD tariff solar", "Electricity Rights of Consumers Rules 2026"],
     takeaways=["Under the Electricity (Rights of Consumers) Rules as amended in 2021, net metering is allowed up to <strong>500 kW or the sanctioned load</strong>, whichever is lower; above that, net billing or gross metering applies",
@@ -807,17 +820,18 @@ A(dict(
         dict(h="How the limit differs by state", blocks=[
             "The national rule is a starting point. State commissions have moved in different directions, and a plant that qualifies for net metering in one "
             "state may have to use net billing in the next:",
-            ("table", "Net-metering limits for commercial and industrial plants in some states, December 2026",
-             ["State", "Limit reported"],
-             [["Karnataka", "1 MW or the sanctioned load, under KERC's 2026 regulations"],
-              ["Gujarat", "1 MW for net metering and net billing, under GERC's 2026 regulations"],
-              ["Uttarakhand", "1 MW; the regulator declined to relax it in 2025"],
-              ["Bihar", "Up to 1 MW, under the Renewable Energy Policy 2025"],
-              ["Haryana", "500 kW or the sanctioned load, whichever is lower"],
-              ["Telangana", "500 kWp for net metering, 1 MWp for gross metering"],
-              ["Punjab", "500 kWp"],
-              ["Maharashtra", "Up to 5 MW or the contract demand, whichever is lower"]]),
+            ("table", "Net-metering limits for commercial and industrial plants, state by state, December 2026",
+             ["State", "Limit", "What to know"], _nm_rows()),
+            "Where we write that reports differ, published sources disagree and we could not read the regulation itself. "
             "See <a href=\"where-we-work.html#states\">solar by state</a> for each state's DISCOMs and regulator. Limits change, so confirm yours with the DISCOM before you fix the plant size.",
+            ("h3", "What a surplus earns"),
+            "Whatever is left at the end of the settlement period is paid at a fixed rate, far below what a business pays for power. That is the best reason to size a plant for your own use:",
+            ("table", "Reported rates for surplus rooftop units, 2026-27", ["State", "Rate per unit", "Source"],
+             [["Maharashtra", "Rs 2.82", _ref("mh_282")],
+              ["Bihar", "Rs 2.71, proposed", _ref("br_fit")],
+              ["Karnataka", "Rs 2.34 for plants without listed Indian cells", _ref("ka_tariff")],
+              ["Uttar Pradesh", "Rs 2", _ref("up_2mw")],
+              ["Uttarakhand", "Rs 2", _ref("uk_tariff")]]),
         ]),
         dict(h="The revised draft of November 2026: what is proposed", blocks=[
             "On <strong>23 November 2026</strong> the Ministry of Power published a revised draft amendment to the consumer rules. It replaces the draft of March "
@@ -845,6 +859,8 @@ A(dict(
     ],
     faq=[("What is the net-metering limit in India?",
           "Under the national consumer rules as amended in 2021, net metering is available up to 500 kW or the sanctioned load, whichever is lower. States set the details."),
+         ("Which state allows the largest net-metered plant?",
+          "Maharashtra, at up to 5 MW or the contract demand, by the rules we checked in December 2026. Rajasthan, Karnataka, Gujarat and Uttarakhand stop at 1 MW. Haryana, Punjab, Telangana and Andhra Pradesh stop at 500 kW."),
          ("What is the difference between net metering and net billing?",
           "Net metering offsets exported units against imported units one for one. Net billing bills imports at your tariff and credits exports at a separate, usually lower, rate."),
          ("Are there new net-metering rules in 2026?",
@@ -853,7 +869,7 @@ A(dict(
           "Yes. A net-metered plant needs ALMM List-I modules, and if it is commissioned after 31 December 2026 the cells must be on List-II as well."),
          ("How long does net-metering approval take?",
           "It depends on the state and capacity. The national rules set maximum timelines for DISCOMs; in practice allow several weeks, longer where the Electrical Inspector must inspect.")],
-    sources=src("netmeter_2021", "draft_nov", "draft_nov_bess", "draft_nov_lex", "nm_ka", "nm_gj", "nm_uk", "nm_br", "nm_hr", "nm_tg", "nm_pb", "nm_mh"),
+    sources=src("netmeter_2021", "draft_nov", "draft_nov_bess", "draft_nov_lex", "nm_mh", "nm_gj", "nm_ka", "nm_hr", "nm_dl"),
     related=["green-energy-open-access.html", "battery-storage-with-solar.html", "solar-plant-commissioning-checklist.html"],
     cases=["project-barpatra-tea-estate-230kw-solar.html", "project-tcpl-vaishali-319kwp-rooftop-solar.html"],
     services=["capex-solar-epc.html", "service-rooftop.html"],

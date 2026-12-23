@@ -2,7 +2,7 @@
 title: Solar for Warehouses and Logistics Parks | Arrays Ingenieria
 description: Rooftop solar for warehouses and logistics parks: why the roof outgrows the bill, tenant leases, roof warranty, truck charging and group net metering.
 url: https://arraysingenieria.com/solar-for-warehouses-logistics/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -108,7 +108,7 @@ Simple payback: **About 5 yearsWhat this shows.** The meter, not the roof, limit
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 52,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=warehouses-logistics)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -182,6 +182,10 @@ Read Next
 
 ### State by state
 
+- [Haryana](https://arraysingenieria.com/solar-epc-haryana/)
+- [Maharashtra](https://arraysingenieria.com/solar-epc-maharashtra/)
+- [Uttar Pradesh](https://arraysingenieria.com/solar-epc-uttar-pradesh/)
+- [Karnataka](https://arraysingenieria.com/solar-epc-karnataka/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### Sources

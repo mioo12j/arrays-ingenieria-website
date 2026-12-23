@@ -1,8 +1,8 @@
 ---
 title: Net Metering in India 2026: Rules | Arrays Ingenieria
-description: Net metering, net billing and gross metering in India: the 500 kW rule, state limits, time-of-day tariffs, the November 2026 draft and approval steps.
+description: Net-metering limits state by state, checked December 2026, with net billing, time-of-day tariffs, what a surplus earns and the November 2026 draft.
 url: https://arraysingenieria.com/net-metering-india/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -23,7 +23,7 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 4 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 22 Dec 2026 · 6 min read
 
 **Key takeaways**
 
@@ -63,20 +63,48 @@ The 2023 amendment to the consumer rules introduced **time-of-day (ToD) tariffs*
 
 The national rule is a starting point. State commissions have moved in different directions, and a plant that qualifies for net metering in one state may have to use net billing in the next:
 
-Net-metering limits for commercial and industrial plants in some states, December 2026
+Net-metering limits for commercial and industrial plants, state by state, December 2026
 
-| State | Limit reported |
-| --- | --- |
-| Karnataka | 1 MW or the sanctioned load, under KERC's 2026 regulations |
-| Gujarat | 1 MW for net metering and net billing, under GERC's 2026 regulations |
-| Uttarakhand | 1 MW; the regulator declined to relax it in 2025 |
-| Bihar | Up to 1 MW, under the Renewable Energy Policy 2025 |
-| Haryana | 500 kW or the sanctioned load, whichever is lower |
-| Telangana | 500 kWp for net metering, 1 MWp for gross metering |
-| Punjab | 500 kWp |
-| Maharashtra | Up to 5 MW or the contract demand, whichever is lower |
+| State | Limit | What to know |
+| --- | --- | --- |
+| Maharashtra | 5 MW or contract demand | Business users get credit only for the same hours, 9 am to 5 pm. The order has been to court. Source 1, Source 2 |
+| Rajasthan | 1 MW | No ceiling at the sanctioned load since February 2024. Source |
+| Karnataka | 1 MW, within load or demand | Notified 24 August 2026. No battery required. Source |
+| Gujarat | 1 MW | New rules since 30 October 2026. Storage only if solar exceeds your contracted demand. Source 1, Source 2 |
+| Uttarakhand | 1 MW, within sanctioned load | The regulator refused to go higher in 2025. Source |
+| Bihar | 1 MW | A draft of October 2026 would cut it to 500 kWp. Source 1, Source 2 |
+| Jharkhand | 1 MWp, within sanctioned load | Larger roofs allowed case by case. Rules amended again in February 2026. Source 1, Source 2 |
+| Tamil Nadu | 999 kW, by net feed-in | Exports are paid at a fixed rate, not set off. A network charge applies. Source |
+| Haryana | 500 kW, within sanctioned load | A larger plant was refused again in September 2026. Source 1, Source 2 |
+| Punjab | 500 kWp | Net billing can go higher since April 2026. Source 1, Source 2 |
+| Telangana | 500 kWp | Gross metering goes to 1 MWp. Source |
+| Andhra Pradesh | 500 kWp | Confirmed in June 2026. Older, larger plants keep their agreements. Source 1, Source 2 |
+| Odisha | 500 kW, within sanctioned load | A draft of August 2026 would change the options and ask for storage. Source 1, Source 2 |
+| Madhya Pradesh | 500 kW, by installers' guides | Rules amended in June 2026. Confirm the limit. Source 1, Source 2 |
+| Chhattisgarh | 500 kW, as reported | Within the sanctioned load. Storage and banking rules changed in December 2026. Source 1, Source 2 |
+| Meghalaya | 500 kW | Storage needed above 10 kW. Source 1, Source 2 |
+| Goa | Under 500 kWp | By the joint commission's regulation of 2025. Source |
+| Uttar Pradesh | Reports differ: 2 MW or 500 kW | Get your DISCOM's answer in writing. Source |
+| West Bengal | Reports differ | Net metering, net billing or gross metering since July 2025. Source |
+| Assam | Existing rules continue | The DISCOM asked to keep it for homes only. Refused for now, August 2026. Source |
+| Kerala | Not settled | The 2025 rules went to the High Court, and later reports conflict. Source 1, Source 2 |
+| Delhi | Ask your DISCOM | Virtual net metering is open to every consumer since January 2026. Source |
 
-See [solar by state](https://arraysingenieria.com/where-we-work/#states) for each state's DISCOMs and regulator. Limits change, so confirm yours with the DISCOM before you fix the plant size.
+Where we write that reports differ, published sources disagree and we could not read the regulation itself. See [solar by state](https://arraysingenieria.com/where-we-work/#states) for each state's DISCOMs and regulator. Limits change, so confirm yours with the DISCOM before you fix the plant size.
+
+### What a surplus earns
+
+Whatever is left at the end of the settlement period is paid at a fixed rate, far below what a business pays for power. That is the best reason to size a plant for your own use:
+
+Reported rates for surplus rooftop units, 2026-27
+
+| State | Rate per unit | Source |
+| --- | --- | --- |
+| Maharashtra | Rs 2.82 | Source |
+| Bihar | Rs 2.71, proposed | Source |
+| Karnataka | Rs 2.34 for plants without listed Indian cells | Source |
+| Uttar Pradesh | Rs 2 | Source |
+| Uttarakhand | Rs 2 | Source |
 
 ## The revised draft of November 2026: what is proposed
 
@@ -115,6 +143,10 @@ What is the net-metering limit in India?
 
 Under the national consumer rules as amended in 2021, net metering is available up to 500 kW or the sanctioned load, whichever is lower. States set the details.
 
+Which state allows the largest net-metered plant?
+
+Maharashtra, at up to 5 MW or the contract demand, by the rules we checked in December 2026. Rajasthan, Karnataka, Gujarat and Uttarakhand stop at 1 MW. Haryana, Punjab, Telangana and Andhra Pradesh stop at 500 kW.
+
 What is the difference between net metering and net billing?
 
 Net metering offsets exported units against imported units one for one. Net billing bills imports at your tariff and credits exports at a separate, usually lower, rate.
@@ -137,14 +169,11 @@ It depends on the state and capacity. The national rules set maximum timelines f
 - [SolarQuarter, 24 Nov 2026: Ministry of Power proposes major changes to the electricity consumer rules](https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/)
 - [Energetica India: Power Ministry proposes 20 percent BESS for rooftop solar systems above 10 kW](https://www.energetica-india.net/news/power-ministry-proposes-20-percent-bess-mandate-for-rooftop-solar-systems-above-10-kw)
 - [Lexology: The revised draft consumer rules, November 2026](https://www.lexology.com/library/detail.aspx?g=4e57dadf-c0d2-47ff-872d-fb43c0b2ee3a)
-- [Karnataka finalises rooftop solar regulations: 1 MW net metering, no storage mandate (Vyqon)](https://vyqon.in/karnataka-finalizes-rooftop-solar-regulations-1-mw-net-metering-limit-and-storage-mandate-removal/)
-- [Gujarat rooftop solar rules 2026 for factories (SustVest)](https://sustvest.com/blog/gujarat-rooftop-solar-rules-2026-factories)
-- [SolarQuarter, 9 Jul 2025: Uttarakhand regulator keeps the 1 MW net-metering limit](https://solarquarter.com/2025/07/09/uttarakhand-regulator-denies-request-to-exceed-1-mw-rooftop-solar-net-metering-limit/)
-- [BREDA: Bihar Renewable Energy Policy, 2025 (PDF)](https://breda.co.in/Uploads/Policies%20_Act%20_%20Regulations/RE%20Policy%202025.pdf)
-- [Mercom India: Haryana regulator rejects plea to raise the net-metering limit](https://www.mercomindia.com/haryana-regulator-rejects-plea-to-raise-net-metering-limit-for-solar-project)
-- [Saur Energy: Telangana rooftop solar regulation 2025](https://www.saurenergy.com/solar-energy-news/telangana-unveils-rooftop-solar-regulation-2025-with-flexible-net-metering-models-10791245)
-- [PEDA: Rooftop solar power projects in Punjab](https://www.peda.gov.in/roof-top-solar-power-projects.php)
 - [MSEDCL: Tariff order, Case No. 75 of 2025, 25 March 2026 (PDF)](https://www.mahadiscom.in/wp-content/uploads/2026/07/Tariff-Order_Case-No.-75-of-2025-dated-25th-March-2026.pdf)
+- [Gujarat rooftop solar rules 2026 for factories (SustVest)](https://sustvest.com/blog/gujarat-rooftop-solar-rules-2026-factories)
+- [Karnataka finalises rooftop solar regulations: 1 MW net metering, no storage mandate (Vyqon)](https://vyqon.in/karnataka-finalizes-rooftop-solar-regulations-1-mw-net-metering-limit-and-storage-mandate-removal/)
+- [Mercom India: Haryana regulator rejects plea to raise the net-metering limit](https://www.mercomindia.com/haryana-regulator-rejects-plea-to-raise-net-metering-limit-for-solar-project)
+- [Delhi Solar Portal: Delhi Solar Policy, for more information (PDF)](https://solar.delhi.gov.in/public/assets/solar/for-more-information.pdf)
 
 This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 22 Dec 2026.
 

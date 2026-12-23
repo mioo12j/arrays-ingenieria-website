@@ -2,7 +2,7 @@
 title: Solar Power for Mines and Mineral Sites | Arrays Ingenieria
 description: Solar for coal, iron-ore, limestone and stone-crushing sites: building on reclaimed land, pumping by day, saving diesel, safety rules and real examples.
 url: https://arraysingenieria.com/solar-for-mines-minerals/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -108,7 +108,7 @@ Simple payback: **About 6 yearsWhat this shows.** Without exporting a unit, the 
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=mines-minerals)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -182,6 +182,10 @@ Read Next
 
 ### State by state
 
+- [Jharkhand](https://arraysingenieria.com/solar-epc-jharkhand/)
+- [Odisha](https://arraysingenieria.com/solar-epc-odisha/)
+- [Chhattisgarh](https://arraysingenieria.com/solar-epc-chhattisgarh/)
+- [Rajasthan](https://arraysingenieria.com/solar-epc-rajasthan/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### Sources

@@ -2,7 +2,7 @@
 title: Solar for Cold Storage Units in India | Arrays Ingenieria
 description: Solar for potato, fruit and multi-chamber cold stores: plant size, insulated roofs, ammonia safety, pre-cooling by day, subsidies and Bengal examples.
 url: https://arraysingenieria.com/solar-for-cold-storage/
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -108,7 +108,7 @@ Simple payback: **About 5 yearsWhat this shows.** The net-metered plant saves mo
 
 How we worked it out
 
-We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year; Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
+We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The plant costs Rs 48,000 per kWp before GST, plus Rs 8,000 to 11,000 per kWp for modules with listed Indian cells. A private plant that exports nothing does not need them. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out. Published 2026 prices run from about Rs 30,000 to Rs 50,000 per kW, so our cost is on the careful side.
 
 [Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=cold-storage)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
@@ -186,6 +186,10 @@ Read Next
 
 ### State by state
 
+- [West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)
+- [Bihar](https://arraysingenieria.com/solar-epc-bihar/)
+- [Uttar Pradesh](https://arraysingenieria.com/solar-epc-uttar-pradesh/)
+- [Punjab](https://arraysingenieria.com/solar-epc-punjab/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### Sources
