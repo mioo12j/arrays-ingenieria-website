@@ -14,6 +14,19 @@ A data centre can use every unit its roof makes and still need thirty times more
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Data Centre
+
+A data centre uses far more than its roof can make. The plant on site is the first step, not the whole answer.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Roof between the chillers**Chillers and cable risers come first. We take only the space that is truly spare.
+- **Servers**Solar joins the main supply before the UPS. It never touches the critical bus.
+- **Generators**When they take over, solar must step back. We test that changeover with your team.
+- **Canopy over the car park**Extra space, unless the next hall is planned there.
+
 ## What Solar Can and Cannot Do for a Data Centre
 
 In our example a 600 kWp roof supplies about 3% of the site. That is still worth having, because every unit is used and nothing is exported. But no roof will make a data centre green.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Data Centre
 
 ### Connect in the right place
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Data Centre Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for data centres
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A telecom hub site | 10,000 | 25 kWp | 17 kWp | 250 sq m of flat roof | Rs 2.5 lakh |
+| An edge data centre | 1 lakh | 250 kWp | 180 kWp | 2,500 sq m of flat roof | Rs 25 lakh |
+| A mid-sized data centre | 20 lakh | 1,000 kWp | 3,500 kWp | 35,000 sq m of flat roof | Rs 3.5 crore |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. No data centre has roof enough for the last row: most of that plant would stand on other land. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Data Centres
 
 Renewable obligation
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Data Centres
 
 Can solar power a whole data centre?
 

@@ -14,6 +14,19 @@ Lifts, pumps and corridor lights run mostly after dark. Net metering, and now vi
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Housing Society
+
+The terrace belongs to everyone, so it has to stay useful. A raised frame does that.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Raised frame**At about 2.5 metres high it leaves the terrace free for drying clothes and evening walks.
+- **Tanks and lift rooms**They cast shadows all day. We map them before promising a size.
+- **Lifts, pumps and lights**The plant lowers the common-area bill, which every member pays.
+- **Inverter and earthing**A new array at this height may need its own lightning arrester and earth pits.
+
 ## Why the Meter Matters More than the Roof
 
 In our example an 80 kWp plant covers about 56% of the common-area units with a net meter. Without one, less than 20 kWp makes sense, because the load arrives after sunset.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Housing Society
 
 ### Who decides
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Housing Society Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for housing societies
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A single block | 4,000 | 21 kWp | 5 kWp | 210 sq m of flat roof | Rs 2.1 lakh |
+| A society with several blocks | 15,000 | 80 kWp | 19 kWp | 800 sq m of flat roof | Rs 8 lakh |
+| A large township | 60,000 | 320 kWp | 78 kWp | 3,200 sq m of flat roof | Rs 32 lakh |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Housing Societies
 
 PM Surya Ghar
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Housing Societies
 
 Can our society get the PM Surya Ghar subsidy now?
 

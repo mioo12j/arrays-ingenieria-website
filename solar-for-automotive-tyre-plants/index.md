@@ -14,6 +14,19 @@ Flat shed roofs, acres of parked vehicles, and customers who ask how green your 
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at an Automotive Plant
+
+The sheds are large and the car park is larger. Both can carry modules.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Shed roof**Standing-seam sheets are clamped, so no hole is drilled and the roof warranty holds.
+- **Assembly line**Robots, presses and compressors work hardest by day, when solar gives most.
+- **Carport over the yard**It shades finished cars and adds space once the roof is full. Car carriers need clear height.
+- **Inverter away from paint**Nothing electrical of ours goes near the paint shop or the solvent store.
+
 ## Why Solar Suits an Auto Plant
 
 Press, weld and machining lines work through the day, and paint shops need conditioned air whenever they run. A two-shift plant uses most of what its roof can make.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at an Automotive Plant
 
 ### Paint shop and solvent stores
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does an Automotive Plant Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for automotive and tyre plants
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small component shop | 50,000 | 250 kWp | 160 kWp | 1,500 sq m of sheet roof | Rs 24 lakh |
+| A component plant | 5 lakh | 1,000 kWp | 1,700 kWp | 9,900 sq m of sheet roof | Rs 1.3 crore |
+| A vehicle or tyre plant | 15 lakh | 1,000 kWp | 5,000 kWp | 30,000 sq m of sheet roof | Rs 4 crore |
+
+Planning figures at Rs 7.50 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Automotive and Tyre Plants
 
 State caps decide the route
 
@@ -171,7 +200,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Automotive and Tyre Plants
 
 Is a solar carport worth the extra cost?
 

@@ -14,6 +14,19 @@ You hold the land, the power contract and the modules. We bring the crews that p
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes on a Utility-scale Site
+
+We take the site from bare land to finished rows. This is where our crews work.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Finished rows**Pile tops, line and level are recorded row by row.
+- **Piling rig**Trial piles are tested on the real alignment before the main work begins.
+- **Towards the substation**Cables are laid, and every string is tested and logged on the way.
+- **The crew**An ex-army team with permits, toolbox talks and lifting plans, every day.
+
 ## What a Field Contractor Has to Get Right
 
 On a large plant the modules and inverters are known quantities. What goes wrong is in the ground: rows off line, piles that refuse, trenches left open in the monsoon, and crews that leave in week six.
@@ -113,7 +126,7 @@ A 10 MWp Fixed-tilt Plant in Figures
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Developers
 
 Transmission charges
 
@@ -143,7 +156,7 @@ Ground-mounted work in our record includes SECI at Koppal (300 MW), Noida Intern
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Developers
 
 What do you need from us for a quotation?
 

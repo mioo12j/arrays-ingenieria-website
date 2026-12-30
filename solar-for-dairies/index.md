@@ -14,6 +14,19 @@ Milk arrives in the morning and the evening and has to be cold within hours. Sol
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Dairy
+
+Milk comes in the morning and the evening. The sun works in between, and ice joins the two.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Process-hall roof**Often the largest clear roof on the site. Heavier galvanising stands up to the steam.
+- **Milk silos**Water from washing the modules is drained away from them.
+- **Chilling by day**An ice bank frozen with solar power cools the evening milk.
+- **Inverter for a weak feeder**Village voltage swings through the day. We log it before choosing the settings.
+
 ## Why Solar Suits a Dairy
 
 Refrigeration takes more than 40% of the electricity in a modern milk plant, according to the FAO. It is also the easiest load to move in time.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Dairy
 
 ### Ammonia and copper
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Dairy Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for dairies and chilling centres
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A chilling centre | 10,000 | 30 kWp | 17 kWp | 180 sq m of sheet roof | Rs 2.9 lakh |
+| A district milk plant | 1.5 lakh | 450 kWp | 260 kWp | 2,700 sq m of sheet roof | Rs 44 lakh |
+| A large dairy | 6 lakh | 500 kWp | 1,100 kWp | 6,400 sq m of sheet roof | Rs 1 crore |
+
+Planning figures at Rs 7.80 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Dairies and Chilling Centres
 
 Cooperatives
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Dairies and Chilling Centres
 
 Ice bank or battery?
 

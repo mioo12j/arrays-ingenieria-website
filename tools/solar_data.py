@@ -48,6 +48,8 @@ SOLAR_MW = {
     "Ladakh":           (6.00, 12.26, 0, 1.35, 19.61, "nov"),
     "Manipur":          (0.60, 11.46, 0, 6.39, 18.45, "oct"),
     "Lakshadweep":      (2.45, 4.70, 0, 2.52, 9.67, "nov"),
+    "Arunachal Pradesh": (1.27, 6.68, 0, 9.17, 17.12, "nov"),
+    "Sikkim":           (0.52, 5.12, 0, 1.92, 7.56, "oct"),
     "Nagaland":         (None, None, None, None, 5.08, "nov"),
     "Meghalaya":        (None, None, None, None, 4.28, "oct"),
 }

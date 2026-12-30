@@ -14,6 +14,19 @@ Packing lines, cold rooms and compressors under clean, wide roofs. Food and cons
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Food Factory
+
+Refrigeration works all day and the packing hall has the roof. Hygiene sets the rules for our crew.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Packing-hall roof**Bird mesh and a sweep for metal after each shift keep the food below safe.
+- **Filling lines and cold rooms**Cooling runs all day, so little of the output is wasted.
+- **Tanks, ovens and fryers**Oily exhaust coats the glass and water will not shift it. The rows keep away.
+- **Clean inverter room**Flour, sugar and spice dust stay out of the electronics.
+
 ## Why Solar Suits a Food Plant
 
 Refrigeration, compressed air, conveyors and air conditioning all work harder in the afternoon heat, which is when the panels give most. Beverage plants fit even better: their busiest months are the sunniest.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Food Factory
 
 ### Nothing falls into food
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Food Factory Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for food and drinks factories
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A bakery or snacks unit | 25,000 | 80 kWp | 82 kWp | 490 sq m of sheet roof | Rs 6.9 lakh |
+| A food factory | 2.5 lakh | 500 kWp | 830 kWp | 5,000 sq m of sheet roof | Rs 69 lakh |
+| A large drinks or FMCG plant | 8 lakh | 500 kWp | 2,600 kWp | 16,000 sq m of sheet roof | Rs 2.2 crore |
+
+Planning figures at Rs 7.80 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Food and Drinks Factories
 
 Behind the meter above the cap
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Food and Drinks Factories
 
 Can solar go above a food production hall?
 

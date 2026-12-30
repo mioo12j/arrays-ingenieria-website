@@ -14,6 +14,19 @@ Fans, pumps, chillers and incubators. On a farm the first question is usually wh
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes on a Poultry Farm
+
+Light sheds are not built to carry panels, but there is land beside them. The fans run hardest when it is hot and sunny.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows beside the sheds**Ground-mounted rows are usually simpler and cheaper than a stronger shed roof.
+- **Fans that cannot stop**Solar runs them by day. The standby generator stays ready for a power cut.
+- **Water pump**Pumping in the sunny hours fills the tanks for the night.
+- **Inverter upwind**The fans blow out ammonia and feathers, so it stands on the other side.
+
 ## Why Solar Suits a Farm
 
 Sheds need the most ventilation when the sun is strongest. Heat stress is a growing cost for livestock and poultry keepers, and fan load and solar output rise together.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check on a Poultry Farm
 
 ### Ammonia from litter
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Poultry Farm Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for farms
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small poultry farm | 3,000 | 18 kWp | 5 kWp | 320 sq m of land | Rs 1.7 lakh |
+| A broiler farm | 8,000 | 50 kWp | 14 kWp | 900 sq m of land | Rs 4.7 lakh |
+| A layer farm with a feed mill | 40,000 | 250 kWp | 70 kWp | 1.1 acres of land | Rs 24 lakh |
+
+Planning figures at Rs 7.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Farms
 
 PM-KUSUM
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Farms
 
 Can I still apply under PM-KUSUM?
 

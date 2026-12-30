@@ -30,7 +30,7 @@ By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/)
 - The price depends on **rooftop or ground mount, location, distance and your site**. We fix it after a survey
 - Modules with listed Indian cells cost more. Net-metered plants and public sites need them
 - GST adds about 8.9% on a full contract, and a business can usually claim it back
-- In our 54 worked examples, a net-metered plant pays back in about 2 to 4.5 years
+- In our 61 worked examples, a net-metered plant pays back in about 2 to 4.5 years
 - Ask every company for the same list of items. Then you are comparing the same plant
 
 ## Why there is no single price

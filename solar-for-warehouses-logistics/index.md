@@ -14,6 +14,19 @@ A warehouse has the biggest roof and one of the smallest bills. The real job is 
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Warehouse
+
+There is more roof than the building can use. The meter, the lease and the trucks decide the size.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **A roof larger than the load**The meter, not the roof, sets the size of most warehouse plants.
+- **Docks keep working**Cranes and deliveries are planned around your dispatch hours.
+- **Truck charging**Electric trucks give the roof something to feed. Leave room for them in the panel now.
+- **Inverter and fire safety**Rows stay clear of smoke vents, and your insurer sees the layout first.
+
 ## Why a Warehouse Needs a Different Plan
 
 A dry warehouse uses little power. In our example the roof has room for over 1,600 kWp, but the meter justifies only 100. Most quotations start from the roof and get this wrong.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Warehouse
 
 ### Who owns the plant?
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Warehouse Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for warehouses
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A dry warehouse | 15,000 | 100 kWp | 42 kWp | 600 sq m of sheet roof | Rs 11 lakh |
+| A warehouse with truck charging | 50,000 | 330 kWp | 140 kWp | 2,000 sq m of sheet roof | Rs 38 lakh |
+| A logistics park | 2 lakh | 500 kWp | 570 kWp | 3,400 sq m of sheet roof | Rs 64 lakh |
+
+Planning figures at Rs 9.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Warehouses
 
 Group and virtual net metering
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Warehouses
 
 Our roof is far larger than our load. What can we do with it?
 

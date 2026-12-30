@@ -14,6 +14,19 @@ A hospital never closes, so it uses every unit its roof makes. What solar must n
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Hospital
+
+A hospital never closes, so nothing we do may touch patient care. The layout begins with what has to stay clear.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Flat roof**Refuge areas, stair heads and the helipad approach stay open. The rows go around them.
+- **Wards below**Drilling dust is a risk to patients. Work is screened and timed with your infection-control team.
+- **Oxygen tank**No panel, cable or hot work goes near it. Your gas supplier and fire officer set the distance.
+- **Generator changeover**We test it several times with solar running, before handover.
+
 ## Why Solar Suits a Hospital
 
 Air handling, chillers, imaging and laboratories draw power all day, every day. Hospitals used about 9% of India's commercial electricity in 2019-20, by a survey of the National Centre for Disease Control. The same survey found solar on site at only 17% of private hospitals and 11% of public ones.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Hospital
 
 ### Oxygen first
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Hospital Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for hospitals
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A nursing home | 10,000 | 41 kWp | 17 kWp | 410 sq m of flat roof | Rs 4.4 lakh |
+| A private hospital | 1.2 lakh | 500 kWp | 210 kWp | 5,000 sq m of flat roof | Rs 53 lakh |
+| A medical college | 4 lakh | 500 kWp | 710 kWp | 7,100 sq m of flat roof | Rs 75 lakh |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Hospitals
 
 Health ministry guidelines
 
@@ -171,7 +200,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Hospitals
 
 Will solar keep the ICU running in a power cut?
 

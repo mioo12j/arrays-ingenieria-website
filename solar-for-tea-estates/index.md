@@ -14,6 +14,19 @@ Solar for Tea Estates
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes on a Tea Estate
+
+The factory needs power and the garden needs its shade. This is how the two share one estate.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows on open ground**The plant stands on spare ground near the factory. The cable stays short and no bush is lost.
+- **The factory uses it first**Fans, rollers, sorting machines, pumps and lights take the solar units as they are made.
+- **The bushes keep their shade**Tea needs its shade trees. We map their shadows and leave the sections as they are.
+- **Beside the generator**In a power cut the plant runs with the generator and saves diesel by day.
+
 Tea-Estate Solar
 
 ## Clean power for the tea industry
@@ -123,7 +136,7 @@ Case Studies
 
 On Site
 
-## What We Check Before We Design
+## What We Check on a Tea Estate
 
 ### Open ground
 
@@ -161,6 +174,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Tea Estate Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for tea estates
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small garden factory | 20,000 | 170 kWp | 88 kWp | 0.8 acres of land | Rs 17 lakh |
+| An average factory | 41,500 | 360 kWp | 180 kWp | 1.6 acres of land | Rs 36 lakh |
+| A large factory | 80,000 | 690 kWp | 350 kWp | 3.1 acres of land | Rs 69 lakh |
+
+Planning figures at Rs 8.04 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -216,7 +245,7 @@ The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted 
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Tea Estates
 
 The closed season
 
@@ -252,7 +281,7 @@ New solar projects need Home Ministry clearance within 50 km of the internationa
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Tea Estates
 
 How much land does a tea estate need for solar?
 

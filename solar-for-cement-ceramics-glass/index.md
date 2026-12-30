@@ -14,6 +14,19 @@ Grinding mills and kilns that never stop, beside land that has already been work
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Cement or Tile Works
+
+The mills never stop, so a large plant can feed them without exporting. The land beside them carries it.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows on spare plant land**Buffer land and old quarry ground carry the plant. We test the soil before choosing the foundation.
+- **Kiln and mills**They run day and night, so the works can use the whole output itself.
+- **Outside the long shadows**Silos and preheater towers throw long shadows in winter. The rows stay out of them.
+- **Main receiving station**Solar joins the supply here. Over a long distance it needs a step-up transformer, priced at the start.
+
 ## Why Solar Suits Cement, Tile and Glass
 
 A cement plant uses electricity mainly to crush, grind and move material. An older CII benchmark put India's ten best plants below 67 units per tonne of cement, and many use more. ICRA estimates that replacing a quarter of that power with green power saves Rs 75 to 80 a tonne.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Cement or Tile Works
 
 ### Dust that turns hard
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Cement or Tile Works Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for cement, tile and glass works
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A tile or glass unit | 3 lakh | 720 kWp | 530 kWp | 3.2 acres of land | Rs 61 lakh |
+| A grinding unit | 10 lakh | 1,000 kWp | 1,800 kWp | 7.9 acres of land | Rs 1.5 crore |
+| A full cement works | 25 lakh | 1,000 kWp | 4,400 kWp | 20 acres of land | Rs 3.7 crore |
+
+Planning figures at Rs 6.80 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Cement, Tile and Glass Works
 
 Carbon market
 
@@ -175,7 +204,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Cement, Tile and Glass Works
 
 How much land does 1 MW of solar need at a cement plant?
 

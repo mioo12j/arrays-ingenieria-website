@@ -2,7 +2,7 @@
 title: How It Works: Your Solar Project | Arrays Ingenieria
 description: How a solar project with Arrays Ingenieria works: how solar makes power, CAPEX vs I&C, each step from site survey to commissioning, and who owns what.
 url: https://arraysingenieria.com/how-it-works/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

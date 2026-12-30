@@ -14,6 +14,19 @@ Air conditioning peaks in the afternoon, when the panels are at their best and c
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at an Office or Mall
+
+Cooling peaks in the afternoon, and so does the sun. The roof is busy, so we draw the machines first.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Mall and podium roof**The frames stand on ballast wherever the slab allows, so the waterproofing stays whole.
+- **Chillers come first**They keep their air and access. The modules fill the space that is left.
+- **Canopy over the parking**Shade for cars, room for chargers and more kilowatts.
+- **Office tower**A small roof over a large load. An office shut at weekends needs a net meter.
+
 ## Why Solar Suits a Commercial Building
 
 Commercial users pay some of the highest tariffs in most states, and most of their load is cooling. Both raise the value of each solar unit.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at an Office or Mall
 
 ### Crowded roofs
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does an Office or Mall Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for offices and malls
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A showroom | 8,000 | 40 kWp | 48 kWp | 480 sq m of flat roof | Rs 4.1 lakh |
+| An office building | 1 lakh | 500 kWp | 600 kWp | 6,000 sq m of flat roof | Rs 52 lakh |
+| A shopping mall | 5 lakh | 500 kWp | 3,000 kWp | 30,000 sq m of flat roof | Rs 2.6 crore |
+
+Planning figures at Rs 9.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Offices and Malls
 
 Delhi
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Offices and Malls
 
 How much roof does 100 kWp need?
 

@@ -14,6 +14,19 @@ These mills follow the crop, and solar follows the sun. A good design joins the 
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Rice or Flour Mill
+
+The season decides how much a mill saves. The layout follows the harvest months, not just the yearly average.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Mill and godown roof**The rows go upwind of the husk yard, because husk dust is oily and it burns.
+- **Hullers and polishers**Solar shares the running load. The heavy starting current still comes from the grid.
+- **Silos and elevators**Their shadows are long in November, when you need the output most. We model that month.
+- **Husk boiler**If you make power from husk, solar replaces the units you still buy.
+
 ## Why the Season Decides the Design
 
 A flour mill that runs all year is easy to size. A seasonal mill is not. A rice mill is busiest after the kharif harvest, from October into spring, while the panels give most between March and May.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Rice or Flour Mill
 
 ### Husk and bran
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Rice or Flour Mill Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for rice, flour, oil and sugar mills
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small rice mill | 20,000 | 100 kWp | 78 kWp | 600 sq m of sheet roof | Rs 9.8 lakh |
+| A roller flour mill | 60,000 | 300 kWp | 230 kWp | 1,800 sq m of sheet roof | Rs 29 lakh |
+| A large rice or oil mill | 2.5 lakh | 500 kWp | 980 kWp | 5,900 sq m of sheet roof | Rs 69 lakh |
+
+Planning figures at Rs 7.80 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Rice, Flour, Oil and Sugar Mills
 
 Settlement period
 
@@ -171,7 +200,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Rice, Flour, Oil and Sugar Mills
 
 Is solar worth it for a mill that runs six months a year?
 

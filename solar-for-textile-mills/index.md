@@ -14,6 +14,19 @@ Ring frames, looms and humidification plants run long hours under big roofs. Few
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Textile Mill
+
+Few factories have as much roof or as steady a load. Lint and roof shape decide the layout.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Saw-tooth roof**Only the slopes that face the sun carry modules. The north glass is never shaded or walked on.
+- **Three shifts of spinning**The frames hardly ever stop, so the mill can use its daytime output itself.
+- **Away from the dye house**Smoke and caustic vapour leave a film on glass and attack steel. The rows keep their distance.
+- **Inverter clear of lint**It goes on a clean wall, away from the exhaust of the humidification plant.
+
 ## Why Solar Suits a Textile Mill
 
 A spinning mill is close to a constant load. Ring frames, compressors and humidification plants run three shifts, nearly every day of the year, so each solar unit finds a use straight away.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Textile Mill
 
 ### Lint and fluff
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Textile Mill Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for textile mills
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A weaving or knitting unit | 60,000 | 150 kWp | 110 kWp | 900 sq m of sheet roof | Rs 14 lakh |
+| A processing house | 3 lakh | 750 kWp | 550 kWp | 4,500 sq m of sheet roof | Rs 68 lakh |
+| A spinning mill | 8 lakh | 1,000 kWp | 1,500 kWp | 8,800 sq m of sheet roof | Rs 1.3 crore |
+
+Planning figures at Rs 7.20 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Textile Mills
 
 Carbon market
 
@@ -171,7 +200,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Textile Mills
 
 How large a solar plant does a spinning mill need?
 

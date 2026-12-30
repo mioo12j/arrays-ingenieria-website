@@ -14,6 +14,19 @@ Mills and furnaces buy power round the clock. Solar will not run a furnace on it
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Steel Plant
+
+Long sheds give the space. Heat, dust and cranes decide which part of the roof to use.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Long shed roof**Rolling and storage bays give the most space. Sheets and purlins are checked first.
+- **Furnace bay left free**The roof over a furnace runs hot, and hot modules give less. We leave it empty or raise the rows.
+- **Upwind of the stacks**Fume and mill scale settle on glass, so the rows start where the wind comes from.
+- **Inverter and power quality**Furnaces create harmonics. We measure them before choosing where solar joins the supply.
+
 ## Why Solar Suits a Steel Plant
 
 Power is one of the biggest costs in a re-rolling mill or foundry. One Gujarat TMT maker puts energy at nearly a fifth of its cost base. Induction foundries use 700 to 2,000 units for every tonne of finished casting.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Steel Plant
 
 ### Dust and fume
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Steel Plant Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for steel plants and foundries
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small foundry | 60,000 | 300 kWp | 120 kWp | 1,800 sq m of sheet roof | Rs 26 lakh |
+| A re-rolling mill | 6 lakh | 1,000 kWp | 1,200 kWp | 7,400 sq m of sheet roof | Rs 92 lakh |
+| A large steel plant | 20 lakh | 1,000 kWp | 4,100 kWp | 25,000 sq m of sheet roof | Rs 3.1 crore |
+
+Planning figures at Rs 7.00 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Steel Plants and Foundries
 
 Green steel rating
 
@@ -174,7 +203,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Steel Plants and Foundries
 
 Can solar run an induction furnace?
 

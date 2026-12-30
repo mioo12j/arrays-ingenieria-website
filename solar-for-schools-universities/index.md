@@ -14,6 +14,19 @@ Classes run in daylight, which suits solar well. The school calendar does not, a
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a School
+
+Classes run while the sun shines. The holidays are the hard part, and children come before everything else.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Classroom roofs**The slab and parapets are checked first. Repairs go into the estimate, not a later claim.
+- **Classes by day**Fans, lights and computers are on in the same hours as the sun.
+- **The playground side**A cricket ball can crack a module. The rows stay back from this edge.
+- **Inverter out of reach**It is locked away. A display in the lobby shows pupils the day's units.
+
 ## Why the Calendar Decides the Design
 
 A day school uses power on about 20 days a month and very little in the summer break, just when the sun is strongest. Without a net meter, more than a third of a solar plant's output has nowhere to go.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a School
 
 ### Children on campus
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a School Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for schools and colleges
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small school | 4,000 | 33 kWp | 26 kWp | 330 sq m of flat roof | Rs 3.7 lakh |
+| A day school | 12,000 | 100 kWp | 79 kWp | 1,000 sq m of flat roof | Rs 11 lakh |
+| A college campus with hostels | 60,000 | 500 kWp | 400 kWp | 5,000 sq m of flat roof | Rs 57 lakh |
+
+Planning figures at Rs 9.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Schools and Colleges
 
 How long credits last
 
@@ -171,7 +200,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Schools and Colleges
 
 What happens to the solar output in the summer holidays?
 

@@ -20,7 +20,8 @@ addresses (`/about.html`, `/privacy.html`) 301 to the new ones.
 | `project-*/` case studies, `faq/`, `clients/`, `solar-glossary/` | `tools/content.py` |
 | Solar guides and `insights/` | `tools/articles.py` |
 | `solar-for-*/`, one page per industry (for tea estates only the lower half of the page: `TEA`) | `tools/industries.py` |
-| `solar-epc-*/`, one page per state (the smaller states and territories share a page), and the all-India table on `where-we-work/` | `tools/states.py` |
+| `solar-epc-*/`, one page for each of the 28 states, one each for Delhi NCR, for Jammu, Kashmir and Ladakh and for the other territories, an overview of the North-East (`covers`), and the all-India table on `where-we-work/` | `tools/states.py` |
+| The drawing, the four numbered notes and the size table on each industry page | `tools/scenes.py` (drawings), `tools/industry_extra.py` (texts and sizes) |
 | `solar-questionnaire/` | `tools/questionnaire.py`, `assets/js/questionnaire.js` |
 | `gallery/` | `GALLERY` in `tools/build.py` |
 | Which industry and state pages the services, guides, case studies and home page lead to | `tools/explore.py` |
@@ -67,8 +68,10 @@ Add an entry to `INSIGHTS` in `tools/content.py` (title, summary, takeaways, par
 The build regenerates `insights/` with BlogPosting structured data. Every number needs a source.
 
 ### Adding an industry or a state page
-Copy an entry in `INDUSTRIES` (`tools/industries.py`) or `STATES` (`tools/states.py`) and change it. The page joins the hub page,
-the sitemap, `llms.txt` and the questionnaire on the next build. Rules for these pages: every rule, price or policy needs a source
+Copy an entry in `INDUSTRIES` (`tools/industries.py`) or `STATES` (`tools/states.py`) and change it. The page joins the hub page, the footer (states),
+the sitemap, `llms.txt` and the questionnaire on the next build. An industry also needs its texts in `tools/industry_extra.py` and a drawing in
+`tools/scenes.py`; a state also needs its row in `ALL_INDIA` and its place on the map (`statePage` in `assets/js/main.js`; the build checks it).
+A page whose rules were read later than the others carries its own `checked` date. Rules for these pages: every rule, price or policy needs a source
 listed in `SRC`; the text must be about that industry or state, not a copy with the name changed; and a page may only claim
 projects that are in `TRACK_RECORD` or `PROJECTS` in `tools/content.py`. Where there is none, the page says so.
 

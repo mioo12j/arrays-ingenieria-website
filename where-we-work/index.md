@@ -1,6 +1,6 @@
 ---
 title: Solar EPC in Every Indian State | Arrays Ingenieria
-description: Solar EPC across India: our projects by state, a page of rules, sunshine and costs for each main state, and the DISCOM and regulator for all 36.
+description: Solar EPC across India: our projects, a page of rules, sunshine and costs for every state, and the power company and regulator of all 36.
 url: https://arraysingenieria.com/where-we-work/
 last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
@@ -65,11 +65,12 @@ Everything listed here is documented on this site. Open a state for its rules, s
 - [Apar Industries, Jharsuguda: 1.2 MWp on the roof](https://arraysingenieria.com/project-apar-industries-jharsuguda-1-2mwp-rooftop-solar/)
 [Rules and costs in Odisha](https://arraysingenieria.com/solar-epc-odisha/)
 
-### [North-East India](https://arraysingenieria.com/solar-epc-north-east-india/)
+### [Tripura](https://arraysingenieria.com/solar-epc-tripura/)
 
-- Government office, Agartala, Tripura: balance-of-system work for a 15.5 kWp roof
-- [Next door in Assam: tea-estate plants from Cachar to North Lakhimpur](https://arraysingenieria.com/project-amalgamated-plantations-assam-tea-estates-solar/)
-[Rules and costs in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
+- Government office, Agartala: balance-of-system work for a 15.5 kWp rooftop plant, 2022
+- [Next door in Cachar, Assam: 595 kWp at Koomber Tea Estate](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)
+- [Dewan Group, Cachar: 1,940 kWp at Dewan, Burtoll and Labac](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/)
+[Rules and costs in Tripura](https://arraysingenieria.com/solar-epc-tripura/)
 
 ### [Uttar Pradesh](https://arraysingenieria.com/solar-epc-uttar-pradesh/)
 
@@ -120,14 +121,14 @@ Pan-India
 
 ## Every State and Union Territory
 
-We take on work anywhere in India. Find who supplies your power, who sets the rules and how much solar your state has. Linked states have a page of their own.
+We take on work anywhere in India. Find who supplies your power, who sets the rules and how much solar your state has. Each name opens a page with the local rules.
 
 Solar installed, suppliers and regulators, state by state
 
 | State or territory | Solar, MW | Who supplies you | Regulator | Energy agency |
 | --- | --- | --- | --- | --- |
 | Andhra Pradesh | 9,925 | APSPDCL, APCPDCL, APEPDCL | APERC | NREDCAP |
-| Arunachal Pradesh | – | Department of Power | APSERC | APEDA |
+| Arunachal Pradesh | 17.1 | Department of Power | APSERC | APEDA |
 | Assam | 936 | APDCL | AERC | AEDA |
 | Bihar | 614 | NBPDCL, SBPDCL | BERC | BREDA |
 | Chhattisgarh | 2,462 | CSPDCL | CSERC | CREDA |
@@ -147,7 +148,7 @@ Solar installed, suppliers and regulators, state by state
 | Odisha | 1,453 | TPCODL, TPNODL, TPSODL, TPWODL | OERC | OREDA |
 | Punjab | 1,707 | PSPCL | PSERC | PEDA |
 | Rajasthan | 46,394 | JVVNL, AVVNL, JdVVNL | RERC | RRECL |
-| Sikkim | – | Power Department | SSERC | SREDA |
+| Sikkim | 7.6 | Power Department | SSERC | SREDA |
 | Tamil Nadu | 15,331 | TNPDCL | TNERC | TNGECL |
 | Telangana | 5,188 | TGSPDCL, TGNPDCL | TGERC | TGREDCO |
 | Tripura | 62.2 | TSECL | TERC | TREDA |

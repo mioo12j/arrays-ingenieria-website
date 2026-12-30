@@ -1,6 +1,6 @@
 {
  "about.html": [
-  "7df084e056b8216a",
+  "64bf1a1626697211",
   "2026-12-30"
  ],
  "accelerated-depreciation-solar.html": [
@@ -12,11 +12,11 @@
   "2026-12-30"
  ],
  "almm-list-ii-solar-cells.html": [
-  "391d61fcb1e2addc",
+  "7f0926832cbc7919",
   "2026-12-30"
  ],
  "battery-storage-with-solar.html": [
-  "1ac2881ed06faa14",
+  "72f85787f8ab2c96",
   "2026-12-30"
  ],
  "capex-solar-epc.html": [
@@ -44,7 +44,7 @@
   "2026-12-30"
  ],
  "faq.html": [
-  "e87ace699e218028",
+  "3e804cc5b4890189",
   "2026-12-30"
  ],
  "free-solar-quote.html": [
@@ -56,7 +56,7 @@
   "2026-12-30"
  ],
  "green-energy-open-access.html": [
-  "699848b3ba1305c2",
+  "1c26be0e1d78bb77",
   "2026-12-30"
  ],
  "gst-on-solar-india.html": [
@@ -64,11 +64,11 @@
   "2026-12-30"
  ],
  "how-it-works.html": [
-  "16dd0e0abd9f9df3",
-  "2026-12-23"
+  "53ab1b6269ba5531",
+  "2026-12-30"
  ],
  "index.html": [
-  "1685f030a4cc09c0",
+  "467fc33c85ba2fdb",
   "2026-12-30"
  ],
  "india-solar-capacity-2026.html": [
@@ -76,8 +76,8 @@
   "2026-12-30"
  ],
  "industries.html": [
-  "df45b2e3a5a6b7ea",
-  "2026-12-23"
+  "891c3bec476c14f0",
+  "2026-12-30"
  ],
  "insights.html": [
   "f8169cbbcdd841e8",
@@ -92,7 +92,7 @@
   "2026-12-30"
  ],
  "net-metering-india.html": [
-  "deb2b3b1c42ddf01",
+  "9240b85a0d51db71",
   "2026-12-30"
  ],
  "pm-kusum-scheme.html": [
@@ -200,7 +200,7 @@
   "2026-12-30"
  ],
  "rooftop-vs-ground-mount-solar.html": [
-  "4cecea85580c9125",
+  "2dd104e4326c21d7",
   "2026-12-30"
  ],
  "service-civil.html": [
@@ -208,11 +208,11 @@
   "2026-12-30"
  ],
  "service-epc.html": [
-  "86f7d131cdbf6bfa",
+  "9703ac8b6131cf72",
   "2026-12-30"
  ],
  "service-ground-mount.html": [
-  "8c177c81d801f287",
+  "a9598ac92ad85e7c",
   "2026-12-30"
  ],
  "service-om.html": [
@@ -224,7 +224,7 @@
   "2026-12-30"
  ],
  "service-rooftop.html": [
-  "b83491c9fc8fe910",
+  "0d68ddc907733318",
   "2026-12-30"
  ],
  "services.html": [
@@ -235,8 +235,12 @@
   "e4976e180fe449fc",
   "2026-12-30"
  ],
+ "solar-epc-arunachal-pradesh.html": [
+  "0a3178b9ae9a26b2",
+  "2026-12-30"
+ ],
  "solar-epc-assam.html": [
-  "fb5840ba01862d89",
+  "7970b0169fb48901",
   "2026-12-30"
  ],
  "solar-epc-bihar.html": [
@@ -291,8 +295,24 @@
   "e3b7fa81ae4d72e6",
   "2026-12-30"
  ],
+ "solar-epc-manipur.html": [
+  "e2ce12b408405cbb",
+  "2026-12-30"
+ ],
+ "solar-epc-meghalaya.html": [
+  "2457016200faa520",
+  "2026-12-30"
+ ],
+ "solar-epc-mizoram.html": [
+  "d5d993a009d9aa75",
+  "2026-12-30"
+ ],
+ "solar-epc-nagaland.html": [
+  "f735918514b9b973",
+  "2026-12-30"
+ ],
  "solar-epc-north-east-india.html": [
-  "f052f1cfe75ccba3",
+  "ed0999f2622c1fb5",
   "2026-12-30"
  ],
  "solar-epc-odisha.html": [
@@ -307,12 +327,20 @@
   "ebd3b9ca6f1e9545",
   "2026-12-30"
  ],
+ "solar-epc-sikkim.html": [
+  "68f99966364486d4",
+  "2026-12-30"
+ ],
  "solar-epc-tamil-nadu.html": [
   "16b78a5df557cfcc",
   "2026-12-30"
  ],
  "solar-epc-telangana.html": [
   "b00aedf89d6f80ae",
+  "2026-12-30"
+ ],
+ "solar-epc-tripura.html": [
+  "ced841bbdf5723c3",
   "2026-12-30"
  ],
  "solar-epc-union-territories.html": [
@@ -328,11 +356,11 @@
   "2026-12-30"
  ],
  "solar-epc-west-bengal.html": [
-  "e3414fb6670f6256",
+  "fbc36ac5894af53d",
   "2026-12-30"
  ],
  "solar-for-airports-railways-ports.html": [
-  "0ef895322ed1a249",
+  "30d49a97dd03adac",
   "2026-12-30"
  ],
  "solar-for-assam-tea-estates-guide.html": [
@@ -340,119 +368,119 @@
   "2026-12-30"
  ],
  "solar-for-automotive-tyre-plants.html": [
-  "e5e2a25946782c3a",
+  "0c02373202252e51",
   "2026-12-30"
  ],
  "solar-for-cement-ceramics-glass.html": [
-  "3e343cc1bd1f306b",
+  "d0684b67e9add8a9",
   "2026-12-30"
  ],
  "solar-for-cold-storage.html": [
-  "437e713fc92ade5c",
+  "c1a15bc0846ff82c",
   "2026-12-30"
  ],
  "solar-for-dairies.html": [
-  "eb33bb45ed554303",
+  "b8b95b9eb531d6fb",
   "2026-12-30"
  ],
  "solar-for-data-centres-telecom.html": [
-  "6f94c023b6065963",
+  "b49731678ec9e28c",
   "2026-12-30"
  ],
  "solar-for-developers-utility-scale.html": [
-  "a33e263f5eba3390",
+  "75e4ee66ae5a1108",
   "2026-12-30"
  ],
  "solar-for-engineering-electronics.html": [
-  "524fbc00f5a7cf25",
+  "99d6f84a15d9f2e1",
   "2026-12-30"
  ],
  "solar-for-farms-agriculture.html": [
-  "ade19e35dcc6b938",
+  "56ce1a97bf37ba79",
   "2026-12-30"
  ],
  "solar-for-food-beverage-fmcg.html": [
-  "4cd295ee7c93fcb4",
+  "7b81ba10a24e5298",
   "2026-12-30"
  ],
  "solar-for-government-psu-defence.html": [
-  "51b01a9d98d20d00",
+  "42841f01f838bcf2",
   "2026-12-30"
  ],
  "solar-for-hospitals.html": [
-  "814295998b96c019",
+  "b8e7bd7e4bec0bde",
   "2026-12-30"
  ],
  "solar-for-hotels-resorts.html": [
-  "20a764f61b58f50b",
+  "d28136b3a6285246",
   "2026-12-30"
  ],
  "solar-for-housing-societies.html": [
-  "9e5baea239430e6f",
+  "b1b4a3b8d7415898",
   "2026-12-30"
  ],
  "solar-for-mines-minerals.html": [
-  "95b17f4cb6c376e0",
+  "224aa05006db2bec",
   "2026-12-30"
  ],
  "solar-for-msme-factories.html": [
-  "4a247d9b91686fdb",
+  "eb5580e45b73257e",
   "2026-12-30"
  ],
  "solar-for-offices-malls-retail.html": [
-  "27ca6ba8514fbfd4",
+  "5738b76f7ab9e80f",
   "2026-12-30"
  ],
  "solar-for-paper-printing-packaging.html": [
-  "4ee691872f781cce",
+  "7811035d9b4f167e",
   "2026-12-30"
  ],
  "solar-for-petrol-pumps-ev-charging.html": [
-  "c4f1e966920ae180",
+  "464b7775ee1008b1",
   "2026-12-30"
  ],
  "solar-for-pharma-chemicals.html": [
-  "7bd3df3388f80884",
+  "3a073295c58b75ee",
   "2026-12-30"
  ],
  "solar-for-plastics-rubber.html": [
-  "6b72d3f81e793fed",
+  "e5e5cfe03ad9a5b4",
   "2026-12-30"
  ],
  "solar-for-plywood-wood-panels.html": [
-  "1ff1e6162482e5e1",
+  "8daeecc5133d0e81",
   "2026-12-30"
  ],
  "solar-for-rice-flour-oil-sugar-mills.html": [
-  "b4a0a5de1874b06b",
+  "d3032fb5e7a3eeb4",
   "2026-12-30"
  ],
  "solar-for-schools-universities.html": [
-  "83682efe97291415",
+  "5d039b9d3de7f301",
   "2026-12-30"
  ],
  "solar-for-steel-plants.html": [
-  "e4274fbc533b6ded",
+  "2174b2de1e476670",
   "2026-12-30"
  ],
  "solar-for-tea-estates.html": [
-  "798a5b7a2b86f1e2",
+  "28805b9f0977abcc",
   "2026-12-30"
  ],
  "solar-for-temples-trusts.html": [
-  "daebdf474ee4ad36",
+  "f1ac9912fdca3c40",
   "2026-12-30"
  ],
  "solar-for-textile-mills.html": [
-  "3b2ee73194397b08",
+  "4666da12daeb0b02",
   "2026-12-30"
  ],
  "solar-for-warehouses-logistics.html": [
-  "051e0942eb08af52",
+  "8c56e8dda6a3d521",
   "2026-12-30"
  ],
  "solar-for-water-utilities.html": [
-  "6d61cdf64b5b7996",
+  "39a4b3acefec5cee",
   "2026-12-30"
  ],
  "solar-glossary.html": [
@@ -464,7 +492,7 @@
   "2026-12-30"
  ],
  "solar-installation-commissioning.html": [
-  "6a5f6417b8585ee6",
+  "194d70c4169e533c",
   "2026-12-30"
  ],
  "solar-om-module-cleaning.html": [
@@ -476,7 +504,7 @@
   "2026-12-30"
  ],
  "solar-plant-cost-india.html": [
-  "bbc801c8526e849a",
+  "e7756d9ef24b06e9",
   "2026-12-30"
  ],
  "solar-policy-update-december-2026.html": [
@@ -488,11 +516,11 @@
   "2026-12-30"
  ],
  "solar-quality-standards-bis-cea.html": [
-  "cdcb14f0f11a4906",
+  "e0f6e609355daa3c",
   "2026-12-30"
  ],
  "solar-questionnaire.html": [
-  "fc04e7db09f96dea",
+  "60f939757536ef37",
   "2026-12-30"
  ],
  "solar-schemes-india.html": [
@@ -532,7 +560,7 @@
   "2026-12-30"
  ],
  "where-we-work.html": [
-  "690b62b58193a741",
+  "2a320cc48a650e22",
   "2026-12-30"
  ]
 }

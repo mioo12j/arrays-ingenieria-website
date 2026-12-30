@@ -230,6 +230,27 @@ function linkAnswers() {
     foot.append(sun);
   }
 
+  /* The drawing on an industry page: the page loads it still; it moves while it is on screen, unless the visitor asked for less motion or pressed pause */
+  $$(".scene__img").forEach(img => {
+    const still = img.src, moving = still.replace("#still", "");
+    const icons = { pause: "M8 5v14M16 5v14", play: "M8 5l11 7-11 7z" };
+    let wanted = !reduceMotion, seen = false;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "scene__play";
+    const show = () => {
+      const src = wanted && seen ? moving : still;
+      if (img.src !== src) img.src = src;
+      btn.setAttribute("aria-label", wanted ? "Pause the drawing" : "Play the drawing");
+      btn.innerHTML = `<svg viewBox="0 0 24 24" fill="${wanted ? "none" : "currentColor"}" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[wanted ? "pause" : "play"]}"/></svg>${wanted ? "Pause" : "Play"}`;
+    };
+    btn.addEventListener("click", () => { wanted = !wanted; seen = true; show(); });
+    $("figcaption", img.closest("figure")).append(btn);
+    show();
+    if ("IntersectionObserver" in window) new IntersectionObserver(es => { seen = es[es.length - 1].isIntersecting; show(); }, { rootMargin: "80px" }).observe(img);
+    else { seen = true; show(); }
+  });
+
   const flow = $(".flow"), flowSteps = $$(".how .step");
   if (flow && flowSteps.length === 4 && !reduceMotion && "IntersectionObserver" in window) {
     let timers = [];
@@ -619,7 +640,7 @@ function linkAnswers() {
     const statePage = { as: "assam", wb: "west-bengal", br: "bihar", jh: "jharkhand", or: "odisha", up: "uttar-pradesh", ut: "uttarakhand",
       hr: "haryana", dl: "delhi-ncr", pb: "punjab", hp: "himachal-pradesh", jk: "jammu-kashmir-and-ladakh", ga: "goa", rj: "rajasthan", gj: "gujarat", mh: "maharashtra", mp: "madhya-pradesh", ct: "chhattisgarh",
       ka: "karnataka", tn: "tamil-nadu", tg: "telangana", ap: "andhra-pradesh", kl: "kerala",
-      ml: "north-east-india", tr: "north-east-india", mn: "north-east-india", mz: "north-east-india", nl: "north-east-india", ar: "north-east-india", sk: "north-east-india",
+      ml: "meghalaya", tr: "tripura", mn: "manipur", mz: "mizoram", nl: "nagaland", ar: "arunachal-pradesh", sk: "sikkim",
       ch: "union-territories", dn: "union-territories", dd: "union-territories", py: "union-territories", an: "union-territories", ld: "union-territories" };
     const offices = [
       { x: 193, y: 215, type: "hq",     title: "Corporate Office", place: "Greater Noida, UP", side: "left" },

@@ -14,6 +14,19 @@ Long roofs, spare land and loads that run day and night. The engineering is ordi
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at an Airport, Railway or Port
+
+There is plenty of buffer land and roof. Every part of it has a rule of its own.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Terminal roof**Large and open. Near a runway even the crane needs height clearance.
+- **Low rows on buffer land**Kept low, and fitted with mesh so that birds do not nest there.
+- **No glare for pilots**A glare study goes to the aviation regulator before the design is final.
+- **Beside the railway**Near 25 kV overhead lines we work under railway permits and power blocks.
+
 ## Why Transport Hubs Are Building Solar
 
 Airports have led the way. By July 2026, 106 Indian airports ran wholly on renewable power, and the Airports Authority had 57.5 MW of its own solar at 64 of them. Indian Railways had about 1,161 MW of solar by June 2026.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at an Airport, Railway or Port
 
 ### Glare
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does an Airport, Railway or Port Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for airports, railways and ports
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A railway station | 40,000 | 160 kWp | 130 kWp | 960 sq m of sheet roof | Rs 16 lakh |
+| A railway workshop | 3 lakh | 1,000 kWp | 990 kWp | 6,000 sq m of sheet roof | Rs 1 crore |
+| A port or airport terminal | 15 lakh | 1,000 kWp | 5,000 kWp | 30,000 sq m of sheet roof | Rs 4.3 crore |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Airports, Railways and Ports
 
 Public or private owner
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Airports, Railways and Ports
 
 Is solar allowed next to a runway?
 

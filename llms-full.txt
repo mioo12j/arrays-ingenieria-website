@@ -3406,6 +3406,19 @@ Solar for Tea Estates
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes on a Tea Estate
+
+The factory needs power and the garden needs its shade. This is how the two share one estate.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows on open ground**The plant stands on spare ground near the factory. The cable stays short and no bush is lost.
+- **The factory uses it first**Fans, rollers, sorting machines, pumps and lights take the solar units as they are made.
+- **The bushes keep their shade**Tea needs its shade trees. We map their shadows and leave the sections as they are.
+- **Beside the generator**In a power cut the plant runs with the generator and saves diesel by day.
+
 Tea-Estate Solar
 
 ## Clean power for the tea industry
@@ -3515,7 +3528,7 @@ Case Studies
 
 On Site
 
-## What We Check Before We Design
+## What We Check on a Tea Estate
 
 ### Open ground
 
@@ -3553,6 +3566,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Tea Estate Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for tea estates
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small garden factory | 20,000 | 170 kWp | 88 kWp | 0.8 acres of land | Rs 17 lakh |
+| An average factory | 41,500 | 360 kWp | 180 kWp | 1.6 acres of land | Rs 36 lakh |
+| A large factory | 80,000 | 690 kWp | 350 kWp | 3.1 acres of land | Rs 69 lakh |
+
+Planning figures at Rs 8.04 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -3608,7 +3637,7 @@ The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted 
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Tea Estates
 
 The closed season
 
@@ -3644,7 +3673,7 @@ New solar projects need Home Ministry clearance within 50 km of the internationa
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Tea Estates
 
 How much land does a tea estate need for solar?
 
@@ -5278,11 +5307,12 @@ Everything listed here is documented on this site. Open a state for its rules, s
 - [Apar Industries, Jharsuguda: 1.2 MWp on the roof](https://arraysingenieria.com/project-apar-industries-jharsuguda-1-2mwp-rooftop-solar/)
 [Rules and costs in Odisha](https://arraysingenieria.com/solar-epc-odisha/)
 
-### [North-East India](https://arraysingenieria.com/solar-epc-north-east-india/)
+### [Tripura](https://arraysingenieria.com/solar-epc-tripura/)
 
-- Government office, Agartala, Tripura: balance-of-system work for a 15.5 kWp roof
-- [Next door in Assam: tea-estate plants from Cachar to North Lakhimpur](https://arraysingenieria.com/project-amalgamated-plantations-assam-tea-estates-solar/)
-[Rules and costs in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
+- Government office, Agartala: balance-of-system work for a 15.5 kWp rooftop plant, 2022
+- [Next door in Cachar, Assam: 595 kWp at Koomber Tea Estate](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)
+- [Dewan Group, Cachar: 1,940 kWp at Dewan, Burtoll and Labac](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/)
+[Rules and costs in Tripura](https://arraysingenieria.com/solar-epc-tripura/)
 
 ### [Uttar Pradesh](https://arraysingenieria.com/solar-epc-uttar-pradesh/)
 
@@ -5333,14 +5363,14 @@ Pan-India
 
 ## Every State and Union Territory
 
-We take on work anywhere in India. Find who supplies your power, who sets the rules and how much solar your state has. Linked states have a page of their own.
+We take on work anywhere in India. Find who supplies your power, who sets the rules and how much solar your state has. Each name opens a page with the local rules.
 
 Solar installed, suppliers and regulators, state by state
 
 | State or territory | Solar, MW | Who supplies you | Regulator | Energy agency |
 | --- | --- | --- | --- | --- |
 | Andhra Pradesh | 9,925 | APSPDCL, APCPDCL, APEPDCL | APERC | NREDCAP |
-| Arunachal Pradesh | – | Department of Power | APSERC | APEDA |
+| Arunachal Pradesh | 17.1 | Department of Power | APSERC | APEDA |
 | Assam | 936 | APDCL | AERC | AEDA |
 | Bihar | 614 | NBPDCL, SBPDCL | BERC | BREDA |
 | Chhattisgarh | 2,462 | CSPDCL | CSERC | CREDA |
@@ -5360,7 +5390,7 @@ Solar installed, suppliers and regulators, state by state
 | Odisha | 1,453 | TPCODL, TPNODL, TPSODL, TPWODL | OERC | OREDA |
 | Punjab | 1,707 | PSPCL | PSERC | PEDA |
 | Rajasthan | 46,394 | JVVNL, AVVNL, JdVVNL | RERC | RRECL |
-| Sikkim | – | Power Department | SSERC | SREDA |
+| Sikkim | 7.6 | Power Department | SSERC | SREDA |
 | Tamil Nadu | 15,331 | TNPDCL | TNERC | TNGECL |
 | Telangana | 5,188 | TGSPDCL, TGNPDCL | TGERC | TGREDCO |
 | Tripura | 62.2 | TSECL | TERC | TREDA |
@@ -9089,7 +9119,7 @@ By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/)
 - The price depends on **rooftop or ground mount, location, distance and your site**. We fix it after a survey
 - Modules with listed Indian cells cost more. Net-metered plants and public sites need them
 - GST adds about 8.9% on a full contract, and a business can usually claim it back
-- In our 54 worked examples, a net-metered plant pays back in about 2 to 4.5 years
+- In our 61 worked examples, a net-metered plant pays back in about 2 to 4.5 years
 - Ask every company for the same list of items. Then you are comparing the same plant
 
 ## Why there is no single price
@@ -10348,6 +10378,8 @@ Net-metering limits for commercial and industrial plants, state by state, Decemb
 | Madhya Pradesh | 500 kW, by installers' guides | Rules amended in June 2026. Confirm the limit. Source 1, Source 2 |
 | Chhattisgarh | 500 kW, as reported | Within the sanctioned load. Storage and banking rules changed in December 2026. Source 1, Source 2 |
 | Meghalaya | 500 kW | Storage needed above 10 kW. Source 1, Source 2 |
+| Nagaland | Within the sanctioned load | By the power department's own answers on the 2019 rules. Source |
+| Tripura | 85% of the transformer | Shared by all plants on it. Credit for homes, irrigation and water works stops at 3.8 units a day for each kW. Source 1, Source 2 |
 | Goa | Under 500 kWp | By the joint commission's change of 2025. Larger plants get net billing. Source |
 | Puducherry | 500 kWp | By the electricity department's guidelines of January 2024. Source |
 | Chandigarh | Under 500 kWp | The joint commission's rules cover Goa and the union territories. Source |
@@ -12223,6 +12255,19 @@ Mills and furnaces buy power round the clock. Solar will not run a furnace on it
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Steel Plant
+
+Long sheds give the space. Heat, dust and cranes decide which part of the roof to use.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Long shed roof**Rolling and storage bays give the most space. Sheets and purlins are checked first.
+- **Furnace bay left free**The roof over a furnace runs hot, and hot modules give less. We leave it empty or raise the rows.
+- **Upwind of the stacks**Fume and mill scale settle on glass, so the rows start where the wind comes from.
+- **Inverter and power quality**Furnaces create harmonics. We measure them before choosing where solar joins the supply.
+
 ## Why Solar Suits a Steel Plant
 
 Power is one of the biggest costs in a re-rolling mill or foundry. One Gujarat TMT maker puts energy at nearly a fifth of its cost base. Induction foundries use 700 to 2,000 units for every tonne of finished casting.
@@ -12251,7 +12296,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Steel Plant
 
 ### Dust and fume
 
@@ -12289,6 +12334,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Steel Plant Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for steel plants and foundries
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small foundry | 60,000 | 300 kWp | 120 kWp | 1,800 sq m of sheet roof | Rs 26 lakh |
+| A re-rolling mill | 6 lakh | 1,000 kWp | 1,200 kWp | 7,400 sq m of sheet roof | Rs 92 lakh |
+| A large steel plant | 20 lakh | 1,000 kWp | 4,100 kWp | 25,000 sq m of sheet roof | Rs 3.1 crore |
+
+Planning figures at Rs 7.00 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -12344,7 +12405,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Steel Plants and Foundries
 
 Green steel rating
 
@@ -12383,7 +12444,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Steel Plants and Foundries
 
 Can solar run an induction furnace?
 
@@ -12454,6 +12515,19 @@ Grinding mills and kilns that never stop, beside land that has already been work
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Cement or Tile Works
+
+The mills never stop, so a large plant can feed them without exporting. The land beside them carries it.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows on spare plant land**Buffer land and old quarry ground carry the plant. We test the soil before choosing the foundation.
+- **Kiln and mills**They run day and night, so the works can use the whole output itself.
+- **Outside the long shadows**Silos and preheater towers throw long shadows in winter. The rows stay out of them.
+- **Main receiving station**Solar joins the supply here. Over a long distance it needs a step-up transformer, priced at the start.
+
 ## Why Solar Suits Cement, Tile and Glass
 
 A cement plant uses electricity mainly to crush, grind and move material. An older CII benchmark put India's ten best plants below 67 units per tonne of cement, and many use more. ICRA estimates that replacing a quarter of that power with green power saves Rs 75 to 80 a tonne.
@@ -12482,7 +12556,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Cement or Tile Works
 
 ### Dust that turns hard
 
@@ -12520,6 +12594,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Cement or Tile Works Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for cement, tile and glass works
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A tile or glass unit | 3 lakh | 720 kWp | 530 kWp | 3.2 acres of land | Rs 61 lakh |
+| A grinding unit | 10 lakh | 1,000 kWp | 1,800 kWp | 7.9 acres of land | Rs 1.5 crore |
+| A full cement works | 25 lakh | 1,000 kWp | 4,400 kWp | 20 acres of land | Rs 3.7 crore |
+
+Planning figures at Rs 6.80 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -12575,7 +12665,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Cement, Tile and Glass Works
 
 Carbon market
 
@@ -12615,7 +12705,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Cement, Tile and Glass Works
 
 How much land does 1 MW of solar need at a cement plant?
 
@@ -12684,6 +12774,19 @@ Pumps, crushers and conveyors run for hours every day, often at the end of a lon
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Mine
+
+Worked-out land can earn again. The pumps below it need power all day.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows on reclaimed land**Backfill moves for years. We check its age and test it, then choose ballast or deeper piles.
+- **Dewatering pumps**They run round the clock, so they use solar power from the first sunny hour.
+- **Outside the blast zone**We fix the safe line with the mine manager before the layout starts.
+- **Inverter behind a fence**Remote sites lose cable. Routes are buried and the yard is fenced and lit.
+
 ## Why Solar Suits a Mine
 
 A mine pays for power twice: the grid bill, and the diesel that keeps pumps and lights running when a remote feeder fails. A solar plant close to the load cuts both.
@@ -12712,7 +12815,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Mine
 
 ### Settling ground
 
@@ -12750,6 +12853,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Mine Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for mines and mineral plants
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A quarry with a crusher | 1 lakh | 300 kWp | 180 kWp | 1.3 acres of land | Rs 27 lakh |
+| A mineral plant | 4 lakh | 1,000 kWp | 710 kWp | 4.4 acres of land | Rs 90 lakh |
+| An open-cast mine | 10 lakh | 1,000 kWp | 1,800 kWp | 7.9 acres of land | Rs 1.6 crore |
+
+Planning figures at Rs 7.20 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -12805,7 +12924,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Mines and Mineral Plants
 
 Lease and closure plan
 
@@ -12840,7 +12959,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Mines and Mineral Plants
 
 Can solar be built on reclaimed mine land?
 
@@ -12902,6 +13021,19 @@ Ring frames, looms and humidification plants run long hours under big roofs. Few
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Textile Mill
+
+Few factories have as much roof or as steady a load. Lint and roof shape decide the layout.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Saw-tooth roof**Only the slopes that face the sun carry modules. The north glass is never shaded or walked on.
+- **Three shifts of spinning**The frames hardly ever stop, so the mill can use its daytime output itself.
+- **Away from the dye house**Smoke and caustic vapour leave a film on glass and attack steel. The rows keep their distance.
+- **Inverter clear of lint**It goes on a clean wall, away from the exhaust of the humidification plant.
+
 ## Why Solar Suits a Textile Mill
 
 A spinning mill is close to a constant load. Ring frames, compressors and humidification plants run three shifts, nearly every day of the year, so each solar unit finds a use straight away.
@@ -12930,7 +13062,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Textile Mill
 
 ### Lint and fluff
 
@@ -12968,6 +13100,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Textile Mill Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for textile mills
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A weaving or knitting unit | 60,000 | 150 kWp | 110 kWp | 900 sq m of sheet roof | Rs 14 lakh |
+| A processing house | 3 lakh | 750 kWp | 550 kWp | 4,500 sq m of sheet roof | Rs 68 lakh |
+| A spinning mill | 8 lakh | 1,000 kWp | 1,500 kWp | 8,800 sq m of sheet roof | Rs 1.3 crore |
+
+Planning figures at Rs 7.20 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -13023,7 +13171,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Textile Mills
 
 Carbon market
 
@@ -13059,7 +13207,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Textile Mills
 
 How large a solar plant does a spinning mill need?
 
@@ -13126,6 +13274,19 @@ Flat shed roofs, acres of parked vehicles, and customers who ask how green your 
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at an Automotive Plant
+
+The sheds are large and the car park is larger. Both can carry modules.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Shed roof**Standing-seam sheets are clamped, so no hole is drilled and the roof warranty holds.
+- **Assembly line**Robots, presses and compressors work hardest by day, when solar gives most.
+- **Carport over the yard**It shades finished cars and adds space once the roof is full. Car carriers need clear height.
+- **Inverter away from paint**Nothing electrical of ours goes near the paint shop or the solvent store.
+
 ## Why Solar Suits an Auto Plant
 
 Press, weld and machining lines work through the day, and paint shops need conditioned air whenever they run. A two-shift plant uses most of what its roof can make.
@@ -13154,7 +13315,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at an Automotive Plant
 
 ### Paint shop and solvent stores
 
@@ -13192,6 +13353,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does an Automotive Plant Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for automotive and tyre plants
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small component shop | 50,000 | 250 kWp | 160 kWp | 1,500 sq m of sheet roof | Rs 24 lakh |
+| A component plant | 5 lakh | 1,000 kWp | 1,700 kWp | 9,900 sq m of sheet roof | Rs 1.3 crore |
+| A vehicle or tyre plant | 15 lakh | 1,000 kWp | 5,000 kWp | 30,000 sq m of sheet roof | Rs 4 crore |
+
+Planning figures at Rs 7.50 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -13247,7 +13424,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Automotive and Tyre Plants
 
 State caps decide the route
 
@@ -13283,7 +13460,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Automotive and Tyre Plants
 
 Is a solar carport worth the extra cost?
 
@@ -13352,6 +13529,19 @@ Machine shops, fabrication yards and appliance makers mostly work in daylight. T
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at an Engineering Factory
+
+A day shift under a sheet roof is an easy match for solar. Sundays and power factor need some thought.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Sheet roof**Mesh goes under every skylight and walkways around it before other work begins.
+- **Machines on the day shift**CNC lines, winding and welding use the output as it is made.
+- **Crane bay**The crane and the modules load the same columns. We check both together.
+- **Inverter and capacitors**We set them together, so the power factor on your bill holds.
+
 ## Why Solar Suits an Engineering Unit
 
 A single-shift machine shop uses most of its power between 9 am and 6 pm, which is when the panels work. In our example a net-metered plant covers 73% of the year's units. A mill that runs all night would struggle to pass 20%.
@@ -13380,7 +13570,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at an Engineering Factory
 
 ### Power factor
 
@@ -13418,6 +13608,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does an Engineering Factory Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for engineering and cable factories
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A fabrication shop | 10,000 | 70 kWp | 51 kWp | 420 sq m of sheet roof | Rs 7.5 lakh |
+| A machine shop | 50,000 | 350 kWp | 260 kWp | 2,100 sq m of sheet roof | Rs 37 lakh |
+| A cable or electronics factory | 3 lakh | 500 kWp | 1,500 kWp | 9,200 sq m of sheet roof | Rs 1.4 crore |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -13473,7 +13679,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Engineering and Cable Factories
 
 Sanctioned load
 
@@ -13509,7 +13715,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Engineering and Cable Factories
 
 Why did our power factor drop after solar?
 
@@ -13576,6 +13782,19 @@ Moulding and extrusion use a lot of power per kilo, day and night. A roof plant 
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Plastics Factory
+
+Heaters and chillers run all day under a wide roof. Fire safety shapes every cable route.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Moulding-shed roof**Brittle roof lights are replaced or guarded before anyone works above.
+- **Moulding machines**Barrel heaters switch in blocks. We log the load for a week before fixing the size.
+- **Silos cast shade**The layout starts from a shadow map of the silos and pipe bridges.
+- **Shut-off within reach**DC cables stay out of storage bays, and the switch sits where your fire team can get to it.
+
 ## Why Solar Suits a Moulding Unit
 
 Injection moulding typically takes 0.9 to 1.6 units per kilo of plastic. An energy audit published by the Bureau of Energy Efficiency found 1.48 at one unit. At that rate, power is a cost you can see in every part you sell.
@@ -13604,7 +13823,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Plastics Factory
 
 ### Fire load
 
@@ -13642,6 +13861,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Plastics Factory Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for plastics and rubber units
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small moulding shop | 30,000 | 100 kWp | 61 kWp | 600 sq m of sheet roof | Rs 9.8 lakh |
+| A moulding unit | 1.8 lakh | 500 kWp | 370 kWp | 3,000 sq m of sheet roof | Rs 49 lakh |
+| A large extrusion or rubber plant | 6 lakh | 500 kWp | 1,200 kWp | 7,400 sq m of sheet roof | Rs 1 crore |
+
+Planning figures at Rs 7.80 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -13697,7 +13932,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Plastics and Rubber Units
 
 Time-of-day tariffs
 
@@ -13733,7 +13968,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Plastics and Rubber Units
 
 Can solar run injection moulding machines?
 
@@ -13798,6 +14033,19 @@ Chippers, refiners, sanders and presses pull heavy current, and the dust they ma
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Plywood Factory
+
+Presses, sanders and fans need motors, and the sheds above them are large. Dust is what we design around.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Press and storage roofs**Wide, clear spans. We leave marked walkways for the fire crew.
+- **Presses and sanders**Solar runs the motors and pumps. The boiler still makes the heat.
+- **Clear of the vents**Smoke and resin vapour leave a sticky film that rain does not wash off.
+- **Arc-safe inverter**It detects a loose joint and shuts down. It stands well away from the wood dust.
+
 ## Why Solar Suits a Panel Factory
 
 The electrical load of a panel plant is mostly motors: peelers, chippers, refiners, sanders and dust extraction. Heat for dryers and presses usually comes from burning wood waste. So solar goes straight to work on the power bill.
@@ -13826,7 +14074,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Plywood Factory
 
 ### Wood dust
 
@@ -13864,6 +14112,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Plywood Factory Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for plywood and board factories
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small press unit | 40,000 | 170 kWp | 130 kWp | 1,000 sq m of sheet roof | Rs 16 lakh |
+| A plywood factory | 1.2 lakh | 500 kWp | 400 kWp | 3,000 sq m of sheet roof | Rs 49 lakh |
+| A board plant | 8 lakh | 500 kWp | 2,600 kWp | 16,000 sq m of sheet roof | Rs 2.2 crore |
+
+Planning figures at Rs 7.80 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -13919,7 +14183,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Plywood and Board Factories
 
 Haryana
 
@@ -13953,7 +14217,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Plywood and Board Factories
 
 Is solar safe on a plywood factory roof?
 
@@ -14013,6 +14277,19 @@ Clean rooms must hold temperature, humidity and pressure day and night, even whe
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Pharma Plant
+
+The roof is flat and crowded, and a clean room sits below it. So nothing leaks and nothing is drilled.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Flat roof, no drilling**Ballast or clamps hold the frames. The rooms below stay dry.
+- **Air-handling units**They run day and night, so solar always has work to do. We leave room to service them.
+- **Process and solvent tanks**This area is zoned for hazard. Our cables and inverters stay outside it.
+- **A planned connection**A supply dip can spoil a batch. We connect in a window agreed with your engineers.
+
 ## Why Solar Suits a Process Plant
 
 In a formulation plant, air handling and chillers are among the largest users of power, and they cannot be switched off between batches. A solar unit is almost never wasted.
@@ -14041,7 +14318,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Pharma Plant
 
 ### No leaks over clean rooms
 
@@ -14079,6 +14356,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Pharma Plant Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for pharma and chemical plants
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small formulation unit | 75,000 | 220 kWp | 130 kWp | 2,200 sq m of flat roof | Rs 21 lakh |
+| A formulation plant | 3 lakh | 900 kWp | 530 kWp | 9,000 sq m of flat roof | Rs 85 lakh |
+| A bulk-drug or chemical plant | 10 lakh | 1,000 kWp | 1,800 kWp | 18,000 sq m of flat roof | Rs 1.6 crore |
+
+Planning figures at Rs 7.50 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -14134,7 +14427,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Pharma and Chemical Plants
 
 Behind the meter
 
@@ -14170,7 +14463,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Pharma and Chemical Plants
 
 Can solar be installed without drilling the roof?
 
@@ -14236,6 +14529,19 @@ Paper mills make much of their own steam and power. Packaging and printing units
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Paper or Packaging Plant
+
+Converting halls have the best roofs. If the mill makes its own steam power, the turbine comes first.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Converting-hall roof**Box and printing lines often sit under the best roof on the site.
+- **Reels and converting lines**They work on shifts, and solar carries much of the daytime part.
+- **Boiler and turbine**A controller holds solar back so that the turbine keeps its minimum load.
+- **Closed cable trays**Paper dust is light and it burns. Trays stay shut and easy to clean.
+
 ## Why Solar Suits Paper and Packaging
 
 A paper mill's turbine runs on process steam, so its power and its heat are tied together. Solar can replace only the units you buy, or turbine output above the turbine's minimum. That is what sets the size.
@@ -14264,7 +14570,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Paper or Packaging Plant
 
 ### Turbine minimum load
 
@@ -14302,6 +14608,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Paper or Packaging Plant Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for paper and packaging plants
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A printing press | 20,000 | 90 kWp | 66 kWp | 540 sq m of sheet roof | Rs 9 lakh |
+| A corrugated-box plant | 1 lakh | 450 kWp | 330 kWp | 2,700 sq m of sheet roof | Rs 45 lakh |
+| A paper mill | 15 lakh | 500 kWp | 5,000 kWp | 30,000 sq m of sheet roof | Rs 4.3 crore |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -14357,7 +14679,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Paper and Packaging Plants
 
 Carbon market
 
@@ -14393,7 +14715,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Paper and Packaging Plants
 
 We have a cogeneration turbine. Is solar still worth it?
 
@@ -14457,6 +14779,19 @@ A 50 to 150 kWp roof plant is within reach of a small factory. The hard parts ar
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Small Factory
+
+One shed, one shift and one meter. A small plant is quick to build, if a few things are checked first.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Your own shed roof**Sheets with only a few years left are changed first. In a rented shed we need the owner's consent.
+- **Machines on one shift**Lathes, drills and welding sets use the units as they are made.
+- **The shed next door**A taller neighbour can shade you by mid-afternoon. We check the worst time of the year.
+- **Small inverter, balanced load**Single-phase machines are spread across the phases first.
+
 ## Why Solar Suits a Small Factory
 
 Small units on low-tension supply often pay more per unit than large ones. So each solar unit saves more, even though a small plant costs a little more per kilowatt.
@@ -14485,7 +14820,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Small Factory
 
 ### Who owns the roof?
 
@@ -14523,6 +14858,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Small Factory Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for MSME factories
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A very small unit | 5,000 | 31 kWp | 25 kWp | 190 sq m of sheet roof | Rs 3.3 lakh |
+| A one-shift workshop | 12,000 | 75 kWp | 61 kWp | 450 sq m of sheet roof | Rs 8 lakh |
+| A busy MSME factory | 40,000 | 250 kWp | 200 kWp | 1,500 sq m of sheet roof | Rs 27 lakh |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -14578,7 +14929,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for MSME Factories
 
 Papers a bank asks for
 
@@ -14613,7 +14964,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From MSME Factories
 
 Is there a subsidy for MSME solar in 2026?
 
@@ -14682,6 +15033,19 @@ Packing lines, cold rooms and compressors under clean, wide roofs. Food and cons
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Food Factory
+
+Refrigeration works all day and the packing hall has the roof. Hygiene sets the rules for our crew.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Packing-hall roof**Bird mesh and a sweep for metal after each shift keep the food below safe.
+- **Filling lines and cold rooms**Cooling runs all day, so little of the output is wasted.
+- **Tanks, ovens and fryers**Oily exhaust coats the glass and water will not shift it. The rows keep away.
+- **Clean inverter room**Flour, sugar and spice dust stay out of the electronics.
+
 ## Why Solar Suits a Food Plant
 
 Refrigeration, compressed air, conveyors and air conditioning all work harder in the afternoon heat, which is when the panels give most. Beverage plants fit even better: their busiest months are the sunniest.
@@ -14710,7 +15074,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Food Factory
 
 ### Nothing falls into food
 
@@ -14748,6 +15112,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Food Factory Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for food and drinks factories
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A bakery or snacks unit | 25,000 | 80 kWp | 82 kWp | 490 sq m of sheet roof | Rs 6.9 lakh |
+| A food factory | 2.5 lakh | 500 kWp | 830 kWp | 5,000 sq m of sheet roof | Rs 69 lakh |
+| A large drinks or FMCG plant | 8 lakh | 500 kWp | 2,600 kWp | 16,000 sq m of sheet roof | Rs 2.2 crore |
+
+Planning figures at Rs 7.80 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -14803,7 +15183,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Food and Drinks Factories
 
 Behind the meter above the cap
 
@@ -14838,7 +15218,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Food and Drinks Factories
 
 Can solar go above a food production hall?
 
@@ -14899,6 +15279,19 @@ These mills follow the crop, and solar follows the sun. A good design joins the 
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Rice or Flour Mill
+
+The season decides how much a mill saves. The layout follows the harvest months, not just the yearly average.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Mill and godown roof**The rows go upwind of the husk yard, because husk dust is oily and it burns.
+- **Hullers and polishers**Solar shares the running load. The heavy starting current still comes from the grid.
+- **Silos and elevators**Their shadows are long in November, when you need the output most. We model that month.
+- **Husk boiler**If you make power from husk, solar replaces the units you still buy.
+
 ## Why the Season Decides the Design
 
 A flour mill that runs all year is easy to size. A seasonal mill is not. A rice mill is busiest after the kharif harvest, from October into spring, while the panels give most between March and May.
@@ -14927,7 +15320,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Rice or Flour Mill
 
 ### Husk and bran
 
@@ -14965,6 +15358,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Rice or Flour Mill Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for rice, flour, oil and sugar mills
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small rice mill | 20,000 | 100 kWp | 78 kWp | 600 sq m of sheet roof | Rs 9.8 lakh |
+| A roller flour mill | 60,000 | 300 kWp | 230 kWp | 1,800 sq m of sheet roof | Rs 29 lakh |
+| A large rice or oil mill | 2.5 lakh | 500 kWp | 980 kWp | 5,900 sq m of sheet roof | Rs 69 lakh |
+
+Planning figures at Rs 7.80 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -15020,7 +15429,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Rice, Flour, Oil and Sugar Mills
 
 Settlement period
 
@@ -15056,7 +15465,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Rice, Flour, Oil and Sugar Mills
 
 Is solar worth it for a mill that runs six months a year?
 
@@ -15118,6 +15527,19 @@ The compressors work hardest on the hottest days, and so do the panels. Few buil
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Cold Store
+
+The load never stops, but the roof is the weak part. Here is how the panels get up there without touching it.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **A frame above the roof**Insulated panels cannot carry an array or people. A separate steel frame stands over them.
+- **Condensers need air**They throw out moisture and scale, so the rows leave space downwind.
+- **Insulated walls**We avoid holes in them. By day the chambers can run a little colder, within the crop's safe range.
+- **The generator stays**Solar runs beside it in a daytime cut and saves diesel.
+
 ## Why Solar Suits a Cold Store
 
 Energy is one of the largest running costs in the business; older work by TERI puts it at 28% to 30%. The load is refrigeration, and it follows the weather.
@@ -15146,7 +15568,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Cold Store
 
 ### Insulated roofs
 
@@ -15184,6 +15606,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Cold Store Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for cold stores
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small multi-chamber store | 25,000 | 100 kWp | 44 kWp | 620 sq m of sheet roof | Rs 10 lakh |
+| A potato cold store | 60,000 | 250 kWp | 110 kWp | 1,500 sq m of sheet roof | Rs 25 lakh |
+| A large distribution store | 2 lakh | 500 kWp | 350 kWp | 3,000 sq m of sheet roof | Rs 50 lakh |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -15239,7 +15677,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Cold Stores
 
 Central assistance
 
@@ -15274,7 +15712,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Cold Stores
 
 Will solar keep the store cold in a power cut?
 
@@ -15340,6 +15778,19 @@ Milk arrives in the morning and the evening and has to be cold within hours. Sol
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Dairy
+
+Milk comes in the morning and the evening. The sun works in between, and ice joins the two.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Process-hall roof**Often the largest clear roof on the site. Heavier galvanising stands up to the steam.
+- **Milk silos**Water from washing the modules is drained away from them.
+- **Chilling by day**An ice bank frozen with solar power cools the evening milk.
+- **Inverter for a weak feeder**Village voltage swings through the day. We log it before choosing the settings.
+
 ## Why Solar Suits a Dairy
 
 Refrigeration takes more than 40% of the electricity in a modern milk plant, according to the FAO. It is also the easiest load to move in time.
@@ -15368,7 +15819,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Dairy
 
 ### Ammonia and copper
 
@@ -15406,6 +15857,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Dairy Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for dairies and chilling centres
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A chilling centre | 10,000 | 30 kWp | 17 kWp | 180 sq m of sheet roof | Rs 2.9 lakh |
+| A district milk plant | 1.5 lakh | 450 kWp | 260 kWp | 2,700 sq m of sheet roof | Rs 44 lakh |
+| A large dairy | 6 lakh | 500 kWp | 1,100 kWp | 6,400 sq m of sheet roof | Rs 1 crore |
+
+Planning figures at Rs 7.80 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -15461,7 +15928,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Dairies and Chilling Centres
 
 Cooperatives
 
@@ -15496,7 +15963,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Dairies and Chilling Centres
 
 Ice bank or battery?
 
@@ -15559,6 +16026,19 @@ Fans, pumps, chillers and incubators. On a farm the first question is usually wh
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes on a Poultry Farm
+
+Light sheds are not built to carry panels, but there is land beside them. The fans run hardest when it is hot and sunny.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows beside the sheds**Ground-mounted rows are usually simpler and cheaper than a stronger shed roof.
+- **Fans that cannot stop**Solar runs them by day. The standby generator stays ready for a power cut.
+- **Water pump**Pumping in the sunny hours fills the tanks for the night.
+- **Inverter upwind**The fans blow out ammonia and feathers, so it stands on the other side.
+
 ## Why Solar Suits a Farm
 
 Sheds need the most ventilation when the sun is strongest. Heat stress is a growing cost for livestock and poultry keepers, and fan load and solar output rise together.
@@ -15587,7 +16067,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check on a Poultry Farm
 
 ### Ammonia from litter
 
@@ -15625,6 +16105,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Poultry Farm Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for farms
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small poultry farm | 3,000 | 18 kWp | 5 kWp | 320 sq m of land | Rs 1.7 lakh |
+| A broiler farm | 8,000 | 50 kWp | 14 kWp | 900 sq m of land | Rs 4.7 lakh |
+| A layer farm with a feed mill | 40,000 | 250 kWp | 70 kWp | 1.1 acres of land | Rs 24 lakh |
+
+Planning figures at Rs 7.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -15680,7 +16176,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Farms
 
 PM-KUSUM
 
@@ -15715,7 +16211,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Farms
 
 Can I still apply under PM-KUSUM?
 
@@ -15781,6 +16277,19 @@ A warehouse has the biggest roof and one of the smallest bills. The real job is 
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Warehouse
+
+There is more roof than the building can use. The meter, the lease and the trucks decide the size.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **A roof larger than the load**The meter, not the roof, sets the size of most warehouse plants.
+- **Docks keep working**Cranes and deliveries are planned around your dispatch hours.
+- **Truck charging**Electric trucks give the roof something to feed. Leave room for them in the panel now.
+- **Inverter and fire safety**Rows stay clear of smoke vents, and your insurer sees the layout first.
+
 ## Why a Warehouse Needs a Different Plan
 
 A dry warehouse uses little power. In our example the roof has room for over 1,600 kWp, but the meter justifies only 100. Most quotations start from the roof and get this wrong.
@@ -15809,7 +16318,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Warehouse
 
 ### Who owns the plant?
 
@@ -15847,6 +16356,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Warehouse Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for warehouses
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A dry warehouse | 15,000 | 100 kWp | 42 kWp | 600 sq m of sheet roof | Rs 11 lakh |
+| A warehouse with truck charging | 50,000 | 330 kWp | 140 kWp | 2,000 sq m of sheet roof | Rs 38 lakh |
+| A logistics park | 2 lakh | 500 kWp | 570 kWp | 3,400 sq m of sheet roof | Rs 64 lakh |
+
+Planning figures at Rs 9.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -15902,7 +16427,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Warehouses
 
 Group and virtual net metering
 
@@ -15937,7 +16462,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Warehouses
 
 Our roof is far larger than our load. What can we do with it?
 
@@ -15998,6 +16523,19 @@ Air conditioning peaks in the afternoon, when the panels are at their best and c
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at an Office or Mall
+
+Cooling peaks in the afternoon, and so does the sun. The roof is busy, so we draw the machines first.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Mall and podium roof**The frames stand on ballast wherever the slab allows, so the waterproofing stays whole.
+- **Chillers come first**They keep their air and access. The modules fill the space that is left.
+- **Canopy over the parking**Shade for cars, room for chargers and more kilowatts.
+- **Office tower**A small roof over a large load. An office shut at weekends needs a net meter.
+
 ## Why Solar Suits a Commercial Building
 
 Commercial users pay some of the highest tariffs in most states, and most of their load is cooling. Both raise the value of each solar unit.
@@ -16026,7 +16564,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at an Office or Mall
 
 ### Crowded roofs
 
@@ -16064,6 +16602,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does an Office or Mall Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for offices and malls
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A showroom | 8,000 | 40 kWp | 48 kWp | 480 sq m of flat roof | Rs 4.1 lakh |
+| An office building | 1 lakh | 500 kWp | 600 kWp | 6,000 sq m of flat roof | Rs 52 lakh |
+| A shopping mall | 5 lakh | 500 kWp | 3,000 kWp | 30,000 sq m of flat roof | Rs 2.6 crore |
+
+Planning figures at Rs 9.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -16119,7 +16673,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Offices and Malls
 
 Delhi
 
@@ -16154,7 +16708,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Offices and Malls
 
 How much roof does 100 kWp need?
 
@@ -16216,6 +16770,19 @@ Hotels use power day and night, so the roof's output is always used. Space and l
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Hotel
+
+Guests should enjoy the shade and never notice the plant. That is what the layout is for.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Main roof**Tanks, chillers and refuge areas come first. The rows take what is left.
+- **Pergola by the pool**The modules give shade and still look right from the guest's side.
+- **Pool, laundry and hot water**Pumps and washing can run in the sunny hours. A heat pump can fill the hot tank for the evening.
+- **Inverter out of earshot**It hums, so it goes in a plant room or behind a service wall.
+
 ## Why Solar Suits a Hotel
 
 Cooling, kitchens, laundry and pumps keep a hotel's load high all day. Even without a net meter, little is wasted.
@@ -16244,7 +16811,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Hotel
 
 ### Looks
 
@@ -16282,6 +16849,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Hotel Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for hotels and resorts
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small hotel | 15,000 | 58 kWp | 26 kWp | 580 sq m of flat roof | Rs 6.9 lakh |
+| A city hotel | 90,000 | 350 kWp | 160 kWp | 3,500 sq m of flat roof | Rs 42 lakh |
+| A large resort | 2.5 lakh | 500 kWp | 440 kWp | 5,000 sq m of flat roof | Rs 60 lakh |
+
+Planning figures at Rs 9.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -16337,7 +16920,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Hotels and Resorts
 
 Tariff category
 
@@ -16372,7 +16955,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Hotels and Resorts
 
 Will guests see or hear the plant?
 
@@ -16432,6 +17015,19 @@ A canopy in full sun, lights until midnight, and now fast chargers. Fuel station
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Petrol Pump
+
+Panels are allowed at a fuel station, in the right places. The safety rules draw most of this picture.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Canopy**Only the part outside the hazardous area may carry panels. Old columns are checked for wind first.
+- **Vent pipes, 4 metres away**That is the least distance allowed between a tank vent and a panel.
+- **EV charger**Cars that charge by day use the solar units and make a larger plant worthwhile.
+- **Sales-room roof**Usually the simplest place to start, if it lies outside the hazardous area.
+
 ## Why Solar Suits a Fuel Station
 
 Dispensers, canopy lights, air and the sales room use most of their power after dark. So the meter matters more than the roof. In our example net metering allows 30 kWp, while a plant that never exports would stop at about 7.
@@ -16460,7 +17056,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Petrol Pump
 
 ### Outside the hazardous area
 
@@ -16498,6 +17094,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Petrol Pump Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for petrol pumps
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A village pump | 1,500 | 10 kWp | 2 kWp | 60 sq m of sheet roof | Rs 1.2 lakh |
+| A highway pump | 4,500 | 30 kWp | 7 kWp | 180 sq m of sheet roof | Rs 3.6 lakh |
+| A pump with EV chargers | 20,000 | 130 kWp | 35 kWp | 800 sq m of sheet roof | Rs 16 lakh |
+
+Planning figures at Rs 9.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -16553,7 +17165,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Petrol Pumps
 
 PESO and the oil company
 
@@ -16587,7 +17199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Petrol Pumps
 
 Is solar allowed on a petrol pump canopy?
 
@@ -16647,6 +17259,19 @@ A data centre can use every unit its roof makes and still need thirty times more
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Data Centre
+
+A data centre uses far more than its roof can make. The plant on site is the first step, not the whole answer.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Roof between the chillers**Chillers and cable risers come first. We take only the space that is truly spare.
+- **Servers**Solar joins the main supply before the UPS. It never touches the critical bus.
+- **Generators**When they take over, solar must step back. We test that changeover with your team.
+- **Canopy over the car park**Extra space, unless the next hall is planned there.
+
 ## What Solar Can and Cannot Do for a Data Centre
 
 In our example a 600 kWp roof supplies about 3% of the site. That is still worth having, because every unit is used and nothing is exported. But no roof will make a data centre green.
@@ -16675,7 +17300,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Data Centre
 
 ### Connect in the right place
 
@@ -16713,6 +17338,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Data Centre Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for data centres
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A telecom hub site | 10,000 | 25 kWp | 17 kWp | 250 sq m of flat roof | Rs 2.5 lakh |
+| An edge data centre | 1 lakh | 250 kWp | 180 kWp | 2,500 sq m of flat roof | Rs 25 lakh |
+| A mid-sized data centre | 20 lakh | 1,000 kWp | 3,500 kWp | 35,000 sq m of flat roof | Rs 3.5 crore |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. No data centre has roof enough for the last row: most of that plant would stand on other land. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -16768,7 +17409,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Data Centres
 
 Renewable obligation
 
@@ -16803,7 +17444,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Data Centres
 
 Can solar power a whole data centre?
 
@@ -16864,6 +17505,19 @@ Lifts, pumps and corridor lights run mostly after dark. Net metering, and now vi
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Housing Society
+
+The terrace belongs to everyone, so it has to stay useful. A raised frame does that.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Raised frame**At about 2.5 metres high it leaves the terrace free for drying clothes and evening walks.
+- **Tanks and lift rooms**They cast shadows all day. We map them before promising a size.
+- **Lifts, pumps and lights**The plant lowers the common-area bill, which every member pays.
+- **Inverter and earthing**A new array at this height may need its own lightning arrester and earth pits.
+
 ## Why the Meter Matters More than the Roof
 
 In our example an 80 kWp plant covers about 56% of the common-area units with a net meter. Without one, less than 20 kWp makes sense, because the load arrives after sunset.
@@ -16892,7 +17546,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Housing Society
 
 ### Who decides
 
@@ -16930,6 +17584,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Housing Society Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for housing societies
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A single block | 4,000 | 21 kWp | 5 kWp | 210 sq m of flat roof | Rs 2.1 lakh |
+| A society with several blocks | 15,000 | 80 kWp | 19 kWp | 800 sq m of flat roof | Rs 8 lakh |
+| A large township | 60,000 | 320 kWp | 78 kWp | 3,200 sq m of flat roof | Rs 32 lakh |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -16985,7 +17655,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Housing Societies
 
 PM Surya Ghar
 
@@ -17020,7 +17690,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Housing Societies
 
 Can our society get the PM Surya Ghar subsidy now?
 
@@ -17089,6 +17759,19 @@ A hospital never closes, so it uses every unit its roof makes. What solar must n
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Hospital
+
+A hospital never closes, so nothing we do may touch patient care. The layout begins with what has to stay clear.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Flat roof**Refuge areas, stair heads and the helipad approach stay open. The rows go around them.
+- **Wards below**Drilling dust is a risk to patients. Work is screened and timed with your infection-control team.
+- **Oxygen tank**No panel, cable or hot work goes near it. Your gas supplier and fire officer set the distance.
+- **Generator changeover**We test it several times with solar running, before handover.
+
 ## Why Solar Suits a Hospital
 
 Air handling, chillers, imaging and laboratories draw power all day, every day. Hospitals used about 9% of India's commercial electricity in 2019-20, by a survey of the National Centre for Disease Control. The same survey found solar on site at only 17% of private hospitals and 11% of public ones.
@@ -17117,7 +17800,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Hospital
 
 ### Oxygen first
 
@@ -17155,6 +17838,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Hospital Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for hospitals
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A nursing home | 10,000 | 41 kWp | 17 kWp | 410 sq m of flat roof | Rs 4.4 lakh |
+| A private hospital | 1.2 lakh | 500 kWp | 210 kWp | 5,000 sq m of flat roof | Rs 53 lakh |
+| A medical college | 4 lakh | 500 kWp | 710 kWp | 7,100 sq m of flat roof | Rs 75 lakh |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -17210,7 +17909,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Hospitals
 
 Health ministry guidelines
 
@@ -17246,7 +17945,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Hospitals
 
 Will solar keep the ICU running in a power cut?
 
@@ -17310,6 +18009,19 @@ Classes run in daylight, which suits solar well. The school calendar does not, a
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a School
+
+Classes run while the sun shines. The holidays are the hard part, and children come before everything else.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Classroom roofs**The slab and parapets are checked first. Repairs go into the estimate, not a later claim.
+- **Classes by day**Fans, lights and computers are on in the same hours as the sun.
+- **The playground side**A cricket ball can crack a module. The rows stay back from this edge.
+- **Inverter out of reach**It is locked away. A display in the lobby shows pupils the day's units.
+
 ## Why the Calendar Decides the Design
 
 A day school uses power on about 20 days a month and very little in the summer break, just when the sun is strongest. Without a net meter, more than a third of a solar plant's output has nowhere to go.
@@ -17338,7 +18050,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a School
 
 ### Children on campus
 
@@ -17376,6 +18088,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a School Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for schools and colleges
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small school | 4,000 | 33 kWp | 26 kWp | 330 sq m of flat roof | Rs 3.7 lakh |
+| A day school | 12,000 | 100 kWp | 79 kWp | 1,000 sq m of flat roof | Rs 11 lakh |
+| A college campus with hostels | 60,000 | 500 kWp | 400 kWp | 5,000 sq m of flat roof | Rs 57 lakh |
+
+Planning figures at Rs 9.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -17431,7 +18159,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Schools and Colleges
 
 How long credits last
 
@@ -17467,7 +18195,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Schools and Colleges
 
 What happens to the solar output in the summer holidays?
 
@@ -17532,6 +18260,19 @@ Public buildings follow their own rules on who owns the plant, which modules are
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Government Office
+
+A public building works office hours and answers to an auditor. Both shape the plant.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Office roof**We survey it before the tender, so the quantities match the roof.
+- **Office hours**Most work five days a week. A net meter saves the weekend's output.
+- **Gate and passes**Names and vehicle numbers go in early. Nobody takes a photograph without written permission.
+- **Campus land**Rows on open ground add what the roof cannot carry.
+
 ## How Public Solar Works in 2026
 
 MNRE's guidelines for government buildings, issued in October 2026, make RESCO the main route. A developer invests, owns the plant and sells the power to the department for a fixed term. Buying outright needs approval from the State-Level Committee, and there is no central subsidy for these buildings.
@@ -17560,7 +18301,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Government Office
 
 ### Survey before tender
 
@@ -17598,6 +18339,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Government Office Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for government and PSU buildings
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A block office | 5,000 | 30 kWp | 30 kWp | 300 sq m of flat roof | Rs 3.2 lakh |
+| A government office building | 25,000 | 150 kWp | 150 kWp | 1,500 sq m of flat roof | Rs 16 lakh |
+| A large campus | 1.5 lakh | 500 kWp | 900 kWp | 9,000 sq m of flat roof | Rs 70 lakh |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -17653,7 +18410,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Government and PSU Buildings
 
 Approved modules and cells
 
@@ -17679,7 +18436,7 @@ We have done rooftop balance-of-system work on government offices in Kolkata, Pa
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Government and PSU Buildings
 
 Can a government office buy a solar plant outright?
 
@@ -17744,6 +18501,19 @@ Long roofs, spare land and loads that run day and night. The engineering is ordi
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at an Airport, Railway or Port
+
+There is plenty of buffer land and roof. Every part of it has a rule of its own.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Terminal roof**Large and open. Near a runway even the crane needs height clearance.
+- **Low rows on buffer land**Kept low, and fitted with mesh so that birds do not nest there.
+- **No glare for pilots**A glare study goes to the aviation regulator before the design is final.
+- **Beside the railway**Near 25 kV overhead lines we work under railway permits and power blocks.
+
 ## Why Transport Hubs Are Building Solar
 
 Airports have led the way. By July 2026, 106 Indian airports ran wholly on renewable power, and the Airports Authority had 57.5 MW of its own solar at 64 of them. Indian Railways had about 1,161 MW of solar by June 2026.
@@ -17772,7 +18542,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at an Airport, Railway or Port
 
 ### Glare
 
@@ -17810,6 +18580,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does an Airport, Railway or Port Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for airports, railways and ports
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A railway station | 40,000 | 160 kWp | 130 kWp | 960 sq m of sheet roof | Rs 16 lakh |
+| A railway workshop | 3 lakh | 1,000 kWp | 990 kWp | 6,000 sq m of sheet roof | Rs 1 crore |
+| A port or airport terminal | 15 lakh | 1,000 kWp | 5,000 kWp | 30,000 sq m of sheet roof | Rs 4.3 crore |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -17865,7 +18651,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Airports, Railways and Ports
 
 Public or private owner
 
@@ -17900,7 +18686,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Airports, Railways and Ports
 
 Is solar allowed next to a runway?
 
@@ -17963,6 +18749,19 @@ Kitchens, pumps, guest rooms and lights from before dawn until late. A trust can
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Temple
+
+Nobody comes to look at solar panels. They go where the visitor does not see them.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Dining-hall roof**It is flat, it has space and it lies off the visitors' path.
+- **The shrine is left alone**Nothing goes on it, so the skyline stays as it was.
+- **Kitchen and dining hall**They work long hours every day. The rows stay upwind of the smoke.
+- **Inverter behind the hall**It is locked, and simple enough for your own volunteers to check.
+
 ## Why Solar Suits a Trust
 
 Community kitchens, water pumps, halls and guest houses run every day of the year, so little solar output is wasted.
@@ -17991,7 +18790,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Temple
 
 ### Keep the skyline
 
@@ -18029,6 +18828,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Temple Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for temples and trusts
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A village trust | 2,000 | 16 kWp | 5 kWp | 160 sq m of flat roof | Rs 1.7 lakh |
+| A temple with a kitchen and guest house | 10,000 | 80 kWp | 28 kWp | 800 sq m of flat roof | Rs 8.5 lakh |
+| A large pilgrim centre | 60,000 | 480 kWp | 170 kWp | 4,800 sq m of flat roof | Rs 51 lakh |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -18084,7 +18899,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Temples and Trusts
 
 Depreciation
 
@@ -18120,7 +18935,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Temples and Trusts
 
 Will panels spoil the look of the temple?
 
@@ -18186,6 +19001,19 @@ Pumps can wait for the sun, and a full reservoir works through the evening. A wa
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Water Works
+
+Pumps can follow the sun, because a full tank works all evening. Few public loads suit solar better.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows on open land**We trace the buried mains before piling. Frames stand above the highest known flood.
+- **Pump house**Pumps are most of the load. Soft starters ease the heavy current when they start.
+- **Floating solar**It saves land. Moorings allow for changing water levels.
+- **Overhead tank**Fill it by day with solar power, and gravity does the evening supply.
+
 ## Why Solar Suits a Water Utility
 
 Almost the whole load is pumps, and most of them do not mind when they run. Fill the tanks between 9 am and 4 pm and gravity serves the town in the evening. It is storage you have already paid for.
@@ -18214,7 +19042,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Water Works
 
 ### Chlorine and sewer gas
 
@@ -18252,6 +19080,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Water Works Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for water and sewage works
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A village water scheme | 15,000 | 45 kWp | 42 kWp | 810 sq m of land | Rs 4.2 lakh |
+| A municipal pumping station | 2 lakh | 500 kWp | 570 kWp | 2.5 acres of land | Rs 53 lakh |
+| A city water or sewage works | 8 lakh | 500 kWp | 2,300 kWp | 10 acres of land | Rs 2.1 crore |
+
+Planning figures at Rs 7.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -18307,7 +19151,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Water and Sewage Works
 
 Public ownership
 
@@ -18341,7 +19185,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Water and Sewage Works
 
 Can solar run the pumps at night?
 
@@ -18400,6 +19244,19 @@ Industries · Developers and EPC Companies
 You hold the land, the power contract and the modules. We bring the crews that put the plant in the ground, from the first trial pile to the last DC termination.
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
+
+The Layout
+
+## Where Solar Goes on a Utility-scale Site
+
+We take the site from bare land to finished rows. This is where our crews work.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Finished rows**Pile tops, line and level are recorded row by row.
+- **Piling rig**Trial piles are tested on the real alignment before the main work begins.
+- **Towards the substation**Cables are laid, and every string is tested and logged on the way.
+- **The crew**An ex-army team with permits, toolbox talks and lifting plans, every day.
 
 ## What a Field Contractor Has to Get Right
 
@@ -18500,7 +19357,7 @@ A 10 MWp Fixed-tilt Plant in Figures
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Developers
 
 Transmission charges
 
@@ -18530,7 +19387,7 @@ Ground-mounted work in our record includes SECI at Koppal (300 MW), Noida Intern
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Developers
 
 What do you need from us for a quotation?
 
@@ -18809,6 +19666,10 @@ Read Next
 
 ### Nearby states
 
+- [Solar EPC in Meghalaya](https://arraysingenieria.com/solar-epc-meghalaya/)
+- [Solar EPC in Arunachal Pradesh](https://arraysingenieria.com/solar-epc-arunachal-pradesh/)
+- [Solar EPC in Nagaland](https://arraysingenieria.com/solar-epc-nagaland/)
+- [Solar EPC in Tripura](https://arraysingenieria.com/solar-epc-tripura/)
 - [Solar EPC in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
 - [Solar EPC in West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)
 - [Solar EPC in Bihar](https://arraysingenieria.com/solar-epc-bihar/)
@@ -19057,6 +19918,7 @@ Read Next
 - [Solar EPC in Jharkhand](https://arraysingenieria.com/solar-epc-jharkhand/)
 - [Solar EPC in Odisha](https://arraysingenieria.com/solar-epc-odisha/)
 - [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [Solar EPC in Sikkim](https://arraysingenieria.com/solar-epc-sikkim/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### What we do
@@ -19798,17 +20660,17 @@ Photo: Kakajan Tea Estate, Assam
 
 ## Solar in the North-East Today
 
-These states have very little solar so far. At the last count Tripura had 62.2 MW, Mizoram 36.4 MW, Manipur 18.4 MW, Nagaland 5.1 MW and Meghalaya 4.3 MW.
+These states have very little solar so far. At the last count Tripura had 62.2 MW, Mizoram 36.4 MW, Manipur 18.4 MW, Arunachal Pradesh 17.1 MW, Sikkim 7.6 MW, Nagaland 5.1 MW and Meghalaya 4.3 MW.
 
 Power travels a long way to reach the hills, and when a line fails a site falls back on diesel. For many owners that, more than the tariff, is the reason to look at solar.
 
-Each state writes its own rules, and they differ sharply. Assam has [a page of its own](https://arraysingenieria.com/solar-epc-assam/).
+Each state writes its own rules, and they differ sharply. So each has a page of its own, and this one shows them side by side. [Assam](https://arraysingenieria.com/solar-epc-assam/) is our home ground.
 
 ### At a Glance
 
 Solar installed: **Tripura leads with 62.2 MW**
 
-Net metering: **Meghalaya 500 kW, others vary**
+Net metering: **Differs by state, see below**
 
 Modelled yield: **1,329 units per kWp (Guwahati)**
 
@@ -19841,19 +20703,31 @@ Checked December 2026
 
 Meghalaya
 
-New rules were notified on 30 April 2026. Net metering stops at 500 kW, and systems above 10 kW need storage. Larger projects approved earlier are exempt. New open-access rules followed in December.
+Net metering stops at 500 kW since April 2026, and systems above 10 kW need storage. [Solar in Meghalaya](https://arraysingenieria.com/solar-epc-meghalaya/).
 
 Tripura
 
-Net-metered plants can use up to 85% of a transformer's capacity. The 2024 rooftop rules were amended in late 2025. Agartala's airport has 250 kWp on its roof and approval for 1,750 kWp on the ground.
+Net-metered plants can use up to 85% of a transformer's capacity. Credit for exports is limited. [Solar in Tripura](https://arraysingenieria.com/solar-epc-tripura/).
+
+Nagaland
+
+Rules since 2019. A rooftop plant may be as large as the sanctioned load. [Solar in Nagaland](https://arraysingenieria.com/solar-epc-nagaland/).
 
 Manipur
 
-The state now has its own regulator. Draft rules for distributed solar came out in July 2026 and were not final when we checked.
+Draft rules came out in July 2026 and were not final when we checked. [Solar in Manipur](https://arraysingenieria.com/solar-epc-manipur/).
 
-Nagaland and Arunachal Pradesh
+Mizoram
 
-Nagaland has had rooftop net-metering rules since 2019. Arunachal Pradesh kept its power tariffs unchanged for 2026-27.
+Power tariffs are frozen for five years, and new solar parks are being built. [Solar in Mizoram](https://arraysingenieria.com/solar-epc-mizoram/).
+
+Arunachal Pradesh
+
+Tariffs are unchanged for 2026-27. Many places still burn diesel. [Solar in Arunachal Pradesh](https://arraysingenieria.com/solar-epc-arunachal-pradesh/).
+
+Sikkim
+
+A rooftop policy since 2019, and medicine factories with steady loads. [Solar in Sikkim](https://arraysingenieria.com/solar-epc-sikkim/).
 
 Near the border
 
@@ -19968,13 +20842,13 @@ Have you worked in the region outside Assam?
 
 Yes, on a small scale: the balance-of-system work on a government office roof in Agartala. For larger jobs our Assam teams would travel.
 
-Do we need a battery in Meghalaya?
+Which of these states has the clearest rooftop rules?
 
-For a net-metered system above 10 kW, yes, according to reports on the 2026 rules. A plant that never sends power out may be treated differently, so ask MePDCL.
+Meghalaya, Tripura and Nagaland: each has published a limit. Manipur's rules are in draft. In Arunachal Pradesh, Mizoram and Sikkim we ask for the limit in writing before we fix a design.
 
-Which months give the least power?
+How much sun does the region get?
 
-June to September, when the monsoon sits over the hills. We use Guwahati's yearly figure as a start and check each hill site on its own.
+Less than the plains, because the monsoon sits over the hills from June to September. We use Guwahati's yearly figure as a start and check each hill site on its own.
 
 Read Next
 
@@ -19988,6 +20862,13 @@ Read Next
 
 ### Nearby states
 
+- [Solar EPC in Arunachal Pradesh](https://arraysingenieria.com/solar-epc-arunachal-pradesh/)
+- [Solar EPC in Manipur](https://arraysingenieria.com/solar-epc-manipur/)
+- [Solar EPC in Meghalaya](https://arraysingenieria.com/solar-epc-meghalaya/)
+- [Solar EPC in Mizoram](https://arraysingenieria.com/solar-epc-mizoram/)
+- [Solar EPC in Nagaland](https://arraysingenieria.com/solar-epc-nagaland/)
+- [Solar EPC in Sikkim](https://arraysingenieria.com/solar-epc-sikkim/)
+- [Solar EPC in Tripura](https://arraysingenieria.com/solar-epc-tripura/)
 - [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
 - [Solar EPC in West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
@@ -20004,19 +20885,1720 @@ Read Next
 - [SolarQuarter, 5 May 2026: MSERC notifies distributed renewable energy regulations for Meghalaya](https://solarquarter.com/2026/05/05/mserc-notifies-dres-regulations-2026-to-boost-grid-connected-renewable-energy-adoption-in-meghalaya/)
 - [Mercom India: Meghalaya mandates storage for net-metered projects of 10 kW](https://mercomindia.com/meghalaya-mandates-energy-storage-for-net-metering-projects-of-10-kw)
 - [Mercom India: Meghalaya exempts previously approved rooftop projects from the 500 kW cap](https://mercomindia.com/meghalaya-exempts-previously-approved-rooftop-solar-projects-from-500-kw-cap)
-- [SolarQuarter, 17 Dec 2026: MSERC notifies new open-access regulations](https://solarquarter.com/2026/12/17/mserc-notifies-new-open-access-regulations-2026-replacing-2012-framework-in-meghalaya/)
 - [Mercom India: Tripura allows net metering up to 85% of transformer capacity](https://mercomindia.com/tripura-net-metering-85-transformer-capacity)
 - [SolarQuarter, 11 Nov 2025: Tripura amends its rooftop net and gross metering regulations](https://solarquarter.com/2025/11/11/tripura-electricity-regulatory-commission-issues-first-amendment-to-solar-rooftop-net-gross-metering-regulations-2024/)
-- [SolarQuarter, 8 Jul 2026: TERC approves solar at Agartala's MBB Airport](https://solarquarter.com/2026/07/08/terc-approves-rooftop-solar-project-at-agartalas-mbb-airport-under-pm-surya-ghar-scheme/)
-- [Manipur Electricity Regulatory Commission: draft distributed renewable energy regulations, 14 July 2026 (PDF)](https://mnerc.mn.gov.in/wp-content/uploads/2026/07/Draft_Grid_Interactive_-DRE_Regulations-2026-_MnERC14.07.26.v1.pdf)
 - [CBIP: Summary of Nagaland's rooftop net-metering regulations (PDF)](https://www.cbip.org/RegulationsData/Nagaland/Nagaland%20Net%20Metering/Nagaland%20Net%20Metering%20Summary.pdf)
+- [Department of Power, Nagaland: questions on rooftop solar](https://rts.dopn.gov.in/Website/FAQ)
+- [Manipur Electricity Regulatory Commission: draft distributed renewable energy regulations, 14 July 2026 (PDF)](https://mnerc.mn.gov.in/wp-content/uploads/2026/07/Draft_Grid_Interactive_-DRE_Regulations-2026-_MnERC14.07.26.v1.pdf)
+- [Lokmat Times: Mizoram freezes power tariffs for five years](https://www.lokmattimes.com/national/mizoram-freezes-power-tariffs-for-five-years-ramps-up-renewable-energy-push-cm-lalduhoma/amp)
+- [ThePrint: Mizoram eyes higher solar and hydropower generation](https://theprint.in/india/mizoram-eyes-higher-solar-hydropower-generation-officials/3029010/)
 - [Mercom India: Arunachal Pradesh keeps its power tariffs for 2026-27](https://www.mercomindia.com/arunachal-pradesh-to-continue-existing-power-tariff-structure-for-fy-2027)
+- [Government of Sikkim: Grid Connected Rooftop Solar Photovoltaic System Policy, 2019 (PDF)](https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2023/10/202310111912285584.pdf)
 - [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
 - [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
 
-For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 30 Dec 2026.
+
+
+---
+
+Source: https://arraysingenieria.com/solar-epc-arunachal-pradesh/
+
+Where We Work
+
+# Solar EPC Company in Arunachal Pradesh
+
+Long roads, small loads and many places where a diesel set still does the work. Solar can take over a good part of that.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
+Photo: Koilamari Tea Estate, Assam
+
+## Solar in Arunachal Pradesh Today
+
+Arunachal Pradesh had 17.1 MW of solar on 30 November 2026. More than half of it is off the grid, the opposite of most states.
+
+The state's energy agency, APEDA, has 2.75 MW of its own from 2018-19, including roofs at 15 places. In 2025 the central company SJVN asked for bids to cover more government roofs, 1 MW of them at the Civil Secretariat in Itanagar.
+
+We have built at Harmutty and Koilamari in Assam's Lakhimpur district, which borders the state.
+
+### At a Glance
+
+Solar installed: **17.1 MW**
+
+On roofs: **6.7 MW**
+
+Net metering: **Ask the Department of Power**
+
+Modelled yield: **1,329 units per kWp (Guwahati)**
+
+Supplier: **Department of Power**
+
+Regulator: **APSERC**
+
+Energy agency: **APEDA**
+
+Our team: **All ex-army**
+
+### Is Your Site Ready?
+
+Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=arunachal-pradesh)
+
+Our Work
+
+## How We Would Serve You in Arunachal Pradesh
+
+We have not built in Arunachal Pradesh yet. Our nearest plants are just across the state line in Assam's Lakhimpur district: 400 kWp at Harmutty and 350 kWp at Koilamari, where we had the complete EPC contract.
+
+For a site near Itanagar our Assam team would do the survey. For a place further up, we would first ask for photographs, the last mile of road and the generator's log book.
+
+### Closest Work So Far
+
+[Tea Estate · Complete EPC: **Koilamari Tea Estate: 350 kWp Ground-Mounted Solar Plant**350 kWp · Koilamari, North Lakhimpur, Lakhimpur district, Assam 787001Read the case study](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
+
+Checked December 2026
+
+## Solar Rules in Arunachal Pradesh
+
+The tariff
+
+Rates stay as they were for 2026-27. The order adds a green tariff of Rs 0.50 a unit for users who want renewable power from the grid, and rates for EV charging.
+
+Net metering
+
+We found no current size limit for the state that we could check. Rules of 2024 that turn up in searches under similar initials belong to Andhra Pradesh. Ask the Department of Power in writing before you order.
+
+State buildings
+
+The 2025 tenders for government roofs look for a developer who pays for the plant, owns it and sells the power. We can build for that developer.
+
+The renewable share
+
+The target for renewable power rises to 43.3% by 2029-30. The 2025 draft of that rule counts plants below 10 MW towards it, net-metered ones too.
+
+Near the border
+
+Within 50 km of the border or the Line of Actual Control a new solar project needs Home Ministry clearance, and none is allowed within 1 km. In this state that covers a great deal of land, so it is the first thing to check.
+
+On Site
+
+## What We Plan For in Arunachal Pradesh
+
+### Where the road ends
+
+Past the last good road everything is carried. We design in pieces that a small truck, or four people, can move.
+
+### Snow and cold
+
+In the high valleys around Tawang, snow decides the tilt and the frame, and cold decides the battery.
+
+### Rivers that move
+
+Wide rivers here shift their beds in a single season. We keep the plant well back from the bank.
+
+### Ridges to the south
+
+A ridge can take the first and last hour of sun. We measure the horizon before promising units.
+
+### Diesel sites
+
+We start from the generator's log: hours, load and litres. It tells us how large the array and the battery should be.
+
+### Permits
+
+Crews from other states need an inner line permit. We send the names before we fix the dates.
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Worked Example
+
+## A College Campus Near Itanagar
+
+It buys 15,000 units a month and works 24 days, with hostels in use in the evening. We have assumed Rs 6 a unit, so put in the rate on your own bill. It has 1,000 square metres of flat roof and a 100 kW sanctioned load.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+100 kWp
+
+Limited by the space available
+
+**63%** of the year's units
+
+Yearly output: **1.1 lakh units**
+
+Estimated cost: **Rs 30 lakh**
+
+Saving in year one: **Rs 6.8 lakh**
+
+Simple payback: **About 4.5 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+53 kWp
+
+Limited by the daytime load
+
+**26%** of the year's units
+
+Yearly output: **60,000 units**
+
+Estimated cost: **Rs 16 lakh**
+
+Saving in year one: **Rs 2.8 lakh**
+
+Simple payback: **About 6 years**
+
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** At Rs 6 a unit, payback on the grid bill alone takes longer than in states with dearer power. Every litre of diesel saved in a power cut comes on top, and we have not counted it. Transport to a hill site can raise the price above our estimate.
+
+How we worked it out
+
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=arunachal-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Industries
+
+## Who Uses Solar in Arunachal Pradesh
+
+[**Government, PSU & Defence**Offices, camps and posts far from the grid.](https://arraysingenieria.com/solar-for-government-psu-defence/)[**Hospitals**District and community hospitals.](https://arraysingenieria.com/solar-for-hospitals/)[**Hotels & Resorts**Hotels and homestays from Tawang to Ziro.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Schools & Universities**Schools and colleges with hostels.](https://arraysingenieria.com/solar-for-schools-universities/)[**Data Centres & Telecom**Telecom towers that burn diesel.](https://arraysingenieria.com/solar-for-data-centres-telecom/)[**Tea Estates**Tea gardens in the foothills.](https://arraysingenieria.com/solar-for-tea-estates/)
+
+[All Industries](https://arraysingenieria.com/industries/)
+
+FAQ
+
+## Questions We Are Asked
+
+Can solar replace a diesel generator in a remote place?
+
+Much of its work, yes, with a battery. We usually keep the generator for long cloudy spells. The array then carries the day and charges the battery for the evening.
+
+Do you work in areas that need a permit?
+
+Yes. We apply for the crew's inner line permits before the material leaves. For a site near the Line of Actual Control, your own clearance has to come first.
+
+Which months give the least power?
+
+June to September, when the monsoon sits against the hills. Winter days are short but often clear.
+
+How far are your nearest plants?
+
+Harmutty and Koilamari are both in Assam's Lakhimpur district, which borders Arunachal Pradesh.
+
+Read Next
+
+## Guides, States and Services
+
+### Guides
+
+- [Battery storage with solar](https://arraysingenieria.com/battery-storage-with-solar/)
+- [Rooftop vs ground-mount](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
+- [Solar quality standards](https://arraysingenieria.com/solar-quality-standards-bis-cea/)
+
+### Nearby states
+
+- [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [Solar EPC in Nagaland](https://arraysingenieria.com/solar-epc-nagaland/)
+- [Solar EPC in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### What we do
+
+- [Rooftop Solar](https://arraysingenieria.com/service-rooftop/)
+- [Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)
+- [Pile Foundations](https://arraysingenieria.com/service-piling/)
+- [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
+
+### Sources
+
+- [Mercom India: Arunachal Pradesh keeps its power tariffs for 2026-27](https://www.mercomindia.com/arunachal-pradesh-to-continue-existing-power-tariff-structure-for-fy-2027)
+- [SolarQuarter, 2 Apr 2026: APSERC's tariff order for 2026-27 brings a green tariff and EV charging rates](https://solarquarter.com/2026/04/02/apserc-approves-new-tariff-order-for-2026-27-introduces-green-tariff-and-ev-charging-rates-in-arunachal-pradesh/)
+- [Mercom India: Arunachal Pradesh sets a renewable target of 43% by 2029-30](https://mercomindia.com/arunachal-pradesh-sets-rpo-mandate-of-43-by-fy-2030)
+- [SolarQuarter, 12 Oct 2026: APSERC lists the hearing on tariffs for 2.75 MW of solar projects](https://solarquarter.com/2026/10/12/apserc-schedules-hearing-on-tariffs-for-2-75-mw-solar-projects-in-arunachal-pradesh/)
+- [SolarQuarter, 19 Jun 2025: SJVN's tender for 2,378 kW of rooftops in Arunachal Pradesh](https://solarquarter.com/2025/06/19/sjvn-floats-tender-for-2378-kw-rooftop-solar-projects-in-arunachal-pradesh-under-pm-surya-ghar-scheme/)
+- [SolarQuarter, 26 Jul 2025: SJVN's tender for 1,000 kW of rooftops in Itanagar](https://solarquarter.com/2025/07/26/sjvn-floats-tender-for-1000-kw-rooftop-solar-project-in-itanagar-under-pm-surya-ghar-scheme/)
+- [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
+- [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
+- [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
+- [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 30 Dec 2026.
+
+
+---
+
+Source: https://arraysingenieria.com/solar-epc-manipur/
+
+Where We Work
+
+# Solar EPC Company in Manipur
+
+A new regulator, draft rules and very little solar so far. Here good preparation matters more than a quick order.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
+Photo: an on-grid plant in Assam
+
+## Solar in Manipur Today
+
+Manipur had 18.4 MW of solar on 31 October 2026. Most of it, 11.5 MW, is on roofs. The rest is largely off the grid.
+
+The state now has a regulator of its own. In 2026 it issued a tariff order, and in July it published draft rules for rooftops and other small solar plants.
+
+For an owner this means one question to settle before any other: which rules will your application fall under?
+
+### At a Glance
+
+Solar installed: **18.4 MW**
+
+On roofs: **11.5 MW**
+
+Net metering: **Older rules; new draft July 2026**
+
+Modelled yield: **1,329 units per kWp (Guwahati)**
+
+Wind code: **Imphal, 47 m/s**
+
+Supplier: **MSPDCL**
+
+Regulator: **MnERC**
+
+Energy agency: **MANIREDA**
+
+Our team: **All ex-army**
+
+### Is Your Site Ready?
+
+Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=manipur)
+
+Our Work
+
+## How We Would Serve You in Manipur
+
+We have not built in Manipur yet. Our nearest plants are in Assam's Cachar district, which borders the state: 595 kWp at Koomber and 1,940 kWp for the Dewan Group.
+
+We would get MSPDCL's answer on metering in writing first. Then we would order everything in one lot, so that the work does not wait on the highway.
+
+### Closest Work So Far
+
+[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estates · Ground-Mount I&C: **Dewan Group of Tea Estates: 1940 kWp Ground-Mount Solar**1940 kWp (735 + 620 + 585 kWp) · Dewan, Burtoll and Labac Tea Estates, P.O. Dewan, Cachar district, Assam 788102Read the case study](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/)
+
+Checked December 2026
+
+## Solar Rules in Manipur
+
+The draft of July 2026
+
+On 14 July the regulator published draft rules for solar plants connected to the local grid. They were not final when we checked.
+
+The rules in use
+
+MANIREDA's standard agreement of 2024 follows the 2016 regulations of the old joint commission for Manipur and Mizoram.
+
+How surplus is settled
+
+The state's rooftop policy of 2014 settles exported units once a year under net metering. It covers homes, industries, offices and shops.
+
+Room on the transformer
+
+Under that policy the supplier takes net-metered plants until they reach 30% of a transformer's rating. On a small transformer the first applicants get the space.
+
+The tariff
+
+The order for 2026-27 is dated 14 May 2026. Work out your saving from a bill issued after that.
+
+Near the border
+
+Within 50 km of the Myanmar border a new solar project needs Home Ministry clearance, and none is allowed within 1 km.
+
+On Site
+
+## What We Plan For in Manipur
+
+### The Imphal valley floods
+
+Foundations and boards go above the highest water anyone remembers.
+
+### Two highways
+
+Heavy goods arrive over hill highways that can close without notice. We order early and keep the material on site.
+
+### Wind
+
+The wind code gives Imphal 47 m/s, the same as Delhi. The frame is designed for it.
+
+### Weak supply
+
+Where the line fails often, a battery or a generator has to work with the plant. Solar alone stops when the grid does.
+
+### Safe access
+
+Travel, storage and working hours are agreed with you and the local administration before the crew sets out.
+
+### Older institutional roofs
+
+Seepage and thin slabs are common on them. We check the slab first and put repairs in the estimate.
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Worked Example
+
+## A Private Hospital in Imphal
+
+It never closes and buys 25,000 units a month. We have assumed Rs 7.50 a unit, so put in the rate on your own bill. It has 900 square metres of clear flat roof and a 150 kW sanctioned load.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+90 kWp
+
+Limited by the space available
+
+**34%** of the year's units
+
+Yearly output: **1.0 lakh units**
+
+Estimated cost: **Rs 27 lakh**
+
+Saving in year one: **Rs 7.6 lakh**
+
+Simple payback: **About 3.5 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+44 kWp
+
+Limited by the daytime load
+
+**16%** of the year's units
+
+Yearly output: **50,000 units**
+
+Estimated cost: **Rs 13 lakh**
+
+Saving in year one: **Rs 3.7 lakh**
+
+Simple payback: **About 4 years**
+
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** The smaller plant needs no answer on the new rules, because it never exports. It can go up first, with space and wiring left for the rest of the roof once the regulations are final.
+
+How we worked it out
+
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=manipur)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Industries
+
+## Who Uses Solar in Manipur
+
+[**Hospitals**Hospitals in Imphal that cannot lose power.](https://arraysingenieria.com/solar-for-hospitals/)[**Schools & Universities**Colleges, schools and hostels.](https://arraysingenieria.com/solar-for-schools-universities/)[**Government, PSU & Defence**Offices and camps.](https://arraysingenieria.com/solar-for-government-psu-defence/)[**Food, Drinks & FMCG**Food and spice units.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)[**Hotels & Resorts**Hotels that run a generator most evenings.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Petrol Pumps & EV Charging**Fuel stations on the highways.](https://arraysingenieria.com/solar-for-petrol-pumps-ev-charging/)
+
+[All Industries](https://arraysingenieria.com/industries/)
+
+FAQ
+
+## Questions We Are Asked
+
+Should we wait for the new rules?
+
+Not for a plant that uses all its power on site. If your case depends on exporting, ask MSPDCL which rules your application will come under before you pay an advance.
+
+Can a hospital in Imphal run on solar in a power cut?
+
+With a battery or beside your generator, yes, for the circuits you choose. A plain grid-tied plant stops with the grid.
+
+Can your team travel to Manipur?
+
+Yes. They need an inner line permit and an agreed plan for the journey, and we arrange both before the material leaves.
+
+Read Next
+
+## Guides, States and Services
+
+### Guides
+
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+- [Battery storage with solar](https://arraysingenieria.com/battery-storage-with-solar/)
+- [Choosing a solar EPC](https://arraysingenieria.com/choose-solar-epc-partner/)
+
+### Nearby states
+
+- [Solar EPC in Nagaland](https://arraysingenieria.com/solar-epc-nagaland/)
+- [Solar EPC in Mizoram](https://arraysingenieria.com/solar-epc-mizoram/)
+- [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [Solar EPC in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### What we do
+
+- [Rooftop Solar](https://arraysingenieria.com/service-rooftop/)
+- [Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)
+- [Pile Foundations](https://arraysingenieria.com/service-piling/)
+- [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
+
+### Sources
+
+- [Manipur Electricity Regulatory Commission: draft distributed renewable energy regulations, 14 July 2026 (PDF)](https://mnerc.mn.gov.in/wp-content/uploads/2026/07/Draft_Grid_Interactive_-DRE_Regulations-2026-_MnERC14.07.26.v1.pdf)
+- [Vikaspedia: Manipur Grid Interactive Rooftop Solar Power Policy, 2014](https://vikaspedia.in/energy/policy-support/state-wise/manipur)
+- [MANIREDA: net-metering agreement for rooftop solar, 2024 (PDF)](https://manireda.mn.gov.in/wp-content/uploads/2024/03/COMMON-NET-RTS-PPA_2024-Rs-10-Stamp.pdf)
+- [Manipur Electricity Regulatory Commission: MSPDCL tariff order for 2026-27, 14 May 2026 (PDF)](https://mnerc.mn.gov.in/wp-content/uploads/2026/05/MSPDCL-Tariff-Order-FY-2026-27_compressed.pdf)
+- [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
+- [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
+- [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)
+- [MNRE: State-wise installed renewable capacity as on 31 October 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf)
+- [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 30 Dec 2026.
+
+
+---
+
+Source: https://arraysingenieria.com/solar-epc-meghalaya/
+
+Where We Work
+
+# Solar EPC Company in Meghalaya
+
+The state has had new solar rules since April 2026. They set a size limit and ask for storage, so the design starts there.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
+Photo: Harmutty Tea Estate, Assam
+
+## Solar in Meghalaya Today
+
+Meghalaya had only 4.3 MW of solar on 31 October 2026, the least of any state. That should change now that the rules are clear.
+
+The state leans on its rivers for power, and rivers run low in the dry months from winter to spring. The sky is clear then, so solar gives most just when the turbines give least.
+
+Cement works, hotels, hospitals and Shillong's schools are the places where a plant makes sense first.
+
+### At a Glance
+
+Solar installed: **4.3 MW**
+
+Net metering: **500 kW**
+
+Modelled yield: **1,329 units per kWp (Guwahati)**
+
+Supplier: **MePDCL**
+
+Regulator: **MSERC**
+
+Energy agency: **MNREDA**
+
+Our team: **All ex-army**
+
+### Is Your Site Ready?
+
+Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=meghalaya)
+
+Our Work
+
+## How We Would Serve You in Meghalaya
+
+We have not built in Meghalaya yet. Our nearest teams are in Assam, which borders it on two sides, and we have worked on tea estates there since 2022.
+
+We would design two versions for you: one with a net meter and the battery it needs, and one that never exports. You then compare a firm price for each.
+
+### Closest Work So Far
+
+[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)[Industrial · Rooftop: **Super Smelters: 1980.3 kWp Rooftop Solar Plant**1980.3 kWp (about 2 MW) · Jamuria (Asansol), West BengalRead the case study](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/)
+
+Checked December 2026
+
+## Solar Rules in Meghalaya
+
+The size limit
+
+The regulations notified on 30 April 2026 stop net metering at 500 kW. Larger projects approved before that keep the older rules.
+
+Storage
+
+A net-metered system above 10 kW needs a hybrid inverter and a battery, according to reports on the 2026 rules.
+
+Larger plants
+
+The same rules cover gross, group and virtual net metering, for plants of up to 10 MW connected at 33 kV or below.
+
+Power from off site
+
+Users who buy through open access pay an extra surcharge of about Rs 2.11 a unit until March 2027. New open-access rules followed in December 2026.
+
+The tariff
+
+In 2025-26 a commercial user on high tension paid Rs 6.17 for each kVAh and Rs 390 a month for each kVA. Solar cuts the first part, not the second. New tariff rules apply from 1 April 2027.
+
+Near the border
+
+The southern slopes face Bangladesh. Within 50 km of the border a new solar project needs Home Ministry clearance, and none is allowed within 1 km.
+
+On Site
+
+## What We Plan For in Meghalaya
+
+### Rain
+
+The southern slopes are among the wettest places on earth. Drains and slope protection are built before the first pile goes in.
+
+### Moss
+
+On the plateau it grows along frames and glass edges. The yearly wash is planned for that, not for dust.
+
+### Lime and cement dust
+
+Around the cement works of the Jaintia Hills, dust sets hard with the dew. The rows go upwind and are washed early in the day.
+
+### Old mining land
+
+Ground with shallow coal workings below it can sink. We ask for its history and test it before piling.
+
+### Thunderstorms
+
+On an open hilltop the array gets its own lightning arrester and earth pits, with the readings recorded.
+
+### Room for the battery
+
+It needs a cool, dry room with its own ventilation. We draw it together with the plant.
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Worked Example
+
+## A Factory Near Byrnihat
+
+It buys 50,000 units a month and works two shifts, 26 days a month. We have assumed Rs 7 a unit, so put in the rate on your own bill. It has 3,000 square metres of sheet roof and a 400 kW sanctioned load.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+400 kWp
+
+Limited by the sanctioned load
+
+**75%** of the year's units
+
+Yearly output: **4.5 lakh units**
+
+Estimated cost: **Rs 1.2 crore**
+
+Saving in year one: **Rs 32 lakh**
+
+Simple payback: **About 4 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+165 kWp
+
+Limited by the daytime load
+
+**27%** of the year's units
+
+Yearly output: **1.9 lakh units**
+
+Estimated cost: **Rs 50 lakh**
+
+Saving in year one: **Rs 11 lakh**
+
+Simple payback: **About 4.5 years**
+
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** The net-metered plant looks better here, but these sums leave out the battery the rules ask for. For many factories that tips the balance towards the smaller plant, which exports nothing and needs no net meter.
+
+How we worked it out
+
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=meghalaya)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Industries
+
+## Who Uses Solar in Meghalaya
+
+[**Cement, Tiles & Glass**Cement and lime works in the Jaintia Hills.](https://arraysingenieria.com/solar-for-cement-ceramics-glass/)[**Hotels & Resorts**Hotels in Shillong and lodges around Sohra.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Schools & Universities**Boarding schools and colleges.](https://arraysingenieria.com/solar-for-schools-universities/)[**Hospitals**Hospitals with weak supply.](https://arraysingenieria.com/solar-for-hospitals/)[**MSME Factories**Small factories around Byrnihat.](https://arraysingenieria.com/solar-for-msme-factories/)[**Mines & Minerals**Limestone quarries and crushers.](https://arraysingenieria.com/solar-for-mines-minerals/)
+
+[All Industries](https://arraysingenieria.com/industries/)
+
+FAQ
+
+## Questions We Are Asked
+
+Do we need a battery in Meghalaya?
+
+For a net-metered system above 10 kW, yes, according to reports on the 2026 rules. A plant that never sends power out may be treated differently, so ask MePDCL.
+
+Can we build more than 500 kW?
+
+Yes, but not with net metering. You can use the power behind your own meter, sell it under gross metering or take the open-access route.
+
+Is there enough sun with so much rain?
+
+Yes, though the monsoon months are weak. We use Guwahati's yearly figure as a start and check each hill site on its own.
+
+Does solar suit a cement works here?
+
+Its mills run long hours, so it can use the output itself. Dust and the distance to the substation decide the layout.
+
+Read Next
+
+## Guides, States and Services
+
+### Guides
+
+- [Battery storage with solar](https://arraysingenieria.com/battery-storage-with-solar/)
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+- [Green Energy Open Access](https://arraysingenieria.com/green-energy-open-access/)
+
+### Nearby states
+
+- [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [Solar EPC in Tripura](https://arraysingenieria.com/solar-epc-tripura/)
+- [Solar EPC in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### What we do
+
+- [Rooftop Solar](https://arraysingenieria.com/service-rooftop/)
+- [Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)
+- [Pile Foundations](https://arraysingenieria.com/service-piling/)
+- [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
+
+### Sources
+
+- [SolarQuarter, 5 May 2026: MSERC notifies distributed renewable energy regulations for Meghalaya](https://solarquarter.com/2026/05/05/mserc-notifies-dres-regulations-2026-to-boost-grid-connected-renewable-energy-adoption-in-meghalaya/)
+- [Mercom India: Meghalaya exempts previously approved rooftop projects from the 500 kW cap](https://mercomindia.com/meghalaya-exempts-previously-approved-rooftop-solar-projects-from-500-kw-cap)
+- [Mercom India: Meghalaya mandates storage for net-metered projects of 10 kW](https://mercomindia.com/meghalaya-mandates-energy-storage-for-net-metering-projects-of-10-kw)
+- [SolarQuarter, 17 Dec 2026: MSERC notifies new open-access regulations](https://solarquarter.com/2026/12/17/mserc-notifies-new-open-access-regulations-2026-replacing-2012-framework-in-meghalaya/)
+- [SolarQuarter, 13 Oct 2026: MSERC keeps the additional surcharge of Rs 2.11 per unit until March 2027](https://solarquarter.com/2026/10/13/mserc-retains-inr-2-11-unit-additional-surcharge-for-open-access-consumers-until-march-2027-in-meghalaya/)
+- [MePDCL: Electricity distribution tariff for 2025-26 (PDF)](https://meecl.nic.in/wp-content/uploads/2025/05/Electricity-Distribution-Tariff-2025-26.pdf)
+- [SolarQuarter, 10 Aug 2026: MSERC notifies the multi-year tariff regulations, 2026](https://solarquarter.com/2026/08/10/mserc-notifies-myt-regulations-2026-for-meghalayas-power-sector/)
+- [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
+- [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
+- [MNRE: State-wise installed renewable capacity as on 31 October 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf)
+- [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 30 Dec 2026.
+
+
+---
+
+Source: https://arraysingenieria.com/solar-epc-mizoram/
+
+Where We Work
+
+# Solar EPC Company in Mizoram
+
+A state of ridges that is building its own solar parks. Tariffs are frozen, so an owner can plan the saving with some certainty.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
+Photo: Jay Shree Tea, Sonari, Assam
+
+## Solar in Mizoram Today
+
+Mizoram had 36.4 MW of solar on 30 November 2026. Most of it, 22.0 MW, stands on the ground, unlike in the states around it.
+
+The largest part is the 20 MW park at Vankal, opened in 2023. Late in 2025 officials reported three more plants under way: 10 MWp at Thenzawl, 5 MWp at Sumsuih and 2 MWp at Tlungvel.
+
+The Chief Minister has also announced a five-year freeze on power tariffs. A frozen rate makes the saving steady. It also means the saving will not grow with the bill, so the plant has to be sized with care.
+
+### At a Glance
+
+Solar installed: **36.4 MW**
+
+On roofs: **7.3 MW**
+
+Net metering: **Ask the power department**
+
+Modelled yield: **1,329 units per kWp (Guwahati)**
+
+Supplier: **Power and Electricity Department**
+
+Regulator: **Mizoram ERC**
+
+Energy agency: **ZEDA**
+
+Our team: **All ex-army**
+
+### Is Your Site Ready?
+
+Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=mizoram)
+
+Our Work
+
+## How We Would Serve You in Mizoram
+
+We have not built in Mizoram yet. Our nearest plants are in Assam's Cachar district, where the main road to Aizawl begins: 595 kWp at Koomber and 1,940 kWp for the Dewan Group.
+
+We do two kinds of work that suit the state. One is rooftops for schools, hospitals and offices. The other is piling, structures and DC work for companies that are building the larger plants.
+
+### Closest Work So Far
+
+[Tea Estates · Ground-Mount I&C: **Dewan Group of Tea Estates: 1940 kWp Ground-Mount Solar**1940 kWp (735 + 620 + 585 kWp) · Dewan, Burtoll and Labac Tea Estates, P.O. Dewan, Cachar district, Assam 788102Read the case study](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/)[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)
+
+Checked December 2026
+
+## Solar Rules in Mizoram
+
+The tariff freeze
+
+It was announced by the Chief Minister, and the regulator sets the yearly rates. Use the rate on your latest bill for the sums.
+
+Net metering
+
+State policy points to the metering rules of the old joint commission for Manipur and Mizoram. Ask the power department which version and which size limit apply today.
+
+Public buildings
+
+The state favours rooftop plants on them. One tender asked for 1.5 MW with a battery at Zoram Medical College.
+
+Homes
+
+PM Surya Ghar began here in December 2024 with 12 approved vendors. The national portal takes new applications from 4 January 2027. [See PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
+
+Near the border
+
+Mizoram lies between Bangladesh and Myanmar. Within 50 km of either border a new solar project needs Home Ministry clearance, and none is allowed within 1 km.
+
+On Site
+
+## What We Plan For in Mizoram
+
+### Towns on ridges
+
+In Aizawl the road often runs level with a roof. That makes lifting easier, but the next house up the slope casts the shade.
+
+### Slopes that slip
+
+We keep foundations off filled ground and lead water away from the slope.
+
+### Bridges and bends
+
+They limit the truck. Modules and steel are ordered in lots that a hill truck can carry.
+
+### Bamboo
+
+It can shade a row within one season. Cutting it back goes into the upkeep plan.
+
+### Long feeders
+
+They fail more often. Where supply must hold, we plan a battery from the start.
+
+### Permits
+
+Our crew needs an inner line permit to enter the state. We apply before the material leaves.
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Worked Example
+
+## A College with Hostels in Aizawl
+
+It buys 20,000 units a month, 26 days a month, with hostels in use in the evening. We have assumed Rs 7 a unit, so put in the rate on your own bill. It has 1,300 square metres of flat roof and a 150 kW sanctioned load.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+130 kWp
+
+Limited by the space available
+
+**61%** of the year's units
+
+Yearly output: **1.5 lakh units**
+
+Estimated cost: **Rs 39 lakh**
+
+Saving in year one: **Rs 10 lakh**
+
+Simple payback: **About 4 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+66 kWp
+
+Limited by the daytime load
+
+**27%** of the year's units
+
+Yearly output: **75,000 units**
+
+Estimated cost: **Rs 20 lakh**
+
+Saving in year one: **Rs 4.5 lakh**
+
+Simple payback: **About 4.5 years**
+
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** The two plants differ a lot in size. Without a net meter the Sundays and the holidays are lost, so get the metering answer first. Transport to a ridge site can raise the price above our estimate.
+
+How we worked it out
+
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=mizoram)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Industries
+
+## Who Uses Solar in Mizoram
+
+[**Schools & Universities**Schools, colleges and hostels.](https://arraysingenieria.com/solar-for-schools-universities/)[**Hospitals**Hospitals and medical colleges.](https://arraysingenieria.com/solar-for-hospitals/)[**Government, PSU & Defence**State and central offices.](https://arraysingenieria.com/solar-for-government-psu-defence/)[**Developers & Utility Scale**Piling and DC work for new solar parks.](https://arraysingenieria.com/solar-for-developers-utility-scale/)[**Hotels & Resorts**Hotels and guest houses in Aizawl.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Water & Sewage Works**Pumping stations that lift water to the ridge.](https://arraysingenieria.com/solar-for-water-utilities/)
+
+[All Industries](https://arraysingenieria.com/industries/)
+
+FAQ
+
+## Questions We Are Asked
+
+Is solar still worth it when the tariff is frozen?
+
+Usually, yes. The sums above use one rate for the whole life of the plant. A freeze makes that a fair picture for the first years.
+
+Can you work as a subcontractor on a solar park?
+
+Yes. Piling, structures, cable laying and DC installation for developers are a large part of our record, up to the 300 MW SECI project at Koppal.
+
+Can water pumping run on solar?
+
+By day, yes. Pumping up to a tank on the ridge in the sunny hours stores the work for the evening.
+
+Read Next
+
+## Guides, States and Services
+
+### Guides
+
+- [Rooftop vs ground-mount](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
+- [Battery storage with solar](https://arraysingenieria.com/battery-storage-with-solar/)
+- [PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/)
+
+### Nearby states
+
+- [Solar EPC in Tripura](https://arraysingenieria.com/solar-epc-tripura/)
+- [Solar EPC in Manipur](https://arraysingenieria.com/solar-epc-manipur/)
+- [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [Solar EPC in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### What we do
+
+- [Rooftop Solar](https://arraysingenieria.com/service-rooftop/)
+- [Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)
+- [Pile Foundations](https://arraysingenieria.com/service-piling/)
+- [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
+
+### Sources
+
+- [EQ: Mizoram commissions its first solar park, 20 MW at Vankal](https://www.eqmagpro.com/mizoram-commissions-first-solar-park-in-north-eastern-states-approved-under-the-mnre-solar-park-scheme-with-a-capacity-of-20-mw-at-vankal-eq-mag/)
+- [ThePrint: Mizoram eyes higher solar and hydropower generation](https://theprint.in/india/mizoram-eyes-higher-solar-hydropower-generation-officials/3029010/)
+- [Lokmat Times: Mizoram freezes power tariffs for five years](https://www.lokmattimes.com/national/mizoram-freezes-power-tariffs-for-five-years-ramps-up-renewable-energy-push-cm-lalduhoma/amp)
+- [Government of Mizoram: solar power policy (PDF)](https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2023/10/202310111570927595.pdf)
+- [Mercom India: Mizoram invites bids for 1.5 MW of solar with a battery](https://www.mercomindia.com/mizoram-invites-bids-for-1-5-mw-solar-project-with-battery-storage)
+- [Renewable Watch, 13 Dec 2024: Mizoram launches its rooftop scheme under PM Surya Ghar](https://renewablewatch.in/2024/12/13/mizoram-launches-rooftop-solar-scheme-under-pm-surya-ghar/)
+- [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
+- [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
+- [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
+- [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 30 Dec 2026.
+
+
+---
+
+Source: https://arraysingenieria.com/solar-epc-nagaland/
+
+Where We Work
+
+# Solar EPC Company in Nagaland
+
+Clear rooftop rules since 2019, a supplier that has asked for higher tariffs, and almost no rooftop solar yet.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
+Photo: Manjushree Tea Estate, Assam
+
+## Solar in Nagaland Today
+
+Nagaland had 5.1 MW of solar on 30 November 2026. One report put its rooftops at only 1 MW in March 2026, among the lowest in the country.
+
+The plan is much larger: the power department aims at 32.8 MW on 10,938 homes by 2027.
+
+Businesses have a reason of their own. In mid-2026 the department asked for another tariff increase, up to Rs 10.35 a unit for the largest commercial users and Rs 8.70 for industry. It was still a proposal in the reports we read.
+
+### At a Glance
+
+Solar installed: **5.1 MW**
+
+Net metering: **Within the sanctioned load**
+
+Modelled yield: **1,329 units per kWp (Guwahati)**
+
+Wind code: **Kohima, 44 m/s**
+
+Supplier: **Department of Power**
+
+Regulator: **NERC**
+
+Energy agency: **Directorate of New and Renewable Energy**
+
+Our team: **All ex-army**
+
+### Is Your Site Ready?
+
+Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=nagaland)
+
+Our Work
+
+## How We Would Serve You in Nagaland
+
+We have not built in Nagaland yet. Our nearest plants are at Sonari in Assam, close to the state's northern hills: 535 kWp at Towkok and 500 kWp at Manjushree for Jay Shree Tea.
+
+A site in Dimapur is close to the railhead and simple to supply. For Kohima and the hill towns we would plan the last stretch of road before the layout.
+
+### Closest Work So Far
+
+[Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)[Tea Estate · Ground-Mount: **Borpatra (Barpatra) Tea Estate: 230 kWp On-Grid Solar Plant**230 kWp · Borhat, Sivasagar district, AssamRead the case study](https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/)
+
+Checked December 2026
+
+## Solar Rules in Nagaland
+
+Net and gross metering
+
+The regulations of October 2019 allow both. They replaced the rules of 2016.
+
+The size limit
+
+A rooftop plant may not be larger than your connected or sanctioned load, by the department's own answers to common questions.
+
+The tariff
+
+The increase was asked for the months from October 2026 to March 2027. Check your latest bill to see whether it has come.
+
+Homes
+
+In March 2025 the state promised up to Rs 50,000 for a home system of up to 3 kW, on top of the central subsidy. Ask whether funds are left. The central scheme takes new applications from 4 January 2027. [See PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
+
+Near the border
+
+The eastern districts touch Myanmar. Within 50 km of the border a new solar project needs Home Ministry clearance, and none is allowed within 1 km.
+
+On Site
+
+## What We Plan For in Nagaland
+
+### Dimapur first
+
+The railhead and most workshops are on the plain. We store material there and send it up in the order it is needed.
+
+### Ridge-top towns
+
+In Kohima and Mokokchung the wind comes up the slope and under the roof edge. Edge rows get extra fixings.
+
+### Wind
+
+The wind code gives Kohima 44 m/s.
+
+### Village land
+
+Much land belongs to a clan or a village, not to one owner. We ask who has to sign before we survey.
+
+### The dry months
+
+Rain stops piling and roof work from May to September. The best time to build is from October to April.
+
+### Permits
+
+Workers from other states need an inner line permit. We arrange it for the whole crew.
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Worked Example
+
+## A Workshop in Dimapur
+
+It works one shift, 26 days a month, and buys 10,000 units a month. We took Rs 7.10 a unit, an industrial rate from the department's 2026 petition. It has 700 square metres of sheet roof and an 80 kW sanctioned load.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+80 kWp
+
+Limited by the sanctioned load
+
+**75%** of the year's units
+
+Yearly output: **90,000 units**
+
+Estimated cost: **Rs 24 lakh**
+
+Saving in year one: **Rs 6.4 lakh**
+
+Simple payback: **About 4 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+51 kWp
+
+Limited by the daytime load
+
+**41%** of the year's units
+
+Yearly output: **58,000 units**
+
+Estimated cost: **Rs 15 lakh**
+
+Saving in year one: **Rs 3.5 lakh**
+
+Simple payback: **About 4.5 years**
+
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** Both plants suit a day shift. The net meter adds the Sundays and holidays, and each further increase in the tariff shortens the payback.
+
+How we worked it out
+
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=nagaland)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Industries
+
+## Who Uses Solar in Nagaland
+
+[**MSME Factories**Workshops and small factories in Dimapur.](https://arraysingenieria.com/solar-for-msme-factories/)[**Plywood & Wood Panels**Wood and bamboo units.](https://arraysingenieria.com/solar-for-plywood-wood-panels/)[**Food, Drinks & FMCG**Fruit, spice and food processing.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)[**Hospitals**Hospitals in Dimapur and Kohima.](https://arraysingenieria.com/solar-for-hospitals/)[**Hotels & Resorts**Hotels, busiest in festival season.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Schools & Universities**Schools, colleges and hostels.](https://arraysingenieria.com/solar-for-schools-universities/)
+
+[All Industries](https://arraysingenieria.com/industries/)
+
+FAQ
+
+## Questions We Are Asked
+
+How large a plant may we build in Nagaland?
+
+Up to your sanctioned load, by the power department's own guidance. If the load is small, raising it costs money every month, so do that sum first.
+
+Is the state's help for homes still open?
+
+It was announced in March 2025. Ask the power department before you count on it.
+
+Do you work outside Dimapur?
+
+Yes. In the hills the road, the season and the land papers take longer than the installation, so we start with those.
+
+Read Next
+
+## Guides, States and Services
+
+### Guides
+
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+- [PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/)
+- [Solar plant cost in India](https://arraysingenieria.com/solar-plant-cost-india/)
+
+### Nearby states
+
+- [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [Solar EPC in Manipur](https://arraysingenieria.com/solar-epc-manipur/)
+- [Solar EPC in Arunachal Pradesh](https://arraysingenieria.com/solar-epc-arunachal-pradesh/)
+- [Solar EPC in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### What we do
+
+- [Rooftop Solar](https://arraysingenieria.com/service-rooftop/)
+- [Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)
+- [Pile Foundations](https://arraysingenieria.com/service-piling/)
+- [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
+
+### Sources
+
+- [CBIP: Summary of Nagaland's rooftop net-metering regulations (PDF)](https://www.cbip.org/RegulationsData/Nagaland/Nagaland%20Net%20Metering/Nagaland%20Net%20Metering%20Summary.pdf)
+- [Department of Power, Nagaland: rooftop solar net and gross metering regulations, 2019 (PDF)](https://rts.dopn.gov.in/assets/frontend/layout/website_docs/important_docs/Rooftop%20Solar%20Grid%20Interactive%20System%20NetGross%20metering%20Regulations,%202019.pdf)
+- [Department of Power, Nagaland: questions on rooftop solar](https://rts.dopn.gov.in/Website/FAQ)
+- [Department of Power, Nagaland: operational guidelines for PM Surya Ghar (PDF)](https://www.dopn.gov.in/dopn-portal/static/images/pdf/Operational%20guidelines-PMSG.pdf)
+- [Eastern Mirror: Nagaland among the lowest states in rooftop solar, with 1 MW installed](https://www.easternmirrornagaland.com/nagaland-among-lowest-states-in-rooftop-solar-adoption-with-just-1-mw-installed)
+- [Morung Express: Nagaland's power department proposes another tariff hike](https://morungexpress.com/nagaland-dopn-proposes-another-tariff-hike)
+- [Department of Power, Nagaland: public notice of the tariff petition for 2026-27 (PDF)](https://ipr.nagaland.gov.in/sites/default/files/2026-08/Public%20Notice%20Tariff%20Petition%20for%20FY%202026-27_31072026_v1%20%281%29.pdf)
+- [SolarQuarter, 26 Mar 2025: Nagaland to add its own help to PM Surya Ghar](https://solarquarter.com/2025/03/26/nagaland-to-implement-pm-surya-ghar-muft-bijli-yojana-for-affordable-rooftop-solar-installation/)
+- [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
+- [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
+- [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)
+- [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
+- [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 30 Dec 2026.
+
+
+---
+
+Source: https://arraysingenieria.com/solar-epc-sikkim/
+
+Where We Work
+
+# Solar EPC Company in Sikkim
+
+A small, steep state with a rooftop policy of its own. Roofs matter here, because flat land is rare.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
+Photo: Ramnagar, Uttarakhand
+
+## Solar in Sikkim Today
+
+Sikkim had 7.6 MW of solar on 31 October 2026. Nearly all of the part on the grid, 5.1 MW, is on roofs.
+
+The state wrote a rooftop policy in 2019, with net zero as one of its aims. The power department carries it out together with SREDA, the renewable energy agency.
+
+The best roofs belong to the factories along the lower Teesta, around Rangpo and Singtam. Many of them make medicines, and their air handling runs day and night.
+
+### At a Glance
+
+Solar installed: **7.6 MW**
+
+On roofs: **5.1 MW**
+
+Net metering: **2019 policy; ask for the limit**
+
+Modelled yield: **1,329 units per kWp (Guwahati)**
+
+Wind code: **Gangtok, 47 m/s**
+
+Supplier: **Power Department**
+
+Regulator: **SSERC**
+
+Energy agency: **SREDA**
+
+Our team: **All ex-army**
+
+### Is Your Site Ready?
+
+Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=sikkim)
+
+Our Work
+
+## How We Would Serve You in Sikkim
+
+We have not built in Sikkim yet. The closest is our work at Siliguri for Tata Consumer Products, at the foot of the road to Gangtok. In the Uttarakhand foothills we have built on factory roofs and on the ground.
+
+For a medicine plant we would start with the roof slab, the ducts and a year of bills. The design has to leave the clean rooms below untouched.
+
+### Closest Work So Far
+
+[Industrial · Rooftop I&C: **Balaji Action Buildwell, Sitarganj: Solar I&C, BOS and Civil Works**4000.32 kWp project (as described in the BOS order) · Sitarganj, UttarakhandRead the case study](https://arraysingenieria.com/project-balaji-action-sitarganj-4mwp-solar/)[Industrial · Rooftop: **TCPL Greenery Agro, Vaishali: 319 kWp Rooftop Solar**319 kWp · Bhagwanpur, Vaishali district, BiharRead the case study](https://arraysingenieria.com/project-tcpl-vaishali-319kwp-rooftop-solar/)
+
+Checked December 2026
+
+## Solar Rules in Sikkim
+
+The rooftop policy of 2019
+
+It covers rooftop plants connected to the grid. We could not check its size limit, so ask the power department in writing before you design.
+
+Older regulations
+
+The regulator's own rooftop rules date from 2014. Your agreement should say which set it follows.
+
+Approved cells
+
+Net-metered plants commissioned after 31 December 2026 need cells from the government's List-II. [See the rule on cells](https://arraysingenieria.com/almm-list-ii-solar-cells/).
+
+Homes
+
+SREDA runs PM Surya Ghar in the state. The national portal takes new applications from 4 January 2027. [See PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
+
+Near the border
+
+Sikkim touches Nepal, Bhutan and China, and nearly all of it is within 50 km of one of them. A new solar project there needs Home Ministry clearance, and none is allowed within 1 km. Reports do not say how this applies to rooftops, so ask first.
+
+On Site
+
+## What We Plan For in Sikkim
+
+### The road up the Teesta
+
+The highway from Siliguri closes after heavy rain. Modules and steel go up before the monsoon.
+
+### Wind
+
+The wind code gives Gangtok 47 m/s, the same as Delhi.
+
+### Little flat land
+
+Roofs come first, then a canopy over the car park. Cutting a terrace is the last choice.
+
+### Clean rooms below
+
+Nothing is drilled above them. Ballast or clamps hold the frames, and any opening is tested with water.
+
+### Cloud on the slope
+
+A site a little higher or lower can get a different sky. Each one is modelled by itself.
+
+### Earthquakes
+
+The one of 2011 is well remembered. Frames and roof loads are checked for it.
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Worked Example
+
+## A Medicine Factory Near Rangpo
+
+It runs every day and buys 1.5 lakh units a month. We have assumed Rs 6.50 a unit, so put in the rate on your own bill. After ducts and tanks it has 2,500 square metres of clear flat roof. The sanctioned load is 600 kW.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+250 kWp
+
+Limited by the space available
+
+**16%** of the year's units
+
+Yearly output: **2.8 lakh units**
+
+Estimated cost: **Rs 75 lakh**
+
+Saving in year one: **Rs 18 lakh**
+
+Simple payback: **About 4.5 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+250 kWp
+
+Limited by the space available
+
+**15%** of the year's units
+
+Yearly output: **2.8 lakh units**
+
+Estimated cost: **Rs 75 lakh**
+
+Saving in year one: **Rs 18 lakh**
+
+Simple payback: **About 4.5 years**
+
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** The roof sets the size, and a plant that runs every day can use almost all of it without exporting. That is the simple route in a state where the metering limit is hard to confirm.
+
+How we worked it out
+
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=sikkim)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Industries
+
+## Who Uses Solar in Sikkim
+
+[**Pharma & Chemicals**Medicine factories around Rangpo and Singtam.](https://arraysingenieria.com/solar-for-pharma-chemicals/)[**Hotels & Resorts**Hotels in Gangtok, Pelling and Namchi.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Food, Drinks & FMCG**Food and drinks plants.](https://arraysingenieria.com/solar-for-food-beverage-fmcg/)[**Hospitals**Hospitals and medical colleges.](https://arraysingenieria.com/solar-for-hospitals/)[**Schools & Universities**Schools, universities and hostels.](https://arraysingenieria.com/solar-for-schools-universities/)[**Government, PSU & Defence**Offices and camps.](https://arraysingenieria.com/solar-for-government-psu-defence/)
+
+[All Industries](https://arraysingenieria.com/industries/)
+
+FAQ
+
+## Questions We Are Asked
+
+Can solar go on a pharma roof without drilling?
+
+Yes. On a flat slab the frames stand on ballast, and on sheets they are clamped. We check the slab for the extra weight first.
+
+Is there a size limit for rooftop solar in Sikkim?
+
+The 2019 policy sets the terms, but we could not check the figure. We ask the power department for it in writing before we fix a design.
+
+When should the material travel?
+
+Between October and April. In the rains the highway can close for days.
+
+Read Next
+
+## Guides, States and Services
+
+### Guides
+
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+- [ALMM List-II (cells)](https://arraysingenieria.com/almm-list-ii-solar-cells/)
+- [Solar quality standards](https://arraysingenieria.com/solar-quality-standards-bis-cea/)
+
+### Nearby states
+
+- [Solar EPC in West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)
+- [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [Solar EPC in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### What we do
+
+- [Rooftop Solar](https://arraysingenieria.com/service-rooftop/)
+- [Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)
+- [Pile Foundations](https://arraysingenieria.com/service-piling/)
+- [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
+
+### Sources
+
+- [Government of Sikkim: Grid Connected Rooftop Solar Photovoltaic System Policy, 2019 (PDF)](https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2023/10/202310111912285584.pdf)
+- [Namchi district, Sikkim: SREDA carries out PM Surya Ghar in the state](https://namchi.nic.in/?p=33847)
+- [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
+- [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
+- [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)
+- [MNRE: State-wise installed renewable capacity as on 31 October 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/11/4519bf2a3faca1ef18d71b8a267812a6.pdf)
+- [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 30 Dec 2026.
+
+
+---
+
+Source: https://arraysingenieria.com/solar-epc-tripura/
+
+Where We Work
+
+# Solar EPC Company in Tripura
+
+Second to Assam in the region for solar. We have already worked here, on the roof of a government office in Agartala.
+
+**All Ex-Army Team**ISO 9001 · 14001 · 45001
+
+Photo: a rooftop plant by our team
+
+## Solar in Tripura Today
+
+Tripura had 62.2 MW of solar on 30 November 2026: 30.6 MW on roofs, 8.0 MW on the ground and the rest off the grid.
+
+Homes are moving fast. Rooftops under PM Surya Ghar have passed 15 MW. Agartala's airport has 250 kWp on its roof and approval for 1,750 kWp on the ground.
+
+Larger plants are starting too. In July 2026 the regulator told TSECL and Longtharai Power to sign the agreement for a 10 MW project.
+
+### At a Glance
+
+Solar installed: **62.2 MW**
+
+On roofs: **30.6 MW**
+
+Net metering: **85% of the transformer**
+
+Modelled yield: **1,329 units per kWp (Guwahati)**
+
+Supplier: **TSECL**
+
+Regulator: **TERC**
+
+Energy agency: **TREDA**
+
+Our team: **All ex-army**
+
+### Is Your Site Ready?
+
+Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
+
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=tripura)
+
+Our Work
+
+## What We Have Done in Tripura
+
+- Government office, Agartala: balance-of-system work for a 15.5 kWp rooftop plant, 2022
+- [Next door in Cachar, Assam: 595 kWp at Koomber Tea Estate](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)
+- [Dewan Group, Cachar: 1,940 kWp at Dewan, Burtoll and Labac](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/)
+
+[Tea Estates · Ground-Mount I&C: **Dewan Group of Tea Estates: 1940 kWp Ground-Mount Solar**1940 kWp (735 + 620 + 585 kWp) · Dewan, Burtoll and Labac Tea Estates, P.O. Dewan, Cachar district, Assam 788102Read the case study](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/)[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)
+
+Checked December 2026
+
+## Solar Rules in Tripura
+
+Room on the transformer
+
+Net-metered plants can use up to 85% of a transformer's capacity, which leaves room for newcomers.
+
+What a surplus earns
+
+Since the change of late 2025, credit for homes, irrigation and water works stops at 3.8 units a day for each kW. A plant larger than you need earns little.
+
+The tariff for 2026-27
+
+The order of 4 May 2026 keeps billing by time of day for most users. The state has said it will pay the whole increase for homes, shops, farms and factories.
+
+Rebates
+
+Hospitals, mobile towers, remote homestays and units run by women's self-help groups get 10% off energy charges. For them each solar unit saves a little less, so we count that in.
+
+Green tariff
+
+Buying green power from the grid costs Rs 0.75 a unit extra. Your own roof gives it without that charge.
+
+Near the border
+
+Nearly all of Tripura lies within 50 km of Bangladesh. A new solar project there needs Home Ministry clearance, and none is allowed within 1 km. Reports do not say how this applies to rooftops, so ask first.
+
+On Site
+
+## What We Plan For in Tripura
+
+### The way in
+
+Road and rail both come through Assam's Barak valley. We fix the delivery dates before the design is final.
+
+### Light sheet roofs
+
+Many factory and market roofs are thin sheets on thin purlins. We check them before promising a size.
+
+### Rubber smoke houses
+
+Smoke leaves soot on everything nearby. The modules go upwind.
+
+### Heat and damp
+
+Stainless fasteners, sealed glands and good airflow behind the modules matter more here than washing.
+
+### Billing by the hour
+
+If your rate changes through the day, noon units may not replace the dearest ones. We work with your meter's half-hourly data.
+
+### Older office wiring
+
+Boards and earthing in public buildings are checked before the connection. Repairs belong in the estimate.
+
+Discipline on Every Site
+
+## Our Entire Team Is Ex-Army
+
+Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
+
+[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
+
+- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
+- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
+- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
+- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Worked Example
+
+## A Private Hospital in Agartala
+
+It never closes and buys 40,000 units a month. We have assumed Rs 7 a unit after the 10% rebate, so put in the rate on your own bill. It has 1,600 square metres of clear flat roof and a 250 kW sanctioned load.
+
+### With a Net Meter
+
+Surplus goes to the grid and earns credit
+
+160 kWp
+
+Limited by the space available
+
+**38%** of the year's units
+
+Yearly output: **1.8 lakh units**
+
+Estimated cost: **Rs 48 lakh**
+
+Saving in year one: **Rs 13 lakh**
+
+Simple payback: **About 4 years**
+
+### Behind the Meter
+
+No export: every unit is used on site
+
+70 kWp
+
+Limited by the daytime load
+
+**16%** of the year's units
+
+Yearly output: **79,000 units**
+
+Estimated cost: **Rs 21 lakh**
+
+Saving in year one: **Rs 5.5 lakh**
+
+Simple payback: **About 4 years**
+
+The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
+
+**What this shows.** With a net meter the roof is the limit. Without one the daytime load is, and the plant is less than half the size. Both pay back in about the same time, because a hospital uses power every day.
+
+How we worked it out
+
+The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
+
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=tripura)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+
+Industries
+
+## Who Uses Solar in Tripura
+
+[**Plastics & Rubber**Rubber sheet and latex units.](https://arraysingenieria.com/solar-for-plastics-rubber/)[**Hospitals**Hospitals, with the 10% rebate in the sums.](https://arraysingenieria.com/solar-for-hospitals/)[**Government, PSU & Defence**Offices like the one we worked on in Agartala.](https://arraysingenieria.com/solar-for-government-psu-defence/)[**Tea Estates**The state's own tea gardens.](https://arraysingenieria.com/solar-for-tea-estates/)[**Cold Storage**Fish, fruit and potato stores.](https://arraysingenieria.com/solar-for-cold-storage/)[**Data Centres & Telecom**Mobile towers, which also get the rebate.](https://arraysingenieria.com/solar-for-data-centres-telecom/)
+
+[All Industries](https://arraysingenieria.com/industries/)
+
+FAQ
+
+## Questions We Are Asked
+
+Have you worked in Tripura?
+
+Yes, on a small scale: the balance-of-system work for a 15.5 kWp rooftop plant on a government office in Agartala in 2022. Our larger plants are next door in Cachar.
+
+The state pays the tariff increase. Is solar still worth it?
+
+Compare it with the rate you really pay today. If it works at that rate, it will also work when the support ends.
+
+How much can we export?
+
+Homes, irrigation and water works get credit for up to 3.8 units a day for each kW. Ask TSECL how your own category is settled before you plan a surplus.
+
+Read Next
+
+## Guides, States and Services
+
+### Guides
+
+- [Net metering in India](https://arraysingenieria.com/net-metering-india/)
+- [PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/)
+- [Battery storage with solar](https://arraysingenieria.com/battery-storage-with-solar/)
+
+### Nearby states
+
+- [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [Solar EPC in Mizoram](https://arraysingenieria.com/solar-epc-mizoram/)
+- [Solar EPC in Meghalaya](https://arraysingenieria.com/solar-epc-meghalaya/)
+- [Solar EPC in the North-East](https://arraysingenieria.com/solar-epc-north-east-india/)
+- [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
+
+### What we do
+
+- [Rooftop Solar](https://arraysingenieria.com/service-rooftop/)
+- [Ground-Mount Solar](https://arraysingenieria.com/service-ground-mount/)
+- [Pile Foundations](https://arraysingenieria.com/service-piling/)
+- [Installation & Commissioning](https://arraysingenieria.com/solar-installation-commissioning/)
+
+### Sources
+
+- [Mercom India: Tripura allows net metering up to 85% of transformer capacity](https://mercomindia.com/tripura-net-metering-85-transformer-capacity)
+- [SolarQuarter, 11 Nov 2025: Tripura amends its rooftop net and gross metering regulations](https://solarquarter.com/2025/11/11/tripura-electricity-regulatory-commission-issues-first-amendment-to-solar-rooftop-net-gross-metering-regulations-2024/)
+- [JMK Research: Tripura caps net-energy credits at 3.8 units per kW a day (PDF)](https://jmkresearch.com/wp-content/uploads/2025/12/Tripura-Regulator-revises-rooftop-solar-rules-caps-net-energy-credits-at-3.8-units-per-kW-per-day.pdf)
+- [SolarQuarter, 19 May 2026: TERC approves the tariff for 2026-27, with time-of-day billing and rebates](https://solarquarter.com/2026/05/19/tripura-electricity-regulatory-commission-approves-revised-power-tariff-for-fy-2026-27-with-tod-billing-and-consumer-rebates/)
+- [Asianet Newsable: Tripura to bear the whole of the tariff increase for 2026-27](https://newsable.asianetnews.com/india/tripura-to-bear-100-burden-of-revised-electricity-tariff-for-2026-27-articleshow-p8oni42)
+- [Energetica India: Tripura passes 15 MW of rooftop solar under PM Surya Ghar](https://www.energetica-india.net/news/tripura-surpasses-15-mw-rooftop-solar-capacity-under-pm-surya-ghar-scheme)
+- [SolarQuarter, 8 Jul 2026: TERC approves solar at Agartala's MBB Airport](https://solarquarter.com/2026/07/08/terc-approves-rooftop-solar-project-at-agartalas-mbb-airport-under-pm-surya-ghar-scheme/)
+- [SolarQuarter, 8 Jul 2026: TERC tells Longtharai Power and TSECL to sign for a 10 MW solar project](https://solarquarter.com/2026/07/08/terc-directs-longtharai-power-and-tsecl-to-sign-ppa-for-10-mw-solar-project-in-tripura/)
+- [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
+- [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
+- [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
+- [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
+
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 30 Dec 2026.
 
 
 ---

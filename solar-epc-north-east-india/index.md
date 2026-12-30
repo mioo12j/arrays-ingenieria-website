@@ -18,17 +18,17 @@ Photo: Kakajan Tea Estate, Assam
 
 ## Solar in the North-East Today
 
-These states have very little solar so far. At the last count Tripura had 62.2 MW, Mizoram 36.4 MW, Manipur 18.4 MW, Nagaland 5.1 MW and Meghalaya 4.3 MW.
+These states have very little solar so far. At the last count Tripura had 62.2 MW, Mizoram 36.4 MW, Manipur 18.4 MW, Arunachal Pradesh 17.1 MW, Sikkim 7.6 MW, Nagaland 5.1 MW and Meghalaya 4.3 MW.
 
 Power travels a long way to reach the hills, and when a line fails a site falls back on diesel. For many owners that, more than the tariff, is the reason to look at solar.
 
-Each state writes its own rules, and they differ sharply. Assam has [a page of its own](https://arraysingenieria.com/solar-epc-assam/).
+Each state writes its own rules, and they differ sharply. So each has a page of its own, and this one shows them side by side. [Assam](https://arraysingenieria.com/solar-epc-assam/) is our home ground.
 
 ### At a Glance
 
 Solar installed: **Tripura leads with 62.2 MW**
 
-Net metering: **Meghalaya 500 kW, others vary**
+Net metering: **Differs by state, see below**
 
 Modelled yield: **1,329 units per kWp (Guwahati)**
 
@@ -61,19 +61,31 @@ Checked December 2026
 
 Meghalaya
 
-New rules were notified on 30 April 2026. Net metering stops at 500 kW, and systems above 10 kW need storage. Larger projects approved earlier are exempt. New open-access rules followed in December.
+Net metering stops at 500 kW since April 2026, and systems above 10 kW need storage. [Solar in Meghalaya](https://arraysingenieria.com/solar-epc-meghalaya/).
 
 Tripura
 
-Net-metered plants can use up to 85% of a transformer's capacity. The 2024 rooftop rules were amended in late 2025. Agartala's airport has 250 kWp on its roof and approval for 1,750 kWp on the ground.
+Net-metered plants can use up to 85% of a transformer's capacity. Credit for exports is limited. [Solar in Tripura](https://arraysingenieria.com/solar-epc-tripura/).
+
+Nagaland
+
+Rules since 2019. A rooftop plant may be as large as the sanctioned load. [Solar in Nagaland](https://arraysingenieria.com/solar-epc-nagaland/).
 
 Manipur
 
-The state now has its own regulator. Draft rules for distributed solar came out in July 2026 and were not final when we checked.
+Draft rules came out in July 2026 and were not final when we checked. [Solar in Manipur](https://arraysingenieria.com/solar-epc-manipur/).
 
-Nagaland and Arunachal Pradesh
+Mizoram
 
-Nagaland has had rooftop net-metering rules since 2019. Arunachal Pradesh kept its power tariffs unchanged for 2026-27.
+Power tariffs are frozen for five years, and new solar parks are being built. [Solar in Mizoram](https://arraysingenieria.com/solar-epc-mizoram/).
+
+Arunachal Pradesh
+
+Tariffs are unchanged for 2026-27. Many places still burn diesel. [Solar in Arunachal Pradesh](https://arraysingenieria.com/solar-epc-arunachal-pradesh/).
+
+Sikkim
+
+A rooftop policy since 2019, and medicine factories with steady loads. [Solar in Sikkim](https://arraysingenieria.com/solar-epc-sikkim/).
 
 Near the border
 
@@ -188,13 +200,13 @@ Have you worked in the region outside Assam?
 
 Yes, on a small scale: the balance-of-system work on a government office roof in Agartala. For larger jobs our Assam teams would travel.
 
-Do we need a battery in Meghalaya?
+Which of these states has the clearest rooftop rules?
 
-For a net-metered system above 10 kW, yes, according to reports on the 2026 rules. A plant that never sends power out may be treated differently, so ask MePDCL.
+Meghalaya, Tripura and Nagaland: each has published a limit. Manipur's rules are in draft. In Arunachal Pradesh, Mizoram and Sikkim we ask for the limit in writing before we fix a design.
 
-Which months give the least power?
+How much sun does the region get?
 
-June to September, when the monsoon sits over the hills. We use Guwahati's yearly figure as a start and check each hill site on its own.
+Less than the plains, because the monsoon sits over the hills from June to September. We use Guwahati's yearly figure as a start and check each hill site on its own.
 
 Read Next
 
@@ -208,6 +220,13 @@ Read Next
 
 ### Nearby states
 
+- [Solar EPC in Arunachal Pradesh](https://arraysingenieria.com/solar-epc-arunachal-pradesh/)
+- [Solar EPC in Manipur](https://arraysingenieria.com/solar-epc-manipur/)
+- [Solar EPC in Meghalaya](https://arraysingenieria.com/solar-epc-meghalaya/)
+- [Solar EPC in Mizoram](https://arraysingenieria.com/solar-epc-mizoram/)
+- [Solar EPC in Nagaland](https://arraysingenieria.com/solar-epc-nagaland/)
+- [Solar EPC in Sikkim](https://arraysingenieria.com/solar-epc-sikkim/)
+- [Solar EPC in Tripura](https://arraysingenieria.com/solar-epc-tripura/)
 - [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
 - [Solar EPC in West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
@@ -224,16 +243,18 @@ Read Next
 - [SolarQuarter, 5 May 2026: MSERC notifies distributed renewable energy regulations for Meghalaya](https://solarquarter.com/2026/05/05/mserc-notifies-dres-regulations-2026-to-boost-grid-connected-renewable-energy-adoption-in-meghalaya/)
 - [Mercom India: Meghalaya mandates storage for net-metered projects of 10 kW](https://mercomindia.com/meghalaya-mandates-energy-storage-for-net-metering-projects-of-10-kw)
 - [Mercom India: Meghalaya exempts previously approved rooftop projects from the 500 kW cap](https://mercomindia.com/meghalaya-exempts-previously-approved-rooftop-solar-projects-from-500-kw-cap)
-- [SolarQuarter, 17 Dec 2026: MSERC notifies new open-access regulations](https://solarquarter.com/2026/12/17/mserc-notifies-new-open-access-regulations-2026-replacing-2012-framework-in-meghalaya/)
 - [Mercom India: Tripura allows net metering up to 85% of transformer capacity](https://mercomindia.com/tripura-net-metering-85-transformer-capacity)
 - [SolarQuarter, 11 Nov 2025: Tripura amends its rooftop net and gross metering regulations](https://solarquarter.com/2025/11/11/tripura-electricity-regulatory-commission-issues-first-amendment-to-solar-rooftop-net-gross-metering-regulations-2024/)
-- [SolarQuarter, 8 Jul 2026: TERC approves solar at Agartala's MBB Airport](https://solarquarter.com/2026/07/08/terc-approves-rooftop-solar-project-at-agartalas-mbb-airport-under-pm-surya-ghar-scheme/)
-- [Manipur Electricity Regulatory Commission: draft distributed renewable energy regulations, 14 July 2026 (PDF)](https://mnerc.mn.gov.in/wp-content/uploads/2026/07/Draft_Grid_Interactive_-DRE_Regulations-2026-_MnERC14.07.26.v1.pdf)
 - [CBIP: Summary of Nagaland's rooftop net-metering regulations (PDF)](https://www.cbip.org/RegulationsData/Nagaland/Nagaland%20Net%20Metering/Nagaland%20Net%20Metering%20Summary.pdf)
+- [Department of Power, Nagaland: questions on rooftop solar](https://rts.dopn.gov.in/Website/FAQ)
+- [Manipur Electricity Regulatory Commission: draft distributed renewable energy regulations, 14 July 2026 (PDF)](https://mnerc.mn.gov.in/wp-content/uploads/2026/07/Draft_Grid_Interactive_-DRE_Regulations-2026-_MnERC14.07.26.v1.pdf)
+- [Lokmat Times: Mizoram freezes power tariffs for five years](https://www.lokmattimes.com/national/mizoram-freezes-power-tariffs-for-five-years-ramps-up-renewable-energy-push-cm-lalduhoma/amp)
+- [ThePrint: Mizoram eyes higher solar and hydropower generation](https://theprint.in/india/mizoram-eyes-higher-solar-hydropower-generation-officials/3029010/)
 - [Mercom India: Arunachal Pradesh keeps its power tariffs for 2026-27](https://www.mercomindia.com/arunachal-pradesh-to-continue-existing-power-tariff-structure-for-fy-2027)
+- [Government of Sikkim: Grid Connected Rooftop Solar Photovoltaic System Policy, 2019 (PDF)](https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2023/10/202310111912285584.pdf)
 - [Ministry of Home Affairs: guidelines for renewable projects near borders, August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/GuidlineBorder_06082026.pdf)
 - [Ministry of Home Affairs: border guidelines for renewable projects, as uploaded in August 2026 (PDF)](https://www.mha.gov.in/sites/default/files/2026-08/IS1Borderguidelines_20082026.pdf)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
 
-For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 23 Dec 2026.
+For planning only. Rules, tariffs and prices change: confirm them with your DISCOM, the notifying authority and your tax adviser before you commit. Checked 30 Dec 2026.

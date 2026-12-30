@@ -14,6 +14,19 @@ Machine shops, fabrication yards and appliance makers mostly work in daylight. T
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at an Engineering Factory
+
+A day shift under a sheet roof is an easy match for solar. Sundays and power factor need some thought.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Sheet roof**Mesh goes under every skylight and walkways around it before other work begins.
+- **Machines on the day shift**CNC lines, winding and welding use the output as it is made.
+- **Crane bay**The crane and the modules load the same columns. We check both together.
+- **Inverter and capacitors**We set them together, so the power factor on your bill holds.
+
 ## Why Solar Suits an Engineering Unit
 
 A single-shift machine shop uses most of its power between 9 am and 6 pm, which is when the panels work. In our example a net-metered plant covers 73% of the year's units. A mill that runs all night would struggle to pass 20%.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at an Engineering Factory
 
 ### Power factor
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does an Engineering Factory Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for engineering and cable factories
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A fabrication shop | 10,000 | 70 kWp | 51 kWp | 420 sq m of sheet roof | Rs 7.5 lakh |
+| A machine shop | 50,000 | 350 kWp | 260 kWp | 2,100 sq m of sheet roof | Rs 37 lakh |
+| A cable or electronics factory | 3 lakh | 500 kWp | 1,500 kWp | 9,200 sq m of sheet roof | Rs 1.4 crore |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Engineering and Cable Factories
 
 Sanctioned load
 
@@ -171,7 +200,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Engineering and Cable Factories
 
 Why did our power factor drop after solar?
 

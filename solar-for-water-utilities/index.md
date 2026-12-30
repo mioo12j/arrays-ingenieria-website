@@ -14,6 +14,19 @@ Pumps can wait for the sun, and a full reservoir works through the evening. A wa
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Water Works
+
+Pumps can follow the sun, because a full tank works all evening. Few public loads suit solar better.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows on open land**We trace the buried mains before piling. Frames stand above the highest known flood.
+- **Pump house**Pumps are most of the load. Soft starters ease the heavy current when they start.
+- **Floating solar**It saves land. Moorings allow for changing water levels.
+- **Overhead tank**Fill it by day with solar power, and gravity does the evening supply.
+
 ## Why Solar Suits a Water Utility
 
 Almost the whole load is pumps, and most of them do not mind when they run. Fill the tanks between 9 am and 4 pm and gravity serves the town in the evening. It is storage you have already paid for.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Water Works
 
 ### Chlorine and sewer gas
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Water Works Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for water and sewage works
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A village water scheme | 15,000 | 45 kWp | 42 kWp | 810 sq m of land | Rs 4.2 lakh |
+| A municipal pumping station | 2 lakh | 500 kWp | 570 kWp | 2.5 acres of land | Rs 53 lakh |
+| A city water or sewage works | 8 lakh | 500 kWp | 2,300 kWp | 10 acres of land | Rs 2.1 crore |
+
+Planning figures at Rs 7.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Water and Sewage Works
 
 Public ownership
 
@@ -169,7 +198,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Water and Sewage Works
 
 Can solar run the pumps at night?
 

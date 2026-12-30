@@ -83,6 +83,8 @@ Net-metering limits for commercial and industrial plants, state by state, Decemb
 | Madhya Pradesh | 500 kW, by installers' guides | Rules amended in June 2026. Confirm the limit. Source 1, Source 2 |
 | Chhattisgarh | 500 kW, as reported | Within the sanctioned load. Storage and banking rules changed in December 2026. Source 1, Source 2 |
 | Meghalaya | 500 kW | Storage needed above 10 kW. Source 1, Source 2 |
+| Nagaland | Within the sanctioned load | By the power department's own answers on the 2019 rules. Source |
+| Tripura | 85% of the transformer | Shared by all plants on it. Credit for homes, irrigation and water works stops at 3.8 units a day for each kW. Source 1, Source 2 |
 | Goa | Under 500 kWp | By the joint commission's change of 2025. Larger plants get net billing. Source |
 | Puducherry | 500 kWp | By the electricity department's guidelines of January 2024. Source |
 | Chandigarh | Under 500 kWp | The joint commission's rules cover Goa and the union territories. Source |

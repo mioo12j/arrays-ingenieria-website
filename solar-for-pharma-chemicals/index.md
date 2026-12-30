@@ -14,6 +14,19 @@ Clean rooms must hold temperature, humidity and pressure day and night, even whe
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Pharma Plant
+
+The roof is flat and crowded, and a clean room sits below it. So nothing leaks and nothing is drilled.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Flat roof, no drilling**Ballast or clamps hold the frames. The rooms below stay dry.
+- **Air-handling units**They run day and night, so solar always has work to do. We leave room to service them.
+- **Process and solvent tanks**This area is zoned for hazard. Our cables and inverters stay outside it.
+- **A planned connection**A supply dip can spoil a batch. We connect in a window agreed with your engineers.
+
 ## Why Solar Suits a Process Plant
 
 In a formulation plant, air handling and chillers are among the largest users of power, and they cannot be switched off between batches. A solar unit is almost never wasted.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Pharma Plant
 
 ### No leaks over clean rooms
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Pharma Plant Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for pharma and chemical plants
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small formulation unit | 75,000 | 220 kWp | 130 kWp | 2,200 sq m of flat roof | Rs 21 lakh |
+| A formulation plant | 3 lakh | 900 kWp | 530 kWp | 9,000 sq m of flat roof | Rs 85 lakh |
+| A bulk-drug or chemical plant | 10 lakh | 1,000 kWp | 1,800 kWp | 18,000 sq m of flat roof | Rs 1.6 crore |
+
+Planning figures at Rs 7.50 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Pharma and Chemical Plants
 
 Behind the meter
 
@@ -171,7 +200,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Pharma and Chemical Plants
 
 Can solar be installed without drilling the roof?
 

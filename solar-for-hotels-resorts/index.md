@@ -14,6 +14,19 @@ Hotels use power day and night, so the roof's output is always used. Space and l
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Hotel
+
+Guests should enjoy the shade and never notice the plant. That is what the layout is for.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Main roof**Tanks, chillers and refuge areas come first. The rows take what is left.
+- **Pergola by the pool**The modules give shade and still look right from the guest's side.
+- **Pool, laundry and hot water**Pumps and washing can run in the sunny hours. A heat pump can fill the hot tank for the evening.
+- **Inverter out of earshot**It hums, so it goes in a plant room or behind a service wall.
+
 ## Why Solar Suits a Hotel
 
 Cooling, kitchens, laundry and pumps keep a hotel's load high all day. Even without a net meter, little is wasted.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Hotel
 
 ### Looks
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Hotel Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for hotels and resorts
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small hotel | 15,000 | 58 kWp | 26 kWp | 580 sq m of flat roof | Rs 6.9 lakh |
+| A city hotel | 90,000 | 350 kWp | 160 kWp | 3,500 sq m of flat roof | Rs 42 lakh |
+| A large resort | 2.5 lakh | 500 kWp | 440 kWp | 5,000 sq m of flat roof | Rs 60 lakh |
+
+Planning figures at Rs 9.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Hotels and Resorts
 
 Tariff category
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Hotels and Resorts
 
 Will guests see or hear the plant?
 

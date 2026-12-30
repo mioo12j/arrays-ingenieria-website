@@ -14,6 +14,19 @@ Kitchens, pumps, guest rooms and lights from before dawn until late. A trust can
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Temple
+
+Nobody comes to look at solar panels. They go where the visitor does not see them.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Dining-hall roof**It is flat, it has space and it lies off the visitors' path.
+- **The shrine is left alone**Nothing goes on it, so the skyline stays as it was.
+- **Kitchen and dining hall**They work long hours every day. The rows stay upwind of the smoke.
+- **Inverter behind the hall**It is locked, and simple enough for your own volunteers to check.
+
 ## Why Solar Suits a Trust
 
 Community kitchens, water pumps, halls and guest houses run every day of the year, so little solar output is wasted.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Temple
 
 ### Keep the skyline
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Temple Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for temples and trusts
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A village trust | 2,000 | 16 kWp | 5 kWp | 160 sq m of flat roof | Rs 1.7 lakh |
+| A temple with a kitchen and guest house | 10,000 | 80 kWp | 28 kWp | 800 sq m of flat roof | Rs 8.5 lakh |
+| A large pilgrim centre | 60,000 | 480 kWp | 170 kWp | 4,800 sq m of flat roof | Rs 51 lakh |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Temples and Trusts
 
 Depreciation
 
@@ -171,7 +200,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Temples and Trusts
 
 Will panels spoil the look of the temple?
 

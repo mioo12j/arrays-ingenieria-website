@@ -14,6 +14,19 @@ The compressors work hardest on the hottest days, and so do the panels. Few buil
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Cold Store
+
+The load never stops, but the roof is the weak part. Here is how the panels get up there without touching it.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **A frame above the roof**Insulated panels cannot carry an array or people. A separate steel frame stands over them.
+- **Condensers need air**They throw out moisture and scale, so the rows leave space downwind.
+- **Insulated walls**We avoid holes in them. By day the chambers can run a little colder, within the crop's safe range.
+- **The generator stays**Solar runs beside it in a daytime cut and saves diesel.
+
 ## Why Solar Suits a Cold Store
 
 Energy is one of the largest running costs in the business; older work by TERI puts it at 28% to 30%. The load is refrigeration, and it follows the weather.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Cold Store
 
 ### Insulated roofs
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Cold Store Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for cold stores
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A small multi-chamber store | 25,000 | 100 kWp | 44 kWp | 620 sq m of sheet roof | Rs 10 lakh |
+| A potato cold store | 60,000 | 250 kWp | 110 kWp | 1,500 sq m of sheet roof | Rs 25 lakh |
+| A large distribution store | 2 lakh | 500 kWp | 350 kWp | 3,000 sq m of sheet roof | Rs 50 lakh |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Cold Stores
 
 Central assistance
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Cold Stores
 
 Will solar keep the store cold in a power cut?
 

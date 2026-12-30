@@ -14,6 +14,19 @@ A 50 to 150 kWp roof plant is within reach of a small factory. The hard parts ar
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Small Factory
+
+One shed, one shift and one meter. A small plant is quick to build, if a few things are checked first.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Your own shed roof**Sheets with only a few years left are changed first. In a rented shed we need the owner's consent.
+- **Machines on one shift**Lathes, drills and welding sets use the units as they are made.
+- **The shed next door**A taller neighbour can shade you by mid-afternoon. We check the worst time of the year.
+- **Small inverter, balanced load**Single-phase machines are spread across the phases first.
+
 ## Why Solar Suits a Small Factory
 
 Small units on low-tension supply often pay more per unit than large ones. So each solar unit saves more, even though a small plant costs a little more per kilowatt.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Small Factory
 
 ### Who owns the roof?
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Small Factory Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for MSME factories
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A very small unit | 5,000 | 31 kWp | 25 kWp | 190 sq m of sheet roof | Rs 3.3 lakh |
+| A one-shift workshop | 12,000 | 75 kWp | 61 kWp | 450 sq m of sheet roof | Rs 8 lakh |
+| A busy MSME factory | 40,000 | 250 kWp | 200 kWp | 1,500 sq m of sheet roof | Rs 27 lakh |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for MSME Factories
 
 Papers a bank asks for
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From MSME Factories
 
 Is there a subsidy for MSME solar in 2026?
 

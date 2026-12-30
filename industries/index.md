@@ -2,7 +2,7 @@
 title: Solar for Every Industry in India | Arrays Ingenieria
 description: Solar for 30 industries in India, from steel, textile and food plants to hospitals, schools and mines: plant size, site checks, costs and current rules.
 url: https://arraysingenieria.com/industries/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

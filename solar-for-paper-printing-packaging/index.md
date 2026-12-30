@@ -14,6 +14,19 @@ Paper mills make much of their own steam and power. Packaging and printing units
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Paper or Packaging Plant
+
+Converting halls have the best roofs. If the mill makes its own steam power, the turbine comes first.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Converting-hall roof**Box and printing lines often sit under the best roof on the site.
+- **Reels and converting lines**They work on shifts, and solar carries much of the daytime part.
+- **Boiler and turbine**A controller holds solar back so that the turbine keeps its minimum load.
+- **Closed cable trays**Paper dust is light and it burns. Trays stay shut and easy to clean.
+
 ## Why Solar Suits Paper and Packaging
 
 A paper mill's turbine runs on process steam, so its power and its heat are tied together. Solar can replace only the units you buy, or turbine output above the turbine's minimum. That is what sets the size.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Paper or Packaging Plant
 
 ### Turbine minimum load
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Paper or Packaging Plant Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for paper and packaging plants
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A printing press | 20,000 | 90 kWp | 66 kWp | 540 sq m of sheet roof | Rs 9 lakh |
+| A corrugated-box plant | 1 lakh | 450 kWp | 330 kWp | 2,700 sq m of sheet roof | Rs 45 lakh |
+| A paper mill | 15 lakh | 500 kWp | 5,000 kWp | 30,000 sq m of sheet roof | Rs 4.3 crore |
+
+Planning figures at Rs 8.00 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Paper and Packaging Plants
 
 Carbon market
 
@@ -171,7 +200,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Paper and Packaging Plants
 
 We have a cogeneration turbine. Is solar still worth it?
 

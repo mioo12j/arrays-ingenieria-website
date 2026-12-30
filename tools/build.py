@@ -141,6 +141,7 @@ import explore as EX  # noqa: E402  which industry and state pages the other pag
 import services as SV  # noqa: E402  the services page: what we do, for whom, and who does what
 import questionnaire as QZ  # noqa: E402  the solar questionnaire: papers, planning tables and the figures its script uses
 import profile as PROFILE  # noqa: E402  founder & CEO profile page
+import industry_extra as IX
 import scenes as SCN  # noqa: E402  the animated drawings: one per industry, and the strip above the footer
 
 PAGES.update({
@@ -179,7 +180,7 @@ PAGES.update({
         desc="ISO 9001, ISO 14001 and ISO 45001 certified: how Arrays Ingenieria's all ex-army team builds solar plants safely, to quality and with care for the site."),
     "where-we-work.html": dict(path="/where-we-work.html", crumb="Where We Work",
         title="Solar EPC in Every Indian State | Arrays Ingenieria",
-        desc="Solar EPC across India: our projects by state, a page of rules, sunshine and costs for each main state, and the DISCOM and regulator for all 36."),
+        desc="Solar EPC across India: our projects, a page of rules, sunshine and costs for every state, and the power company and regulator of all 36."),
     "free-solar-quote.html": dict(path="/free-solar-quote.html", crumb="Free Solar Quote",
         title="Get a Free Solar Quote | Arrays Ingenieria Solar EPC",
         desc="Free, no-obligation solar quote from Arrays Ingenieria: CAPEX solar EPC, installation & commissioning and civil works. Tell us your bill and we call you."),
@@ -770,10 +771,8 @@ def _footer_links(title, links, more):
     return f'<div><h2 class="footer__h">{title}</h2><ul>{items}</ul></div>'
 
 
-# The industries are in the menu of every page, so the footer names only the states
-FOOTER_MORE = _footer_links("Solar by State", [(n, state_page(n)) for n in (
-    "Assam", "West Bengal", "Bihar", "Uttar Pradesh", "Delhi NCR", "Rajasthan", "Gujarat", "Maharashtra", "Karnataka", "Tamil Nadu", "Telangana")],
-    ("All states", "where-we-work.html"))
+# The industries are in the menu of every page, so the footer names only the states: all of them, in alphabetical order
+FOOTER_MORE = _footer_links("Solar by State", [(n, state_page(n)) for n in sorted(e["name"] for e in ST.STATES)], ("Every state, side by side", "where-we-work.html#states"))
 
 
 FOOTER = f"""<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
@@ -1443,6 +1442,7 @@ BLOCKS = {
     "press-official": render_official,
     "industries": lambda: render_industry_grid(),
     "tea-detail": lambda: render_tea_detail(),
+    "tea-scene": lambda: scene_section(IND.TEA, industry_jump(IND.TEA)),
     "states": lambda: render_state_grid(),
     "state-table": lambda: render_state_table(),
     "panchamrit": render_panchamrit,
@@ -3010,10 +3010,101 @@ def industry_key(e):
     return e["file"][len("solar-for-"):-len(".html")]
 
 
-def industry_site(e):
-    return f"""<section class="section section--soft">
+def scene_file(e):
+    return f"assets/scenes/{SCN.SCENES[industry_key(e)][0]}.svg"
+
+
+def scene_section(e, jump):
+    """The animated drawing of this industry with four numbered points. jump: (anchor, label) links to the parts of the page.
+    The page loads the still version (#still); main.js swaps in the moving one."""
+    x, (_, alt, _, pins) = IX.EXTRA[industry_key(e)], SCN.SCENES[industry_key(e)]
+    assert len(pins) == len(x["points"]) == 4, industry_key(e)
+    dots = "".join(f'<span class="scene__pin" style="left:{px / SCN.W:.2%};top:{py / SCN.H:.2%}" aria-hidden="true">{i}</span>'
+                   for i, (px, py) in enumerate(pins, 1))
+    points = "".join(f"<li><b>{h}</b><span>{p}</span></li>" for h, p in x["points"])
+    nav = "".join(f'<a href="#{k}">{n}</a>' for k, n in jump)
+    return f"""<section class="section section--soft scene-sec" id="layout">
   <div class="container">
-    <div class="section-head center reveal"><span class="eyebrow">On Site</span><h2>{two_tone(e.get("site_heading", "What we check before we design"))}</h2></div>
+    <nav class="sc-nav" aria-label="On this page">{nav}</nav>
+    <div class="section-head center reveal"><span class="eyebrow">The Layout</span><h2>{named("Where solar goes " + at_words(e)[0], at_words(e)[1])}</h2><p>{x["intro"]}</p></div>
+    <div class="scene reveal">
+      <figure class="scene__art">
+        <div class="scene__pic"><img class="scene__img" src="{scene_file(e)}#still" alt="Drawing: {esc(alt[:1].lower() + alt[1:])}" width="{SCN.W}" height="{SCN.H}" />{dots}</div>
+        <figcaption>A drawing to explain the layout, not a photo of one of our plants.</figcaption>
+      </figure>
+      <ol class="scene__pts">{points}</ol>
+    </div>
+  </div>
+</section>"""
+
+
+def named(start, thing, end=""):
+    """A heading that names the industry, with that name in the brand gradient: named("Where solar goes at a", "hospital")."""
+    tail = tcase(thing)[:1].upper() + tcase(thing)[1:] + end
+    return f'{tcase(start)} <span class="text-grad{" nobr" if len(tail) < 17 else ""}">{tail}</span>'
+
+
+def at_words(e):
+    """"on a tea estate" -> ("on a", "tea estate"); "at an office or mall" -> ("at an", "office or mall")."""
+    prep, article, thing = IX.EXTRA[industry_key(e)]["at"].split(" ", 2)
+    return f"{prep} {article}", thing
+
+
+def units_text(v):
+    return f"{v / 1e5:g} lakh" if v >= 1e5 else f"{v:,}"
+
+
+def two_figures(v):
+    """357 -> 360, 1,226 -> 1,200, 12 -> 12: sizes in the table are for planning."""
+    step = 10 ** max(0, len(str(int(v))) - 2)
+    return int(round(v / step) * step)
+
+
+def space_text(kwp, surface):
+    m2 = kwp * SD.M2_PER_KWP[surface]
+    if surface == "ground":
+        acres = m2 / 4047
+        if acres < 0.5:
+            return f"{two_figures(m2):,} sq m of land"
+        return f"{acres:.0f} acres of land" if acres >= 10 else f"{acres:.1f} acres of land"
+    return f"{two_figures(m2):,} sq m of " + ("flat roof" if surface == "rcc" else "sheet roof")
+
+
+def size_section(e):
+    """Plant sizes for a small, a middling and a large site of this kind: the worked example's tariff, shifts and sanctioned load, scaled."""
+    x = IX.EXTRA[industry_key(e)]
+    if "sizes" not in x:
+        return ""
+    base = e["example"]["fit"]
+    surface = x.get("surface") or base.get("surface", "sheet")
+    rows = []
+    for name, units in x["sizes"]:
+        r = SD.fit(units, base["tariff"], base["pattern"], base["days"], None, surface, base["load_kw"] * units / base["units_month"], base["cap_kw"])
+        big = max(("nm", "btm"), key=lambda k: r[k]["size"])
+        rows.append([name, units_text(units), f'{two_figures(r["nm"]["size"]):,} kWp', f'{two_figures(r["btm"]["size"]):,} kWp',
+                     space_text(r[big]["size"], surface), rs(r[big]["saving"])])
+    article, thing = at_words(e)[0].split(" ")[1], at_words(e)[1]
+    return f"""
+<section class="section section--soft" id="size">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Plant Size</span><h2>{named(f"How big a plant does {article}", thing, " Need?")}</h2><p>Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.</p></div>
+    <div class="size-table reveal">{art_block(("table", f"Solar plant size for {x['many']}", ["Your site", "Units bought a month", "With a net meter", "Without export", "Space for the larger one", "Its saving a year"], rows))}
+    <p class="table-note">Planning figures at Rs {base["tariff"]:.2f} a unit, with the shifts and working days of the example below. Net metering is limited to {base["cap_kw"]:,} kW here; your state may allow more or less. {x["note"] + " " if x.get("note") else ""}Your bills and a site visit give the real size.</p></div>
+  </div>
+</section>"""
+
+
+def industry_jump(e, work="#work"):
+    """The links at the top of the page. Google can show such anchors as "jump to" links."""
+    out = [("layout", "Layout")] + ([("size", "Plant Size")] if "sizes" in IX.EXTRA[industry_key(e)] else []) + ([("example", "Worked Example")] if e.get("example") else [])
+    return out + [("checks", "Site Checks"), ("rules", "Rules"), ("work", "Our Work"), ("faq", "Questions")]
+
+
+def industry_site(e):
+    heading = two_tone(e["site_heading"]) if e.get("site_heading") else named("What we check " + at_words(e)[0], at_words(e)[1])
+    return f"""<section class="section" id="checks">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">On Site</span><h2>{heading}</h2></div>
     <div class="pd-grid">{"".join(f'<div class="pd-card reveal" data-d="{i % 3}"><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(e["site"]))}</div>
   </div>
 </section>"""
@@ -3039,7 +3130,7 @@ def industry_example(e):
 def industry_rules(e, attrs=""):
     return f"""<section class="section section--soft"{attrs}>
   <div class="container narrow">
-    <div class="section-head center reveal"><span class="eyebrow">Rules, December 2026</span><h2>Rules That <span class="text-grad">Affect You</span></h2></div>
+    <div class="section-head center reveal"><span class="eyebrow">Rules, December 2026</span><h2>{named("Solar rules for", IX.EXTRA[industry_key(e)]["many"])}</h2></div>
     {rule_list(e["rules"])}
   </div>
 </section>"""
@@ -3048,7 +3139,7 @@ def industry_rules(e, attrs=""):
 def industry_faq(e, soft, attrs=""):
     return f"""<section class="section{" section--soft" if soft else ""}"{attrs}>
   <div class="container">
-    <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>Questions We <span class="text-grad">Are Asked</span></h2></div>
+    <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>{named("Questions from", IX.EXTRA[industry_key(e)]["many"])}</h2></div>
     {faq_list(e["faq"])}
   </div>
 </section>"""
@@ -3070,7 +3161,7 @@ def render_tea_detail():
     """The practical half of the hand-written tea-estate page, from IND.TEA."""
     e = IND.TEA
     ld = json.dumps(faq_ld(e["faq"]), ensure_ascii=False, indent=2)
-    return "\n\n".join([industry_site(e), render_team(), industry_example(e).strip(), industry_rules(e, ' id="rules"'), industry_faq(e, False, ' id="faq"'),
+    return "\n\n".join([industry_site(e), render_team(), size_section(e).strip(), industry_example(e).strip(), industry_rules(e, ' id="rules"'), industry_faq(e, False, ' id="faq"'),
                         industry_more(e, True, STATES_CHECKED), f'<script type="application/ld+json">\n{ld}\n</script>'])
 
 
@@ -3104,6 +3195,8 @@ def render_industry_page(e):
   </div>
 </section>"""
     body = page_hero(img, alt, f"Industries · {group}", e["h1"], e["lead"], [("Industries", "industries.html"), (e["short"], None)], team=True) + f"""
+{scene_section(e, industry_jump(e))}
+
 <section class="section">
   <div class="container detail-grid">
     <div class="detail-body reveal">
@@ -3120,11 +3213,12 @@ def render_industry_page(e):
 {industry_site(e)}
 
 {render_team()}
+{size_section(e)}
 {example}
 
-{industry_rules(e)}
+{industry_rules(e, ' id="rules"')}
 
-<section class="section">
+<section class="section" id="work">
   <div class="container">
     <div class="section-head center reveal"><span class="eyebrow">Our Work</span><h2>{'What We Have <span class="text-grad">Built Here</span>' if own else 'Our Closest <span class="text-grad">Work So Far</span>'}</h2><p>{text}</p></div>
     <div class="case-grid">{cases}</div>
@@ -3133,12 +3227,12 @@ def render_industry_page(e):
 </section>
 {published}
 
-{industry_faq(e, not e["published"])}
+{industry_faq(e, not e["published"], ' id="faq"')}
 
 {industry_more(e, bool(e["published"]))}"""
     name = html.unescape(re.sub(r"<[^>]+>", "", e["h1"]))
     ld = [{"@context": "https://schema.org", "@type": "Service", "name": name, "serviceType": "Solar EPC, installation and commissioning",
-           "description": e["desc"], "url": SITE_URL + page_url(e["file"]), "image": f"{SITE_URL}/{img}",
+           "description": e["desc"], "url": SITE_URL + page_url(e["file"]), "image": [f"{SITE_URL}/{img}", f"{SITE_URL}/{scene_file(e)}"],
            "areaServed": {"@type": "Country", "name": "India"},
            "audience": {"@type": "BusinessAudience", "audienceType": e["short"]}},
           faq_ld(e["faq"])]
@@ -3148,6 +3242,12 @@ def render_industry_page(e):
 def ind_card(e, text=None):
     icon = f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{IND.ICONS[e["icon"]]}</svg>'
     return f'<a class="ind-card" href="{e["file"]}"><span class="ic">{icon}</span><span><b>{esc(e["short"])}</b><span>{text or e["card"]}</span></span></a>'
+
+
+def scene_card(e):
+    """A card on the hub, with the drawing (still) in place of the icon."""
+    return (f'<a class="scene-card" href="{e["file"]}"><img src="{scene_file(e)}#still" alt="Drawing: {esc(SCN.SCENES[industry_key(e)][1][:1].lower() + SCN.SCENES[industry_key(e)][1][1:])}" '
+            f'width="{SCN.W}" height="{SCN.H}" /><span><b>{esc(e["short"])}</b><span>{e["card"]}</span></span></a>')
 
 
 def explore_body(inds, states, more="All States"):
@@ -3206,24 +3306,32 @@ def check_explore():
             + [f"explore.py: no entry for {p['file']}" for p in PROJECTS if p["file"] not in EX.PROJECTS])
 
 
+def check_map():
+    """The India map on Where We Work (statePage in main.js) must open an existing page for each state and territory, and miss no state page."""
+    block = re.search(r"const statePage = \{(.*?)\};", open("assets/js/main.js", encoding="utf8").read(), re.S)
+    linked = {f"solar-epc-{n}.html" for n in re.findall(r':\s*"([a-z-]+)"', block.group(1))} if block else set()
+    pages = {state_page(e["name"]) for e in ST.STATES if not e.get("covers")}
+    return [f"main.js: the India map does not open {f}" for f in sorted(pages - linked)] + [f"main.js: the India map opens a wrong page, {f}" for f in sorted(linked - pages)]
+
+
 def render_industry_grid():
     """The hub on /industries/: every sector, grouped, each card a link."""
     out = ['<nav class="sc-nav" aria-label="Industry groups">' + "".join(f'<a href="#{k}">{esc(n)}</a>' for k, n in IND.GROUPS) + "</nav>"]
     for k, n in IND.GROUPS:
         items = ([IND.TEA] if k == "food" else []) + [e for e in IND.INDUSTRIES if e["group"] == k]
-        out.append(f'<section class="ind-group" id="{k}"><h3>{esc(n)}</h3><div class="ind-grid">' + "".join(ind_card(e) for e in items) + "</div></section>")
+        out.append(f'<section class="ind-group" id="{k}"><h3>{esc(n)}</h3><div class="scene-cards">' + "".join(scene_card(e) for e in items) + "</div></section>")
     return "\n".join(out)
 
 
 # --------------------------------------------------------- state pages ----
-STATES_CHECKED = "2026-12-23"  # when the rules on the state pages were last checked
+STATES_CHECKED = "2026-12-23"  # when the rules on the state pages were last checked; an entry checked later carries its own "checked"
 
 
 def state_glance(e):
     """The "At a Glance" box: installed solar, metering limit, yield, wind and who to apply to."""
     row = SD.SOLAR_MW.get(e.get("mw_key", e["name"]))
     total = SD.mw(row[4]) if row and row[4] else f"At least {ST.ground_and_roof(e['name'])}" if row else e["mw_text"]
-    rows = [("Solar installed", total)] + ([("On roofs", SD.mw(row[1]))] if row else [])
+    rows = [("Solar installed", total)] + ([("On roofs", SD.mw(row[1]))] if row and row[1] is not None else [])
     rows.append(("Net metering", ST.NM_SHORT[e["name"]]))
     if e["city"]:
         rows.append(("Modelled yield", f'{SD.YIELD[e["city"]]:,} units per kWp ({e["city"]})'))
@@ -3339,11 +3447,11 @@ def render_state_page(e):
     <div class="section-head center reveal"><span class="eyebrow">Read Next</span><h2>Guides, States <span class="text-grad">and Services</span></h2></div>
     {more_block([("Guides", link_list(e["guides"])), ("Nearby states", near + '<li><a href="where-we-work.html#states">Every state and union territory</a></li>'),
                  ("What we do", link_list(["service-rooftop.html", "service-ground-mount.html", "service-piling.html", "solar-installation-commissioning.html"]))])}
-    {source_block(sources, STATES_CHECKED)}
+    {source_block(sources, e.get("checked", STATES_CHECKED))}
   </div>
 </section>"""
     title = html.unescape(re.sub(r"<[^>]+>", "", e["h1"]))
-    parts = [n for n, _, p, *_ in ST.ALL_INDIA if p == name]  # a page for several states or territories names each of them
+    parts = e.get("covers") or [n for n, _, p, *_ in ST.ALL_INDIA if p == name]  # a page for several states or territories names each of them
     area = ([{"@type": "AdministrativeArea", "name": n, "containedInPlace": {"@type": "Country", "name": "India"}} for n in parts] if len(parts) > 1
             else {"@type": "AdministrativeArea" if name == "Delhi NCR" else "State", "name": name, "containedInPlace": {"@type": "Country", "name": "India"}})
     ld = [{"@context": "https://schema.org", "@type": "Service", "name": title, "serviceType": "Solar EPC, installation and commissioning",
@@ -3353,9 +3461,9 @@ def render_state_page(e):
 
 
 def render_state_grid():
-    """Where We Work: a card for each state with work on record, linked to its page."""
+    """Where We Work: a card for each state with work on record, linked to its page. A regional page ("covers") would only repeat its states."""
     out = []
-    for i, e in enumerate(x for x in ST.STATES if x.get("record")):
+    for i, e in enumerate(x for x in ST.STATES if x.get("record") and not x.get("covers")):
         items = "".join(f'<li>{f"""<a href="{f}">{t}</a>""" if f else t}</li>' for t, f in e["record"][:6])
         out.append(f'<article class="state-card reveal" data-d="{i % 3}"><h3><a href="{state_page(e["name"])}">{esc(e["name"])}</a></h3><ul>{items}</ul>'
                    f'<a class="st-more" href="{state_page(e["name"])}">Rules and costs in {esc(ST.IN_TEXT.get(e["name"], e["name"]))} {ARROW_SVG}</a></article>')
@@ -3659,7 +3767,7 @@ def process_images(body_html):
         src = re.search(r'src="([^"]+)"', tag)
         if not src:
             return tag
-        path = os.path.join(ROOT, src.group(1).lstrip("/").split("?")[0])
+        path = os.path.join(ROOT, re.split(r"[?#]", src.group(1).lstrip("/"))[0])
         in_chrome = "brand-mark" in tag or "brand-logo" in tag or "/footer-day.svg" in tag  # the same on every page: never the page's main image
         if os.path.isfile(path) and not re.search(r'\swidth="', tag):
             size = image_size(path)
@@ -3994,7 +4102,7 @@ def write_sitemap():
         text = open(page_path(fname), encoding="utf8").read()
         body = text.split("</header>", 1)[-1]
         imgs = []
-        for src in re.findall(r'(?:src|data-full)="/?(assets/[^"]+\.(?:jpe?g|png|webp))"', body):
+        for src in re.findall(r'(?:src|data-full)="/?(assets/[^"#]+\.(?:jpe?g|png|webp)|assets/scenes/(?!footer)[^"#]+\.svg)(?:#still)?"', body):
             if src not in imgs:
                 imgs.append(src)
         out.append(f"  <url>\n    <loc>{SITE_URL}{meta['path']}</loc>\n    <lastmod>{LASTMOD.get(fname, TODAY)}</lastmod>")
@@ -4446,7 +4554,7 @@ def main():
     write_robots()
     write_redirects()
     write_headers()
-    problems = check_links() + check_model() + check_explore() + check_no_rate() + [f"{f}: tools/scenes.py no longer makes this drawing, delete it" for f in stale]
+    problems = check_links() + check_model() + check_explore() + check_map() + check_no_rate() + [f"{f}: tools/scenes.py no longer makes this drawing, delete it" for f in stale]
     for p in problems:
         print("PROBLEM:", p)
     print(f"Built {len(PAGES)} pages for {SITE_URL}, {len(problems)} problem(s).")

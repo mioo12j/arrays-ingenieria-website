@@ -14,6 +14,19 @@ Pumps, crushers and conveyors run for hours every day, often at the end of a lon
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Mine
+
+Worked-out land can earn again. The pumps below it need power all day.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Rows on reclaimed land**Backfill moves for years. We check its age and test it, then choose ballast or deeper piles.
+- **Dewatering pumps**They run round the clock, so they use solar power from the first sunny hour.
+- **Outside the blast zone**We fix the safe line with the mine manager before the layout starts.
+- **Inverter behind a fence**Remote sites lose cable. Routes are buried and the yard is fenced and lit.
+
 ## Why Solar Suits a Mine
 
 A mine pays for power twice: the grid bill, and the diesel that keeps pumps and lights running when a remote feeder fails. A solar plant close to the load cuts both.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Mine
 
 ### Settling ground
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Mine Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for mines and mineral plants
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A quarry with a crusher | 1 lakh | 300 kWp | 180 kWp | 1.3 acres of land | Rs 27 lakh |
+| A mineral plant | 4 lakh | 1,000 kWp | 710 kWp | 4.4 acres of land | Rs 90 lakh |
+| An open-cast mine | 10 lakh | 1,000 kWp | 1,800 kWp | 7.9 acres of land | Rs 1.6 crore |
+
+Planning figures at Rs 7.20 a unit, with the shifts and working days of the example below. Net metering is limited to 1,000 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Mines and Mineral Plants
 
 Lease and closure plan
 
@@ -170,7 +199,7 @@ These are other companies' projects, taken from published reports. We did not bu
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Mines and Mineral Plants
 
 Can solar be built on reclaimed mine land?
 

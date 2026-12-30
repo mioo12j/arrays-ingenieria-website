@@ -219,6 +219,7 @@ Read Next
 - [Solar EPC in Jharkhand](https://arraysingenieria.com/solar-epc-jharkhand/)
 - [Solar EPC in Odisha](https://arraysingenieria.com/solar-epc-odisha/)
 - [Solar EPC in Assam](https://arraysingenieria.com/solar-epc-assam/)
+- [Solar EPC in Sikkim](https://arraysingenieria.com/solar-epc-sikkim/)
 - [Every state and union territory](https://arraysingenieria.com/where-we-work/#states)
 
 ### What we do

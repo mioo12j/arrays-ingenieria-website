@@ -14,6 +14,19 @@ Public buildings follow their own rules on who owns the plant, which modules are
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
+The Layout
+
+## Where Solar Goes at a Government Office
+
+A public building works office hours and answers to an auditor. Both shape the plant.
+
+A drawing to explain the layout, not a photo of one of our plants.
+
+- **Office roof**We survey it before the tender, so the quantities match the roof.
+- **Office hours**Most work five days a week. A net meter saves the weekend's output.
+- **Gate and passes**Names and vehicle numbers go in early. Nobody takes a photograph without written permission.
+- **Campus land**Rows on open ground add what the roof cannot carry.
+
 ## How Public Solar Works in 2026
 
 MNRE's guidelines for government buildings, issued in October 2026, make RESCO the main route. A developer invests, owns the plant and sells the power to the department for a fixed term. Buying outright needs approval from the State-Level Committee, and there is no central subsidy for these buildings.
@@ -42,7 +55,7 @@ Answer a few questions about your site. You get a plant size and a list of paper
 
 On Site
 
-## What We Check Before We Design
+## What We Check at a Government Office
 
 ### Survey before tender
 
@@ -80,6 +93,22 @@ Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, 
 - **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
 - **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
 - **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
+
+Plant Size
+
+## How Big a Plant Does a Government Office Need?
+
+Find the row closest to your electricity bill. The bill sets the size first, then the space and the sanctioned load.
+
+Solar plant size for government and PSU buildings
+
+| Your site | Units bought a month | With a net meter | Without export | Space for the larger one | Its saving a year |
+| --- | --- | --- | --- | --- | --- |
+| A block office | 5,000 | 30 kWp | 30 kWp | 300 sq m of flat roof | Rs 3.2 lakh |
+| A government office building | 25,000 | 150 kWp | 150 kWp | 1,500 sq m of flat roof | Rs 16 lakh |
+| A large campus | 1.5 lakh | 500 kWp | 900 kWp | 9,000 sq m of flat roof | Rs 70 lakh |
+
+Planning figures at Rs 8.50 a unit, with the shifts and working days of the example below. Net metering is limited to 500 kW here; your state may allow more or less. Your bills and a site visit give the real size.
 
 Worked Example
 
@@ -135,7 +164,7 @@ We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year
 
 Rules, December 2026
 
-## Rules That Affect You
+## Solar Rules for Government and PSU Buildings
 
 Approved modules and cells
 
@@ -161,7 +190,7 @@ We have done rooftop balance-of-system work on government offices in Kolkata, Pa
 
 FAQ
 
-## Questions We Are Asked
+## Questions From Government and PSU Buildings
 
 Can a government office buy a solar plant outright?
 
