@@ -2,7 +2,7 @@
 title: Solar for Data Centres and Telecom Sites | Arrays Ingenieria
 description: Solar for data centres and telecom sites: what a roof can really supply, off-site green power, ISTS charges, safe connection and state rules for 2026.
 url: https://arraysingenieria.com/solar-for-data-centres-telecom/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -38,7 +38,7 @@ Our team: **All ex-army**
 
 Answer a few questions about your site. You get a plant size and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=data-centres-telecom)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#sector=data-centres-telecom)
 
 On Site
 
@@ -131,7 +131,7 @@ How we worked it out
 
 We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=data-centres-telecom)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#sector=data-centres-telecom)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Rules, December 2026
 

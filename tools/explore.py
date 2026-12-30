@@ -35,6 +35,8 @@ GENERAL = ["tea-estates", "steel-plants", "food-beverage-fmcg", "warehouses-logi
 
 # guides that few industry or state pages name, or where another choice is closer to the subject: (industries, states)
 GUIDES = {
+    "solar-policy-update-january-2027.html": (["housing-societies", "msme-factories", "textile-mills", "tea-estates", "farms-agriculture", "warehouses-logistics"],
+                                              ["Uttar Pradesh", "Gujarat", "Maharashtra", "Assam", "Rajasthan", "Tamil Nadu"]),
     "solar-policy-update-december-2026.html": (["msme-factories", "textile-mills", "cold-storage", "warehouses-logistics", "housing-societies", "developers-utility-scale"],
                                                ["Karnataka", "Gujarat", "Chhattisgarh", "Punjab", "Assam", "Maharashtra"]),
     "india-solar-capacity-2026.html": (["steel-plants", "textile-mills", "warehouses-logistics", "tea-estates", "housing-societies", "developers-utility-scale"],
@@ -54,6 +56,7 @@ GUIDES = {
 TEA = ("tea-estates", "Assam")
 PROJECTS = {
     "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html": TEA,
+    "project-koilamari-tea-estate-350kwp-solar.html": TEA,
     "project-jayshree-tea-1mw-solar-assam.html": TEA,
     "project-dewan-group-tea-estates-1940kwp-solar-assam.html": TEA,
     "project-orangajuli-tea-estate-450kw-solar.html": TEA,

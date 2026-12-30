@@ -2,13 +2,13 @@
 title: Solar EPC FAQs: CAPEX, I&C & Civil Works | Arrays Ingenieria
 description: Answers on CAPEX solar, installation & commissioning, civil works, DG synchronisation, net-metering and working with Arrays Ingenieria.
 url: https://arraysingenieria.com/faq/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
-Frequently Asked Questions
+Solar EPC, Answered
 
-# Solar EPC, Answered
+# Frequently Asked Questions
 
 What we do, how the CAPEX model works, what installation & commissioning covers, and how to start a project with us.
 
@@ -34,7 +34,7 @@ Yes. Arrays Ingenieria was the installation partner for the 595 kWp ground-mount
 
 Which tea-estate solar plants did Arrays Ingenieria complete in 2026?
 
-Under the 3.11 MW Goodricke Tea Estates Solar Programme: Orangajuli Tea Garden, Udalguri (450 kWp, inaugurated 4 September 2026), Borpatra Tea Estate, Sivasagar (230 kWp, inaugurated 25 September 2026) and Koomber Tea Estate, Cachar (595 kWp, inaugurated by the Chief Minister on 1 October 2026).
+For Goodricke: Orangajuli Tea Garden, Udalguri (450 kWp, inaugurated 4 September), Borpatra Tea Estate, Sivasagar (230 kWp, 25 September), Koomber Tea Estate, Cachar (595 kWp, inaugurated by the Chief Minister on 1 October) and Harmutty Tea Estate, North Lakhimpur (400 kWp, 7 October). For M.K. Shah Exports: Koilamari Tea Estate, North Lakhimpur (350 kWp, inaugurated 30 December), where we were the EPC contractor for the whole plant. The Dewan Group plants for Jay Shree Tea (1,940 kWp) were commissioned on 8 January.
 
 Do you manufacture solar panels or inverters?
 
@@ -74,7 +74,7 @@ Yes. At Borpatra Tea Estate in Assam we obtained the net-metering and statutory 
 
 How many tea-estate solar plants have you built?
 
-As reported in September 2026, Arrays Ingenieria has installed 19 on-grid solar plants in Assam's tea gardens, for estates including those of Jay Shree Tea (BK Birla Group) and Goodricke Group.
+More than 19. The press counted 19 on-grid plants in Assam's tea gardens on 25 September 2026, for estates including those of Jay Shree Tea (BK Birla Group) and Goodricke Group. Three inaugurations have followed: Koomber (595 kWp, by the Chief Minister of Assam, on 1 October 2026), Harmutty (400 kWp, 7 October) and Koilamari (350 kWp, for M.K. Shah Exports, 30 December).
 
 Where in India do you work?
 
@@ -102,7 +102,7 @@ ALMM List-II lists approved solar PV cell manufacturers. Net-metering and open-a
 
 Is PM Surya Ghar open for new applications?
 
-Not at the moment. MNRE paused new applications on 18 December 2026, when active applications reached the one-crore target. Fresh slots open only when the Ministry announces them on the national portal. We are still taking entries: choose Home in our free quote form and we will call you about your roof and your papers. The scheme is for homes and housing societies, not businesses.
+The national portal takes new applications from 4 pm on 4 January 2027, for a limited number of places. It had stopped on 18 December 2026, when active applications reached the one-crore target. Choose Home in our free quote form and we will call you about your roof and your papers. The scheme is for homes and housing societies, not businesses.
 
 How do I know what size of solar plant my site needs?
 

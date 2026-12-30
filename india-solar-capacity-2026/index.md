@@ -2,7 +2,7 @@
 title: India Solar Capacity 2026: 180 GW | Arrays Ingenieria
 description: India reached 180.54 GW of solar by 30 November 2026. State-wise figures, the rooftop boom, and what the growth means for a business planning solar.
 url: https://arraysingenieria.com/india-solar-capacity-2026/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

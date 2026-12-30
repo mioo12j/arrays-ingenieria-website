@@ -2,6 +2,10 @@
 
 Every fact below comes from a public source listed in SOURCES (or from the company's own records, as the page says).
 Never add a date, post or claim that is not in a source. No em dashes.
+Photos: name another person only when the owner has confirmed who it is, or a name tag in the photo says so. Owner, 30 December 2026: the
+visible captions never say "with the President of India" (the alt texts may, for the two photos the owner confirmed). The reception photo with
+the handshake stays without a name until the owner confirms it, and the photo in front of the "words" wall and the one in the wood-panelled
+office get no names at all.
 """
 
 FILE = "lt-gen-ashish-ranjan-prasad.html"
@@ -10,10 +14,10 @@ SEO_TITLE = "Lt Gen Ashish Ranjan Prasad (Retd), CEO | Arrays Ingenieria"
 DESC = ("Profile of Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC: former Signal Officer-in-Chief of the Indian Army, "
         "founder and CEO of Arrays Ingenieria.")
 PUBLISHED = "2026-11-14"
-UPDATED = "2026-11-14"
+UPDATED = "2026-12-30"
 
 HERO = ("assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-honoured-by-president-of-india-hd.jpg",
-        "Lieutenant General Ashish Ranjan Prasad (Retd) with President Shri Ram Nath Kovind")
+        "Lieutenant General Ashish Ranjan Prasad (Retd), founder and CEO of Arrays Ingenieria, with the President of India")
 PORTRAIT = ("assets/press/arrays-ingenieria-ceo-lt-gen-ashish-ranjan-prasad-official-portrait.jpg",
             "Official portrait of Lt. Gen. Ashish Ranjan Prasad, AVSM, VSM, ADC, as Lieutenant General")
 
@@ -107,6 +111,9 @@ SECTIONS = [
         f"Minister of State for Defence, Dr. Subhash Bhamre, also speaking ({a(PIB, 'PIB via IndraStra, 24 March 2017')}). At the same "
         f"event he laid out the outline of <b>smart battlefields</b>, networked and sensor-rich, for the Army of the future "
         f"({a(YT, 'National Defence Bureau video, 23 March 2017')}).",
+        ("fig", "assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-speaking-defcom-india-2017-hd.jpg",
+         "Lt. Gen. A.R. Prasad in camouflage uniform, speaking at the DEFCOM India 2017 podium",
+         "Speaking at DEFCOM India 2017, the seminar on the Digital Army."),
         ("fig", "assets/press/arrays-ingenieria-founder-lt-gen-ar-prasad-defcom-india-keynote.jpg",
          "Lt. Gen. A.R. Prasad delivering the keynote at DEFCOM India",
          "Lt. Gen. A.R. Prasad as Signal Officer-in-Chief, delivering the keynote at DEFCOM India."),
@@ -136,8 +143,8 @@ SECTIONS = [
             ("Ph.D", "Doctorate", "Post-nominal used in his official designation"),
         ]),
         ("fig", "assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-honoured-by-president-of-india-hd.jpg",
-         "Lt. Gen. A.R. Prasad with President Shri Ram Nath Kovind, holding an ADC aiguillette",
-         "With President Shri Ram Nath Kovind, holding the gold aiguillette worn by Aides-de-Camp to the President."),
+         "Lt. Gen. A.R. Prasad with the President of India at the presentation of a gold aiguillette",
+         "At an official presentation, with the gold aiguillette, the braided cord worn by an aide-de-camp (ADC)."),
     ]),
     dict(h="Retirement after 37 years of service", blocks=[
         f"Lt. Gen. Prasad retired as Signal Officer-in-Chief on 31 July 2018 ({a(IANS, 'IANS, 31 July 2018')}), after more than 37 "
@@ -167,6 +174,8 @@ SECTIONS = [
             "Estates</a> of the Dewan Group, commissioned on 8 January 2026.",
             "<a href=\"project-super-smelters-1980kwp-rooftop-solar.html\">1980.3 kWp of rooftop solar at Super Smelters, Jamuria, West "
             "Bengal</a>, inaugurated with him among the guests.",
+            "<a href=\"project-koilamari-tea-estate-350kwp-solar.html\">350 kWp at Koilamari Tea Estate, North Lakhimpur, Assam</a>, a complete EPC "
+            "for M.K. Shah Exports, inaugurated on 30 December 2026.",
             "Plants at <a href=\"project-harmutty-tea-estate-400kwp-solar.html\">Harmutty</a>, "
             "<a href=\"project-orangajuli-tea-estate-450kw-solar.html\">Orangajuli</a> and "
             "<a href=\"project-barpatra-tea-estate-230kw-solar.html\">Borpatra</a> tea estates, and industrial and utility-scale work "
@@ -202,14 +211,14 @@ SECTIONS = [
     ]),
     dict(h="With the nation's leaders", blocks=[
         "Over a long career at the top of the Army, Lt. Gen. Prasad has met the country's leadership on many occasions, often with his "
-        "wife beside him: calling on President Shri Ram Nath Kovind, being greeted by President Shri Pranab Mukherjee and Prime Minister "
-        "Shri Narendra Modi at receptions, and meeting Bihar Chief Minister Shri Nitish Kumar.",
+        "wife beside him. Among them are Prime Minister Shri Narendra Modi, Raksha Mantri Shri Rajnath Singh and the then "
+        "Chief Minister of Bihar, Shri Nitish Kumar.",
         ("fig", "assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-rashtrapati-bhavan-hd.jpg",
-         "Lt. Gen. A.R. Prasad and his wife calling on President Shri Ram Nath Kovind",
-         "Calling on President Shri Ram Nath Kovind, with his wife."),
+         "Lt. Gen. A.R. Prasad and his wife with the President of India",
+         "On an official visit, with his wife."),
         ("fig", "assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-national-ceremonial-event-hd.jpg",
-         "Lt. Gen. A.R. Prasad with Shri Ram Nath Kovind and Bihar Chief Minister Shri Nitish Kumar",
-         "With Shri Ram Nath Kovind and Bihar Chief Minister Shri Nitish Kumar."),
+         "Lt. Gen. A.R. Prasad at an official ceremony with the then Chief Minister of Bihar, Shri Nitish Kumar",
+         "At an official ceremony with the then Chief Minister of Bihar, Shri Nitish Kumar."),
     ]),
     dict(h="Leadership philosophy", blocks=[
         "His message to clients and colleagues sets out how he leads the company: the values of military service applied to "
@@ -244,14 +253,14 @@ SECTIONS = [
 
 GALLERY = [
     ("assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-with-pm-narendra-modi-hd.jpg", "With Prime Minister Shri Narendra Modi at a reception"),
-    ("assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-felicitated-hd.jpg", "Greeted by President Shri Pranab Mukherjee"),
-    ("assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-with-defence-minister-rajnath-singh.jpg", "With Defence Minister Shri Rajnath Singh"),
-    ("assets/press/arrays-ingenieria-leadership-national-celebration-hd.jpg", "Greeting Bihar Chief Minister Shri Nitish Kumar"),
+    ("assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-felicitated-hd.jpg", "At an official reception, in ceremonial uniform, with his wife"),
+    ("assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-with-defence-minister-rajnath-singh.jpg", "With Raksha Mantri Shri Rajnath Singh"),
+    ("assets/press/arrays-ingenieria-leadership-national-celebration-hd.jpg", "Greeting the then Chief Minister of Bihar, Shri Nitish Kumar"),
     ("assets/press/arrays-ingenieria-founder-ceo-lt-gen-ashish-ranjan-prasad-retd-hd.jpg", "At his desk as Signal Officer-in-Chief"),
     ("assets/press/arrays-ingenieria-lt-gen-ar-prasad-vijay-chowk-new-delhi.jpg", "At Vijay Chowk, New Delhi, in ceremonial uniform"),
     ("assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-armed-forces-ceremony-hd.jpg", "At a ceremonial event with his wife, among tri-service bandsmen"),
     ("assets/press/arrays-ingenieria-lt-gen-ar-prasad-winter-visit.jpg", "On a winter visit, with the national flag and Army colours"),
-    ("assets/press/arrays-ingenieria-leadership-milestone-celebration-hd.jpg", "With his wife and Shri Amitabh Bachchan"),
+    ("assets/press/arrays-ingenieria-leadership-milestone-celebration-hd.jpg", "In uniform, with his wife"),
     ("assets/press/arrays-ingenieria-lt-gen-ar-prasad-with-wife-garden.jpg", "With his wife"),
     ("assets/press/arrays-ingenieria-lt-gen-ar-prasad-with-wife-at-home.jpg", "With his wife at home"),
     ("assets/press/arrays-ingenieria-lt-gen-ar-prasad-aaj-tak-breaking-news-hd.jpg", "Breaking-news analysis on Aaj Tak"),

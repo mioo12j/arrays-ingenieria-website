@@ -1,16 +1,16 @@
 ---
 title: Battery Storage with Solar in India | Arrays Ingenieria
-description: Battery storage with solar in India: the 2-hour storage rule in tenders, VGF for BESS, ISTS waiver terms, the draft 20% rule for rooftops and when it pays.
+description: Battery storage with solar in India: the drafts for 2027 and 2028, the Rs 14,500 crore scheme, tender rules, and when a battery pays for a business.
 url: https://arraysingenieria.com/battery-storage-with-solar/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
 Guide · Storage
 
-# Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays
+# Battery Storage with Solar in India: The Rules, the Drafts for 2027 and When It Pays
 
-Storage is becoming part of India's solar story. The two-hour co-located storage advisory for tenders, the viability gap funding for batteries, transmission waivers, the draft rule for large prosumers, and when a battery makes sense for a business.
+Storage is becoming part of India's solar story. What is in force, what is only a draft for 2027 and 2028, what the government pays for, and when a battery makes sense for a business.
 
 On this page
 
@@ -21,12 +21,13 @@ On this page
 - Frequently asked questions
 - Sources
 
-By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 23 Dec 2026 · 3 min read
+By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/) · Updated 30 Dec 2026 · 3 min read
 
 **Key takeaways**
 
 - A February 2025 Power Ministry advisory asks for **two-hour co-located storage equal to 10% of solar capacity** in future solar tenders
-- Viability gap funding (VGF) supports battery storage; a second tranche of about **Rs 5,400 crore** was announced in 2025
+- A draft of September 2026 would ask new **ground-mounted** solar plants for storage of at least 10% of their capacity, for two hours, from **1 July 2027**. It is not final
+- The Cabinet approved a **Rs 14,500 crore** scheme for 92 GWh of grid storage on 4 November 2026. It is for grid projects, not for a factory's own battery
 - Co-located battery projects commissioned by **30 June 2028** keep an ISTS charges waiver under the 2025 amendment
 - The **revised draft consumer rules of November 2026** propose storage of at least 20% of daily generation for rooftop systems above a threshold, 10 kW where the state sets none, from **1 April 2028**
 - For C&I owners, storage pays where evening tariffs are high, diesel back-up is costly or export is restricted
@@ -37,12 +38,13 @@ Solar generates in the middle of the day; demand peaks in the evening. As solar 
 
 ## The policy picture
 
-Storage policy in India, 2025-2026
+Storage policy in India, checked on 30 December 2026
 
 | Measure | What it does | Status |
 | --- | --- | --- |
 | Co-located storage in solar tenders | Two-hour storage equal to 10% of the solar capacity in future tenders by implementing agencies and states | Ministry of Power advisory, February 2025; applies to future tenders, not existing projects or PM Surya Ghar |
-| Viability gap funding for BESS | Central support to make grid batteries viable | Second tranche of about Rs 5,400 crore announced in 2025 |
+| Storage at new ground-mounted plants | Storage of at least 10% of the plant's capacity, for two hours; four hours for plants commissioned from July 2029 | Draft of the Central Electricity Authority, 3 September 2026, for solar on the ground and onshore wind commissioned after 1 July 2027. Comments closed on 4 October; we found no final version |
+| Viability gap funding (VGF) | Central support to make grid storage viable: 30 GWh of batteries, 60 GWh of pumped hydro and 2 GWh of other technologies | Rs 14,500 crore scheme approved by the Cabinet on 4 November 2026, for 2026-27 to 2030-31. It follows an earlier round of about Rs 5,400 crore in 2025 |
 | ISTS charges waiver | Waiver for co-located BESS commissioned by 30 June 2028 (where power is consumed outside the host state), and for pumped storage awarded by that date | Amended in June 2025 |
 | Storage with rooftop solar | Storage of at least 20% of daily generation, or a proportion the state commission sets, above a threshold (10 kW by default) | Proposed in the revised draft consumer rules of 23 November 2026; this part would start on 1 April 2028; not final |
 | Chhattisgarh | 20% storage for larger projects and a 30% cap on banking | CSERC's Third Amendment, 2026; takes effect when published in the gazette |
@@ -75,7 +77,7 @@ Thinking about adding storage to an existing plant? We can review your load and 
 
 Is battery storage mandatory with solar in India?
 
-Not for most existing or private projects. A February 2025 advisory asks for two-hour storage equal to 10% of capacity in future solar tenders, and the revised draft consumer rules of November 2026 propose storage of at least 20% of daily generation for rooftop systems above a threshold, from 1 April 2028. That draft is not final.
+Not for most existing or private projects. A February 2025 advisory asks for two-hour storage equal to 10% of capacity in future solar tenders, and two drafts go further: one for new ground-mounted plants from 1 July 2027, and one for rooftop systems above a threshold from 1 April 2028. Neither is final.
 
 How big a battery would the draft 20% rule need?
 
@@ -83,7 +85,7 @@ As a rough guide, a 100 kWp plant makes about 400 units on an average day, so 20
 
 What is VGF for battery storage?
 
-Viability gap funding: central support that covers part of the cost of grid battery projects to make them viable. A second tranche of about Rs 5,400 crore was announced in 2025.
+Viability gap funding: central support that covers part of the cost of grid battery projects to make them viable. The Cabinet approved a Rs 14,500 crore scheme for 92 GWh of storage on 4 November 2026. It is meant for grid projects chosen by bidding, not for a battery at a factory.
 
 Does a factory need a battery with rooftop solar?
 
@@ -93,6 +95,9 @@ Usually not. A plant sized to daytime load gives the fastest payback. Storage pa
 
 - [pv magazine India, 20 Feb 2025: Power ministry mandates co-located storage with solar](https://www.pv-magazine-india.com/2025/02/20/power-ministry-mandates-co-locating-energy-storage-with-solar-projects/)
 - [Mercom India: Government mandates two-hour energy storage in solar tenders](https://www.mercomindia.com/government-mandates-two-hour-energy-storage-integration-in-solar-tenders)
+- [Prime Minister's Office: Cabinet approves the Rs 14,500 crore scheme for 92 GWh of grid storage](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-rs-14500-crore-viability-gap-funding-scheme-for-development-of-92-gwh-grid-scale-energy-storage-systems/)
+- [PV Tech: CEA proposes mandatory storage for new solar and wind projects from 2027](https://www.pv-tech.org/indias-cea-proposes-mandatory-storage-for-new-solar-wind-projects-from-2027/)
+- [Mercom India: CEA proposes mandatory co-located storage for solar and wind projects](https://www.mercomindia.com/cea-proposes-mandatory-co-located-energy-storage-for-solar-wind-projects)
 - [Energy-Storage.News: India's energy storage market in 2025](https://www.energy-storage.news/indias-energy-storage-market-in-2025-from-tenders-to-scaled-deployment/)
 - [Mercom India: Top policies that shaped India's BESS market in 2025](https://www.mercomindia.com/top-policies-that-shaped-the-indian-bess-market-in-2025)
 - [Ministry of Power: revised draft amendment to the consumer rules, November 2026 (PDF)](https://www.powermin.gov.in/static/uploads/2026/11/91cbea9d2d77a3f233f8cfce17c3329a.pdf)
@@ -102,7 +107,7 @@ Usually not. A plant sized to daytime load gives the fastest payback. Storage pa
 - [SolarQuarter, 16 Dec 2026: CSERC introduces a 20% storage mandate and a 30% banking cap](https://solarquarter.com/2026/12/16/cserc-introduces-20-bess-mandate-30-banking-cap-and-revised-tariffs-under-third-amendment-regulations-2026-in-chhattisgarh/)
 - [PIB: MNRE notifies the revised Quality Control Order for solar photovoltaic products](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097219)
 
-This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 23 Dec 2026.
+This guide explains public policy in plain language for planning purposes. Rules, rates and deadlines change: confirm the current position with the notifying authority, your DISCOM and your tax adviser before you commit. Last checked 30 Dec 2026.
 
 **About the authors.** Arrays Ingenieria is a solar EPC and installation & commissioning company with an all ex-army team. We work Pan-India, from Assam's tea estates to industrial rooftops. [Our story](https://arraysingenieria.com/ex-servicemen-led-msme/) · [Our projects](https://arraysingenieria.com/projects/)
 
@@ -130,6 +135,6 @@ Keep Reading
 
 ## Related Guides
 
-[Market Update: **India's Solar Capacity in 2026: 180 GW and What It Means for Your Business**MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.5 min read · Updated 22 Dec 2026](https://arraysingenieria.com/india-solar-capacity-2026/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)
+[Policy: **Solar Policy Update, January 2027: PM Surya Ghar Reopens, and Every Date Until June**PM Surya Ghar takes new applications again from 4 pm on 4 January 2027, with shorter deadlines. Net-metered and open-access plants now need modules with Indian cells. Here is every date until June, who it affects, and what to do.6 min read · Updated 30 Dec 2026](https://arraysingenieria.com/solar-policy-update-january-2027/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

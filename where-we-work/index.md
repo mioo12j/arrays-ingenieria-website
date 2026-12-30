@@ -2,13 +2,13 @@
 title: Solar EPC in Every Indian State | Arrays Ingenieria
 description: Solar EPC across India: our projects by state, a page of rules, sunshine and costs for each main state, and the DISCOM and regulator for all 36.
 url: https://arraysingenieria.com/where-we-work/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
-Where We Work
+Pan-India Solar EPC
 
-# Solar Projects Across India
+# Where We Work in India
 
 From Assam's tea gardens to Karnataka's solar parks: where our ex-army team has worked, and what solar needs in every other state.
 
@@ -29,11 +29,11 @@ Everything listed here is documented on this site. Open a state for its rules, s
 ### [Assam](https://arraysingenieria.com/solar-epc-assam/)
 
 - [Koomber Tea Estate, Cachar: 595 kWp on the ground](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)
+- [Koilamari Tea Estate, North Lakhimpur: 350 kWp, complete EPC](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/)
 - [Jay Shree Tea, Sonari: 535 kWp at Towkok and 500 kWp at Manjushree](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)
 - [Dewan Group (Dewan, Burtoll and Labac): 1,940 kWp](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/)
 - [Orangajuli Tea Estate, Udalguri: 450 kWp](https://arraysingenieria.com/project-orangajuli-tea-estate-450kw-solar/)
 - [Harmutty Tea Estate, North Lakhimpur: 400 kWp](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
-- [Borpatra Tea Estate, Sivasagar: 230 kWp](https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/)
 [Rules and costs in Assam](https://arraysingenieria.com/solar-epc-assam/)
 
 ### [West Bengal](https://arraysingenieria.com/solar-epc-west-bengal/)

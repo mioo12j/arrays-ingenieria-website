@@ -2,7 +2,7 @@
 title: Solar Installation & Commissioning (I&C) | Arrays Ingenieria
 description: Solar I&C for EPC companies, developers and plant owners: structures, modules, cabling, earthing, testing and commissioning by an all ex-army team.
 url: https://arraysingenieria.com/solar-installation-commissioning/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

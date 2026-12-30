@@ -2,7 +2,7 @@
 title: CAPEX vs OPEX Solar: Which Pays? | Arrays Ingenieria
 description: Own the plant (CAPEX) or pay per unit (OPEX, RESCO, PPA)? Cost, savings, depreciation, risk and contracts compared for Indian businesses in 2026.
 url: https://arraysingenieria.com/capex-vs-opex-solar/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

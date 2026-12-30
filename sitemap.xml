@@ -2,14 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://arraysingenieria.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-cuts-ribbon-595kwp-solar-plant.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-welcomes-cm-with-assamese-gamosa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-gamosa-welcome-cm.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-manjushree-tea-estate-500kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-honoured-by-president-of-india-hd.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-tours-plant-with-team.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inspects-solar-modules.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-team.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inverter-puja.jpg</image:loc></image:image>
@@ -31,9 +34,6 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-assam-1711kwp-on-grid-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-5-5mw-solar-piling.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-cuts-ribbon-595kwp-solar-plant.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-welcomes-cm-with-assamese-gamosa.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-gamosa-welcome-cm.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-koomber-595kwp-solar-cm-inauguration-prerana-bharati-video.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-koomber-595kwp-solar-cm-inauguration-azad-sipahi.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-koomber-595kwp-solar-cm-inauguration-prerna-bharati.jpg</image:loc></image:image>
@@ -60,14 +60,16 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/about/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-honoured-by-president-of-india-hd.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/projects/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-manjushree-tea-estate-500kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
@@ -85,7 +87,6 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-precast-boundary-wall.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-madhepura-bihar-solar-pile-foundation-fencing.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg</image:loc></image:image>
@@ -95,7 +96,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/gallery/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-cuts-ribbon-595kwp-solar-plant.jpg</image:loc></image:image>
@@ -116,6 +117,10 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-greeted-by-team.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-gamosa-felicitation-cm.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-inauguration-banner.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-inauguration-banner-and-puja.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-inauguration-gathering.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-modules-and-inauguration.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-inauguration-puja.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-inauguration-banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-acdb-inauguration-ribbon.jpg</image:loc></image:image>
@@ -133,6 +138,12 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-power-plant-inauguration-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-project-ground-breaking-ceremony.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-rows-top-view.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-module-rows.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plan-view.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
@@ -195,7 +206,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/recognition/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-cuts-ribbon-595kwp-solar-plant.jpg</image:loc></image:image>
@@ -234,7 +245,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/achievements/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-power-plant-inauguration-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/goodricke-appreciation-koomber-595kwp-arrays-ingenieria-signed.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/goodricke-appreciation-harmutty-400kwp-arrays-ingenieria.jpg</image:loc></image:image>
@@ -258,8 +269,9 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/insights/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
@@ -279,8 +291,16 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inverter-puja.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://arraysingenieria.com/services/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://arraysingenieria.com/service-ground-mount/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-manjushree-tea-estate-500kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-towkok-tea-estate-535kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
@@ -290,6 +310,7 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-appl-kakajan-tea-estate-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
@@ -298,7 +319,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/service-rooftop/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-assam-1711kwp-on-grid-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
@@ -309,20 +330,21 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/service-epc/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-manjushree-tea-estate-500kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-assam-1711kwp-on-grid-rooftop-solar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/service-piling/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-5-5mw-solar-piling.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-madhepura-bihar-solar-pile-foundation-fencing.jpg</image:loc></image:image>
@@ -335,19 +357,20 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/service-civil/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-precast-boundary-wall.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-madhepura-bihar-solar-pile-foundation-fencing.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-5-5mw-solar-piling.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/service-om/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-manjushree-tea-estate-500kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-assam-1711kwp-on-grid-rooftop-solar.jpg</image:loc></image:image>
@@ -367,13 +390,14 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/capex-solar-epc/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-manjushree-tea-estate-500kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-installation-commissioning/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
@@ -391,12 +415,13 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-tea-estates/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-towkok-tea-estate-535kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-cuts-ribbon-595kwp-solar-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-welcomes-cm-with-assamese-gamosa.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-gamosa-welcome-cm.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
@@ -407,14 +432,15 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/faq/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-towkok-tea-estate-535kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/clients/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
@@ -434,23 +460,24 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-glossary/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/ex-servicemen-led-msme/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-founder-lt-gen-ar-prasad-defcom-india-keynote.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-honoured-by-president-of-india-hd.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-schemes-india/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-manjushree-tea-estate-500kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/leaders/narendra-modi.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/leaders/rajnath-singh.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/leaders/himanta-biswa-sarma.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/leaders/amit-shah.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
@@ -471,7 +498,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/leadership/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-honoured-by-president-of-india-hd.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-with-defence-minister-rajnath-singh.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-founder-lt-gen-ar-prasad-defcom-india-keynote.jpg</image:loc></image:image>
@@ -484,7 +511,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/quality-safety/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/arrays-ingenieria-iso-9001-certificate.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/arrays-ingenieria-iso-14001-certificate.jpg</image:loc></image:image>
@@ -492,30 +519,31 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/where-we-work/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/free-solar-quote/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-questionnaire/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/contact/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/lt-gen-ashish-ranjan-prasad/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-honoured-by-president-of-india-hd.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-ceo-lt-gen-ashish-ranjan-prasad-official-portrait.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-lt-gen-ar-prasad-signal-officer-in-chief-office.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-speaking-defcom-india-2017-hd.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-founder-lt-gen-ar-prasad-defcom-india-keynote.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-ceo-lt-gen-ar-prasad-with-fellow-officers-hd.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-welcome-banner-lt-gen-ar-prasad.jpg</image:loc></image:image>
@@ -540,7 +568,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-cuts-ribbon-595kwp-solar-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-welcomes-cm-with-assamese-gamosa.jpg</image:loc></image:image>
@@ -565,13 +593,30 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/goodricke-appreciation-koomber-595kwp-arrays-ingenieria-signed.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-koomber-595kwp-solar-cm-inauguration-prerna-bharati.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-koomber-595kwp-solar-cm-inauguration-azad-sipahi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-rows-top-view.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-module-rows.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plan-view.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-inauguration-banner-and-puja.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-inauguration-gathering.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-modules-and-inauguration.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-inauguration-puja.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-towkok-tea-estate-535kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-manjushree-tea-estate-500kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
@@ -579,33 +624,33 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/arrays-ingenieria-jay-shree-tea-towkok-535kwp-certificate-of-appreciation-signed.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/arrays-ingenieria-jay-shree-tea-500kwp-certificate-of-appreciation-signed.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/arrays-ingenieria-jay-shree-tea-dewan-735kwp-certificate-of-appreciation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/arrays-ingenieria-jay-shree-tea-burtoll-620kwp-certificate-of-appreciation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/arrays-ingenieria-jay-shree-tea-labac-585kwp-certificate-of-appreciation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-orangajuli-tea-estate-450kw-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-team.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/prerna-bharati-orangajuli-450kw-solar-ingenieria.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-team.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-banner-gate.jpg</image:loc></image:image>
@@ -625,20 +670,20 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/news/niyamiya-barta-borpatra-solar-arrays-ingenieria.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-borpatra-230kwp-tata-power-media-monitor.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-acdb-inauguration-ribbon.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-inauguration-banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-certificate-of-appreciation-handover.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/certs/goodricke-appreciation-harmutty-400kwp-arrays-ingenieria.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/</loc>
@@ -652,19 +697,19 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-amalgamated-plantations-assam-tea-estates-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-appl-kakajan-tea-estate-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-rossell-india-assam-tea-estates-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-balaji-action-sitarganj-4mwp-solar/</loc>
@@ -701,7 +746,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/project-assam-1711kwp-on-grid-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-assam-1711kwp-on-grid-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
@@ -741,18 +786,30 @@
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://arraysingenieria.com/solar-policy-update-january-2027/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inspects-solar-modules.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-assam-1711kwp-on-grid-rooftop-solar.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://arraysingenieria.com/solar-policy-update-december-2026/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inspects-solar-modules.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-manager-acdb.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-plant-cost-india/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
@@ -761,7 +818,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/india-solar-capacity-2026/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
@@ -772,7 +829,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/gst-on-solar-india/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
@@ -780,17 +837,17 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/almm-list-ii-solar-cells/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inspects-solar-modules.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-modules.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-manager-acdb.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-import-duty-india/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-modules.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
@@ -799,7 +856,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/accelerated-depreciation-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
@@ -809,7 +866,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/capex-vs-opex-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
@@ -818,7 +875,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/net-metering-india/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-manager-acdb.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
@@ -828,7 +885,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/green-energy-open-access/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
@@ -838,15 +895,15 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/pm-surya-ghar-subsidy/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-assam-1711kwp-on-grid-rooftop-solar.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inspects-solar-modules.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-manager-acdb.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ramnagar-uttarakhand-ground-mount-solar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/pm-kusum-scheme/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ramnagar-uttarakhand-ground-mount-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
@@ -857,19 +914,20 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-assam-tea-estates-guide/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-ground-mount-solar-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-koomber-595kwp-solar-cm-inauguration-prerana-bharati-video.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-tours-plant-with-team.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-manager-acdb.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/choose-solar-epc-partner/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-tours-plant-with-team.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
@@ -880,7 +938,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/rooftop-vs-ground-mount-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
@@ -891,7 +949,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-om-module-cleaning/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-towkok-tea-estate-535kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
@@ -902,7 +960,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-quality-standards-bis-cea/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
@@ -912,16 +970,16 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/battery-storage-with-solar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-manjushree-tea-estate-500kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-utility-scale-ground-mount-solar-power-plant.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-manager-acdb.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-plant-commissioning-checklist/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inverter-puja.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-banner-acdb.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-appl-kakajan-tea-estate-solar-assam.jpg</image:loc></image:image>
@@ -933,7 +991,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
@@ -941,14 +999,14 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-steel-plants/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-precast-boundary-wall.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-cement-ceramics-glass/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ramnagar-uttarakhand-ground-mount-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
@@ -956,7 +1014,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-mines-minerals/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-steel-noamundi-jharkhand-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-precast-boundary-wall.jpg</image:loc></image:image>
@@ -964,7 +1022,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-textile-mills/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
@@ -972,7 +1030,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-automotive-tyre-plants/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-pantnagar-solar-carport.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-precast-boundary-wall.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
@@ -980,28 +1038,28 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-engineering-electronics/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-plastics-rubber/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-plywood-wood-panels/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-pharma-chemicals/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
@@ -1009,7 +1067,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-paper-printing-packaging/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
@@ -1017,7 +1075,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-msme-factories/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
@@ -1025,7 +1083,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-food-beverage-fmcg/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
@@ -1033,7 +1091,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-rice-flour-oil-sugar-mills/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-jayshree-tea-estate-1mw-ground-mount-solar-sonari-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
@@ -1041,7 +1099,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-cold-storage/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-modules.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
@@ -1049,7 +1107,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-dairies/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-acdb-inauguration-ribbon.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
@@ -1057,7 +1115,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-farms-agriculture/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-towkok-tea-estate-535kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
@@ -1065,14 +1123,14 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-warehouses-logistics/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-offices-malls-retail/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
@@ -1080,7 +1138,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-hotels-resorts/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-ground-mount-solar-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
@@ -1088,7 +1146,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-petrol-pumps-ev-charging/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-pantnagar-solar-carport.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
@@ -1096,7 +1154,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-data-centres-telecom/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
@@ -1104,7 +1162,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-housing-societies/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
@@ -1112,7 +1170,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-hospitals/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
@@ -1120,7 +1178,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-schools-universities/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
@@ -1128,7 +1186,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-government-psu-defence/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-project-ground-breaking-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
@@ -1136,14 +1194,14 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-airports-railways-ports/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-precast-boundary-wall.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-temples-trusts/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inverter-puja.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-inauguration-poster.jpg</image:loc></image:image>
@@ -1151,7 +1209,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-water-utilities/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-appl-kakajan-tea-estate-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
@@ -1159,7 +1217,7 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-for-developers-utility-scale/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-madhepura-bihar-solar-pile-foundation-fencing.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
@@ -1167,201 +1225,201 @@
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-assam/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-ground-mount-solar-plant.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://arraysingenieria.com/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-ground-mount-plant-from-the-air.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg</image:loc></image:image>
-    <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-west-bengal/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-bihar/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-madhepura-bihar-solar-pile-foundation-fencing.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-tcpl-vaishali-319kwp-rooftop-solar-dainik-bhaskar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-jharkhand/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-jamshedpur-precast-boundary-wall.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-odisha/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-north-east-india/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-appl-kakajan-tea-estate-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-inaugurates-595kwp-solar-plant-ribbon-cutting.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-uttar-pradesh/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-uttarakhand/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-motors-pantnagar-solar-carport.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-haryana/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-delhi-ncr/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-punjab/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-himachal-pradesh/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-tata-steel-noamundi-jharkhand-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-jammu-kashmir-and-ladakh/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-towkok-tea-estate-535kwp-ground-mount-solar-assam.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-rajasthan/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-dcm-hisar-10mw-ground-mount-solar-civil-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-gujarat/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-maharashtra/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-goa/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/borpatra/arrays-ingenieria-ex-servicemen-led-borpatra-tea-estate-230kwp-solar-modules.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-madhya-pradesh/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-chhattisgarh/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-balaji-action-tesa-sitarganj-rooftop-solar.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-karnataka/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-project-ground-breaking-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-tamil-nadu/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-telangana/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-rooftop-solar-installation-clean-power.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-andhra-pradesh/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/press/arrays-ingenieria-solar-plant-commissioning-ceremony.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-seci-300mw-koppal-karnataka-solar-pile-foundation.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-kerala/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-acdb-inauguration-ribbon.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-ground-mount-array-inauguration-banner.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/solar-epc-union-territories/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-super-smelters-1980kwp-solar-plant-asansol.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-solar-plant-earthing-electrical-safety-works.jpg</image:loc></image:image>
     <image:image><image:loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-industrial-rooftop-solar-array.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://arraysingenieria.com/video-koomber-cm-ribbon-cutting/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <video:video><video:thumbnail_loc>https://arraysingenieria.com/assets/video/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-assam-cm-inauguration-video-1.jpg</video:thumbnail_loc><video:title>The Chief Minister of Assam cuts the ribbon at the 595 kWp Koomber Tea Estate solar plant installed by Arrays Ingenieria</video:title><video:description>The Chief Minister of Assam cuts the ribbon at the 595 kWp Koomber Tea Estate solar plant installed by Arrays Ingenieria. Part of the 3.11 MW Goodricke Tea Estates Solar Programme developed by Tata Power Renewable Energy and Sustvest. Arrays Ingenieria (Ingenieria) is a solar EPC and installation MSME with an all ex-army team.</video:description><video:content_loc>https://arraysingenieria.com/assets/video/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-assam-cm-inauguration-video-1.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-10-01</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>
   </url>
   <url>
     <loc>https://arraysingenieria.com/video-koomber-solar-plant-inauguration/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <video:video><video:thumbnail_loc>https://arraysingenieria.com/assets/video/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-assam-cm-inauguration-video-2.jpg</video:thumbnail_loc><video:title>The inauguration ceremony at the Koomber Tea Estate 595 kWp solar plant, 1 October 2026, Arrays Ingenieria installation partner</video:title><video:description>The inauguration ceremony at the Koomber Tea Estate 595 kWp solar plant, 1 October 2026, Arrays Ingenieria installation partner. Part of the 3.11 MW Goodricke Tea Estates Solar Programme developed by Tata Power Renewable Energy and Sustvest. Arrays Ingenieria (Ingenieria) is a solar EPC and installation MSME with an all ex-army team.</video:description><video:content_loc>https://arraysingenieria.com/assets/video/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-assam-cm-inauguration-video-2.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-10-01</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>
   </url>
   <url>
     <loc>https://arraysingenieria.com/video-prerana-bharati-koomber-solar-report/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <video:video><video:thumbnail_loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-koomber-595kwp-solar-cm-inauguration-prerana-bharati-video.jpg</video:thumbnail_loc><video:title>कूम्बर चाय बागान में 595 किलो वाट सौर संयंत्र का उद्घाटन</video:title><video:description>Prerana Bharati&#x27;s news video on the Chief Minister of Assam inaugurating the 595 kWp ground-mounted, on-grid solar plant at Koomber Tea Garden, installed by Arrays Ingenieria under the 3.11 MW Goodricke Tea Estates Solar Programme.</video:description><video:player_loc>https://www.youtube-nocookie.com/embed/XYA1zfqmqlU</video:player_loc><video:family_friendly>yes</video:family_friendly></video:video>
   </url>
   <url>
     <loc>https://arraysingenieria.com/video-ne-reports-orangajuli-450kw-solar-launch/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <video:video><video:thumbnail_loc>https://arraysingenieria.com/assets/photos/arrays-ingenieria-ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg</video:thumbnail_loc><video:title>NE Reports: Orangajuli 450 kW Solar Plant Launch</video:title><video:description>NE Reports video of the ribbon-cutting at the 450 kW ground-mount solar plant Arrays Ingenieria built at Orangajuli Tea Estate, Assam, on Janmashtami.</video:description><video:player_loc>https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1678209397245830%2F&amp;show_text=false&amp;width=560</video:player_loc><video:publication_date>2026-09-04T12:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>
   </url>
   <url>
     <loc>https://arraysingenieria.com/video-sonari-live-borpatra-230kw-solar-report/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <video:video><video:thumbnail_loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-borpatra-230kwp-solar-sonari-live-report.jpg</video:thumbnail_loc><video:title>Sonari Live: Borpatra 230 kW Solar Plant Launched</video:title><video:description>Sonari Live&#x27;s report on the launch of the 230 kW solar plant Arrays Ingenieria built at Goodricke&#x27;s Borpatra Tea Garden in Sonari, Assam, in Sep 2026.</video:description><video:player_loc>https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F100089972142580%2Fvideos%2F1069048716104190%2F&amp;show_text=false&amp;width=560</video:player_loc><video:publication_date>2026-09-25T12:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>
   </url>
   <url>
     <loc>https://arraysingenieria.com/video-news-axom-borpatra-230kw-solar-report/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <video:video><video:thumbnail_loc>https://arraysingenieria.com/assets/news/arrays-ingenieria-borpatra-230kwp-solar-news-axom-report.jpg</video:thumbnail_loc><video:title>News Axom: Borpatra 230 kW Solar Project Launch</video:title><video:description>News Axom TV&#x27;s report on the 230 kW solar project at Borpatra Tea Garden, Assam, built by Arrays Ingenieria: a step towards decarbonisation, Sep 2026.</video:description><video:player_loc>https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F61564147994036%2Fvideos%2F122210117936471599%2F&amp;show_text=false&amp;width=560</video:player_loc><video:publication_date>2026-09-25T12:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>
   </url>
   <url>
     <loc>https://arraysingenieria.com/video-news-axom-koomber-595kwp-solar-inauguration/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <video:video><video:thumbnail_loc>https://arraysingenieria.com/assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-solar-cm-cuts-ribbon-595kwp-solar-plant.jpg</video:thumbnail_loc><video:title>News Axom: Koomber 595 kWp Solar Plant Inauguration</video:title><video:description>News Axom&#x27;s video report from the CM&#x27;s inauguration of the 595 kWp solar plant at Koomber Tea Estate, Assam, installed by Arrays Ingenieria, 1 Oct 2026.</video:description><video:player_loc>https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F61564147994036%2Fvideos%2F122210688668471599%2F&amp;show_text=false&amp;width=560</video:player_loc><video:publication_date>2026-10-01T12:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>
   </url>
 </urlset>

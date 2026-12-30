@@ -2,7 +2,7 @@
 title: Green Energy Open Access India 2026 | Arrays Ingenieria
 description: Green Energy Open Access lets consumers from 100 kW buy solar from off-site plants. Eligibility, charges, banking, GOAR and the ISTS waiver phase-out.
 url: https://arraysingenieria.com/green-energy-open-access/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

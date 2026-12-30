@@ -2,7 +2,7 @@
 title: Solar EPC Company for Goa, India | Arrays Ingenieria
 description: Solar for hotels, medicine plants and offices in Goa: net metering under 500 kWp, the tariff order, salt air and monsoon design, and a hotel example.
 url: https://arraysingenieria.com/solar-epc-goa/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -48,7 +48,7 @@ Our team: **All ex-army**
 
 Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?state=goa)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=goa)
 
 Our Work
 
@@ -80,7 +80,7 @@ A five-year order has applied since 1 October 2025. Large industry pays by time 
 
 Homes
 
-The state adds its own subsidy for homes with plants of up to 10 kWp. The central scheme, PM Surya Ghar, has paused new applications, and [we still take entries](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
+The state adds its own subsidy for homes with plants of up to 10 kWp. The central scheme, [PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/), takes new applications from 4 January 2027.
 
 On Site
 
@@ -173,7 +173,7 @@ How we worked it out
 
 The yield model gives Mumbai 1,525 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,296 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Goa, so we took Mumbai, the nearest one on the coast. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=goa)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=goa)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Industries
 

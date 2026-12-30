@@ -2,7 +2,7 @@
 title: Solar for Daman, Puducherry & Chandigarh | Arrays Ingenieria
 description: Solar for factories and offices in Silvassa, Daman, Diu, Puducherry, Chandigarh and the islands: one regulator, a 500 kWp limit and a worked example.
 url: https://arraysingenieria.com/solar-epc-union-territories/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -46,7 +46,7 @@ Our team: **All ex-army**
 
 Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?state=union-territories)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=union-territories)
 
 Our Work
 
@@ -171,7 +171,7 @@ How we worked it out
 
 The yield model gives Chandigarh 1,610 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,368 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=union-territories)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=union-territories)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Industries
 

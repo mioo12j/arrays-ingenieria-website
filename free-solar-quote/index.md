@@ -2,13 +2,13 @@
 title: Get a Free Solar Quote | Arrays Ingenieria Solar EPC
 description: Free, no-obligation solar quote from Arrays Ingenieria: CAPEX solar EPC, installation & commissioning and civil works. Tell us your bill and we call you.
 url: https://arraysingenieria.com/free-solar-quote/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
 Free Solar Quote · Takes about 1 minute
 
-# See What Solar Can Save You
+# Get a Free Solar Quote
 
 Answer a few quick questions, see an instant savings estimate, and get a free, no-obligation proposal from the all ex-army team trusted by Tata Power, Goodricke and Jay Shree Tea.
 
@@ -17,7 +17,7 @@ Answer a few quick questions, see an instant savings estimate, and get a free, n
 - **Our entire team is ex-army**Military discipline on every site, led by Lt. Gen. A.R. Prasad (Retd).
 - **ISO 9001 · 14001 · 45001**Quality, environment and safety systems, certified.
 - **Trusted by industry**Tata Power, Goodricke, Jay Shree Tea, Sustvest, Super Smelters.
-- **19 on-grid plants in Assam's tea gardens**Including Koomber, Orangajuli and Borpatra in 2026.
+- **20+ on-grid plants in Assam's tea gardens**Including Koomber, Harmutty and Koilamari in 2026.
 
 “Glad to see Arrays Ingenieria, an MSME spearheaded by ex-servicemen under Lt Gen AR Prasad (Retd), deliver critical renewable infrastructure with uncompromising military discipline.”
 

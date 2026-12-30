@@ -61,7 +61,7 @@
     const r = window.SolarModel.estimate({ bill, tariff, sun });
     const size = r.size;
     const cost = r.cost;
-    // The home subsidy for this size. It is shown, never taken off the price: the scheme is paused, and its plants need
+    // The home subsidy for this size. It is shown, never taken off the price: places are limited, and its plants need
     // Indian-made cells, which our price per watt does not allow for.
     const subsidy = subsidyOn && isRes ? Math.min(size, 2) * 30000 + Math.min(Math.max(size - 2, 0), 1) * 18000 : 0;
     const annualGen = r.gen1;
@@ -85,12 +85,12 @@
     $("r25").textContent = inrShort(save25);
     $("rCo2").textContent = co2.toFixed(1) + " t";
 
-    const quoteUrl = "/free-solar-quote/?bill=" + Math.round(bill) + "&tariff=" + tariff + (isRes ? "&segment=home" : "") + (subsidy > 0 ? "&scheme=pm-surya-ghar" : "");
+    const quoteUrl = "/free-solar-quote/#bill=" + Math.round(bill) + "&tariff=" + tariff + (isRes ? "&segment=home" : "") + (subsidy > 0 ? "&scheme=pm-surya-ghar" : "");
     const subEl = $("rSubsidy");
     if (subsidy > 0) {
       subEl.hidden = false;
       subEl.innerHTML = "🏛️ PM Surya Ghar subsidy for this size: <b>" + inr(subsidy) + "</b>, not taken off above.<br>" +
-        "The government paused new applications on 18 December 2026. We still take entries: <a href=\"" + quoteUrl + "\">leave your details</a>.";
+        "The national portal takes new applications from 4 January 2027, for a limited number of places. <a href=\"" + quoteUrl + "\">Leave your details</a> and we will call you.";
     } else if (subsidyOn) {
       subEl.hidden = false; subEl.textContent = "Govt. subsidy (PM Surya Ghar) applies to residential rooftop only.";
     } else { subEl.hidden = true; }
@@ -113,6 +113,12 @@
     $(id).addEventListener("keydown", e => { if (e.key === "Enter") compute(); }));
 
   /* ---------------- 2-page PDF report ---------------- */
+  // the company's logo, as a PNG the PDF library can place; without it the name is written instead
+  let logo = null;
+  const loadLogo = () => logo ? Promise.resolve() : fetch("/assets/img/logo-pdf.png").then(r => r.ok ? r.blob() : Promise.reject()).then(b => new Promise((ok, no) => {
+    const r = new FileReader(); r.onload = () => { logo = r.result; ok(); }; r.onerror = no; r.readAsDataURL(b);
+  })).catch(() => {});
+
   function buildPdf() {
     if (!last && compute() === false) return null;
     if (!(window.jspdf && window.jspdf.jsPDF)) return null;
@@ -122,7 +128,7 @@
     const M = 42, CW = W - 2 * M;
     const dateStr = new Date().toLocaleDateString("en-IN", { day: "2-digit", month: "long", year: "numeric" });
 
-    const C = { headbg: [15, 61, 46], green: [15, 122, 87], gold: [201, 130, 8], ink: [18, 33, 26],
+    const C = { green: [15, 122, 87], gold: [201, 130, 8], ink: [18, 33, 26],
                 mut: [120, 135, 126], line: [226, 236, 231], soft: [248, 251, 249], mint: [232, 247, 240], white: [255, 255, 255] };
     const f = c => doc.setFillColor(c[0], c[1], c[2]);
     const t = c => doc.setTextColor(c[0], c[1], c[2]);
@@ -130,16 +136,14 @@
     const font = (s, w) => { doc.setFont("helvetica", w || "normal"); doc.setFontSize(s); };
 
     function header() {
-      f(C.headbg); doc.rect(0, 0, W, 84, "F");
-      f(C.gold); doc.rect(0, 84, W, 4, "F");
-      // sun + panel mark
-      f([245, 165, 30]); doc.circle(M + 11, 38, 10, "F");
-      f([38, 60, 120]); doc.triangle(M + 24, 50, M + 50, 50, M + 37, 38, "F");
-      t(C.white); font(19, "bold"); doc.text("INGENIERIA", M + 58, 36);
-      font(9); t([200, 232, 218]); doc.text("Developing Green Energy for the Nation", M + 58, 51);
-      font(8); t([165, 210, 192]); doc.text("Arrays Ingenieria Pvt. Ltd.", M + 58, 65);
-      font(9, "bold"); t([253, 224, 71]); doc.text("SOLAR SAVINGS ESTIMATE", W - M, 42, { align: "right" });
-      font(8); t([200, 232, 218]); doc.text(dateStr, W - M, 57, { align: "right" });
+      const lw = 214, lh = lw * 142 / 1365;
+      if (logo) doc.addImage(logo, "PNG", M, 28, lw, lh, "logo", "FAST");
+      else { t(C.ink); font(21, "bold"); doc.text("INGENIERIA", M, 46); }
+      font(9); t(C.mut); doc.text("Arrays Ingenieria Pvt. Ltd.  |  Developing Green Energy for the Nation", M, 68);
+      font(9, "bold"); t(C.green); doc.text("SOLAR SAVINGS ESTIMATE", W - M, 42, { align: "right" });
+      font(8.5); t(C.mut); doc.text(dateStr, W - M, 57, { align: "right" });
+      f(C.green); doc.rect(0, 84, W, 3, "F");
+      f([251, 191, 36]); doc.rect(0, 87, W, 2, "F");
     }
     function footer(pg) {
       dc(C.line); doc.line(M, H - 40, W - M, H - 40);
@@ -164,7 +168,7 @@
     const inputs = [
       ["Monthly bill", rs(d.bill)], ["Electricity tariff", "Rs " + d.tariff + " / unit"],
       ["Regional sunlight", d.sun + " kWh/kWp/day"], ["Property type", d.type],
-      ["Govt. subsidy", d.subsidy > 0 ? "Paused, not included" : (d.subsidyOn ? "Not applicable" : "Not included")]
+      ["Govt. subsidy", d.subsidy > 0 ? "Shown, not deducted" : (d.subsidyOn ? "Not applicable" : "Not included")]
     ];
     let iy = y + 46;
     inputs.forEach(r => {
@@ -198,7 +202,7 @@
     // breakdown table
     font(12, "bold"); t(C.ink); doc.text("Detailed Breakdown", M, y); y += 12;
     const rows = [["System size", d.size.toFixed(1) + " kWp", 0], ["Estimated investment, before GST", "About " + rsShort(d.cost), 0]];
-    if (d.subsidy > 0) rows.push(["PM Surya Ghar subsidy (paused, not included)", rs(d.subsidy), 0]);
+    if (d.subsidy > 0) rows.push(["PM Surya Ghar subsidy (not deducted above)", rs(d.subsidy), 0]);
     rows.push(["Annual generation", Math.round(d.annualGen).toLocaleString("en-IN") + " kWh", 0],
               ["Monthly savings", rs(d.monthlySave), 0], ["Annual savings", rs(d.annualSave), 0],
               ["Payback period", (d.payback === null ? "over 25 years" : d.payback.toFixed(1) + " years"), 0],
@@ -268,7 +272,7 @@
     const disc = window.SolarModel.priceNote + " " + window.SolarModel.assumptions + " Disclaimer: This is an indicative estimate based on the inputs provided and standard assumptions (generation, tariff, " +
       "component costs and PM Surya Ghar subsidy slabs). Actual system size, cost, subsidy and savings are subject to a detailed site " +
       "survey, shadow analysis, sanctioned load, net-metering policy and final component selection. This document is not a quotation." +
-      (d.subsidy > 0 ? " Note on the subsidy: PM Surya Ghar stopped taking new applications on 18 December 2026. Count on it only if your application was accepted, or once new slots are announced. We still take entries from homes at arraysingenieria.com/free-solar-quote." : "");
+      (d.subsidy > 0 ? " Note on the subsidy: PM Surya Ghar takes new applications from 4 January 2027, for a limited number of places. Count on it only once your application is accepted, and have the plant on the national portal by 31 March 2027. Leave your details at arraysingenieria.com/free-solar-quote." : "");
     doc.text(doc.splitTextToSize(disc, CW), M, y);
     footer(2);
     return doc;
@@ -281,7 +285,7 @@
     const btn = this;
     if (!last && compute() === false) return; // the input error is already shown under the button
     btn.setAttribute("aria-busy", "true");
-    loadPdfLib().then(() => {
+    Promise.all([loadPdfLib(), loadLogo()]).then(() => {
       const doc = buildPdf();
       if (doc) doc.save("Ingenieria-Solar-Estimate.pdf");
     }, () => alert("Sorry, the report could not be prepared. Please check your connection and try again."))

@@ -2,7 +2,7 @@
 title: Solar EPC Company in Chhattisgarh | Arrays Ingenieria
 description: Solar for steel, rice and cement in Chhattisgarh: the December 2026 storage and banking rules, the 500 kW net-metering cap and a Raipur mill example.
 url: https://arraysingenieria.com/solar-epc-chhattisgarh/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -48,7 +48,7 @@ Our team: **All ex-army**
 
 Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?state=chhattisgarh)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=chhattisgarh)
 
 Our Work
 
@@ -169,7 +169,7 @@ How we worked it out
 
 The yield model gives Nagpur 1,504 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,278 units, because real roofs lose some to angle, dust and heat. The yield table has no city in Chhattisgarh, so we used Nagpur. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=chhattisgarh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=chhattisgarh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Industries
 

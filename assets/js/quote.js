@@ -20,10 +20,10 @@
   /* proof point that matches the visitor's segment (social proof + relevance) */
   const PROOF = {
     industry: "Good choice. We have built for Super Smelters (1980 kWp rooftop), DCM Hisar (10 MW civil works) and Tata Motors, Jamshedpur.",
-    tea: "Tea estates are our specialty: 19 on-grid plants in Assam's tea gardens, including Koomber, inaugurated by the Chief Minister.",
+    tea: "Tea estates are our specialty: 20+ on-grid plants in Assam's tea gardens, including Koomber, inaugurated by the Chief Minister.",
     commercial: "We build rooftop plants for commercial sites, from TCPL Greenery Agro (319 kWp) to a Bharat Petroleum fuel station.",
     epc: "We are installation partner to Tata Power and Sustvest, from tea-estate plants to pile foundations on the 300 MW SECI park.",
-    home: "PM Surya Ghar pays up to Rs 78,000 for a home. The government has paused new applications, but we are still taking entries: finish these steps and we will call you.",
+    home: "PM Surya Ghar pays up to Rs 78,000 for a home, and takes new applications from 4 January 2027. Finish these steps and we will call you about your roof and your papers.",
     other: "Tell us what you have in mind and the right engineer will get back to you.",
   };
   const SUN = 4.3;
@@ -193,15 +193,15 @@
 
   /* where the lead came from */
   (function source() {
-    const q = new URLSearchParams(location.search);
+    const q = linkAnswers(); // main.js
     const parts = ["utm_source", "utm_medium", "utm_campaign"].map((k) => q.get(k) && k.slice(4) + "=" + q.get(k)).filter(Boolean);
     if (document.referrer && !document.referrer.startsWith(location.origin)) parts.push("referrer=" + document.referrer);
     else if (document.referrer) parts.push("from page=" + new URL(document.referrer).pathname);
     $('input[name="source"]').value = parts.join("; ") || "direct";
-    // prefill from the home-page calculator: /free-solar-quote/?bill=25000&tariff=8&segment=home
+    // prefill from the home-page calculator: /free-solar-quote/#bill=25000&tariff=8&segment=home
     if (q.get("bill")) $("#q-bill").value = Math.round(+q.get("bill")) || "";
     if (q.get("tariff")) $("#q-tariff").value = +q.get("tariff") || "";
-    // ?service=capex (from the CAPEX page) ticks "Complete solar plant"
+    // #service=capex (from the CAPEX page) ticks "Complete solar plant"
     const svc = q.get("service");
     if (svc === "capex" || svc === "plant") {
       const c = $$('input[name="services"]').find((x) => /Complete solar plant/.test(x.value));
@@ -228,7 +228,7 @@
       scheme.checked = true;
       const c = $$('input[name="services"]').find((x) => /Complete solar plant/.test(x.value));
       if (c) c.checked = true;
-      note.textContent = "PM Surya Ghar entry. The government has paused new applications, but our list is open. Answer a few short steps and we will call you.";
+      note.textContent = "PM Surya Ghar entry. The national portal takes new applications from 4 January 2027. Answer a few short steps and we will call you.";
     } else if (cameFrom && cameFrom[1] === seg) {
       note.textContent = "You came from our page on " + cameFrom[0] + ", so we picked the closest answer. Change it if you like.";
     }
@@ -284,6 +284,9 @@
       btn.innerHTML = label;
     }
   });
+
+  // another link to this form, opened while the form is on screen, changes only the part after "#": start again with its answers
+  window.addEventListener("hashchange", () => { if (location.hash.includes("=")) location.reload(); });
 
   show(0, false);
 })();

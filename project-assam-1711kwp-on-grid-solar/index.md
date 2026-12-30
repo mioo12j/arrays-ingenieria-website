@@ -2,7 +2,7 @@
 title: 1711.66 kWp On-Grid Solar Project, Assam | Arrays Ingenieria
 description: Case study: supply of components and installation & commissioning of a 1711.66 kWp on-grid solar PV project in Assam for Sustvest (SolarGridX Ventures).
 url: https://arraysingenieria.com/project-assam-1711kwp-on-grid-solar/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -19,6 +19,10 @@ The Project
 SolarGridX Ventures Pvt. Ltd., which trades as Sustvest, appointed Arrays Ingenieria as contractor by a purchase order dated 25 March 2026, for the supply of components and the installation and commissioning of the project.
 
 It is a clear example of the company's installation & commissioning (I&C) work for solar developers: the developer finances and owns the project, and Arrays Ingenieria's ex-army team builds and commissions it.
+
+Developers hire us this way when they have the customer, the design and the finance, and need a disciplined crew on site. We supply what the order lists, install to the approved drawings, test every string, and hand over the readings with the plant.
+
+In Assam we plan on about 1,130 units a year from each kWp. On that basis a plant of 1711.66 kWp makes about 19 lakh units a year. The real figure depends on slope, shade, cleaning, and how often the grid is down.
 
 ### Our scope of work
 

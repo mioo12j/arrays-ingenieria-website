@@ -2,7 +2,7 @@
 title: Solar EPC Company for Kerala, India | Arrays Ingenieria
 description: Solar for hospitals, hotels and plants in Kerala: why the metering rules are uncertain, what to size for meanwhile, monsoon-ready roofs and an example.
 url: https://arraysingenieria.com/solar-epc-kerala/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -44,7 +44,7 @@ Our team: **All ex-army**
 
 Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?state=kerala)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=kerala)
 
 Our Work
 
@@ -169,7 +169,7 @@ How we worked it out
 
 The yield table has no city in Kerala, so we used 4.0 sun hours a day, the cautious setting in our calculator. That is about 1,168 units a year for each kWp. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=kerala)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=kerala)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Industries
 

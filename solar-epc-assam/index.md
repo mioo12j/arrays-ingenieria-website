@@ -2,7 +2,7 @@
 title: Solar EPC Company in Assam, India | Arrays Ingenieria
 description: Solar EPC in Assam: our tea-estate plants, the net-metering position after the August 2026 order, flood and wind design, and a worked example with sums.
 url: https://arraysingenieria.com/solar-epc-assam/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -22,7 +22,7 @@ Assam had 936 MW of solar on 30 November 2026. Three quarters of it is on roofs,
 
 The state wants 3,500 MW by 2030, and tea is central to that. A garden has a factory that needs power, a diesel bill, and usually a few acres that grow nothing.
 
-We have worked here since 2022. In October 2026 the Chief Minister inaugurated our 595 kWp plant at Koomber, and Harmutty followed a week later.
+We have worked here since 2022. In October 2026 the Chief Minister inaugurated our 595 kWp plant at Koomber, and Harmutty followed a week later. The newest is Koilamari, near North Lakhimpur: 350 kWp under a complete EPC contract, inaugurated on 30 December.
 
 ### At a Glance
 
@@ -48,13 +48,14 @@ Our team: **All ex-army**
 
 Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?state=assam)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=assam)
 
 Our Work
 
 ## What We Have Done in Assam
 
 - [Koomber Tea Estate, Cachar: 595 kWp on the ground](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)
+- [Koilamari Tea Estate, North Lakhimpur: 350 kWp, complete EPC](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/)
 - [Jay Shree Tea, Sonari: 535 kWp at Towkok and 500 kWp at Manjushree](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)
 - [Dewan Group (Dewan, Burtoll and Labac): 1,940 kWp](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/)
 - [Orangajuli Tea Estate, Udalguri: 450 kWp](https://arraysingenieria.com/project-orangajuli-tea-estate-450kw-solar/)
@@ -66,7 +67,7 @@ Our Work
 - [On-grid project for Sustvest: 1,711 kWp](https://arraysingenieria.com/project-assam-1711kwp-on-grid-solar/)
 - SolarGridX (Sustvest): balance of system, piling and transport for 2,862 kWp
 
-[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)[Tea Estate · Ground-Mount: **Orangajuli Tea Estate: 450 kWp Ground-Mount Solar Plant**450 kWp · Orangajuli, Panerihaat, Udalguri district, AssamRead the case study](https://arraysingenieria.com/project-orangajuli-tea-estate-450kw-solar/)
+[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Complete EPC: **Koilamari Tea Estate: 350 kWp Ground-Mounted Solar Plant**350 kWp · Koilamari, North Lakhimpur, Lakhimpur district, Assam 787001Read the case study](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
 
 Checked December 2026
 
@@ -183,7 +184,7 @@ How we worked it out
 
 The yield model gives Guwahati 1,329 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,130 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=assam)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=assam)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Industries
 

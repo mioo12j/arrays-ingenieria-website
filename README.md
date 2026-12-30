@@ -90,15 +90,21 @@ stays somewhere, raise the number in `_asset_version()` in `tools/build.py`, bui
 - Plant output, tariffs and module price: the other figures in `MODEL` and the constants next to it, in the same two files.
 - The date the questionnaire shows as "Rules checked": `CHECKED` in `tools/questionnaire.py`.
 
-- PM Surya Ghar: new applications were paused on 18 December 2026 and we still take entries. When the portal reopens, search the
-  repository for `PM Surya Ghar` and change the wording in `index.html`, `assets/js/quote.js`, `assets/js/calculator.js` and
-  `tools/` (`articles.py`, `content.py`, `industries.py`, `states.py`, `build.py`).
+- PM Surya Ghar: the national portal takes new applications from 4 January 2027, 4 pm, and the scheme's last date is 31 March 2027. The texts are
+  written so that they stay true after 4 January. If the places run out, or when the scheme ends, search the repository for `PM Surya Ghar`
+  and change the wording in `index.html`, `solar-schemes-india/index.html`, `assets/js/` (`quote.js`, `calculator.js`, `questionnaire.js`) and
+  `tools/` (`articles.py`, `content.py`, `industries.py`, `states.py`, `questionnaire.py`, `build.py`).
+- The strip of dates on the home page and the schemes page: `POLICY_DATES` in `tools/content.py`. The page itself marks the next date and those
+  that have passed, and the home page strip disappears after the last one.
+- The first guide in `ARTICLES` leads the Insights page and is the one the date strip links to. A new monthly update goes in front.
 
 ### The free quote form
 `/free-solar-quote/` is six short steps in `assets/js/quote.js`. It starts itself from the page the visitor came from: an industry
 page picks the first answer, a state page picks the state, and the industry is written into the email. Links can do the same, for
-WhatsApp messages and adverts: `/free-solar-quote/?industry=hospitals&state=assam`. Homes see fewer questions. The link
-`/free-solar-quote/?segment=home&scheme=pm-surya-ghar` opens it as a PM Surya Ghar entry. Email subjects start with `[HOT]`,
+WhatsApp messages and adverts: `/free-solar-quote/#industry=hospitals&state=assam`. Homes see fewer questions. The link
+`/free-solar-quote/#segment=home&scheme=pm-surya-ghar` opens it as a PM Surya Ghar entry. On this site always write the answers after
+`#`, never after `?`: Google treats every `?` address as another page, and lists them as "Alternative page with proper canonical tag"
+(the build refuses them). Links with `?` that are already out in messages and adverts keep working. Email subjects start with `[HOT]`,
 `[WARM]` or `[COLD]` for businesses and `[HOME]` for homes and housing societies. The customer sees a plant size and savings, no cost;
 the email has a line `estimate_cost` with a rough lump sum for the company. The questionnaire's email has the same line.
 
@@ -106,7 +112,7 @@ the email has a line `estimate_cost` with a rough lump sum for the company. The 
 The result is worked out in the visitor's browser by `assets/js/questionnaire.js`; its sums follow `fit()` in
 `tools/solar_data.py` line for line, so change both together. Nothing is sent until the visitor presses Send. Then the answers
 and the result go through FormSubmit like the other forms. Links can fill in the first step:
-`/solar-questionnaire/?sector=steel-plants&state=gujarat`.
+`/solar-questionnaire/#sector=steel-plants&state=gujarat`.
 
 ### Sending the forms
 All three forms (contact, quote, questionnaire) use `sendForm()` in `assets/js/main.js`. FormSubmit can take half a minute to answer,
@@ -114,8 +120,18 @@ so after four seconds the visitor reads "Still sending…", and the entry goes t
 
 ### The ex-army team text
 The team card, the line in the page header and the "Our team" row come from `render_team_card()`, `HERO_TEAM` and `TEAM_ROW` in
-`tools/build.py`. Hand-written pages take them, and the price and payback sentences, through the markers `team`, `team-card`,
-`hero-team`, `price` and `payback` (`<!-- build:price -->…<!-- /build:price -->`).
+`tools/build.py`. Hand-written pages take them, and the price and payback sentences, through the markers `team`,
+`hero-team`, `price` and `payback` (`<!-- build:price -->…<!-- /build:price -->`). The team card is not on the home page: the owner
+asked for that on 30 December 2026.
+
+### Photos of the founder
+Name another person in a photo only when the owner has said who it is, or a name tag can be read. The two photos with the President of
+India say so in the alt text, never in text on the page (owner, 30 December 2026). The rule and the captions are in `tools/profile.py`.
+
+### The animated drawings
+`tools/scenes.py` draws the strip above the footer (`assets/scenes/footer-day.svg` and `footer-night.svg`; a tap on the sun changes them)
+and one scene per industry. They move only by CSS inside the file, stand still as `name.svg#still` and for visitors who ask for less
+motion. Change the drawing in `scenes.py`, never in `assets/scenes/`.
 
 ### Search engines and AI assistants
 The build writes `sitemap.xml` (pages, images and videos), `robots.txt` (welcomes every search engine and AI

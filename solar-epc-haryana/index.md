@@ -2,7 +2,7 @@
 title: Solar EPC Company in Haryana & Gurugram | Arrays Ingenieria
 description: Solar EPC in Haryana: our work for DCM Textile, Tata Croma and A K Automatics, the 500 kW net-metering limit upheld in 2026, and a worked example.
 url: https://arraysingenieria.com/solar-epc-haryana/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -48,7 +48,7 @@ Our team: **All ex-army**
 
 Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?state=haryana)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=haryana)
 
 Our Work
 
@@ -172,7 +172,7 @@ How we worked it out
 
 The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=haryana)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=haryana)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Industries
 

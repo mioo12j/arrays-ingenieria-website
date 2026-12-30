@@ -2,7 +2,7 @@
 title: Ex-Servicemen Solar EPC Company in India | Arrays Ingenieria
 description: Our entire team is ex-army. Founded by Lt. Gen. A.R. Prasad (Retd), Arrays Ingenieria builds solar plants with army discipline: Olive Green to Go Green.
 url: https://arraysingenieria.com/ex-servicemen-led-msme/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

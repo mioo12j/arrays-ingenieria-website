@@ -2,7 +2,7 @@
 title: Video: Prerana Bharati Report on Koomber Solar Plant
 description: Prerana Bharati's Hindi news video on the Chief Minister inaugurating the 595 kWp Koomber Tea Garden solar plant installed by Arrays Ingenieria in Assam.
 url: https://arraysingenieria.com/video-prerana-bharati-koomber-solar-report/
-last_updated: 2026-10-13
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -13,6 +13,24 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 Prerana Bharati's news video on the Chief Minister of Assam inaugurating the 595 kWp ground-mounted, on-grid solar plant at Koomber Tea Garden, installed by Arrays Ingenieria under the 3.11 MW Goodricke Tea Estates Solar Programme.
 
 Original title (Hindi): कूम्बर चाय बागान में 595 किलो वाट सौर संयंत्र का उद्घाटन. Published by Prerana Bharati Digital (PBNN) on YouTube on 1 October 2026. [Watch on YouTube](https://www.youtube.com/watch?v=XYA1zfqmqlU).
+
+## The Plant in This Video
+
+On 1 October 2026 the Chief Minister of Assam, Dr Himanta Biswa Sarma, inaugurated the 595 kWp ground-mounted, on-grid solar power plant at Koomber Tea Estate in Cachar district. Arrays Ingenieria was the installation partner.
+
+Capacity: **595 kWp**
+
+Plant type: **Ground-mounted, on-grid**
+
+Location: **Koomber Tea Garden, Silchar, Cachar district (Barak Valley), Assam**
+
+Client: **Koomber Tea Estate (Goodricke Group)**
+
+Partner / programme: **Tata Power Renewable Energy Ltd. & Sustvest (3.11 MW programme)**
+
+Our role: **Installation partner**
+
+Year: **2026 (inaugurated 1 October 2026)**
 
 [Read the Case Study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Photo & Video Gallery](https://arraysingenieria.com/gallery/)
 

@@ -2,7 +2,7 @@
 title: GST on Solar in India 2026: 5% Rate | Arrays Ingenieria
 description: GST on solar modules is 5% since 22 September 2025. How the 70:30 rule puts EPC contracts near 8.9%, input tax credit and a worked example.
 url: https://arraysingenieria.com/gst-on-solar-india/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

@@ -55,7 +55,7 @@ FAQ = [
      "but it should be no bigger than your daytime load."),
     ("Can I use it for a house?",
      "It is made for businesses and institutions. For a house, the <a href=\"index.html#calculator\">savings calculator</a> on our home page is quicker. "
-     "PM Surya Ghar has paused new applications, but <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">you can still leave your details with us</a>."),
+     "PM Surya Ghar, the subsidy for homes, takes new applications from 4 January 2027: <a href=\"/free-solar-quote/#segment=home&scheme=pm-surya-ghar\">leave your details with us</a> and we will call you."),
 ]
 
 # Rules on the sector pages that the result covers in its own words, or that need a figure the questionnaire does not ask for

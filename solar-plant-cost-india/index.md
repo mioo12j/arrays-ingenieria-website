@@ -2,7 +2,7 @@
 title: Solar Plant Cost in India, Explained | Arrays Ingenieria
 description: What decides the cost of a solar plant in India: roof or ground, location, distance, soil, modules and grid connection, and what a quotation should list.
 url: https://arraysingenieria.com/solar-plant-cost-india/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -133,11 +133,11 @@ None of this is in the payback figures above.
 
 A home plant is small, so it costs more for its size. We look at your roof and your bill before we give you a price.
 
-The central subsidy for homes, PM Surya Ghar, stopped taking new applications on 18 December 2026. We still take entries and will call you. [Read how the subsidy works](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
+The central subsidy for homes, PM Surya Ghar, takes new applications again from 4 January 2027. Leave your details and we will call you. [Read how the subsidy works](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
 
 Planning solar for your home? Leave your details and we will call you.
 
-[Leave Your Details](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar)
+[Leave Your Details](https://arraysingenieria.com/free-solar-quote/#segment=home&scheme=pm-surya-ghar)
 
 ## Frequently asked questions
 

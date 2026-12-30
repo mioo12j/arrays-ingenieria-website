@@ -2,7 +2,7 @@
 title: How to Choose a Solar EPC in India | Arrays Ingenieria
 description: 12 questions to ask before hiring a solar EPC or installation partner in India: track record, documents, equipment, safety, approvals and warranties.
 url: https://arraysingenieria.com/choose-solar-epc-partner/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

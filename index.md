@@ -2,18 +2,19 @@
 title: Arrays Ingenieria | Ex-Army Solar EPC Company in India
 description: Our entire team is ex-army. ISO-certified solar EPC, installation & commissioning and civil works across India, for Tata Power, Jay Shree Tea and more.
 url: https://arraysingenieria.com/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
-**Olive Green to Go Green** All ex-army team · ISO 9001 · 14001 · 45001 certified solar EPC
+**Olive Green to Go Green** All ex-army team · ISO 9001 · 14001 · 45001
 
-# Developing Green Energy
-for the Nation
+# Developing Green Energy for the Nation
 
-Ingenieria (Arrays Ingenieria Pvt. Ltd.) engineers ground-mount & rooftop solar power plants Pan-India. Our entire team is ex-army, and every site runs with military discipline and precision.
+Arrays Ingenieria builds ground-mount & rooftop solar power plants for factories, tea estates and institutions, Pan-India. Our entire team is ex-army, and every site runs with military discipline and precision.
 
 Start Your Solar Project   [Explore Our Projects](https://arraysingenieria.com/projects/)
+
+[**1 Oct 2026**Koomber Tea Estate, Assam  Inaugurated by the Chief Minister of Assam 595 kWp solar plant at Koomber Tea Estate Dr Himanta Biswa Sarma cuts the ribbon on the plant our ex-army team installed. See the Inauguration](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)   [**New**350 kWp at Koilamari Tea Estate, Assam, inaugurated on 30 December 2026](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/)
 
 Trusted by India's leading EPC majors, developers and plant owners
 
@@ -32,6 +33,32 @@ Ex-Army Team
 3 ×ISO
 
 Quality · Environment · Safety
+
+Inaugurated by the Chief Minister
+
+## Koomber Solar Plant, Opened by the CM of Assam
+
+On 1 October 2026 the Chief Minister of Assam inaugurated a 595 kWp solar plant installed by our ex-army team.
+
+**1 Oct 2026**Koomber Tea Estate, Assam
+
+Inaugurated by the Hon'ble Chief Minister of Assam
+
+### Dr Himanta Biswa Sarma opens the 595 kWp solar plant we installed at Koomber Tea Estate
+
+Part of the 3.11 MW Goodricke Tea Estates Solar Programme with Tata Power Renewable Energy and Sustvest, with Arrays Ingenieria as installation partner.
+
+“Glad to see Arrays Ingenieria, an MSME spearheaded by ex-servicemen under Lt Gen AR Prasad (Retd), deliver critical renewable infrastructure with uncompromising military discipline.”
+
+Shri Kaushik Rai, MLA, Lakhipur, on X and Facebook
+
+“It is particularly encouraging to witness Arrays Ingenieria, an MSME led by ex-servicemen under the stewardship of Lt. Gen. A.R. Prasad (Retd.), translating its expertise, precision and institutional discipline into critical renewable-energy infrastructure.”
+
+Shri Rajdeep Goala, MLA, Udharbond, on X and Facebook
+
+[Watch the Ribbon-Cutting](https://arraysingenieria.com/video-koomber-cm-ribbon-cutting/)[See the Inauguration](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Photo Album (20)](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/#album)
+
+Shared and reported by[CM's Office on X](https://x.com/CMOfficeAssam/status/2105545750054928662)[CM's Office on Facebook](https://www.facebook.com/cmofficeassam/photos/d41d8cd9/1422387263413542/?set=a.302403535411926)[MLA Kaushik Rai on X](https://x.com/iKaushikRai/status/2105642116089008488)[MLA Kaushik Rai on Facebook](https://www.facebook.com/100065189221572/posts/pfbid0MmznkBYfeKxNF66pmnNDk3iEFfGnY1wan7LNwMDm4316vznz3bg86ZkZwAgdjheHl/)[MLA Rajdeep Goala on X](https://x.com/RajdeepGoala14/status/2105730931860574342)[MLA Rajdeep Goala on Facebook](https://www.facebook.com/100063684971835/posts/1732055695593913/)[MLA Pallab Lochan Das on X](https://x.com/pallablochandas/status/2105636063217885672)[The Sentinel](https://www.sentinelassam.com/breakingnews/assam-himanta-biswa-sarma-inaugurates-595-kwp-solar-plant-at-koomber-tea-estate)[The Sentinel on Instagram](https://www.instagram.com/p/Dd89-ViDQcG/)[The Sentinel on Facebook](https://www.facebook.com/100066523279937/posts/pfbid05Ug3kevPqUdUBp7ZyFbD8Eix3hYRzu78MVR8yNixHt17o5B3cShMNFXW1o4Mw1Y8l/)
 
 Since 2018
 
@@ -96,19 +123,6 @@ The Ex-Army Advantage
 ## Why India's Leaders Choose Ingenieria
 
 A company built on military values, discipline, precision and an unwavering commitment to mission success.
-
-Discipline on Every Site
-
-### Our Entire Team Is Ex-Army
-
-Lt. Gen. A.R. Prasad (Retd), former Signal Officer-in-Chief of the Indian Army, founded the company and leads it. We run a solar site the way we were trained to run an operation: plan it, brief it, do it safely, check it, hand it over.
-
-[Meet Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)
-
-- **One Person in Charge**A named site lead runs your job, with direct access to our leadership.
-- **A Plan for Every Day**Work follows a written programme, agreed with you and reviewed daily.
-- **Safety Without Shortcuts**Method statements, a site safety plan and the right protective gear, under our ISO 45001 system.
-- **Checked Before Switch-On**Foundations, structure, cables and earthing are inspected as they go up. Then the plant is tested.
 
 **All Under One Roof**
 
@@ -180,6 +194,8 @@ Operations, maintenance and statutory compliance, keeping every plant performing
 
 [Learn more about O&M & Support](https://arraysingenieria.com/service-om/)
 
+[All Services, and Who Does What](https://arraysingenieria.com/services/)
+
 Find Your Page
 
 ## Solar for Your Industry, in Your State
@@ -204,19 +220,19 @@ Tier-1 solar panels convert sunlight into clean DC electricity.
 
 2
 
-#### Converted to Power
+### Converted to Power
 
 The inverter turns DC into usable AC for your home or plant.
 
 3
 
-#### Grid-Connected
+### Grid-Connected
 
 Surplus power is exported to the grid and offset on your bill through net-metering.
 
 4
 
-#### Savings Delivered
+### Savings Delivered
 
 Clean power flows, bills drop, and we keep it running at peak.
 
@@ -235,6 +251,8 @@ Inaugurated by the CM of Assam
 Touring the Koomber plant
 
 Module inspection, Koomber
+
+Koilamari Tea Estate, 350 kWp, from the air
 
 Borpatra Tea Estate, 230 kWp
 
@@ -292,31 +310,31 @@ We assess your roof or land, study load patterns and shadow profile, and define 
 
 2
 
-#### Design & Proposal
+### Design & Proposal
 
 Detailed engineering, energy-yield modelling, a transparent quotation and subsidy/ROI breakdown for your approval.
 
 3
 
-#### Procurement
+### Procurement
 
 Tier-1 modules, inverters and mounting structures sourced to ISO standards, quality controlled before dispatch.
 
 4
 
-#### Civil, Piling & Structures
+### Civil, Piling & Structures
 
 Robust foundations, pile-driving, MMS erection and balance-of-system civil works built to last 25+ years.
 
 5
 
-#### Installation & Commissioning
+### Installation & Commissioning
 
 Precision installation, DC/AC works, earthing, net-metering liaison and safety-compliant grid synchronisation.
 
 6
 
-#### O&M & Support
+### O&M & Support
 
 Performance monitoring, preventive maintenance and statutory compliance keep your plant at peak yield.
 
@@ -344,13 +362,19 @@ Featured Work
 
 ## Our Flagship Solar Projects
 
-The plant the Chief Minister of Assam inaugurated, and two of our largest installation & commissioning jobs. Explore the complete portfolio for the full story.
+The plant the Chief Minister of Assam inaugurated, our newest one, and three of our largest jobs. Explore the complete portfolio for the full story.
 
 Inaugurated by the CM
 
 ### [Koomber Tea Estate, 595 kWp](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)
 
 Cachar, Assam · Installation partner, Goodricke programme
+
+Newest · Complete EPC
+
+### [Koilamari Tea Estate, 350 kWp](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/)
+
+North Lakhimpur, Assam · For M.K. Shah Exports
 
 Installation & Commissioning
 
@@ -364,6 +388,12 @@ Installation & Commissioning
 
 Sonari, Assam · Supply, I&C under Tata Power EPC
 
+Pile Foundations
+
+### [SECI Solar Park, 300 MW](https://arraysingenieria.com/project-seci-300mw-koppal-pile-foundation/)
+
+Koppal, Karnataka · Piling works
+
 [Full Photo & Video Gallery](https://arraysingenieria.com/gallery/)[View All Projects](https://arraysingenieria.com/projects/)
 
 Projects in Pictures
@@ -376,7 +406,9 @@ Inauguration: **Opened by the Chief Minister**Dr Himanta Biswa Sarma cuts the ri
 
 Site Visit: **Touring the plant with our team**The Chief Minister walks the Koomber array.
 
-Assam · Latest: **Borpatra Tea Estate, 230 kWp**Inaugurated on 25 September 2026.
+Newest Plant: **Koilamari Tea Estate, 350 kWp**Our EPC project, completed in record time. Inaugurated on 30 December 2026.
+
+Assam: **Borpatra Tea Estate, 230 kWp**Inaugurated on 25 September 2026.
 
 Inauguration: **Harmutty Tea Estate, 400 kWp**Inaugurated 7 October 2026; Goodricke certificate of appreciation.
 
@@ -384,7 +416,7 @@ Janmashtami 2026: **Orangajuli Tea Garden, 450 kWp**Inaugurated on 4 September 2
 
 Assam: **Orangajuli Tea Estate, 450 kW**Commissioned on Janmashtami 2026.
 
-Assam · Latest: **Koomber Tea Estate, 595 kWp**Inaugurated by the Chief Minister of Assam, 1 October 2026.
+Inaugurated by the CM: **Koomber Tea Estate, 595 kWp**Inaugurated by the Chief Minister of Assam, 1 October 2026.
 
 Ground-Mount: **Utility-Scale Solar Farm**Hundreds of modules generating clean power.
 
@@ -401,32 +433,6 @@ Tata Motors: **Solar Carport, Pantnagar**Clean energy over the car park.
 Jharkhand: **Tata Motors, 5.5 MW**Piling & civil works, Jamshedpur.
 
 Assam: **Manjushree Tea Estate, 500 kWp**Ground-mount on-grid solar.
-
-Inaugurated by the Chief Minister
-
-## Koomber Solar Plant, Opened by the CM of Assam
-
-On 1 October 2026 the Chief Minister of Assam inaugurated a 595 kWp solar plant installed by our ex-army team.
-
-**1 Oct 2026**Koomber Tea Estate, Assam
-
-Inaugurated by the Hon'ble Chief Minister of Assam
-
-### Dr Himanta Biswa Sarma opens the 595 kWp solar plant we installed at Koomber Tea Estate
-
-Part of the 3.11 MW Goodricke Tea Estates Solar Programme with Tata Power Renewable Energy and Sustvest, with Arrays Ingenieria as installation partner.
-
-“Glad to see Arrays Ingenieria, an MSME spearheaded by ex-servicemen under Lt Gen AR Prasad (Retd), deliver critical renewable infrastructure with uncompromising military discipline.”
-
-Shri Kaushik Rai, MLA, Lakhipur, on X and Facebook
-
-“It is particularly encouraging to witness Arrays Ingenieria, an MSME led by ex-servicemen under the stewardship of Lt. Gen. A.R. Prasad (Retd.), translating its expertise, precision and institutional discipline into critical renewable-energy infrastructure.”
-
-Shri Rajdeep Goala, MLA, Udharbond, on X and Facebook
-
-Shared and reported by[CM's Office on X](https://x.com/CMOfficeAssam/status/2105545750054928662)[CM's Office on Facebook](https://www.facebook.com/cmofficeassam/photos/d41d8cd9/1422387263413542/?set=a.302403535411926)[MLA Kaushik Rai on X](https://x.com/iKaushikRai/status/2105642116089008488)[MLA Kaushik Rai on Facebook](https://www.facebook.com/100065189221572/posts/pfbid0MmznkBYfeKxNF66pmnNDk3iEFfGnY1wan7LNwMDm4316vznz3bg86ZkZwAgdjheHl/)[MLA Rajdeep Goala on X](https://x.com/RajdeepGoala14/status/2105730931860574342)[MLA Rajdeep Goala on Facebook](https://www.facebook.com/100063684971835/posts/1732055695593913/)[MLA Pallab Lochan Das on X](https://x.com/pallablochandas/status/2105636063217885672)[The Sentinel](https://www.sentinelassam.com/breakingnews/assam-himanta-biswa-sarma-inaugurates-595-kwp-solar-plant-at-koomber-tea-estate)[The Sentinel on Instagram](https://www.instagram.com/p/Dd89-ViDQcG/)[The Sentinel on Facebook](https://www.facebook.com/100066523279937/posts/pfbid05Ug3kevPqUdUBp7ZyFbD8Eix3hYRzu78MVR8yNixHt17o5B3cShMNFXW1o4Mw1Y8l/)
-
-[See the Inauguration](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Photo album (20)](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/#album)
 
 In the News
 
@@ -531,7 +537,7 @@ Raksha Mantri: **With the Hon'ble Defence Minister**Shri Rajnath Singh.
 
 DEFCOM India: **Keynote at DEFCOM India**Addressing the nation's defence-tech community.
 
-Governance: **Meeting National Leadership**Advancing India's renewable-energy mission.
+Leadership: **Lt. Gen. A.R. Prasad (Retd)**Our founder and CEO at an official meeting.
 
 [News, Media & Recognition](https://arraysingenieria.com/recognition/)
 
@@ -657,7 +663,7 @@ Sunlight in your region
 
 Property type
 
-Show the Govt. subsidy **(PM Surya Ghar, for homes; paused now, but we take entries)**
+Show the Govt. subsidy **(PM Surya Ghar, for homes)**
 
 Why Go Solar
 
@@ -683,9 +689,19 @@ No juggling multiple vendors. Ingenieria delivers complete turnkey EPC under one
 - End-to-end approvals & net-metering
 - Lifetime O&M & performance monitoring
 
-**Solar for your home?** The government has paused new PM Surya Ghar applications. We still take entries: leave your details and we will call you. [How the subsidy works](https://arraysingenieria.com/pm-surya-ghar-subsidy/)
+**Solar for your home?** PM Surya Ghar takes new applications from 4 January 2027, with a subsidy of up to Rs 78,000. Leave your details and we will call you. [See the steps and dates](https://arraysingenieria.com/pm-surya-ghar-subsidy/)
 
-[Leave Your Details](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar)
+[Leave Your Details](https://arraysingenieria.com/free-solar-quote/#segment=home&scheme=pm-surya-ghar)
+
+### Solar Dates to Know in Early 2027
+
+[Read the full update](https://arraysingenieria.com/solar-policy-update-january-2027/)
+
+- 4 January: **PM Surya Ghar opens again**Homes and housing societies can apply from 4 pm. Places are limited.[PM Surya Ghar guide](https://arraysingenieria.com/pm-surya-ghar-subsidy/)
+- 15 January: **Last day to claim a List-II exemption**For factories whose net-metered or open-access plant is not finished.[ALMM guide](https://arraysingenieria.com/almm-list-ii-solar-cells/)
+- 28 February: **New home solar loans stop**PM Surya Ghar takes no more loan applications.[How the loan works](https://arraysingenieria.com/pm-surya-ghar-subsidy/#how-to-apply)
+- 31 March: **Home and farm plants must be complete**The last date under PM Surya Ghar and PM-KUSUM.[PM-KUSUM guide](https://arraysingenieria.com/pm-kusum-scheme/)
+- 1 April: **Higher bar for new modules**To be listed: 20.5% efficiency for rooftops, 21% for large plants.[What to ask your supplier](https://arraysingenieria.com/solar-policy-update-january-2027/#from-1-april-2027-a-higher-bar-for-modules)
 
 FAQ
 
@@ -703,7 +719,7 @@ It depends on the site. Rooftop or ground mount, location, distance and the grid
 
 Is there a government subsidy for solar?
 
-Yes. Under the **PM Surya Ghar: Muft Bijli Yojana**, residential rooftop systems are eligible for a central subsidy of up to **₹78,000** (₹30,000/kW for the first 2 kW + ₹18,000 for the 3rd kW). The government paused new applications on 18 December 2026, but [we are still taking entries](https://arraysingenieria.com/free-solar-quote/?segment=home&scheme=pm-surya-ghar) and will call you. Businesses can also claim **accelerated depreciation**. Our calculator shows the home subsidy for your size.
+Yes. Under the **PM Surya Ghar: Muft Bijli Yojana**, residential rooftop systems are eligible for a central subsidy of up to **₹78,000** (₹30,000/kW for the first 2 kW + ₹18,000 for the 3rd kW). The national portal takes new applications from 4 pm on 4 January 2027, for a limited number of places. [Leave your details](https://arraysingenieria.com/free-solar-quote/#segment=home&scheme=pm-surya-ghar) and we will call you. Businesses can also claim **accelerated depreciation**. Our calculator shows the home subsidy for your size.
 
 What is the payback period and how much can I save?
 

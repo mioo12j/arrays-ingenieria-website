@@ -2,13 +2,13 @@
 title: Message from the Leadership | Arrays Ingenieria Solar
 description: A message from Lt. Gen. A.R. Prasad (Retd), AVSM, VSM, ADC, Ph.D, Chief Executive Officer of Arrays Ingenieria, and its all ex-army solar team.
 url: https://arraysingenieria.com/leadership/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
-Message from the Leadership
+From Our Chief Executive
 
-# A Message from Our Chief Executive
+# Message from the Leadership
 
 Lieutenant General A.R. Prasad (Retd), AVSM, VSM, ADC, Ph.D, former Signal Officer-in-Chief and Senior Colonel Commandant of the Corps of Signals.
 

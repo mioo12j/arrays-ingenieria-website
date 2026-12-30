@@ -2,7 +2,7 @@
 title: Video: NE Reports on the Orangajuli 450 kW Solar Plant
 description: NE Reports video of the ribbon-cutting at the 450 kW ground-mount solar plant Arrays Ingenieria built at Orangajuli Tea Estate, Assam, on Janmashtami.
 url: https://arraysingenieria.com/video-ne-reports-orangajuli-450kw-solar-launch/
-last_updated: 2026-10-13
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -13,6 +13,24 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 NE Reports filmed the ribbon-cutting at the 450 kW ground-mount solar plant Arrays Ingenieria built for Goodricke Group's Orangajuli Tea Estate, commissioned on Janmashtami.
 
 A news report by NE Reports, shared on Facebook, about the event on 4 Sep 2026. [Watch on Facebook](https://www.facebook.com/reel/1678209397245830/).
+
+## The Plant in This Video
+
+A 450 kWp grid-connected ground-mount solar plant at Orangajuli Tea Estate, Panerihaat, in Udalguri, Assam, commissioned on Janmashtami, 4 September 2026, and inaugurated by the estate manager, Daljit Singh Maan.
+
+Capacity: **450 kWp**
+
+Plant type: **Ground-mount, grid-connected**
+
+Location: **Orangajuli, Panerihaat, Udalguri district, Assam**
+
+Client: **Orangajuli Tea Estate (Goodricke Group)**
+
+Partner / programme: **Tata Power Renewable Energy Ltd. & Sustvest (3.11 MW programme)**
+
+Our role: **Installation partner**
+
+Year: **2026 (commissioned 4 September 2026)**
 
 [Read the Case Study](https://arraysingenieria.com/project-orangajuli-tea-estate-450kw-solar/)[Photo & Video Gallery](https://arraysingenieria.com/gallery/)
 

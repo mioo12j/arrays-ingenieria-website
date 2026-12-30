@@ -2,13 +2,13 @@
 title: About Arrays Ingenieria | Ex-Army Solar EPC Team, India
 description: Founded in 2018 by Lt. Gen. A.R. Prasad (Retd) and run by an all ex-army team, Arrays Ingenieria is an ISO 9001, 14001 and 45001 solar EPC company.
 url: https://arraysingenieria.com/about/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
-About Us
+Engineering a Greener Nation
 
-# Engineering a Greener Nation
+# About Arrays Ingenieria
 
 All ex-army. ISO-certified. Pan-India. The story of how military precision is powering India's clean-energy transition.
 

@@ -202,8 +202,9 @@ dict(
     today=[
         f"Assam had {tot('Assam')} of solar on {on('Assam')}. Three quarters of it is on roofs, the reverse of most states, because homes took up rooftop solar quickly.",
         "The state wants 3,500 MW by 2030, and tea is central to that. A garden has a factory that needs power, a diesel bill, and usually a few acres that grow nothing.",
-        "We have worked here since 2022. In October 2026 the Chief Minister inaugurated our 595 kWp plant at Koomber, and Harmutty followed a week later."],
+        "We have worked here since 2022. In October 2026 the Chief Minister inaugurated our 595 kWp plant at Koomber, and Harmutty followed a week later. The newest is Koilamari, near North Lakhimpur: 350 kWp under a complete EPC contract, inaugurated on 30 December."],
     record=[("Koomber Tea Estate, Cachar: 595 kWp on the ground", "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html"),
+            ("Koilamari Tea Estate, North Lakhimpur: 350 kWp, complete EPC", "project-koilamari-tea-estate-350kwp-solar.html"),
             ("Jay Shree Tea, Sonari: 535 kWp at Towkok and 500 kWp at Manjushree", "project-jayshree-tea-1mw-solar-assam.html"),
             ("Dewan Group (Dewan, Burtoll and Labac): 1,940 kWp", "project-dewan-group-tea-estates-1940kwp-solar-assam.html"),
             ("Orangajuli Tea Estate, Udalguri: 450 kWp", "project-orangajuli-tea-estate-450kw-solar.html"),
@@ -214,7 +215,7 @@ dict(
             ("Luhit (488 kWp), Monokholi (220 kWp) and Kadamba (234 kWp)", ""),
             ("On-grid project for Sustvest: 1,711 kWp", "project-assam-1711kwp-on-grid-solar.html"),
             ("SolarGridX (Sustvest): balance of system, piling and transport for 2,862 kWp", "")],
-    cases=["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-harmutty-tea-estate-400kwp-solar.html", "project-orangajuli-tea-estate-450kw-solar.html"],
+    cases=["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-koilamari-tea-estate-350kwp-solar.html", "project-harmutty-tea-estate-400kwp-solar.html"],
     rules=[
         ("Net metering", "APDCL asked to keep net metering for homes of up to 10 kWp only. On 5 August 2026 the regulator said no for now: applications go on under the existing rules while the cost is studied."),
         ("Where policy is heading", "The state's 2025 policy describes net billing for plants above 10 kW, which pays less for exports. A plant that pays without export credit is safe either way."),
@@ -489,7 +490,7 @@ dict(
         ("The net-metering limit", "Sources disagree. Mercom reports that the regulator raised it from 1 MW to 2 MW; other guides still say 500 kW or the sanctioned load. Get your DISCOM's answer in writing."),
         ("What a surplus earns", "The same report puts the settlement rate at Rs 2 a unit. Size the plant for what you use, not for what you could sell."),
         ("Solar Policy 2022", "It aims at 22,000 MW by 2026-27 and runs to 2027. Ask UPNEDA which benefits are still open before you count on one."),
-        ("Homes", "The state adds Rs 15,000 per kW, up to Rs 30,000, to the central subsidy. New applications under the central scheme have been paused since 18 December 2026, but we still take entries. <a href='pm-surya-ghar-subsidy.html'>See PM Surya Ghar</a>.")],
+        ("Homes", "The state adds Rs 15,000 per kW, up to Rs 30,000, to the central subsidy. The central scheme takes new applications from 4 January 2027, for a limited number of places. <a href='pm-surya-ghar-subsidy.html'>See PM Surya Ghar</a>.")],
     site=[
         ("Monkeys", "In Agra, Mathura and Varanasi they pull at anything loose. Cables run in closed trays, never along the frame."),
         ("Fog", "Western districts lose many mornings in December and January. Yearly figures include that; a January bill does not show a fault."),
@@ -509,11 +510,11 @@ dict(
         fit=dict(units_month=80000, tariff=8.0, pattern="day", days=26, area_m2=3600, load_kw=500),
         take="A day-shift factory is the best case for solar. Even without sending a unit to the grid, the plant covers half the year's power. The sanctioned load, not the roof, limits the larger one."),
     faq=[("Who approves net metering in Greater Noida and Noida?", "Noida Power Company (NPCL) supplies Greater Noida. Noida and most of the western districts are with PVVNL. Each has its own forms, and the state regulator sets the rules."),
-         ("Does the pause in PM Surya Ghar affect factories?", "No. That scheme is for homes. A factory's plant depends on the metering rules, module rules and tax rules, none of which were paused."),
+         ("Can a factory use PM Surya Ghar?", "No. That scheme is for homes and housing societies. A factory's plant depends on the metering rules, the module rules and the tax rules."),
          ("Can we meet you before asking for a quote?", "Yes. Write to us and we will fix a time in Greater Noida or come to your site.")],
     guides=["net-metering-india.html", "green-energy-open-access.html", "accelerated-depreciation-solar.html"],
     near=["Delhi NCR", "Haryana", "Uttarakhand", "Bihar"],
-    sources=["up_2mw", "up_policy", "up_8lakh", "up_oa", "surya_pause", "wind"]),
+    sources=["up_2mw", "up_policy", "up_8lakh", "up_oa", "surya_reopen", "wind"]),
 
 dict(
     name="Uttarakhand", region="north", hero="carport", city="Dehradun", wind="Almora, 47 m/s",
@@ -943,7 +944,7 @@ dict(
         ("The size limit", "Since the joint commission's change of 2025, net metering is for plants under 500 kWp. Larger plants are paid a set rate for what they export, which is called net billing."),
         ("Gross metering", "Since August 2024 you may also sell all your solar power to the grid at a set rate. If you use power by day, net metering is usually worth more."),
         ("The tariff", "A five-year order has applied since 1 October 2025. Large industry pays by time of day, and going over your contracted load now brings a penalty. Solar cuts the units you buy, but do not count on it to cut your demand charge."),
-        ("Homes", "The state adds its own subsidy for homes with plants of up to 10 kWp. The central scheme, PM Surya Ghar, has paused new applications, and <a href='pm-surya-ghar-subsidy.html'>we still take entries</a>.")],
+        ("Homes", "The state adds its own subsidy for homes with plants of up to 10 kWp. The central scheme, <a href='pm-surya-ghar-subsidy.html'>PM Surya Ghar</a>, takes new applications from 4 January 2027.")],
     site=[
         ("Salt air", "Most of Goa is a short drive from the sea. We ask for thicker galvanising, stainless fasteners and panels tested for salt mist."),
         ("The monsoon", "June to September is for design and paperwork. Roof work waits for dry weather, and every opening is sealed and tested with water."),

@@ -2,7 +2,7 @@
 title: RCO, CCTS and CBAM for Industry 2026 | Arrays Ingenieria
 description: Renewable Consumption Obligation, India's carbon market, the green steel rating and EU CBAM: who each rule binds, and where your own solar plant helps.
 url: https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -180,6 +180,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **Solar Policy Update, December 2026: What Changed and What to Do Before 1 January 2027**ALMM List-II now binds net-metered and open-access plants, PM Surya Ghar has paused new applications, and a revised draft would ask for batteries with rooftop solar. What changed in the last month, who it affects, and what to do at each stage of a project.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/solar-policy-update-december-2026/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)
+[Policy: **Solar Policy Update, December 2026: What Changed and What to Do Before 1 January 2027**ALMM List-II now binds net-metered and open-access plants, PM Surya Ghar stopped taking new applications for two weeks, and a revised draft would ask for batteries with rooftop solar. What changed in December 2026, who it affects, and what to do at each stage of a project.4 min read · Updated 30 Dec 2026](https://arraysingenieria.com/solar-policy-update-december-2026/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

@@ -2,7 +2,7 @@
 title: Solar Installation & Commissioning Steps | Arrays Ingenieria
 description: Step by step through installing and commissioning a solar plant in India: civil works, structures, modules, cabling, earthing, tests and handover.
 url: https://arraysingenieria.com/solar-plant-commissioning-checklist/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

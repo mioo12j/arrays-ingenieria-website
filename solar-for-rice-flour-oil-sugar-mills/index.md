@@ -2,7 +2,7 @@
 title: Solar for Rice, Flour, Oil & Sugar Mills | Arrays Ingenieria
 description: Solar for rice, flour, oil and sugar mills: sizing for a seasonal load, off-season units, husk dust, hexane zones and what other Indian mills have built.
 url: https://arraysingenieria.com/solar-for-rice-flour-oil-sugar-mills/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -38,7 +38,7 @@ Our team: **All ex-army**
 
 Answer a few questions about your site. You get a plant size and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=rice-flour-oil-sugar-mills)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#sector=rice-flour-oil-sugar-mills)
 
 On Site
 
@@ -131,7 +131,7 @@ How we worked it out
 
 We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=rice-flour-oil-sugar-mills)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#sector=rice-flour-oil-sugar-mills)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Rules, December 2026
 
@@ -153,7 +153,7 @@ Our Work
 
 ## Our Closest Work So Far
 
-No rice, flour, oil or sugar mill is in our project list yet. The closest work is 19 plants at Assam tea estates. Tea is also a seasonal crop, processed on site with heavy motors and generators, so the same questions come up.
+No rice, flour, oil or sugar mill is in our project list yet. The closest work is 20+ plants at Assam tea estates. Tea is also a seasonal crop, processed on site with heavy motors and generators, so the same questions come up.
 
 [Industrial · Rooftop: **TCPL Greenery Agro, Vaishali: 319 kWp Rooftop Solar**319 kWp · Bhagwanpur, Vaishali district, BiharRead the case study](https://arraysingenieria.com/project-tcpl-vaishali-319kwp-rooftop-solar/)[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
 

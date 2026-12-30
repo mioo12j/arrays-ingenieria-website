@@ -30,6 +30,8 @@
   Cache-Control: public, max-age=2592000
 /assets/harmutty/*
   Cache-Control: public, max-age=2592000
+/assets/koilamari/*
+  Cache-Control: public, max-age=2592000
 /assets/leaders/*
   Cache-Control: public, max-age=2592000
 /assets/video/*

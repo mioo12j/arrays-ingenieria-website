@@ -2,7 +2,7 @@
 title: CAPEX Solar EPC Company in India | Arrays Ingenieria
 description: Own your solar plant outright. Arrays Ingenieria designs, supplies, builds and commissions rooftop and ground-mount solar on the CAPEX model.
 url: https://arraysingenieria.com/capex-solar-epc/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -14,7 +14,7 @@ You invest once and own the plant outright. We design it, supply it, build it an
 
 **All Ex-Army Team**ISO 9001 · 14001 · 45001
 
-[Request a CAPEX Proposal](https://arraysingenieria.com/free-solar-quote/?service=capex) See a Plant Our Client Owns
+[Request a CAPEX Proposal](https://arraysingenieria.com/free-solar-quote/#service=capex) See a Plant Our Client Owns
 
 What CAPEX Means
 
@@ -59,7 +59,7 @@ Our team: **All ex-army**
 
 Talk to our ex-army team for a free, no-obligation consultation.
 
-[Request a CAPEX Proposal](https://arraysingenieria.com/free-solar-quote/?service=capex)
+[Request a CAPEX Proposal](https://arraysingenieria.com/free-solar-quote/#service=capex)
 
 CAPEX vs OPEX
 
@@ -151,7 +151,7 @@ Proof
 
 ## A Plant Our Client Owns
 
-[Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)
+[Tea Estate · Complete EPC: **Koilamari Tea Estate: 350 kWp Ground-Mounted Solar Plant**350 kWp · Koilamari, North Lakhimpur, Lakhimpur district, Assam 787001Read the case study](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/) [Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)
 
 Questions
 
@@ -169,7 +169,7 @@ Can you work with our own engineers or consultant?
 
 Yes. We regularly build to specifications and approved makes set by the client or the lead EPC, such as Tata Power.
 
-[All FAQs](https://arraysingenieria.com/faq/)[Request a CAPEX Proposal](https://arraysingenieria.com/free-solar-quote/?service=capex)
+[All FAQs](https://arraysingenieria.com/faq/)[Request a CAPEX Proposal](https://arraysingenieria.com/free-solar-quote/#service=capex)
 
 Who We Serve
 

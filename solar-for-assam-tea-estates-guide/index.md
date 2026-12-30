@@ -2,7 +2,7 @@
 title: Solar for Assam Tea Estates: 2026 Guide | Arrays Ingenieria
 description: Why Assam's tea estates are going solar: the 2026 policy, the 5% land rule, DG synchronisation, APDCL approvals and lessons from our tea plants.
 url: https://arraysingenieria.com/solar-for-assam-tea-estates-guide/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -10,7 +10,7 @@ Guide · Tea Estates
 
 # Solar for Assam's Tea Estates: Policy, Design and Lessons from Our Plants
 
-Tea estates are among the best solar sites in India: daytime factory load, diesel back-up to cut and land to spare. Assam's policy, how to design for the plucking season, and what we have learnt building plants from Koomber to Harmutty.
+Tea estates are among the best solar sites in India: daytime factory load, diesel back-up to cut and land to spare. Assam's policy, how to design for the plucking season, and what we have learnt building plants from Koomber to Koilamari.
 
 On this page
 
@@ -30,7 +30,7 @@ By the [Arrays Ingenieria engineering team](https://arraysingenieria.com/about/)
 - Assam's targets: about **3,500 MW of solar** by 2030 under its solar policy and **6,000 MW of green energy** overall
 - Tea factories run hard from about March to November, in daylight, which is exactly when solar generates
 - Synchronising solar with the estate's diesel generators cuts diesel use when the grid fails
-- The Chief Minister inaugurated our 595 kWp Koomber plant on 1 October 2026; Goodricke has recognised our work at Koomber, Borpatra and Harmutty
+- The Chief Minister inaugurated our 595 kWp Koomber plant on 1 October 2026; our newest, a complete EPC of 350 kWp at Koilamari, followed on 30 December
 
 ## Why tea estates suit solar so well
 
@@ -89,7 +89,7 @@ The Arrays Ingenieria team takes the Chief Minister around the Koomber plant aft
 
 ## Lessons from our tea-estate plants
 
-- **Plan around the season.** Build in the lean months so the plant is ready before plucking peaks.
+- **Plan around the season.** Build in the lean months so the plant is ready before plucking peaks. At [Koilamari](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/) we used the winter window: the plant was completed in record time and inaugurated on 30 December 2026.
 - **Respect the estate.** Work around labour lines, nurseries and drainage; keep the site clean and safe.
 - **Get the approvals moving early.** APDCL feasibility, net metering and inspection take time.
 - **Engineer for rain.** Assam's monsoon demands good drainage, raised equipment pads and proper earthing and lightning protection.
@@ -100,12 +100,15 @@ Some of our tea-estate plants in Assam
 | Estate | Capacity | Our role |
 | --- | --- | --- |
 | Koomber Tea Estate (Goodricke), Cachar | 595 kWp | Installation partner; inaugurated by the CM, 1 Oct 2026 |
+| Koilamari Tea Estate (M.K. Shah Exports), North Lakhimpur | 350 kWp | Complete EPC; inaugurated 30 Dec 2026 |
 | Towkok and Manjushree (Jay Shree Tea), Sonari | 1035 kWp | Supply, installation & commissioning, DG synchronisation |
 | Orangajuli Tea Estate (Goodricke), Udalguri | 450 kW | Installation partner; commissioned on Janmashtami 2026 |
 | Harmutty Tea Estate (Goodricke), North Lakhimpur | 400 kWp | Installation & commissioning; inaugurated 7 Oct 2026 |
 | Borpatra Tea Estate (Goodricke), Sivasagar | 230 kWp | Turnkey implementation, APDCL approvals |
 | Rossell India estates | 170 kWp to 493 kWp | Piling, installation & commissioning |
 | Amalgamated Plantations estates | About 5 MW across estates | Piling, BOS, installation & commissioning |
+
+Koilamari Tea Estate, North Lakhimpur: 350 kWp across the road from the tea factory, photographed on 30 December 2026.
 
 Running a tea estate in Assam or the Dooars? Let us look at your factory load and your land.
 
@@ -153,7 +156,7 @@ From Our Sites
 
 Real plants built by our ex-army team, with the scope of work in detail.
 
-[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
+[Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Complete EPC: **Koilamari Tea Estate: 350 kWp Ground-Mounted Solar Plant**350 kWp · Koilamari, North Lakhimpur, Lakhimpur district, Assam 787001Read the case study](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/)[Tea Estate · Ground-Mount: **Jay Shree Tea: 1 MW Solar at Towkok & Manjushree Tea Estates**1035 kWp (535 + 500 kWp) · Sonari, Charaideo district, AssamRead the case study](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/)
 
 By Industry and State
 

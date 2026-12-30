@@ -2,13 +2,13 @@
 title: Solar Glossary: EPC, CAPEX, I&C Terms | Arrays Ingenieria
 description: Plain-English definitions of solar terms: EPC, I&C, CAPEX vs OPEX, net metering, kWp, ALMM, pile foundations, DG synchronisation and more.
 url: https://arraysingenieria.com/solar-glossary/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
-Solar Glossary
+Solar Terms in Plain English
 
-# Solar Terms, in Plain English
+# Solar Glossary
 
 The words you will meet when planning a solar plant, from CAPEX and I&C to kWp and net metering.
 
@@ -98,7 +98,7 @@ A micro, small or medium enterprise run by former members of the armed forces. A
 
 Financial closure
 
-The point at which a project's funding (equity and loans) is fully tied up, so construction can start. PM-KUSUM Component A and C projects must reach it by 31 December 2026.
+The point at which a project's funding (equity and loans) is fully tied up, so construction can start. PM-KUSUM Component A and C projects had to reach it by 31 December 2026.
 
 ## G
 

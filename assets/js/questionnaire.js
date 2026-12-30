@@ -171,7 +171,7 @@
       if (a.funding === "own") add("ok", "Funding", "Buying the plant usually costs least over its life.", D.links.capex);
       else if (a.funding === "loan") add("check", "Funding", "Banks usually ask for two years of accounts, twelve power bills and a quotation that names the makes.");
       else if (a.funding === "subsidy") {
-        if (a.key === "housing-societies") add("check", "Funding", "Societies could get Rs 18,000 per kW, but new applications have been paused since 18 December 2026.", D.links.surya);
+        if (a.key === "housing-societies") add("check", "Funding", "Societies can get Rs 18,000 per kW from PM Surya Ghar. New applications open on 4 January 2027, and the plant must be finished by 31 March.", D.links.surya);
         else if (a.key === "farms-agriculture") add("check", "Funding", "PM-KUSUM covers farm pumps and feeders. Its current deadlines run out in March 2027.", D.links.kusum);
         else if (a.key === "cold-storage") add("check", "Funding", "The horticulture mission supports some new cold stores. Check the current guidelines.", [a.sector.p, "Solar for cold storage"]);
         else add("check", "Funding", "We know of no central subsidy for a site like this. Ask your state energy agency about local schemes.", D.links.schemes);
@@ -476,9 +476,9 @@
     return ok;
   }
 
-  /* links from the industry and state pages: ?sector=steel-plants, ?state=west-bengal */
+  /* links from the industry and state pages: #sector=steel-plants, #state=west-bengal ("?" works too) */
   (function prefill() {
-    const q = new URLSearchParams(location.search);
+    const q = linkAnswers(); // main.js
     const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     const sector = [...field("sector").options].find((o) => o.dataset.key && o.dataset.key === q.get("sector"));
     if (sector) sector.selected = true;
@@ -490,6 +490,7 @@
     $('input[name="source"]').value = from.join("; ") || "direct";
     usual();
   })();
+  window.addEventListener("hashchange", () => { if (location.hash.includes("=")) location.reload(); });
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();

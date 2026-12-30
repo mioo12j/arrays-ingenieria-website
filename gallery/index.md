@@ -2,19 +2,19 @@
 title: Photo & Video Gallery | Arrays Ingenieria Solar Projects
 description: Photos and videos of Arrays Ingenieria solar power plants, inaugurations, awards, certifications and news coverage from Assam to Karnataka.
 url: https://arraysingenieria.com/gallery/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
 Photo & Video Gallery
 
-# Our Solar Work, In Pictures
+# Photo & Video Gallery
 
 Solar plants we have built from Assam's tea gardens to Karnataka's solar parks, the ceremonies that switched them on, and the news coverage that followed.
 
 Photos
 
-## 93 Photos from Our Projects & Milestones
+## 103 Photos from Our Projects & Milestones
 
 Filter by category and tap any photo to view it full size.
 
@@ -56,6 +56,14 @@ Gamosa felicitation of the Chief Minister at Koomber
 
 Inauguration banner: 595 kWp solar plant at Koomber Tea Garden, with Tata Power Solar, Goodricke, Sustvest and Arrays Ingenieria
 
+Puja at the AC panel of the 350 kWp Koilamari Tea Estate solar plant, 30 December 2026, beside the banner naming Arrays Ingenieria as EPC contractor
+
+The inauguration of the 350 kWp solar plant at Koilamari Tea Estate, North Lakhimpur, 30 December 2026, Arrays Ingenieria
+
+Solar modules at Koilamari Tea Estate with the inauguration ceremony behind them, plant built by Arrays Ingenieria
+
+The inauguration puja at the 350 kWp Koilamari Tea Estate solar plant, EPC by Arrays Ingenieria
+
 Harmutty Tea Estate, North Lakhimpur: 400 kWp ground-mounted on-grid solar plant, inaugurated 7 Oct 2026
 
 Harmutty Tea Estate, North Lakhimpur: inauguration banner of the 400 kWp solar plant, 7 October 2026
@@ -89,6 +97,18 @@ Solar power plant inauguration ceremony
 Switching on clean power: solar plant commissioning
 
 Ground-breaking ceremony for a solar project
+
+The 350 kWp ground-mounted solar plant at Koilamari Tea Estate, North Lakhimpur, Assam, from the air on inauguration day, EPC by Arrays Ingenieria
+
+Aerial view of the 350 kWp Koilamari Tea Estate solar plant with the tea factory behind it, EPC by Arrays Ingenieria
+
+The eight module rows of the Koilamari Tea Estate solar plant seen from above, with green canopies over the inverters, by Arrays Ingenieria
+
+Rows of solar modules at the 350 kWp Koilamari Tea Estate plant, Assam, built by Arrays Ingenieria
+
+The fenced 350 kWp Koilamari Tea Estate solar plant from directly above, with tea bushes on every side, by Arrays Ingenieria
+
+Solar modules at Koilamari Tea Estate with the tea factory in the background, 30 December 2026, Arrays Ingenieria
 
 Super Smelters Ltd., Asansol: 1980.3 kWp solar plant with Tata Power Solar
 
@@ -202,7 +222,7 @@ With Defence Minister Shri Rajnath Singh
 
 Keynote at DEFCOM India
 
-With the Governor of Jharkhand, Ranchi
+Lt. Gen. A.R. Prasad (Retd) at an official meeting
 
 Videos
 

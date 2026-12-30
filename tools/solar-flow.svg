@@ -1,0 +1,68 @@
+<svg class="flow" viewBox="0 0 560 480" role="img" aria-label="How solar works: sunlight falls on the panels, the inverter turns their DC power into AC, the factory uses it, the surplus goes to the grid, and the grid bill falls" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fl-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset=".5" stop-color="#eefaf4"/><stop offset="1" stop-color="#dff3ea"/></linearGradient>
+    <linearGradient id="fl-sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde047"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="fl-pv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d5f86"/><stop offset="1" stop-color="#0c3550"/></linearGradient>
+    <linearGradient id="fl-shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="fl-face"><path d="M36 338 84 246h176l-48 92z"/></clipPath>
+    <clipPath id="fl-card"><rect width="560" height="480" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#fl-card)">
+    <rect width="560" height="480" fill="url(#fl-sky)"/>
+    <path d="M0 330c70-34 150-40 236-14s176 18 324-22v90H0z" fill="#cdebdd"/>
+    <path d="M0 360c110-26 214-20 300-6s170 8 260-12v46H0z" fill="#b5e0cb"/>
+    <rect y="384" width="560" height="96" fill="#0f5a41"/>
+    <rect y="384" width="560" height="7" fill="#2f9e74"/>
+  </g>
+
+  <!-- 1. sunlight -->
+  <g class="flow-sun">
+    <circle cx="96" cy="92" r="58" fill="#fbbf24" opacity=".2"/>
+    <g class="flow-rays" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"><path d="M96 26v-10M96 168v-10M30 92H20M172 92h-10M49.3 45.3l-7-7M149.7 145.7l-7-7M49.3 138.7l-7 7M142.7 45.3l7-7"/></g>
+    <circle cx="96" cy="92" r="36" fill="url(#fl-sun)"/>
+  </g>
+  <g class="flow-beams" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 15"><path d="M116 170l10 82"/><path d="M152 164l26 86"/><path d="M168 130l58 118"/></g>
+
+  <!-- the panels -->
+  <g stroke="#7b8f86" stroke-width="7" stroke-linecap="round"><path d="M72 336v48M188 336v48M112 268l-14 116M228 268l-14 116"/></g>
+  <path d="M36 338 84 246h176l-48 92z" fill="url(#fl-pv)" stroke="#e8f4ee" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#8fc1dc" stroke-width="1.6" opacity=".8"><path d="M60 292h176M65.3 338l48-92M94.7 338l48-92M124 338l48-92M153.3 338l48-92M182.7 338l48-92"/></g>
+  <g clip-path="url(#fl-face)"><path class="flow-shine" d="M-60 340l60-100h50l-60 100z" fill="url(#fl-shine)"/></g>
+
+  <!-- cables in the ground -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#0a3f2e" stroke-width="11"><path d="M188 390v32h96v-32M308 390v32h104v-32M434 390v32h78v-32"/></g>
+  <path class="flow-dc" d="M188 388v34h96v-34" fill="none" stroke="#fbbf24" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14"/>
+  <path class="flow-ac" d="M308 388v34h104v-34" fill="none" stroke="#6ee7b7" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14"/>
+  <path class="flow-ac" d="M434 388v34h78v-34" fill="none" stroke="#6ee7b7" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14"/>
+  <g class="flow-labels" fill="#dff3ea" text-anchor="middle"><text x="236" y="454">DC</text><text x="360" y="454">AC</text><text x="473" y="454">Surplus</text></g>
+
+  <!-- 2. inverter -->
+  <g>
+    <rect x="266" y="288" width="60" height="98" rx="10" fill="#fff" stroke="#9db5aa" stroke-width="3"/>
+    <rect x="276" y="300" width="40" height="26" rx="5" fill="#0c3550"/>
+    <path class="flow-wave" d="M280 313c4-11 8-11 12 0s8 11 12 0 6-8 8-6" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round"/>
+    <circle class="flow-led" cx="296" cy="342" r="5.5" fill="#10b981"/>
+    <path d="M280 360h32M280 369h32" stroke="#c3d4cb" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 3. factory and grid -->
+  <g>
+    <path d="M364 386V262l38-26v26l38-26v26l38-26v150z" fill="#fff" stroke="#9db5aa" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="364" y="372" width="114" height="14" fill="#d5e5dd"/>
+    <g class="flow-win" fill="#fbbf24"><rect x="376" y="282" width="22" height="22" rx="4"/><rect x="410" y="282" width="22" height="22" rx="4"/><rect x="444" y="282" width="22" height="22" rx="4"/><rect x="376" y="318" width="22" height="22" rx="4"/><rect x="444" y="318" width="22" height="22" rx="4"/></g>
+    <rect x="409" y="318" width="24" height="68" rx="4" fill="#0f7a57"/>
+  </g>
+  <g fill="none" stroke="#5d7a6d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M496 386l16-170 16 170M488 246h48M492 276h40M501 330l25 26M523 330l-25 26M504 290l17 22M520 290l-17 22"/></g>
+  <g class="flow-line" fill="none" stroke="#5d7a6d" stroke-width="2.5"><path d="M488 247c-14 8-24 8-34 4M536 247c10 6 18 6 24 4"/></g>
+
+  <!-- 4. the bill -->
+  <g>
+    <rect x="322" y="30" width="208" height="128" rx="16" fill="#fff"/>
+    <rect x="322" y="30" width="208" height="128" rx="16" fill="none" stroke="#cfe3d9" stroke-width="2"/>
+    <text class="flow-bill" x="342" y="64" fill="#0c1f17">Your grid bill</text>
+    <rect x="342" y="80" width="168" height="18" rx="9" fill="#d9e4de"/>
+    <rect x="342" y="112" width="168" height="18" rx="9" fill="#eef5f1"/>
+    <rect class="flow-bar" x="342" y="112" width="168" height="18" rx="9" fill="#10b981"/>
+    <g class="flow-down"><circle cx="496" cy="58" r="14" fill="#10b981"/><path d="M496 50v15M489.5 59.5l6.5 6.5 6.5-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>

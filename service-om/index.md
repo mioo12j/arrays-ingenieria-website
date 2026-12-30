@@ -2,7 +2,7 @@
 title: Solar O&M and Maintenance Services | Arrays Ingenieria
 description: Solar plant operations & maintenance, statutory compliance and lifecycle support from Arrays Ingenieria to keep every plant at peak output.
 url: https://arraysingenieria.com/service-om/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

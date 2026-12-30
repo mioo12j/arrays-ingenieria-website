@@ -70,6 +70,10 @@
   [headers.values]
     Cache-Control = "public, max-age=2592000"
 [[headers]]
+  for = "/assets/koilamari/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+[[headers]]
   for = "/assets/leaders/*"
   [headers.values]
     Cache-Control = "public, max-age=2592000"

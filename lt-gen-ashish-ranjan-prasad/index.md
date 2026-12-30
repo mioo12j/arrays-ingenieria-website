@@ -2,7 +2,7 @@
 title: Lt Gen Ashish Ranjan Prasad (Retd), CEO | Arrays Ingenieria
 description: Profile of Lt. Gen. Ashish Ranjan Prasad (Retd), AVSM, VSM, ADC: former Signal Officer-in-Chief of the Indian Army, founder and CEO of Arrays Ingenieria.
 url: https://arraysingenieria.com/lt-gen-ashish-ranjan-prasad/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -31,7 +31,7 @@ On this page
 - Frequently asked questions
 - Sources
 
-Profile by [Arrays Ingenieria](https://arraysingenieria.com/about/) · Updated 14 Nov 2026 · 10 min read
+Profile by [Arrays Ingenieria](https://arraysingenieria.com/about/) · Updated 30 Dec 2026 · 10 min read
 
 Lt. Gen. Ashish Ranjan Prasad (Retd), founder and CEO of Arrays Ingenieria.
 
@@ -100,6 +100,8 @@ In his office as Signal Officer-in-Chief, beneath the Senior Colonel Commandant'
 
 In March 2017 he addressed DEFCOM INDIA 2017, a two-day seminar organised by the Corps of Signals with the Confederation of Indian Industry (CII) on the theme "Infrastructure and Skilled Human Resource for Digital Army". The Press Information Bureau reported that the event was addressed by "Signal Officer-in-Chief and Senior Col. Commandant, Corps of Signals Lt. Gen. Ashish Ranjan Prasad" alongside the Director General of CII, with the Chief of the Army Staff, General Bipin Rawat, and the Minister of State for Defence, Dr. Subhash Bhamre, also speaking ([PIB via IndraStra, 24 March 2017](https://www.indrastra.com/2017/03/NEWS-Increasing-Infrastructure-for-Digital-Army-003-03-2017-0079.html)). At the same event he laid out the outline of **smart battlefields**, networked and sensor-rich, for the Army of the future ([National Defence Bureau video, 23 March 2017](https://www.youtube.com/watch?v=-8CUv9HKaI0)).
 
+Speaking at DEFCOM India 2017, the seminar on the Digital Army.
+
 Lt. Gen. A.R. Prasad as Signal Officer-in-Chief, delivering the keynote at DEFCOM India.
 
 With General Bipin Rawat, then Chief of the Army Staff, at DEFCOM India 2017 on the Digital Army.
@@ -125,7 +127,7 @@ Honours of Lt. Gen. Ashish Ranjan Prasad (Retd)
 | ADC | Honorary Aide-de-Camp to the President of India, the Supreme Commander of the Armed Forces | Post-nominal used in his official designation |
 | Ph.D | Doctorate | Post-nominal used in his official designation |
 
-With President Shri Ram Nath Kovind, holding the gold aiguillette worn by Aides-de-Camp to the President.
+At an official presentation, with the gold aiguillette, the braided cord worn by an aide-de-camp (ADC).
 
 ## Retirement after 37 years of service
 
@@ -149,6 +151,7 @@ Some of the solar plants Arrays Ingenieria has delivered with him at its head:
 - [1035 kWp at Towkok and Manjushree Tea Estates](https://arraysingenieria.com/project-jayshree-tea-1mw-solar-assam/) for Jay Shree Tea & Industries (BK Birla Group), inaugurated on 20 May 2025.
 - [1940 kWp across the Dewan, Burtoll and Labac Tea Estates](https://arraysingenieria.com/project-dewan-group-tea-estates-1940kwp-solar-assam/) of the Dewan Group, commissioned on 8 January 2026.
 - [1980.3 kWp of rooftop solar at Super Smelters, Jamuria, West Bengal](https://arraysingenieria.com/project-super-smelters-1980kwp-rooftop-solar/), inaugurated with him among the guests.
+- [350 kWp at Koilamari Tea Estate, North Lakhimpur, Assam](https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/), a complete EPC for M.K. Shah Exports, inaugurated on 30 December 2026.
 - Plants at [Harmutty](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/), [Orangajuli](https://arraysingenieria.com/project-orangajuli-tea-estate-450kw-solar/) and [Borpatra](https://arraysingenieria.com/project-barpatra-tea-estate-230kw-solar/) tea estates, and industrial and utility-scale work for Tata Power and others. See [all projects](https://arraysingenieria.com/projects/).
 
 The welcome banner at the Koomber Tea Estate solar inauguration, 1 October 2026.
@@ -179,11 +182,11 @@ On India Today, giving expert analysis on the India-China faceoff.
 
 ## With the nation's leaders
 
-Over a long career at the top of the Army, Lt. Gen. Prasad has met the country's leadership on many occasions, often with his wife beside him: calling on President Shri Ram Nath Kovind, being greeted by President Shri Pranab Mukherjee and Prime Minister Shri Narendra Modi at receptions, and meeting Bihar Chief Minister Shri Nitish Kumar.
+Over a long career at the top of the Army, Lt. Gen. Prasad has met the country's leadership on many occasions, often with his wife beside him. Among them are Prime Minister Shri Narendra Modi, Raksha Mantri Shri Rajnath Singh and the then Chief Minister of Bihar, Shri Nitish Kumar.
 
-Calling on President Shri Ram Nath Kovind, with his wife.
+On an official visit, with his wife.
 
-With Shri Ram Nath Kovind and Bihar Chief Minister Shri Nitish Kumar.
+At an official ceremony with the then Chief Minister of Bihar, Shri Nitish Kumar.
 
 ## Leadership philosophy
 
@@ -220,11 +223,11 @@ Moments from a life of service. Tap any photo to view it full size, or see more 
 
 With Prime Minister Shri Narendra Modi at a reception
 
-Greeted by President Shri Pranab Mukherjee
+At an official reception, in ceremonial uniform, with his wife
 
-With Defence Minister Shri Rajnath Singh
+With Raksha Mantri Shri Rajnath Singh
 
-Greeting Bihar Chief Minister Shri Nitish Kumar
+Greeting the then Chief Minister of Bihar, Shri Nitish Kumar
 
 At his desk as Signal Officer-in-Chief
 
@@ -234,7 +237,7 @@ At a ceremonial event with his wife, among tri-service bandsmen
 
 On a winter visit, with the national flag and Army colours
 
-With his wife and Shri Amitabh Bachchan
+In uniform, with his wife
 
 With his wife
 
@@ -292,6 +295,6 @@ Olive green is the colour of the Indian Army's uniform. The motto describes vete
 - [Company records (MCA, via ZaubaCorp): ITI Ltd., board of directors](https://www.zaubacorp.com/ITI-LIMITED-L32202KA1950GOI000640)
 - [The Sentinel: Assam: AIPL commissions 1 MW solar power plant at Jayshree Tea Estate, 22 May 2025](https://www.sentinelassam.com/north-east-india-news/assam-news/assam-aipl-commissions-1-mw-solar-power-plant-at-jayshree-tea-estate)
 
-This profile draws on public reports and official honours lists, linked above. Last checked 14 Nov 2026.
+This profile draws on public reports and official honours lists, linked above. Last checked 30 Dec 2026.
 
 [Message from the Leadership](https://arraysingenieria.com/leadership/)[Our Ex-Army Team](https://arraysingenieria.com/ex-servicemen-led-msme/)[Our Founder on National TV](https://arraysingenieria.com/recognition/#national-tv)[Our Projects](https://arraysingenieria.com/projects/)

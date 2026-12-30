@@ -2,13 +2,13 @@
 title: Awards, Client Certificates & ISO | Arrays Ingenieria
 description: Client appreciation from Jay Shree Tea, Super Smelters & Bharat Petroleum, ISO 9001, 14001 & 45001 certification and other recognition we have earned.
 url: https://arraysingenieria.com/achievements/
-last_updated: 2026-11-14
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
-Our Achievements
+Awarded by Clients, Certified for Quality
 
-# Awarded by Clients, Certified for Quality
+# Achievements & Certifications
 
 Every certificate is a promise kept, to quality, to safety, and to the clients who trust us with their renewable-energy future.
 
@@ -85,6 +85,27 @@ Bharat Petroleum
 Gurugram, Haryana
 
 More client awards & appreciation letters are added as projects are commissioned.
+
+For Your Purchase Team
+
+## Every Client Certificate in One Table
+
+Ten plants, 6.2 MWp in all. The plant names lead to their case studies. The signed letters are above, full size.
+
+ | Client | Plant | Size | Place |
+| --- | --- | --- | --- |
+| Goodricke | Koomber Tea Garden | 595 kWp | Silchar, Assam |
+| Goodricke | Harmutty Tea Estate | 400 kWp | Laluk, North Lakhimpur, Assam |
+| Goodricke | Borpatra Tea Garden | 230 kWp | Borhat, Sivasagar, Assam |
+| Jay Shree Tea | Manjushree Tea Estate | 500 kWp | Assam |
+| Jay Shree Tea | Towkok Tea Estate | 535 kWp | Assam |
+| Jay Shree Tea | Dewan Tea Estate | 735 kWp | Cachar, Assam |
+| Jay Shree Tea | Burtoll Tea Estate | 620 kWp | Cachar, Assam |
+| Jay Shree Tea | Labac Tea Estate | 585 kWp | Cachar, Assam |
+| Super Smelters | Rooftop solar plant | 1,980.3 kWp | Asansol, West Bengal |
+| Bharat Petroleum | RCC rooftop solar plant | 10 kWp | Gurugram, Haryana |
+
+[All Projects](https://arraysingenieria.com/projects/)[Clients & Partners](https://arraysingenieria.com/clients/)
 
 Quality Assurance
 

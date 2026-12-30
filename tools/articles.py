@@ -2,13 +2,13 @@
 Long-form solar guides: one page per article (Insights). Imported by build.py.
 
 Every policy figure carries a source in the article's "sources" list. Guides whose facts were checked again on
-22 December 2026 use updated=RECHECKED; the others were last checked on 11 October 2026 (UPDATED). Move a guide to
+22 December 2026 use updated=RECHECKED, those checked again on 30 December 2026 use NEWYEAR; the others were last checked on 11 October 2026 (UPDATED). Move a guide to
 RECHECKED only after its figures have really been looked at again. Where only a draft or a secondary report exists, the text says so. Body blocks:
   "plain string"                      a paragraph (inline HTML allowed, internal links as page.html)
   ("h3", text)                        a sub-heading
   ("ul", [items]) / ("ol", [items])   lists
   ("table", caption, [head], [rows])  a responsive table (first cell of each row is the row header); a fifth item adds
-                                      classes: "wide" for many columns, "fit" for one that fits a phone, "num" for short
+                                      classes: none (from three columns on, rows become cards on a phone), "wide" for many columns, "fit" for one that fits a phone, "num" for short
                                       figures that must not break, "num-2" to right-align the second column
   ("note", title, text) / ("warn", title, text)   call-out boxes
   ("fig", src, alt, caption)          a photo (opens in the photo viewer)
@@ -28,6 +28,7 @@ import states as ST  # noqa: E402  net-metering limits by state, shared with the
 UPDATED = "2026-10-11"
 RECHECKED = "2026-12-22"
 REVISED = "2026-12-23"  # guides whose text changed again the day after
+NEWYEAR = "2026-12-30"  # guides checked again, or written, for the rules that start in January 2027
 
 # ---------------------------------------------------------------- images ----
 K = "assets/koomber/arrays-ingenieria-ex-servicemen-led-koomber-tea-estate-595kwp-"
@@ -59,6 +60,7 @@ IMG = {
     "fencing": (P + "yiapl-14-36mw-solar-civil-works-fencing-uttar-pradesh.jpg", "Civil works and chain-link fencing for a 14.36 MW solar project in Uttar Pradesh"),
     "appl": (P + "appl-kakajan-tea-estate-solar-assam.jpg", "Solar plant at Kakajan Tea Estate, Assam"),
     "orangajuli": (P + "ex-servicemen-led-orangajuli-tea-estate-450kwp-solar-inauguration-ribbon.jpg", "Ribbon-cutting at the 450 kW Orangajuli Tea Estate solar plant, Assam"),
+    "koilamari": ("assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-aerial-view-plant-and-tea-factory.jpg", "350 kWp ground-mounted solar plant beside the tea factory at Koilamari Tea Estate, Assam, EPC by Arrays Ingenieria"),
     "harmutty": ("assets/harmutty/arrays-ingenieria-ex-servicemen-led-harmutty-tea-estate-400kwp-solar-acdb-inauguration-ribbon.jpg", "400 kWp ground-mounted solar plant at Harmutty Tea Estate, Assam, by Arrays Ingenieria"),
     "groundbreaking": ("assets/press/arrays-ingenieria-solar-project-ground-breaking-ceremony.jpg", "Ground-breaking ceremony at a solar project site, Arrays Ingenieria"),
     "noamundi": (P + "tata-steel-noamundi-jharkhand-solar.jpg", "Tata Steel solar project at Noamundi, Jharkhand, by Arrays Ingenieria"),
@@ -141,6 +143,22 @@ S = {
     "surya_pause": ("PIB, 18 Dec 2026: PM Surya Ghar, new applications paused as active applications reach one crore", "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2"),
     "surya_pause_sq": ("SolarQuarter, 18 Dec 2026: MNRE pauses new PM Surya Ghar applications", "https://solarquarter.com/2026/12/18/mnre-pauses-new-pm-surya-ghar-applications-as-1-crore-household-target-reached/"),
     "surya_pause_ani": ("ANI, 18 Dec 2026: Government pauses new applications under PM Surya Ghar", "https://www.aninews.in/news/business/govt-pauses-new-applications-under-pm-surya-ghar-scheme20261218171228/"),
+    "surya_reopen": ("Energetica India: MNRE to reopen the PM Surya Ghar portal for fresh applications on 4 January", "https://www.energetica-india.net/news/mnre-to-reopen-pm-surya-ghar-portal-for-fresh-applications-on-jan-4"),
+    "surya_time_mc": ("Mercom India: PM Surya Ghar timelines revised, portal to reopen on 4 January 2027", "https://mercomindia.com/pm-surya-ghar-revises-timelines-portal-to-reopen-on-january-4-2027"),
+    "surya_time_sq": ("SolarQuarter, 22 Dec 2026: MNRE tightens PM Surya Ghar timelines and stops new vendor registrations", "https://solarquarter.com/2026/12/22/mnre-tightens-pm-surya-ghar-timelines-halts-new-vendor-registrations-portal-to-reopen-on-january-4/"),
+    "surya_time_sq2": ("SolarQuarter, 23 Dec 2026: Weekly archiving of late PM Surya Ghar applications", "https://solarquarter.com/2026/12/23/mnre-tightens-pm-surya-ghar-deadlines-introduces-weekly-application-archiving-ahead-of-2027-target/"),
+    "surya_time_rw": ("Renewable Watch: MNRE revises application timelines under PM Surya Ghar", "https://renewablewatch.in/news/mnre-revises-application-timelines-under-pm-surya-ghar-12939253"),
+    "surya_time_dc": ("Deccan Chronicle: MNRE fixes timelines for PM Surya Ghar applications", "https://deccanchronicle.com/southern-states/andhra-pradesh/mnre-fixes-timelines-for-pm-surya-ghar-applications-2017226"),
+    "surya_split": ("PSU Watch: PM Surya Ghar pauses fresh applications as the active pipeline reaches one crore", "https://psuwatch.com/newsupdates/pm-surya-ghar-scheme-pauses-fresh-applications-as-1-crore-household-target-reaches-active-pipeline"),
+    "surya_75": ("Business Standard, 23 Dec 2026: PM Surya Ghar covers 7.5 million homes with 6.4 million installations", "https://www.business-standard.com/economy/news/pm-surya-ghar-scheme-covers-7-5-mn-households-with-6-4-mn-installations-126122301089_1.html"),
+    "surya_next": ("SolarQuarter, 29 Dec 2026: India considers storage and higher targets for a second phase of PM Surya Ghar", "https://solarquarter.com/2026/12/29/india-considers-energy-storage-integration-under-pm-surya-ghar-2-0-eyes-higher-targets-and-financial-outlay/"),
+    "almm_claims": ("Energetica India: ALMM List-II exemption claims go through the DCR portal by 15 January", "https://energetica-india.net/news/mnre-directs-developers-to-submit-almm-ii-exemption-claims-through-dcr-portal-by-jan-15"),
+    "almm_case": ("Powerline: MNRE allows case-specific List-II exemptions for net-metering and open-access projects", "https://powerline.net.in/news/mnre-allows-case-specific-almm-list-ii-exemption-for-net-metering-and-open-access-projects-12932144"),
+    "almm_give": ("TaiyangNews: MNRE clarifies the List-II exemption for PM Surya Ghar users who give up the subsidy", "https://taiyangnews.info/markets/mnre-clarifies-almm-list-ii-exemption-pm-surya-ghar-users"),
+    "almm_eff": ("Energetica India: MNRE raises solar module efficiency thresholds for ALMM enlistment", "https://energetica-india.net/news/mnre-raises-solar-module-efficiency-thresholds-for-almm-enlistment"),
+    "almm_eff2": ("Saur Energy: MNRE's new module efficiency norms", "https://www.saurenergy.com/solar-energy-news/mnres-new-solar-module-efficiency-norms-target-phased-transition-two-years-behind-china-norms-12920036"),
+    "almm_inv": ("PV Tech: India's MNRE proposes an ALMM regime for solar inverters", "https://www.pv-tech.org/indias-mnre-proposes-almm-regime-solar-inverters/"),
+    "almm_inv2": ("Renewable Watch: MNRE releases the draft ALMM order for solar inverters", "https://renewablewatch.in/news/mnre-releases-draft-almm-order-for-solar-inverters-12921324"),
     "surya": ("PIB: 75 lakh households targeted for rooftop solar by December 2026", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268992"),
     "surya_cab": ("PIB, 29 Feb 2024: Cabinet approves PM Surya Ghar: Muft Bijli Yojana", "https://pib.gov.in/PressReleasePage.aspx?PRID=2010133"),
     "surya_portal": ("PM Surya Ghar national portal", "https://pmsuryaghar.gov.in/"),
@@ -164,6 +182,9 @@ S = {
     "ess_mop": ("Mercom India: Government mandates two-hour energy storage in solar tenders", "https://www.mercomindia.com/government-mandates-two-hour-energy-storage-integration-in-solar-tenders"),
     "ess_pv": ("pv magazine India, 20 Feb 2025: Power ministry mandates co-located storage with solar", "https://www.pv-magazine-india.com/2025/02/20/power-ministry-mandates-co-locating-energy-storage-with-solar-projects/"),
     "ess_market": ("Energy-Storage.News: India's energy storage market in 2025", "https://www.energy-storage.news/indias-energy-storage-market-in-2025-from-tenders-to-scaled-deployment/"),
+    "ess_vgf": ("Prime Minister's Office: Cabinet approves the Rs 14,500 crore scheme for 92 GWh of grid storage", "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-rs-14500-crore-viability-gap-funding-scheme-for-development-of-92-gwh-grid-scale-energy-storage-systems/"),
+    "ess_cea": ("PV Tech: CEA proposes mandatory storage for new solar and wind projects from 2027", "https://www.pv-tech.org/indias-cea-proposes-mandatory-storage-for-new-solar-wind-projects-from-2027/"),
+    "ess_cea2": ("Mercom India: CEA proposes mandatory co-located storage for solar and wind projects", "https://www.mercomindia.com/cea-proposes-mandatory-co-located-energy-storage-for-solar-wind-projects"),
     "bess_2025": ("Mercom India: Top policies that shaped India's BESS market in 2025", "https://www.mercomindia.com/top-policies-that-shaped-the-indian-bess-market-in-2025"),
 }
 
@@ -186,27 +207,133 @@ def _nm_rows():
 ARTICLES = []
 A = ARTICLES.append
 
-# ======================================================================== December 2026 policy round-up (first, so it leads the Insights page)
+# ======================================================================== January 2027 policy guide (first, so it leads the Insights page)
+ENTRY = "/free-solar-quote/#segment=home&scheme=pm-surya-ghar"
 A(dict(
-    file="solar-policy-update-december-2026.html", short="Policy update, December 2026", tag="Policy", date=RECHECKED, updated=REVISED,
+    file="solar-policy-update-january-2027.html", short="Policy update, January 2027", tag="Policy", date=NEWYEAR, updated=NEWYEAR,
+    title="Solar Policy Update, January 2027: PM Surya Ghar Reopens, and Every Date Until June",
+    seo_title="Solar Policy Update January 2027 | Arrays Ingenieria",
+    desc="Solar rules in India for January 2027: PM Surya Ghar takes new applications from 4 January, ALMM List-II is in force, and each date to plan for.",
+    summary="PM Surya Ghar takes new applications again from 4 pm on 4 January 2027, with shorter deadlines. Net-metered and open-access plants now need modules with Indian cells. Here is every date until June, who it affects, and what to do.",
+    hero=IMG["koilamari"], keywords=["solar policy January 2027", "PM Surya Ghar 4 January 2027", "PM Surya Ghar reopen", "ALMM List-II 2027", "solar rules India 2027", "solar module efficiency April 2027"],
+    takeaways=["<strong>PM Surya Ghar</strong> takes new applications from <strong>4 pm on 4 January 2027</strong>. Places are limited, and every step now has a deadline",
+               "Net-metered and open-access plants commissioned after 31 December 2026 need <strong>List-II cells</strong>. Claims for an exemption close on <strong>15 January 2027</strong>, online only",
+               "The home subsidy needs the finished plant on the portal by <strong>31 March 2027</strong>. New loan applications stop on 28 February",
+               "From <strong>1 April 2027</strong> a module must be more efficient to enter ALMM List-I: 20.5% for rooftops, 21% for large plants",
+               "A list of approved <strong>inverters</strong> is proposed. It is a draft, not a rule"],
+    sections=[
+        dict(h="Every date until June 2027", blocks=[
+            ("table", "Solar dates in India, January to June 2027",
+             ["Date", "What happens", "Who it affects", "What to do"],
+             [["31 December 2026", "The free pass on List-II cells ends for net-metering and open-access plants. Self-certification of inverters above 200 kW ends. PM-KUSUM financial closure is due (Components A and C)", "Factories, developers, farmers", "Keep your commissioning certificate safe. Its date decides which rule applies"],
+              ["4 January, 4 pm", "PM Surya Ghar takes new applications", "Homes, housing societies", "Have your papers and two or three quotations ready first"],
+              ["15 January", "Last day to claim a List-II exemption", "Owners of unfinished net-metering and open-access plants", "Apply on the NISE portal. Paper is not accepted"],
+              ["28 February", "PM Surya Ghar stops taking new loan applications", "Homes that need a loan", "Apply for the loan as soon as you have chosen a vendor"],
+              ["31 March", "PM Surya Ghar plants must be on the portal. PM-KUSUM plants must be complete. List-II exemptions for net-metering plants run out", "Homes, farmers, factories", "Aim to finish by the middle of March"],
+              ["1 April", "Higher efficiency for new entries in ALMM List-I", "Anyone buying modules after March", "Ask until when the model's listing is valid"],
+              ["30 June", "The 50% step of the ISTS charges waiver ends", "Open-access projects across state lines", "Check the charges for your commissioning date"]]),
+        ]),
+        dict(h="PM Surya Ghar: what is new from 4 January", blocks=[
+            "The portal stopped taking new applications on 18 December 2026, when active applications reached one crore. The Ministry is now removing applications that stand still, "
+            "and gives their places to new ones. The subsidy has not changed: up to <strong>Rs 78,000</strong> a home, and up to Rs 85,800 in the North-East and the other special-category states. "
+            "The time you have has changed.",
+            ("table", "PM Surya Ghar time limits from 22 December 2026",
+             ["Step", "Time you have"],
+             [["Choose a registered vendor", "7 days from applying (it was 15)"],
+              ["The vendor uploads the signed agreement", "7 days from being chosen"],
+              ["Paying yourself: install and enter the details", "30 days from choosing the vendor (it was 45)"],
+              ["With a loan: apply through JanSamarth", "7 days; the bank has 15 days to decide"],
+              ["With a loan: install", "30 days from the bank's first payment"]], "fit"),
+            "Late applications are removed every week, without a warning. You may then apply again as a new applicant, if places are left. A change of vendor does not restart the clock.",
+            "The full guide has the papers to keep ready, the rates and the steps: <a href=\"pm-surya-ghar-subsidy.html\">PM Surya Ghar subsidy</a>.",
+            ("cta", "Planning to apply? Leave your details. We will call you about your roof, the right size and your papers.", "Leave Your Details", ENTRY),
+        ]),
+        dict(h="Factories and businesses: Indian cells are now the rule", blocks=[
+            "From 1 January 2027 a new plant on net metering, net billing or open access needs List-I modules made with List-II cells. The Ministry gave no general extension.",
+            ("steps", [("Commissioned by 31 December 2026", "Nothing changes. The rule goes by the commissioning date."),
+                       ("Modules bought, plant not finished", "Claim an exemption on NISE's DCR portal by 15 January 2027. For net-metering plants it runs until 31 March 2027 or your commissioning date, whichever comes first. Press reports say that a plant waiting for the decision may be commissioned with List-I modules for two months after 31 December."),
+                       ("Not yet ordered", "Ask for two designs: a net-metered plant with List-II cells, and a plant behind the meter that uses all its power on site. A private plant behind the meter is outside both lists.")]),
+            "The <a href=\"almm-list-ii-solar-cells.html\">ALMM guide</a> has the full table, plant by plant. The choice between the two designs is worked out in our <a href=\"solar-policy-update-december-2026.html\">December update</a>.",
+        ]),
+        dict(h="From 1 April 2027: a higher bar for modules", blocks=[
+            "In December 2026 the Ministry raised the lowest efficiency a crystalline-silicon module needs to enter ALMM List-I.",
+            ("table", "Lowest module efficiency for ALMM List-I",
+             ["Use", "Now", "From 1 April 2027", "From 1 January 2029"],
+             [["Rooftops and solar pumps", "19.5%", "20.5%", "22.5%"],
+              ["Large and grid-scale plants", "20%", "21%", "23%"]]),
+            "Modules below 20% that are already on the list come off it on 1 April 2028, or when their listing runs out if that is sooner. "
+            "The rule is about which models you can buy. It does not ask you to change the modules of a plant that is already running.",
+            ("note", "What this means for you",
+             "Buying after March? Ask the supplier for the ALMM listing and the date until which it is valid. A cheap offer in early 2027 can be old stock whose listing is about to end."),
+        ]),
+        dict(h="Proposals to watch, not rules yet", blocks=[
+            ("table", "Drafts and plans, checked on 30 December 2026",
+             ["Proposal", "What it says", "Where it stands"],
+             [["Approved list for solar inverters", "String, central, hybrid and grid-forming inverters would need to be on an ALMM list, with local requirements from 31 December 2027", "Draft of 17 December 2026; comments were due by 31 December"],
+              ["New electricity consumer rules", "State charges on net metering from 1 April 2027, and storage with rooftop plants above a threshold from 1 April 2028", "Revised draft of 23 November 2026; comments closed on 23 December. We found no final version"],
+              ["Storage at new solar plants", "Ground-mounted solar and onshore wind plants commissioned after 1 July 2027 would need storage of at least 10% of their capacity, for two hours", "Central Electricity Authority draft of 3 September 2026; comments closed on 4 October. We found no final version, and the reports give no lower size limit"],
+              ["A second phase of PM Surya Ghar", "Batteries may be part of it, and the target may go up", "Being assessed by the Ministry. Nothing is notified"],
+              ["PM-KUSUM 2.0", "About 10 GW of solar above crops", "Announced. We found no Cabinet approval"],
+              ["Net metering in Assam", "APDCL has asked to limit it to homes of up to 10 kW", "The present rules continue under AERC's interim order of 5 August 2026"]]),
+            "Do not wait for a proposal, and do not pay for one. A design with space and cable routes for a battery is enough for now. "
+            "The storage draft for ground-mounted plants counts from the commissioning date. That is one more reason to finish a plant you have already decided on.",
+        ]),
+        dict(h="What has not changed", blocks=[
+            ("ul", ["<strong>GST:</strong> 5% on solar equipment, about 8.9% on a full EPC contract (<a href=\"gst-on-solar-india.html\">GST on solar</a>).",
+                    "<strong>Depreciation:</strong> 40% a year on the written-down value for a business that owns its plant (<a href=\"accelerated-depreciation-solar.html\">depreciation</a>).",
+                    "<strong>Factory subsidy:</strong> there is still no central capital subsidy for a factory's plant. Depreciation, GST credit and bank finance are the tools.",
+                    "<strong>Green power obligation:</strong> 35.95% of the power used in 2026-27, rising each year to 43.33% by 2029-30 (<a href=\"renewable-consumption-obligation-carbon-market.html\">RCO and the carbon market</a>).",
+                    "<strong>State rules:</strong> your state decides the metering limit and the charges (<a href=\"where-we-work.html#states\">solar by state</a>)."]),
+        ]),
+        dict(h="What to do in January", blocks=[
+            ("steps", [("A home", "Collect your power bill, bank details and proof that the roof is yours. Speak to registered vendors now, because you will have only 7 days to choose one. <a href=\"" + ENTRY + "\">Leave your details with us</a> if you want a call."),
+                       ("A housing society", "Pass the resolution and measure the common load. The subsidy is Rs 18,000 per kW for common facilities, and the plant must be on the portal by 31 March."),
+                       ("A factory with a plant under construction", "Check whether you need an exemption. If you do, apply before 15 January."),
+                       ("A factory or tea estate planning a plant", "Send us your last twelve bills. March to May are the sunniest months in most of India, so an early start pays."),
+                       ("A farmer or developer under PM-KUSUM", "Finish by 31 March 2027. The Ministry has said it will not extend this date again (<a href=\"pm-kusum-scheme.html\">PM-KUSUM</a>).")]),
+            "Our <a href=\"solar-questionnaire.html\">solar questionnaire</a> tells you which of these rules touch your sector and state.",
+            ("cta", "Want to know what your site can take, and under which rules? Send us your last 12 power bills."),
+        ]),
+    ],
+    faq=[("Is PM Surya Ghar open for new applications?",
+          "The national portal takes new applications from 4 pm on 4 January 2027. It had stopped on 18 December 2026, when active applications reached one crore. Support goes to the first one crore applications, so places are limited."),
+         ("What is the last date for the PM Surya Ghar subsidy?",
+          "The details of the finished plant must be on the national portal by 31 March 2027. New loan applications stop on 28 February 2027."),
+         ("Can my factory still use modules with imported cells in 2027?",
+          "In a private plant behind the meter that uses all its power on site, yes. In a net-metered or open-access plant commissioned after 31 December 2026, only with an exemption certificate. Claims close on 15 January 2027."),
+         ("Is a battery compulsory with rooftop solar in 2027?",
+          "No national rule asks for it. A draft proposes storage with rooftop plants above a threshold from 1 April 2028. Some states have rules of their own for larger plants."),
+         ("Does a business get a subsidy for solar in 2027?",
+          "There is no central capital subsidy for a factory's plant. A business that owns its plant can claim 40% depreciation a year on the written-down value, and pays 5% GST on solar equipment.")],
+    sources=src("surya_reopen", "surya_time_mc", "surya_time_sq", "surya_time_sq2", "surya_time_dc", "surya_next", "almm_dec", "almm_claims", "almm_case", "almm_eff", "almm_eff2", "almm_inv", "almm_inv2", "draft_nov", "draft_nov_2028", "ess_cea", "ess_cea2", "kusum_fc", "qco_inv2", "assam_aerc", "ists_2026", "rco_eq"),
+    related=["pm-surya-ghar-subsidy.html", "almm-list-ii-solar-cells.html", "solar-policy-update-december-2026.html"],
+    cases=["project-koilamari-tea-estate-350kwp-solar.html", "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-super-smelters-1980kwp-rooftop-solar.html"],
+    services=["capex-solar-epc.html", "service-rooftop.html", "solar-installation-commissioning.html", "solar-schemes-india.html"],
+))
+
+# ======================================================================== December 2026 policy round-up
+A(dict(
+    file="solar-policy-update-december-2026.html", short="Policy update, December 2026", tag="Policy", date=RECHECKED, updated=NEWYEAR,
     title="Solar Policy Update, December 2026: What Changed and What to Do Before 1 January 2027",
     seo_title="Solar Policy Update December 2026 | Arrays Ingenieria",
-    desc="India's solar rules in December 2026: ALMM List-II from 1 January, the PM Surya Ghar pause, draft storage rules, PM-KUSUM dates and what to do next.",
-    summary="ALMM List-II now binds net-metered and open-access plants, PM Surya Ghar has paused new applications, and a revised draft would ask for batteries with rooftop solar. What changed in the last month, who it affects, and what to do at each stage of a project.",
+    desc="India's solar rules in December 2026: ALMM List-II from 1 January, the short PM Surya Ghar pause, draft storage rules, and net metering or not.",
+    summary="ALMM List-II now binds net-metered and open-access plants, PM Surya Ghar stopped taking new applications for two weeks, and a revised draft would ask for batteries with rooftop solar. What changed in December 2026, who it affects, and what to do at each stage of a project.",
     hero=IMG["industrial"], keywords=["solar policy December 2026", "ALMM List-II 1 January 2027", "solar rules India 2027", "behind the meter solar India", "rooftop solar storage rule"],
     takeaways=["Net-metering and open-access plants commissioned after <strong>31 December 2026</strong> need modules made with ALMM List-II cells. There is no blanket extension",
                "Private <strong>behind-the-meter</strong> plants that use all their power on site are outside the ALMM lists, per the same memorandum",
-               "<strong>PM Surya Ghar</strong> stopped taking new applications on 18 December 2026 after active applications reached one crore",
+               "<strong>PM Surya Ghar</strong> stopped taking new applications on 18 December 2026 after active applications reached one crore. It opens again on 4 January 2027",
                "The <strong>revised draft consumer rules</strong> of 23 November 2026 propose storage with rooftop systems above a threshold. They are not law",
                "GST at 5% and 40% depreciation for business owners have not changed"],
     sections=[
         dict(h="The changes at a glance", blocks=[
+            ("note", "There is a newer page",
+             "This page covers December 2026. PM Surya Ghar takes new applications again from 4 January 2027, and more dates follow: read the <a href=\"solar-policy-update-january-2027.html\">January 2027 update</a>."),
             "Five things moved between late November and mid-December 2026. Most businesses only need to act on the first two.",
             ("table", "Solar policy changes, November and December 2026",
              ["What changed", "Date", "Who it affects", "What to do"],
              [["ALMM List-II for net-metering and open-access plants, with no blanket extension", "MNRE memorandum, 16 December 2026", "Plants commissioned after 31 December 2026", "Specify List-II cells, or apply for protection by 15 January 2027"],
               ["Private behind-the-meter captive plants confirmed outside ALMM", "Same memorandum", "Sites that use all their solar themselves", "Compare a zero-export design with net metering"],
-              ["PM Surya Ghar: new applications paused", "18 December 2026", "Homes and housing societies", "Finish pending installations. Not applied yet? <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">Leave your details with us</a> and keep your papers ready"],
+              ["PM Surya Ghar: new applications paused", "18 December 2026", "Homes and housing societies", "Finish pending installations. Not applied yet? The portal opens again on <a href=\"pm-surya-ghar-subsidy.html\">4 January 2027</a>"],
               ["Revised draft consumer rules: storage with rooftop solar", "Draft of 23 November 2026; the storage part is proposed from 1 April 2028", "Rooftop systems above a threshold", "Do not treat it as law; ask for a storage-ready design"],
               ["PM-KUSUM: last date for financial closure moved", "MNRE notification, 25 November 2026", "Components A and C", "Close finance by 31 December 2026; complete by 31 March 2027"]]),
         ]),
@@ -253,7 +380,7 @@ A(dict(
                        ("Modules on site, plant not finished", "Apply for protection on the NISE portal by 15 January 2027. Keep invoices, delivery papers and the metering application together."),
                        ("At the quotation stage", "Ask for two prices: a net-metered plant with List-II cells, and a behind-the-meter plant sized to your daytime load."),
                        ("Planning for 2027 and later", "Ask for space, cable routes and an inverter that can take a battery later, so that a storage rule would not mean rebuilding."),
-                       ("Home or housing society", "If you have applied under PM Surya Ghar, finish the installation. If not, <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">leave your details with us</a>: we still take entries, so that your papers are ready for the next announced slot.")]),
+                       ("Home or housing society", "If you have applied under PM Surya Ghar, finish the installation. If not, get your papers ready for 4 January 2027, and <a href=\"/free-solar-quote/#segment=home&scheme=pm-surya-ghar\">leave your details with us</a> if you want a call.")]),
             "Our <a href=\"solar-questionnaire.html\">solar questionnaire</a> flags which of these rules apply to your sector and state, and gives an indicative plant size.",
             ("cta", "Want both options priced for your site? Send us your last 12 power bills."),
         ]),
@@ -266,8 +393,8 @@ A(dict(
           "No national rule requires it. The revised draft consumer rules of 23 November 2026 propose it above a threshold, from 1 April 2028 if they are finalised. Some states act on their own: Chhattisgarh's regulator has set 20% storage for larger projects."),
          ("Did GST or depreciation on solar change in December 2026?",
           "No. GST stays at 5% on solar equipment and a business that owns its plant can still claim 40% depreciation on the written-down value.")],
-    sources=src("almm_dec", "almm_dec_pvt", "almm_dec_ktv", "surya_pause", "surya_pause_sq", "draft_nov", "draft_nov_bess", "draft_nov_2028", "kusum_fc", "qco_inv2", "dcr_gap", "dcr_gap2", "nm_ka", "nm_gj", "cg_bess", "nm_pb", "assam_aerc", "merc_draft", "mha_border"),
-    related=["almm-list-ii-solar-cells.html", "net-metering-india.html", "renewable-consumption-obligation-carbon-market.html"],
+    sources=src("almm_dec", "almm_dec_pvt", "almm_dec_ktv", "surya_pause", "surya_pause_sq", "surya_reopen", "draft_nov", "draft_nov_bess", "draft_nov_2028", "kusum_fc", "qco_inv2", "dcr_gap", "dcr_gap2", "nm_ka", "nm_gj", "cg_bess", "nm_pb", "assam_aerc", "merc_draft", "mha_border"),
+    related=["solar-policy-update-january-2027.html", "almm-list-ii-solar-cells.html", "net-metering-india.html"],
     cases=["project-super-smelters-1980kwp-rooftop-solar.html", "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-apar-industries-jharsuguda-1-2mwp-rooftop-solar.html"],
     services=["capex-solar-epc.html", "service-rooftop.html", "solar-installation-commissioning.html", "solar-schemes-india.html"],
 ))
@@ -348,9 +475,9 @@ A(dict(
         ]),
         dict(h="Solar for a house", blocks=[
             "A home plant is small, so it costs more for its size. We look at your roof and your bill before we give you a price.",
-            "The central subsidy for homes, PM Surya Ghar, stopped taking new applications on 18 December 2026. We still take entries and will call you. "
+            "The central subsidy for homes, PM Surya Ghar, takes new applications again from 4 January 2027. Leave your details and we will call you. "
             "<a href=\"pm-surya-ghar-subsidy.html\">Read how the subsidy works</a>.",
-            ("cta", "Planning solar for your home? Leave your details and we will call you.", "Leave Your Details", "/free-solar-quote/?segment=home&amp;scheme=pm-surya-ghar"),
+            ("cta", "Planning solar for your home? Leave your details and we will call you.", "Leave Your Details", "/free-solar-quote/#segment=home&amp;scheme=pm-surya-ghar"),
         ]),
     ],
     faq=[("How much does a solar plant cost in India?",
@@ -565,17 +692,18 @@ A(dict(
 
 # ======================================================================== 3
 A(dict(
-    file="almm-list-ii-solar-cells.html", short="ALMM List-II (cells)", tag="Policy", date="2026-10-02", updated=RECHECKED,
+    file="almm-list-ii-solar-cells.html", short="ALMM List-II (cells)", tag="Policy", date="2026-10-02", updated=NEWYEAR,
     old_ids=["almm-list-ii-solar-cells"],
     title="ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells",
-    seo_title="ALMM List-II for Solar Cells 2026 | Arrays Ingenieria",
-    desc="ALMM List-II binds net-metering and open-access solar plants commissioned after 31 December 2026. Who is exempt, captive plants, and how to comply.",
-    summary="MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What changes on 1 January 2027 for net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, and how to stay compliant.",
-    hero=IMG["cm_modules"], keywords=["ALMM List-II", "ALMM solar cells", "ALMM 31 December 2026", "behind the meter solar ALMM", "DCR solar modules", "MNRE ALMM 2026"],
+    seo_title="ALMM List-II for Solar Cells 2027 | Arrays Ingenieria",
+    desc="ALMM List-II binds net-metering and open-access solar plants commissioned after 31 December 2026. Exemptions, new efficiency limits, how to comply.",
+    summary="MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What applies from 1 January 2027 to net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, the new efficiency limits from April, and how to stay compliant.",
+    hero=IMG["cm_modules"], keywords=["ALMM List-II", "ALMM solar cells", "ALMM 31 December 2026", "ALMM module efficiency 2027", "behind the meter solar ALMM", "DCR solar modules", "ALMM solar inverters draft"],
     takeaways=["ALMM List-I covers solar <strong>modules</strong>; List-II, for solar <strong>cells</strong>, applies from <strong>1 June 2026</strong>",
                "Covered projects must use List-I modules that are themselves made with List-II cells",
                "Net-metering and open-access plants commissioned by <strong>31 December 2026</strong> may use modules with other cells; plants commissioned later need List-II cells. MNRE's memorandum of <strong>16 December 2026</strong> gives no blanket extension",
-               "Investments already made can be protected case by case: applications close on <strong>15 January 2027</strong>",
+               "Investments already made can be protected case by case: claims close on <strong>15 January 2027</strong>, on NISE's DCR portal only",
+               "From <strong>1 April 2027</strong> a module needs at least 20.5% efficiency for rooftops, or 21% for large plants, to enter List-I",
                "Private <strong>behind-the-meter</strong> plants used only for captive consumption are outside both lists",
                "A third list, for ingots and wafers, applies from 1 June 2028",
                "Ask for the ALMM listing, the model number and the cell source in writing before you order modules"],
@@ -608,21 +736,37 @@ A(dict(
               ["Behind-the-meter plant used only for captive consumption, private owner", "No", "No"],
               ["Behind-the-meter plant of a government body or public sector enterprise, commissioned after 31 December 2026", "Yes", "Yes"],
               ["PM Surya Ghar and PM-KUSUM systems", "Yes", "Yes: these schemes ask for Indian cells (DCR)"],
+              ["A home that gives up the PM Surya Ghar subsidy (\"Give It Up\")", "Yes", "Not until 31 March 2027. The choice is made on the PM Surya Ghar portal, and no separate claim is needed"],
               ["Projects bid out by government agencies, last bid date on or before 31 August 2025", "Yes", "No"]]),
             ("note", "\"Net metering\" is read widely",
              "In the memorandum the term includes gross metering, net billing, net feed-in, group net metering and virtual net metering. It does not "
              "include behind-the-meter plants, which send nothing to the grid."),
         ]),
-        dict(h="If your project will miss 31 December 2026", blocks=[
+        dict(h="If your plant was not commissioned by 31 December 2026", blocks=[
             "There is no general extension. MNRE has opened a limited, case-by-case route for owners who had already committed money:",
             ("ul", ["Projects with <strong>all modules installed</strong> by 31 December 2026 can seek protection.",
                     "Other <strong>open-access</strong> projects need all modules at the site and two of these three: possession of the land, financial closure, connectivity.",
                     "Other <strong>net-metering</strong> projects need a metering application on record, with the modules procured and paid for.",
-                    "Applications go through the <strong>NISE portal by 15 January 2027</strong>, with documents.",
-                    "The relief is short: for net-metering projects it cannot run beyond <strong>31 March 2027</strong>. The certificate states the date that applies to you."]),
+                    "Claims go through <strong>NISE's DCR portal by 15 January 2027</strong>, with documents. Applications on paper are not accepted.",
+                    "An approved plant gets its own exemption certificate. For net-metering projects it runs until <strong>31 March 2027</strong> or the commissioning date, whichever comes first.",
+                    "While a claim is being decided, press reports say the plant may be commissioned with List-I modules for two months after 31 December 2026."]),
             ("warn", "Read the memorandum before you order",
-             "This is our summary of the memorandum and press reports on it, checked on 22 December 2026. The memorandum itself, linked under Sources, decides. If your plant "
+             "This is our summary of the memorandum and press reports on it, checked on 30 December 2026. The memorandum itself, linked under Sources, decides. If your plant "
              "will be commissioned in 2027 on net metering or open access, specify List-II cells now."),
+        ]),
+        dict(h="From 1 April 2027: higher efficiency for List-I", blocks=[
+            "In December 2026 MNRE also raised the lowest efficiency that a crystalline-silicon module needs to enter List-I.",
+            ("table", "Lowest module efficiency for ALMM List-I",
+             ["Use", "Now", "From 1 April 2027", "From 1 January 2029"],
+             [["Rooftops and solar pumps", "19.5%", "20.5%", "22.5%"],
+              ["Large and grid-scale plants", "20%", "21%", "23%"]]),
+            "Models below 20% that are already listed come off the list on 1 April 2028, or when their listing runs out if that is sooner. "
+            "So when you buy, ask two things: is the model on List-I today, and until when is its listing valid?",
+        ]),
+        dict(h="Next in line: a list for inverters", blocks=[
+            "On 17 December 2026 MNRE published a <strong>draft</strong> order that would bring solar inverters under ALMM. It covers string, central, hybrid and grid-forming inverters, "
+            "in two bands: up to 100 kW and above. Standalone inverters are left out. Local requirements would start on 31 December 2027. Comments were due by 31 December 2026.",
+            "It is not a rule yet, so it changes nothing for a plant ordered today. It is a reason to buy inverters from makers with a factory and service in India.",
         ]),
         dict(h="What it means for price and supply", blocks=[
             "Cell capacity on List-II has grown to about 45 GW, but it is still smaller than module capacity, so modules with domestic cells (often "
@@ -652,9 +796,13 @@ A(dict(
          ("What are DCR modules?",
           "Domestic Content Requirement modules: modules made with Indian cells. Schemes such as PM Surya Ghar and PM-KUSUM require them."),
          ("Will there be an ALMM list for wafers?",
-          "Yes. MNRE's March 2026 amendment adds List-III for ingots and wafers, with effect from 1 June 2028.")],
-    sources=src("almm_dec", "almm_dec_pvt", "almm_dec_ktv", "almm_jul", "almm", "almm_iii", "almm_45"),
-    related=["solar-policy-update-december-2026.html", "solar-import-duty-india.html", "net-metering-india.html"],
+          "Yes. MNRE's March 2026 amendment adds List-III for ingots and wafers, with effect from 1 June 2028."),
+         ("What module efficiency does ALMM ask for in 2027?",
+          "From 1 April 2027 a crystalline-silicon module needs at least 20.5% for rooftops and solar pumps, and 21% for large plants, to enter List-I. Until then the limits are 19.5% and 20%."),
+         ("Are solar inverters under ALMM?",
+          "Not yet. MNRE published a draft on 17 December 2026 that would add a list for inverters, with local requirements from 31 December 2027.")],
+    sources=src("almm_dec", "almm_claims", "almm_case", "almm_give", "almm_eff", "almm_eff2", "almm_inv", "almm_inv2", "almm_dec_pvt", "almm_dec_ktv", "almm_jul", "almm", "almm_iii", "almm_45"),
+    related=["solar-policy-update-january-2027.html", "solar-import-duty-india.html", "net-metering-india.html"],
     cases=["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-barpatra-tea-estate-230kw-solar.html"],
     services=["capex-solar-epc.html", "service-epc.html"],
 ))
@@ -1080,123 +1228,157 @@ A(dict(
 
 # ======================================================================== 9
 A(dict(
-    file="pm-surya-ghar-subsidy.html", short="PM Surya Ghar 2026", tag="Schemes", date="2026-10-02", updated=REVISED,
+    file="pm-surya-ghar-subsidy.html", short="PM Surya Ghar", tag="Schemes", date="2026-10-02", updated=NEWYEAR,
     old_ids=["pm-surya-ghar-subsidy"],
-    title="PM Surya Ghar: Muft Bijli Yojana: Subsidy, the December 2026 Pause and How to Apply",
-    seo_title="PM Surya Ghar Subsidy 2026 Guide | Arrays Ingenieria",
-    desc="PM Surya Ghar pays homes up to Rs 78,000 for rooftop solar. New applications are paused, but we still take entries. Rates, status and what to do now.",
-    summary="India's rooftop solar scheme for homes gives up to Rs 78,000 in central subsidy. The government paused new applications on 18 December 2026, when active applications reached one crore. We are still taking entries, so that your papers are ready when slots open.",
-    hero=IMG["assam_rooftop"], keywords=["PM Surya Ghar subsidy", "Muft Bijli Yojana 2026", "rooftop solar subsidy India", "PM Surya Ghar paused", "PM Surya Ghar apply", "solar subsidy 3 kW"],
-    takeaways=["<strong>New applications are paused</strong> since 18 December 2026: active applications have reached the one-crore target. Fresh slots open only when MNRE announces them",
-               "<strong>We are still taking entries.</strong> <a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">Leave your details</a> and we will call you about your roof, your papers and what you can do now",
-               "Central subsidy: <strong>Rs 30,000 for 1 kW, Rs 60,000 for 2 kW, Rs 78,000 for 3 kW or more</strong>",
+    title="PM Surya Ghar Muft Bijli Yojana: Subsidy, New Deadlines and How to Apply From 4 January 2027",
+    seo_title="PM Surya Ghar 2027: Subsidy & Dates | Arrays Ingenieria",
+    desc="PM Surya Ghar takes new applications from 4 pm on 4 January 2027. The subsidy of up to Rs 78,000, the new deadlines, the papers and the steps.",
+    summary="India's rooftop solar scheme for homes pays up to Rs 78,000. The national portal takes new applications again from 4 pm on 4 January 2027, and each step now has a shorter deadline. What you get, what to keep ready, and how not to lose your place.",
+    hero=IMG["assam_rooftop"], keywords=["PM Surya Ghar subsidy", "PM Surya Ghar 4 January 2027", "Muft Bijli Yojana 2027", "PM Surya Ghar apply", "PM Surya Ghar last date", "rooftop solar subsidy India", "solar subsidy 3 kW"],
+    takeaways=["The national portal takes new applications from <strong>4 pm on 4 January 2027</strong>. Places are limited",
+               "Subsidy: <strong>Rs 30,000 for 1 kW, Rs 60,000 for 2 kW, Rs 78,000 for 3 kW or more</strong>. The amounts have not changed",
+               "In the North-Eastern and other special-category states a home gets up to <strong>Rs 85,800</strong>",
+               "You have <strong>7 days</strong> to choose a registered vendor, and <strong>30 days</strong> from then to finish if you pay yourself",
+               "New loan applications stop on <strong>28 February 2027</strong>. The finished plant must be on the portal by <strong>31 March 2027</strong>",
                "Housing societies and RWAs get <strong>Rs 18,000 per kW</strong> for common facilities, up to 500 kW",
-               "In the North-Eastern and other special-category states the rates are higher, up to <strong>Rs 85,800</strong> a home",
-               "Approved by the Cabinet on 29 February 2024 with an outlay of <strong>Rs 75,021 crore</strong>; the scheme period ends on 31 March 2027",
-               "Modules must be Indian-made (DCR), installed by a registered vendor, and the application made on the national portal",
-               "Many states add their own top-up subsidy; check your DISCOM"],
+               "<a href=\"" + ENTRY + "\">Leave your details with us</a> and we will call you about your roof, the right size and your papers"],
     sections=[
-        dict(h="Where the scheme stands: applications are paused", blocks=[
-            "On <strong>18 December 2026</strong> the Ministry of New and Renewable Energy said that active applications had reached the scheme's target of "
-            "<strong>one crore homes</strong>, and that no new applications would be taken on the national portal for now. About 72 lakh of them came directly from "
-            "households and 28 lakh through state-led programmes.",
-            ("ul", ["Applications that show no progress are being removed in rounds. The Ministry then announces how many new applications it will take, with the date and time.",
-                    "Slots opened this way on 12 December 2026 and filled quickly.",
-                    "By 17 December 2026 about 73.5 lakh households had been covered through about 62.6 lakh installations.",
-                    "The scheme period runs to <strong>31 March 2027</strong>. We found no announcement of an extension."]),
-            ("note", "What to do now",
-             "If you have applied, finish the installation: applications that stand still are the ones being removed. If you have not, keep your bill, roof photo, bank details and "
-             "a vendor quotation ready, and watch the national portal and your DISCOM. Nobody can sell you a slot. You can also install without the subsidy: "
-             "only the subsidy applications are paused, not rooftop solar or net metering."),
-            ("cta", "The government portal is paused. Our list is open. Leave your details and we will call you about your roof and your papers.",
-             "Leave Your Details", "/free-solar-quote/?segment=home&scheme=pm-surya-ghar"),
+        dict(h="The portal opens again on 4 January 2027", blocks=[
+            "On 18 December 2026 active applications reached the scheme's target of <strong>one crore</strong>, and the Ministry of New and Renewable Energy stopped taking new ones. "
+            "On 21 December it set new time limits for every step, in force from the next day, and a date for opening again: <strong>4 January 2027 at 4 pm</strong>.",
+            ("ul", ["The opening is for people who apply themselves on the portal and choose their own vendor. About 72 lakh of the one crore places are for them. The other 28 lakh go through state-led programmes, which did not stop.",
+                    "The free places come from applications that stood still and were removed. We found no figure for how many there will be, so apply early.",
+                    "Support goes to the first one crore applications, both groups together.",
+                    "By 23 December 2026 the scheme had reached about 75 lakh homes through about 64 lakh installations."]),
+            ("note", "If the places are gone",
+             "You can still put solar on your roof and ask your DISCOM for net metering, at your own cost. Only the subsidy needs a place. Nobody can sell you one."),
         ]),
-        dict(h="What the scheme offers", blocks=[
-            "<strong>PM Surya Ghar: Muft Bijli Yojana</strong> was launched by the Prime Minister on 13 February 2024 and approved by the Union "
-            "Cabinet on 29 February 2024 with an outlay of <strong>Rs 75,021 crore</strong>. It aims to put rooftop solar on one crore homes so "
-            "that each can generate up to about 300 units a month.",
-            ("table", "Central financial assistance under PM Surya Ghar",
-             ["Category", "Support", "Notes"],
-             [["Homes, 1 kW", "Rs 30,000", "60% of benchmark cost for the first 2 kW"],
+        dict(h="The new time limits, step by step", blocks=[
+            ("table", "PM Surya Ghar time limits in force since 22 December 2026",
+             ["Step", "Time you have", "Before"],
+             [["Choose a registered vendor", "7 days from applying", "15 days"],
+              ["The vendor uploads the signed agreement", "7 days from being chosen", ""],
+              ["Paying yourself: install, and enter the details on the portal", "30 days from choosing the vendor", "45 days"],
+              ["With a loan: apply through JanSamarth", "7 days", ""],
+              ["With a loan: the bank decides", "15 days", ""],
+              ["With a loan: install, and enter the details", "30 days from the bank's first payment", ""]]),
+            "<strong>An example.</strong> You apply on 4 January. Choose the vendor by 11 January. The agreement is on the portal by 18 January. If you chose on 11 January and pay yourself, the plant is up and entered by 10 February.",
+            ("ul", ["Late applications are removed automatically every week, without a warning.",
+                    "You may apply again after that, as a new applicant, if places are left.",
+                    "A change of vendor does not restart the clock.",
+                    "The last date of all is <strong>31 March 2027</strong>. A plant whose details are not on the portal by then gets no subsidy."]),
+        ]),
+        dict(h="Keep these ready before you apply", blocks=[
+            ("ul", ["A recent electricity bill, with your consumer number. The connection should be in the name of the person who applies",
+                    "A mobile number and an email address that you use yourself",
+                    "Proof of identity, and papers that show the house and its roof are yours",
+                    "Bank details in the same name, for the subsidy",
+                    "Photos of the roof, with its size and anything that throws a shadow",
+                    "The names of two or three registered vendors, with their quotations"]),
+            ("warn", "Choose the vendor before you apply, not after",
+             "Seven days go fast. Registration of new vendors has been closed since 22 December 2026, and a vendor may take new applications only up to 25% of the plants it has already completed under the scheme. "
+             "So ask two questions: are you registered on the national portal, and can you take a new application this week?"),
+            ("cta", "Not sure about your roof or the size? Leave your details. We will call you and go through your papers with you.", "Leave Your Details", ENTRY),
+        ]),
+        dict(h="How much you get", blocks=[
+            "The Prime Minister launched <strong>PM Surya Ghar: Muft Bijli Yojana</strong> on 13 February 2024. The Cabinet approved it on 29 February 2024 with an outlay of "
+            "<strong>Rs 75,021 crore</strong>. It aims to give one crore homes up to about 300 units a month from their own roof.",
+            ("table", "Central subsidy under PM Surya Ghar",
+             ["Who", "Support", "Notes"],
+             [["Homes, 1 kW", "Rs 30,000", "60% of the benchmark cost for the first 2 kW"],
               ["Homes, 2 kW", "Rs 60,000", ""],
-              ["Homes, 3 kW or more", "Rs 78,000 (cap)", "40% of the additional cost between 2 and 3 kW; no extra subsidy above 3 kW"],
-              ["Housing societies / RWAs (common facilities, EV charging)", "Rs 18,000 per kW", "Up to 500 kW, at 3 kW per house"],
-              ["Homes in special-category states and UTs", "Rs 33,000 for 1 kW, Rs 66,000 for 2 kW, Rs 85,800 for 3 kW or more", "North-Eastern states, Uttarakhand, Himachal Pradesh, Jammu & Kashmir, Ladakh, Andaman & Nicobar and Lakshadweep; Rs 19,800 per kW for housing societies"]]),
-            ("stats", [("Rs 78,000", "Maximum central subsidy per home"), ("1 crore", "Homes targeted"), ("Rs 75,021 cr", "Scheme outlay"), ("~300 units", "Free power a month, the aim")]),
+              ["Homes, 3 kW or more", "Rs 78,000", "40% of the added cost between 2 and 3 kW. Nothing more above 3 kW"],
+              ["Homes in special-category states and UTs", "Rs 33,000 for 1 kW, Rs 66,000 for 2 kW, Rs 85,800 for 3 kW or more", "North-Eastern states, Uttarakhand, Himachal Pradesh, Jammu & Kashmir, Ladakh, Andaman & Nicobar and Lakshadweep"],
+              ["Housing societies and RWAs", "Rs 18,000 per kW", "Common facilities and EV charging, up to 500 kW at 3 kW per house. Rs 19,800 per kW in special-category states"]]),
+            ("table", "Which size suits your home",
+             ["Units you use in a month", "Plant size", "Central subsidy"],
+             [["Up to 150", "1 to 2 kW", "Rs 30,000 to Rs 60,000"],
+              ["150 to 300", "2 to 3 kW", "Rs 60,000 to Rs 78,000"],
+              ["More than 300", "More than 3 kW", "Rs 78,000"]], "fit"),
+            "Some states add money of their own. Ask your DISCOM, or look up <a href=\"where-we-work.html#states\">your state</a>.",
         ]),
         dict(h="Who can apply", blocks=[
-            ("ul", ["An Indian household with its own roof suitable for solar panels",
-                    "A valid electricity connection in the household's name",
-                    "No earlier central subsidy for rooftop solar on the same connection",
-                    "Housing societies and RWAs for common loads, through the society"]),
+            ("ul", ["A household in India with its own roof that suits solar panels",
+                    "With a valid electricity connection",
+                    "That has not had a central subsidy for rooftop solar before",
+                    "A housing society or RWA, for its common loads"]),
+            "A business cannot. Its tools are <a href=\"accelerated-depreciation-solar.html\">depreciation</a>, <a href=\"gst-on-solar-india.html\">5% GST</a> and <a href=\"net-metering-india.html\">net metering</a>.",
         ]),
-        dict(h="How to apply when slots open, step by step", blocks=[
-            ("steps", [("Register", "On the national portal (pmsuryaghar.gov.in) with your state, DISCOM, consumer number and mobile number."),
-                       ("Apply", "Fill in the rooftop solar application; the DISCOM checks feasibility."),
-                       ("Choose a registered vendor", "Pick a vendor registered with your DISCOM; agree capacity and price."),
-                       ("Install", "The vendor installs the system with DCR modules and a compliant inverter."),
-                       ("Net meter and inspection", "Submit plant details, apply for the net meter; the DISCOM inspects and commissions."),
-                       ("Subsidy", "After the commissioning certificate is generated on the portal, submit bank details; the subsidy is credited to your account.")]),
-            "Collateral-free loans of around 7% are available from public-sector banks for residential systems up to 3 kW, and the portal links to "
-            "lenders. Model solar villages in each district receive additional support.",
+        dict(h="How to apply", blocks=[
+            ("steps", [("Register", "On the national portal, pmsuryaghar.gov.in, with your state, DISCOM, consumer number and mobile number."),
+                       ("Apply", "Fill in the rooftop solar form. The DISCOM checks that the grid can take your plant."),
+                       ("Choose a vendor, within 7 days", "Pick a vendor registered on the portal. Agree the size, the makes, the price and the date, in writing."),
+                       ("Install, within 30 days", "The modules must be made in India with Indian cells (DCR). Ask for the DCR certificate and the inverter's BIS certificate."),
+                       ("Enter the details and get the net meter", "Your vendor enters the plant on the portal, with serial numbers and photos. The DISCOM inspects it and fits the meter."),
+                       ("Get the subsidy", "When the commissioning certificate is on the portal, enter your bank details. The money goes to your account.")]),
+            "Public-sector banks give loans without collateral at around 7% for home plants of up to 3 kW. The portal links to JanSamarth for this. No new loan applications are taken from 28 February 2027.",
         ]),
-        dict(h="Getting the most from a home system", blocks=[
-            ("ul", ["Size to your consumption: a 3 kW system typically generates around 12 units a day in most of India, depending on sunshine and orientation.",
-                    "Use a shade-free, south-facing area where you can; avoid water tanks and parapets casting shadows.",
-                    "Ask for the DCR module certificate, inverter BIS certificate and warranty documents.",
-                    "Keep the panels clean: dust can cut output noticeably in dry months (see <a href=\"solar-om-module-cleaning.html\">O&M and module cleaning</a>)."]),
+        dict(h="Housing societies and RWAs", blocks=[
+            "A society can use the subsidy for lifts, pumps, lights in common areas and EV charging. The connection must serve common facilities only. "
+            "Societies do not have to meet the 7-day vendor limit or the 30-day limit for plants without a loan. The last date is the same: the finished plant must be on the portal by 31 March 2027.",
+            "A society plant is larger than a home plant, and it needs a resolution, a load study and often a structural check. January is late to begin, so begin with the resolution. "
+            "Our page on <a href=\"solar-for-housing-societies.html\">solar for housing societies</a> has a worked example.",
+        ]),
+        dict(h="Getting the most from a home plant", blocks=[
+            ("ul", ["Size it to what you use. A 3 kW plant makes about 12 units a day in most of India.",
+                    "Choose a part of the roof that faces south and has no shade from tanks and parapets.",
+                    "Make sure you can see your plant's output on your phone. Under the new rules the vendor must give you access to the generation data.",
+                    "Keep the panels clean. Dust cuts output in the dry months (<a href=\"solar-om-module-cleaning.html\">cleaning and care</a>)."]),
+        ]),
+        dict(h="What comes after March 2027", blocks=[
+            "The scheme period ends on 31 March 2027. The Ministry is looking at a second phase, and batteries may be part of it. Nothing has been approved or notified, so we would not wait for it. "
+            "If your roof is ready and a place is open, use this phase.",
         ]),
         dict(h="Where Arrays Ingenieria fits", blocks=[
-            "PM Surya Ghar is a scheme for homes and housing societies, and <strong>we are still taking entries</strong> for it. "
-            "<a href=\"/free-solar-quote/?segment=home&scheme=pm-surya-ghar\">Leave your details</a> and we will call you to talk about your roof, the size that suits your bill and the papers to keep ready. "
-            "An entry with us is not an application to the government and does not hold a slot: you still apply on the national portal when slots open, "
-            "and the system must be installed by a vendor registered with your DISCOM.",
-            "Most of our work is on commercial, industrial and tea-estate plants, which fall outside the scheme, and on installation & commissioning for developers. "
-            "For businesses, the equivalent levers are "
-            "<a href=\"accelerated-depreciation-solar.html\">accelerated depreciation</a>, the <a href=\"gst-on-solar-india.html\">5% GST rate</a> "
-            "and <a href=\"net-metering-india.html\">net metering</a> or <a href=\"green-energy-open-access.html\">open access</a>.",
-            ("cta", "Running a business, school, hospital or housing society with a large roof? We can design a plant that pays back fast."),
+            "<strong>We take entries for PM Surya Ghar.</strong> <a href=\"" + ENTRY + "\">Leave your details</a> and we will call you about your roof, the size that suits your bill and the papers to keep ready. "
+            "An entry with us is not an application to the government and holds no place: you apply on the national portal yourself, and a vendor registered there must install the plant.",
+            "Most of our work is for factories, tea estates and developers. If you run a business, a school, a hospital or a housing society with a large roof, we can design and build the plant for you.",
+            ("cta", "Running a business or an institution with a large roof? We design a plant around the power you use in the day."),
         ]),
     ],
     faq=[("Is PM Surya Ghar open for new applications?",
-          "Not at the moment. MNRE paused new applications on 18 December 2026 because active applications had reached the one-crore target. Fresh slots open only when the Ministry announces a number, date and time on the national portal."),
-         ("Can I still give my name to Arrays Ingenieria for PM Surya Ghar?",
-          "Yes. We are still taking entries. Fill in our short form and choose Home, and we will call you about your roof, the size that suits your bill and the papers to keep ready. It is not a government application and does not hold a slot on the national portal."),
+          "The national portal takes new applications from 4 pm on 4 January 2027. It had stopped on 18 December 2026, when active applications reached one crore. Places are limited, because support goes to the first one crore applications."),
+         ("What is the last date for PM Surya Ghar?",
+          "The details of the finished plant must be on the national portal by 31 March 2027. New loan applications stop on 28 February 2027."),
          ("How much subsidy do I get under PM Surya Ghar?",
-          "Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more. In special-category states the cap is Rs 85,800. Housing societies get Rs 18,000 per kW for common facilities up to 500 kW."),
-         ("Can I install rooftop solar while the subsidy is paused?",
-          "Yes. The pause covers subsidy applications, not rooftop solar itself. You can install a system and apply for net metering with your DISCOM at your own cost, but do not assume the subsidy can be claimed later."),
+          "Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more. In special-category states the most is Rs 85,800. Housing societies get Rs 18,000 per kW for common facilities, up to 500 kW."),
+         ("How long do I have to install after I apply?",
+          "Choose a registered vendor within 7 days. If you pay yourself, the plant must be installed and entered on the portal within 30 days of choosing the vendor. With a loan, it is 30 days from the bank's first payment."),
+         ("My application was removed. Can I apply again?",
+          "Yes, as a new applicant, if places are left on the portal. The time you had used before does not count for you or against you: the clock starts with the new application."),
+         ("Can I still give my name to Arrays Ingenieria for PM Surya Ghar?",
+          "Yes. Fill in our short form and choose Home, and we will call you about your roof, the right size and your papers. It is not a government application and holds no place on the national portal."),
+         ("Can I install rooftop solar without the subsidy?",
+          "Yes. You can install a plant and ask your DISCOM for net metering at your own cost. Do not count on claiming the subsidy later."),
          ("Can a business get the PM Surya Ghar subsidy?",
-          "No. The scheme is for residential households and housing societies. Businesses benefit instead from accelerated depreciation, 5% GST and net metering or open access."),
+          "No. It is for homes and housing societies. A business can use 40% depreciation, 5% GST on equipment, and net metering or open access."),
          ("Do I need Indian-made panels?",
-          "Yes. Systems under the scheme must use domestically manufactured (DCR) modules and be installed by a vendor registered with your DISCOM."),
-         ("How long does the subsidy take?",
-          "After installation, inspection and net-meter commissioning, the commissioning certificate is generated on the portal and the subsidy is paid to your bank account, typically within weeks.")],
-    sources=src("surya_pause", "surya_pause_sq", "surya_pause_ani", "surya_cab", "surya_portal"),
-    related=["net-metering-india.html", "pm-kusum-scheme.html", "almm-list-ii-solar-cells.html"],
+          "Yes. Plants under the scheme need modules made in India with Indian cells (DCR), installed by a registered vendor.")],
+    sources=src("surya_reopen", "surya_time_mc", "surya_time_sq", "surya_time_sq2", "surya_time_rw", "surya_time_dc", "surya_split", "surya_75", "surya_next", "surya_pause", "surya_cab", "surya_portal"),
+    related=["solar-policy-update-january-2027.html", "net-metering-india.html", "almm-list-ii-solar-cells.html"],
     cases=["project-assam-1711kwp-on-grid-solar.html"],
     services=["service-rooftop.html", "capex-solar-epc.html"],
 ))
 
 # ======================================================================= 10
 A(dict(
-    file="pm-kusum-scheme.html", short="PM-KUSUM 2026", tag="Schemes", date="2026-10-02", updated=RECHECKED,
+    file="pm-kusum-scheme.html", short="PM-KUSUM", tag="Schemes", date="2026-10-02", updated=NEWYEAR,
     old_ids=["pm-kusum-2026"],
-    title="PM-KUSUM in 2026: Components A, B and C, New Deadlines and What Comes Next",
-    seo_title="PM-KUSUM Scheme 2026: Deadlines | Arrays Ingenieria",
-    desc="PM-KUSUM in 2026: solar plants on farmland, solar pumps and feeder solarisation, the support on offer, the extended deadlines and the proposed 2.0.",
-    summary="India's farm solar scheme: up to 2 MW plants on farmers' land, standalone solar pumps and solarised feeders. What each component offers, the 2026 deadline extensions, and the proposed PM-KUSUM 2.0.",
+    title="PM-KUSUM: Components A, B and C, the March 2027 Deadline and What Comes Next",
+    seo_title="PM-KUSUM Scheme 2027: Deadlines | Arrays Ingenieria",
+    desc="PM-KUSUM in 2027: solar plants on farmland, solar pumps and feeder solarisation, the support on offer, the extended deadlines and the proposed 2.0.",
+    summary="India's farm solar scheme: up to 2 MW plants on farmers' land, standalone solar pumps and solarised feeders. What each component offers, why 31 March 2027 is the date that counts, and the proposed PM-KUSUM 2.0.",
     hero=IMG["ramnagar"], keywords=["PM-KUSUM 2026", "PM KUSUM component A", "solar pump subsidy", "feeder level solarisation", "PM KUSUM 2.0"],
     takeaways=["<strong>Component A:</strong> grid-connected solar plants of 500 kW to 2 MW on farmers' land, with the power bought by the DISCOM",
                "<strong>Component B:</strong> standalone solar pumps for farms off the grid, with central and state support",
                "<strong>Component C:</strong> solarising existing grid-connected pumps, individually or by whole agricultural feeders",
-               "Financial closure for Components A and C must be done by <strong>31 December 2026</strong>, the latest extension; completion by <strong>31 March 2027</strong>",
+               "Plants under Components A and C must be complete by <strong>31 March 2027</strong>. Financial closure was due by 31 December 2026, the latest extension",
                "A <strong>PM-KUSUM 2.0</strong> with a dedicated agri-PV component has been announced but not yet launched"],
     sections=[
         dict(h="What PM-KUSUM is", blocks=[
             "<strong>Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan (PM-KUSUM)</strong> was launched in March 2019 to give farmers "
             "energy security and an extra income from solar, while cutting the diesel and subsidised grid power used for irrigation. It was "
-            "scaled up and extended in the years since, and in 2026 it is in its final stretch.",
+            "scaled up and extended in the years since, and is now in its final months.",
         ]),
         dict(h="The three components", blocks=[
             ("table", "PM-KUSUM at a glance",
@@ -1208,20 +1390,20 @@ A(dict(
              "Instead of panels on every farm, a ground-mount solar plant of a few megawatts feeds an entire agricultural feeder. Farmers get daytime "
              "power for irrigation, and the plant is an ordinary utility-style build: land, piling, structures, modules, inverters and a substation connection."),
         ]),
-        dict(h="The 2026 deadlines", blocks=[
+        dict(h="The deadlines", blocks=[
             ("table", "PM-KUSUM timelines as revised in 2026",
              ["Milestone", "Applies to", "Date"],
              [["Financial closure", "Components A and C", "<strong>31 December 2026</strong> (extended from 30 November by MNRE on 25 November 2026)"],
               ["Completion (commissioning)", "Projects with PPA signed or NTP issued on or before 31 December 2025", "<strong>31 March 2027</strong>; no further extension, per MNRE"],
               ["Commissioning, individual pumps", "Component B and Component C (individual pump solarisation)", "30 September 2026 under the March 2026 revision; check for later updates"]]),
             "The date has moved more than once in 2026 because developers had trouble getting loans appraised and sanctioned in time. The completion "
-            "date has not moved: 31 March 2027. Projects that are not under construction by early 2027 are at real risk. The November notification also "
+            "date has not moved: 31 March 2027. A project that is not yet under construction in January 2027 is at real risk. The November notification also "
             "changed how central support is released for feeder-level projects, so read it with your lender.",
         ]),
         dict(h="What is next: PM-KUSUM 2.0", blocks=[
             "The Union Minister for New and Renewable Energy has said a <strong>PM-KUSUM 2.0</strong> will follow, with a dedicated component of about "
             "<strong>10 GW for agri-photovoltaics</strong> (solar panels raised above crops so that farming and generation share the same land). "
-            "When we checked on 22 December 2026 we had found no Cabinet approval or notification, so its support levels and eligibility are not yet known.",
+            "When we checked on 30 December 2026 we had found no Cabinet approval or notification, so its support levels and eligibility are not yet known.",
         ]),
         dict(h="Building a Component A or feeder plant: what matters on site", blocks=[
             ("ul", ["<strong>Land and soil:</strong> a soil test decides the pile design; farmland often needs deeper piles than hard ground.",
@@ -1236,11 +1418,11 @@ A(dict(
     faq=[("What is PM-KUSUM Component A?",
           "Grid-connected solar plants of 500 kW to 2 MW on farmers' land, with the power bought by the DISCOM at a pre-fixed tariff."),
          ("What is the last date for PM-KUSUM projects?",
-          "Financial closure for Components A and C must be achieved by 31 December 2026, and completion is due by 31 March 2027 for projects with PPA or NTP by 31 December 2025."),
+          "Completion is due by 31 March 2027 for projects with a PPA or NTP by 31 December 2025, and MNRE has said it will not extend it again. Financial closure for Components A and C was due by 31 December 2026."),
          ("How much subsidy is there on a solar pump?",
           "Central support is 30% of the benchmark cost (50% in the North-East, hill states and islands), with state support on top; the farmer's share varies by state."),
          ("Has PM-KUSUM 2.0 been launched?",
-          "It has been announced, with about 10 GW for agri-photovoltaics, but we had found no Cabinet approval or notification when we checked on 22 December 2026.")],
+          "It has been announced, with about 10 GW for agri-photovoltaics, but we had found no Cabinet approval or notification when we checked on 30 December 2026.")],
     sources=src("kusum_pib", "kusum_mar", "kusum_fc", "kusum_fc2"),
     related=["pm-surya-ghar-subsidy.html", "rooftop-vs-ground-mount-solar.html", "almm-list-ii-solar-cells.html"],
     cases=["project-yiapl-14-36mw-solar-civil-fencing.html", "project-seci-300mw-koppal-pile-foundation.html", "project-dcm-hisar-10mw-solar-civil-works.html"],
@@ -1254,13 +1436,13 @@ A(dict(
     title="Solar for Assam's Tea Estates: Policy, Design and Lessons from Our Plants",
     seo_title="Solar for Assam Tea Estates: 2026 Guide | Arrays Ingenieria",
     desc="Why Assam's tea estates are going solar: the 2026 policy, the 5% land rule, DG synchronisation, APDCL approvals and lessons from our tea plants.",
-    summary="Tea estates are among the best solar sites in India: daytime factory load, diesel back-up to cut and land to spare. Assam's policy, how to design for the plucking season, and what we have learnt building plants from Koomber to Harmutty.",
+    summary="Tea estates are among the best solar sites in India: daytime factory load, diesel back-up to cut and land to spare. Assam's policy, how to design for the plucking season, and what we have learnt building plants from Koomber to Koilamari.",
     hero=IMG["koomber"], keywords=["solar for tea estates", "Assam tea garden solar", "Assam solar policy 2026", "APDCL net metering", "DG synchronisation solar"],
     takeaways=["Assam's Chief Minister has announced that tea garden owners may use up to <strong>5% of their land</strong> for solar generation",
                "Assam's targets: about <strong>3,500 MW of solar</strong> by 2030 under its solar policy and <strong>6,000 MW of green energy</strong> overall",
                "Tea factories run hard from about March to November, in daylight, which is exactly when solar generates",
                "Synchronising solar with the estate's diesel generators cuts diesel use when the grid fails",
-               "The Chief Minister inaugurated our 595 kWp Koomber plant on 1 October 2026; Goodricke has recognised our work at Koomber, Borpatra and Harmutty"],
+               "The Chief Minister inaugurated our 595 kWp Koomber plant on 1 October 2026; our newest, a complete EPC of 350 kWp at Koilamari, followed on 30 December"],
     sections=[
         dict(h="Why tea estates suit solar so well", blocks=[
             ("ul", ["<strong>Daytime load.</strong> Withering, rolling, fermenting and drying run through the day in the plucking season.",
@@ -1305,7 +1487,7 @@ A(dict(
             ("fig",) + IMG["koomber_tour"] + ("The Arrays Ingenieria team takes the Chief Minister around the Koomber plant after the inauguration.",),
         ]),
         dict(h="Lessons from our tea-estate plants", blocks=[
-            ("ol", ["<strong>Plan around the season.</strong> Build in the lean months so the plant is ready before plucking peaks.",
+            ("ol", ["<strong>Plan around the season.</strong> Build in the lean months so the plant is ready before plucking peaks. At <a href='project-koilamari-tea-estate-350kwp-solar.html'>Koilamari</a> we used the winter window: the plant was completed in record time and inaugurated on 30 December 2026.",
                     "<strong>Respect the estate.</strong> Work around labour lines, nurseries and drainage; keep the site clean and safe.",
                     "<strong>Get the approvals moving early.</strong> APDCL feasibility, net metering and inspection take time.",
                     "<strong>Engineer for rain.</strong> Assam's monsoon demands good drainage, raised equipment pads and proper earthing and lightning protection.",
@@ -1313,12 +1495,14 @@ A(dict(
             ("table", "Some of our tea-estate plants in Assam",
              ["Estate", "Capacity", "Our role"],
              [["Koomber Tea Estate (Goodricke), Cachar", "595 kWp", "Installation partner; inaugurated by the CM, 1 Oct 2026"],
+              ["Koilamari Tea Estate (M.K. Shah Exports), North Lakhimpur", "350 kWp", "Complete EPC; inaugurated 30 Dec 2026"],
               ["Towkok and Manjushree (Jay Shree Tea), Sonari", "1035 kWp", "Supply, installation & commissioning, DG synchronisation"],
               ["Orangajuli Tea Estate (Goodricke), Udalguri", "450 kW", "Installation partner; commissioned on Janmashtami 2026"],
               ["Harmutty Tea Estate (Goodricke), North Lakhimpur", "400 kWp", "Installation & commissioning; inaugurated 7 Oct 2026"],
               ["Borpatra Tea Estate (Goodricke), Sivasagar", "230 kWp", "Turnkey implementation, APDCL approvals"],
               ["Rossell India estates", "170 kWp to 493 kWp", "Piling, installation & commissioning"],
               ["Amalgamated Plantations estates", "About 5 MW across estates", "Piling, BOS, installation & commissioning"]]),
+            ("fig",) + IMG["koilamari"] + ("Koilamari Tea Estate, North Lakhimpur: 350 kWp across the road from the tea factory, photographed on 30 December 2026.",),
             ("cta", "Running a tea estate in Assam or the Dooars? Let us look at your factory load and your land."),
         ]),
     ],
@@ -1332,7 +1516,7 @@ A(dict(
           "Most estates we work with install between about 200 kWp and 600 kWp, sized to the factory's daytime load in the plucking season and to grid limits.")],
     sources=src("cm_assam", "assam_icep", "assam_aerc", "assam_dte", "as_tea_bill", "ap_tariff", "assam_tea", "sentinel_koomber", "hub_orangajuli"),
     related=["net-metering-india.html", "rooftop-vs-ground-mount-solar.html", "capex-vs-opex-solar.html"],
-    cases=["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-jayshree-tea-1mw-solar-assam.html", "project-harmutty-tea-estate-400kwp-solar.html"],
+    cases=["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-koilamari-tea-estate-350kwp-solar.html", "project-jayshree-tea-1mw-solar-assam.html"],
     services=["solar-for-tea-estates.html", "service-ground-mount.html", "solar-installation-commissioning.html"],
 ))
 
@@ -1623,14 +1807,15 @@ A(dict(
 
 # ======================================================================= 16
 A(dict(
-    file="battery-storage-with-solar.html", short="Battery storage with solar", tag="Storage", date=UPDATED, updated=REVISED,
-    title="Battery Storage with Solar in India (2026): Mandates, Incentives and When It Pays",
+    file="battery-storage-with-solar.html", short="Battery storage with solar", tag="Storage", date=UPDATED, updated=NEWYEAR,
+    title="Battery Storage with Solar in India: The Rules, the Drafts for 2027 and When It Pays",
     seo_title="Battery Storage with Solar in India | Arrays Ingenieria",
-    desc="Battery storage with solar in India: the 2-hour storage rule in tenders, VGF for BESS, ISTS waiver terms, the draft 20% rule for rooftops and when it pays.",
-    summary="Storage is becoming part of India's solar story. The two-hour co-located storage advisory for tenders, the viability gap funding for batteries, transmission waivers, the draft rule for large prosumers, and when a battery makes sense for a business.",
-    hero=IMG["manjushree"], keywords=["battery storage solar India", "BESS VGF", "co-located storage solar tender", "solar plus storage", "energy storage India 2026"],
+    desc="Battery storage with solar in India: the drafts for 2027 and 2028, the Rs 14,500 crore scheme, tender rules, and when a battery pays for a business.",
+    summary="Storage is becoming part of India's solar story. What is in force, what is only a draft for 2027 and 2028, what the government pays for, and when a battery makes sense for a business.",
+    hero=IMG["manjushree"], keywords=["battery storage solar India", "BESS VGF", "co-located storage solar tender", "solar plus storage", "energy storage India 2027", "CEA storage draft"],
     takeaways=["A February 2025 Power Ministry advisory asks for <strong>two-hour co-located storage equal to 10% of solar capacity</strong> in future solar tenders",
-               "Viability gap funding (VGF) supports battery storage; a second tranche of about <strong>Rs 5,400 crore</strong> was announced in 2025",
+               "A draft of September 2026 would ask new <strong>ground-mounted</strong> solar plants for storage of at least 10% of their capacity, for two hours, from <strong>1 July 2027</strong>. It is not final",
+               "The Cabinet approved a <strong>Rs 14,500 crore</strong> scheme for 92 GWh of grid storage on 4 November 2026. It is for grid projects, not for a factory's own battery",
                "Co-located battery projects commissioned by <strong>30 June 2028</strong> keep an ISTS charges waiver under the 2025 amendment",
                "The <strong>revised draft consumer rules of November 2026</strong> propose storage of at least 20% of daily generation for rooftop systems above a threshold, 10 kW where the state sets none, from <strong>1 April 2028</strong>",
                "For C&I owners, storage pays where evening tariffs are high, diesel back-up is costly or export is restricted"],
@@ -1640,10 +1825,11 @@ A(dict(
             "energy into the evening. Battery prices have fallen sharply, so policy is now nudging storage into new solar projects.",
         ]),
         dict(h="The policy picture", blocks=[
-            ("table", "Storage policy in India, 2025-2026",
+            ("table", "Storage policy in India, checked on 30 December 2026",
              ["Measure", "What it does", "Status"],
              [["Co-located storage in solar tenders", "Two-hour storage equal to 10% of the solar capacity in future tenders by implementing agencies and states", "Ministry of Power advisory, February 2025; applies to future tenders, not existing projects or PM Surya Ghar"],
-              ["Viability gap funding for BESS", "Central support to make grid batteries viable", "Second tranche of about Rs 5,400 crore announced in 2025"],
+              ["Storage at new ground-mounted plants", "Storage of at least 10% of the plant's capacity, for two hours; four hours for plants commissioned from July 2029", "Draft of the Central Electricity Authority, 3 September 2026, for solar on the ground and onshore wind commissioned after 1 July 2027. Comments closed on 4 October; we found no final version"],
+              ["Viability gap funding (VGF)", "Central support to make grid storage viable: 30 GWh of batteries, 60 GWh of pumped hydro and 2 GWh of other technologies", "Rs 14,500 crore scheme approved by the Cabinet on 4 November 2026, for 2026-27 to 2030-31. It follows an earlier round of about Rs 5,400 crore in 2025"],
               ["ISTS charges waiver", "Waiver for co-located BESS commissioned by 30 June 2028 (where power is consumed outside the host state), and for pumped storage awarded by that date", "Amended in June 2025"],
               ["Storage with rooftop solar", "Storage of at least 20% of daily generation, or a proportion the state commission sets, above a threshold (10 kW by default)", "Proposed in the revised draft consumer rules of 23 November 2026; this part would start on 1 April 2028; not final"],
               ["Chhattisgarh", "20% storage for larger projects and a 30% cap on banking", "CSERC's Third Amendment, 2026; takes effect when published in the gazette"]]),
@@ -1666,15 +1852,15 @@ A(dict(
         ]),
     ],
     faq=[("Is battery storage mandatory with solar in India?",
-          "Not for most existing or private projects. A February 2025 advisory asks for two-hour storage equal to 10% of capacity in future solar tenders, and the revised draft consumer rules of November 2026 propose storage of at least 20% of daily generation for rooftop systems above a threshold, from 1 April 2028. That draft is not final."),
+          "Not for most existing or private projects. A February 2025 advisory asks for two-hour storage equal to 10% of capacity in future solar tenders, and two drafts go further: one for new ground-mounted plants from 1 July 2027, and one for rooftop systems above a threshold from 1 April 2028. Neither is final."),
          ("How big a battery would the draft 20% rule need?",
           "As a rough guide, a 100 kWp plant makes about 400 units on an average day, so 20% is about 80 kWh of storage. The final rules and your state commission would fix the exact figure."),
          ("What is VGF for battery storage?",
-          "Viability gap funding: central support that covers part of the cost of grid battery projects to make them viable. A second tranche of about Rs 5,400 crore was announced in 2025."),
+          "Viability gap funding: central support that covers part of the cost of grid battery projects to make them viable. The Cabinet approved a Rs 14,500 crore scheme for 92 GWh of storage on 4 November 2026. It is meant for grid projects chosen by bidding, not for a battery at a factory."),
          ("Does a factory need a battery with rooftop solar?",
           "Usually not. A plant sized to daytime load gives the fastest payback. Storage pays where evening tariffs are high, diesel back-up is costly or exports are restricted.")],
-    sources=src("ess_pv", "ess_mop", "ess_market", "bess_2025", "draft_nov_pdf", "draft_nov", "draft_nov_bess", "draft_nov_2028", "cg_bess", "qco"),
-    related=["net-metering-india.html", "green-energy-open-access.html", "india-solar-capacity-2026.html"],
+    sources=src("ess_pv", "ess_mop", "ess_vgf", "ess_cea", "ess_cea2", "ess_market", "bess_2025", "draft_nov_pdf", "draft_nov", "draft_nov_bess", "draft_nov_2028", "cg_bess", "qco"),
+    related=["solar-policy-update-january-2027.html", "net-metering-india.html", "green-energy-open-access.html"],
     cases=["project-jayshree-tea-1mw-solar-assam.html"],
     services=["capex-solar-epc.html", "service-ground-mount.html"],
 ))

@@ -2,7 +2,7 @@
 title: Solar I&C, Piling & Civil for Developers | Arrays Ingenieria
 description: Field contractor for solar developers and EPC companies: piling, civil works, fencing, module and tracker installation and DC work, from 2 MWp to 300 MW.
 url: https://arraysingenieria.com/solar-for-developers-utility-scale/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -38,7 +38,7 @@ Our team: **All ex-army**
 
 Answer a few questions about your site. You get a plant size and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=developers-utility-scale)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#sector=developers-utility-scale)
 
 On Site
 

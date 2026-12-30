@@ -291,6 +291,10 @@ PROJECTS = [
             "dated 25 March 2026, for the supply of components and the installation and commissioning of the project.",
             "It is a clear example of the company's installation & commissioning (I&C) work for solar developers: the developer "
             "finances and owns the project, and Arrays Ingenieria's ex-army team builds and commissions it.",
+            "Developers hire us this way when they have the customer, the design and the finance, and need a disciplined crew on site. "
+            "We supply what the order lists, install to the approved drawings, test every string, and hand over the readings with the plant.",
+            "In Assam we plan on about 1,130 units a year from each kWp. On that basis a plant of 1711.66 kWp makes about 19 lakh units "
+            "a year. The real figure depends on slope, shade, cleaning, and how often the grid is down.",
         ],
         scope=["Supply of components (as per the contract annexure)", "Installation", "Commissioning"],
         photos=[("assets/photos/arrays-ingenieria-assam-1711kwp-on-grid-rooftop-solar.jpg", "1711.66 kWp on-grid solar PV project in Assam by Arrays Ingenieria")],
@@ -337,8 +341,9 @@ FAQ = [
      "Yes. At Borpatra Tea Estate in Assam we obtained the net-metering and statutory approvals from APDCL, including its technical "
      "inspections, so the plant could start on schedule."),
     ("How many tea-estate solar plants have you built?",
-     "As reported in September 2026, Arrays Ingenieria has installed 19 on-grid solar plants in Assam's tea gardens, for estates "
-     "including those of Jay Shree Tea (BK Birla Group) and Goodricke Group."),
+     "More than 19. The press counted 19 on-grid plants in Assam's tea gardens on 25 September 2026, for estates including those of Jay Shree Tea "
+     "(BK Birla Group) and Goodricke Group. Three inaugurations have followed: Koomber (595 kWp, by the Chief Minister of Assam, on 1 October 2026), "
+     "Harmutty (400 kWp, 7 October) and Koilamari (350 kWp, for M.K. Shah Exports, 30 December)."),
     ("Where in India do you work?",
      "Pan-India. Our projects span Assam, Tripura, West Bengal, Bihar, Jharkhand, Odisha, Chhattisgarh, Uttar Pradesh, Uttarakhand, "
      "Haryana, Rajasthan and Karnataka, and our crews travel to sites in every other state. Our corporate office is in Greater Noida, "
@@ -406,6 +411,9 @@ CLIENTS = [
     ("Goodricke Group", "Plant owner",
      "Solar plants at Koomber (595 kWp, inaugurated by the Chief Minister of Assam), Orangajuli (450 kWp) and Barpatra (230 kWp) Tea Estates under the 3.11 MW programme with Tata Power Renewable Energy and Sustvest, and the 400 kWp plant at Harmutty Tea Estate, North Lakhimpur; Goodricke has issued certificates of appreciation for Koomber, Borpatra and Harmutty.",
      ["project-koomber-tea-estate-595kwp-solar-cm-inauguration.html", "project-orangajuli-tea-estate-450kw-solar.html", "project-barpatra-tea-estate-230kw-solar.html", "project-harmutty-tea-estate-400kwp-solar.html"]),
+    ("M.K. Shah Exports Ltd. (Koilamari Tea Estate)", "Client",
+     "Complete EPC of the 350 kWp ground-mounted plant at Koilamari Tea Estate, North Lakhimpur, Assam, inaugurated on 30 December 2026.",
+     ["project-koilamari-tea-estate-350kwp-solar.html"]),
     ("Sustvest (SolarGridX Ventures Pvt. Ltd.)", "Developer partner",
      "Supply of components and installation & commissioning of a 1711.66 kWp on-grid project in Assam, and the Goodricke tea-estate programme.",
      ["project-assam-1711kwp-on-grid-solar.html"]),
@@ -483,24 +491,25 @@ NATIONAL_FACTS = [
          url="https://pib.gov.in/PressReleasePage.aspx?PRID=2250039"),
     dict(num="180.54", suffix=" GW", label="Solar capacity installed in India as on 30 November 2026 (MNRE data)",
          url="https://solarquarter.com/2026/12/15/indias-solar-capacity-crosses-180-gw-in-november-2026-adding-around-44-gw-during-january-november/"),
-    dict(num="1", suffix=" crore", label="Active PM Surya Ghar applications by 18 December 2026: the scheme's target, so new applications are paused",
+    dict(num="1", suffix=" crore", label="Active PM Surya Ghar applications by 18 December 2026: the scheme's target. New applications open again on 4 January 2027",
          url="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2"),
 ]
 
 # -------------------------------------------------------------- schemes ----
 # (title, who it is for, points, how we fit in, source name, source url)
 SCHEMES = [
-    # (title, who, points, where we fit, source name, source url, in-depth guide, status when last checked: 22 December 2026)
+    # (title, who, points, where we fit, source name, source url, in-depth guide, status when last checked: 30 December 2026)
     ("PM Surya Ghar: Muft Bijli Yojana", "Homes & housing societies",
      ["Launched on 13 February 2024; approved by the Union Cabinet on 29 February 2024 with an outlay of Rs 75,021 crore",
       "Central subsidy: Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more",
       "Housing societies and RWAs: Rs 18,000 per kW for common facilities, up to 500 kW",
       "Special-category states, including the North-East: up to Rs 85,800 a home",
       "Collateral-free loans of around 7% for home systems up to 3 kW; Indian-made (DCR) modules and a registered vendor required",
-      "New applications paused on 18 December 2026, when active applications reached one crore; fresh slots open only when MNRE announces them"],
-     "We are still taking entries from homes and housing societies: leave your details and we will call you about your roof and your papers. For businesses "
+      "New applications from 4 pm on 4 January 2027, for a limited number of places. Choose a vendor within 7 days; without a loan, finish within 30 days of that",
+      "New loan applications stop on 28 February 2027; the finished plant must be on the portal by 31 March 2027"],
+     "We take entries from homes and housing societies: leave your details and we will call you about your roof and your papers. For businesses "
      "the equivalent levers are depreciation, 5% GST and net metering, which our CAPEX plants are built around.",
-     "PIB, 18 Dec 2026", "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2", "pm-surya-ghar-subsidy.html", "New applications paused; scheme runs to 31 Mar 2027"),
+     "Energetica India, Dec 2026", "https://www.energetica-india.net/news/mnre-to-reopen-pm-surya-ghar-portal-for-fresh-applications-on-jan-4", "pm-surya-ghar-subsidy.html", "New applications from 4 Jan 2027; plants on the portal by 31 Mar 2027"),
     ("PM-KUSUM", "Farmers, cooperatives, panchayats, FPOs",
      ["Component A: grid-connected solar plants of 500 kW to 2 MW on farmers' land, power bought by the DISCOM",
       "Component B: standalone solar pumps, with 30% central support (50% in the North-East, hill states and islands) plus state support",
@@ -514,7 +523,7 @@ SCHEMES = [
       "Assam's goal: 6,000 MW of installed green energy capacity by 2030; its solar policy targets about 3,500 MW of solar",
       "Integrated Clean Energy Policy, 2025: rooftop plants up to 1,000 kW per location and annual energy banking for tea, coffee and rubber units",
       "APDCL's petition to limit net metering to homes is pending; existing rules continue under an interim order of August 2026"],
-     "We have built ground-mount plants across Assam's tea gardens, from Koomber (inaugurated by the Chief Minister) to Harmutty, with DG synchronisation and APDCL approvals.",
+     "We have built ground-mount plants across Assam's tea gardens, from Koomber (inaugurated by the Chief Minister) to Koilamari, with DG synchronisation and APDCL approvals.",
      "Himanta Biswa Sarma, 22 Sep 2026", "https://himantabiswa.substack.com/p/rewriting-assams-energy-future", "solar-for-assam-tea-estates-guide.html", "In force; net-metering petition pending"),
     ("Accelerated depreciation", "Businesses that own their plant",
      ["Solar power generating systems are depreciated at 40% a year on the written-down value",
@@ -547,36 +556,48 @@ SCHEMES = [
      ["List-I sets which solar modules may be used in covered projects",
       "From 1 June 2026, List-II for solar cells applies: covered projects need List-I modules made with List-II cells",
       "Net-metering and open-access plants commissioned after 31 December 2026 need List-II cells; no blanket extension (memorandum of 16 December 2026)",
-      "Case-by-case protection for investments already made: apply on the NISE portal by 15 January 2027",
+      "Case-by-case protection for investments already made: claim it on NISE's DCR portal by 15 January 2027",
+      "From 1 April 2027 a module needs 20.5% efficiency for rooftops, or 21% for large plants, to enter List-I",
       "Private behind-the-meter plants used only for captive consumption are outside both lists",
       "List-III, for ingots and wafers, from 1 June 2028"],
      "We do not manufacture modules, so we specify the ALMM-listed or client-approved makes each project needs and keep the documents.",
-     "MNRE memorandum, 16 Dec 2026 (PDF)", "https://mnre.gov.in/static/uploads/2026/12/73b53fd0821e88221b88f0d1e32eb0e8.pdf", "almm-list-ii-solar-cells.html", "List-II binds net metering and open access after 31 Dec 2026"),
+     "MNRE memorandum, 16 Dec 2026 (PDF)", "https://mnre.gov.in/static/uploads/2026/12/73b53fd0821e88221b88f0d1e32eb0e8.pdf", "almm-list-ii-solar-cells.html", "In force. List-II binds net metering and open access after 31 Dec 2026"),
     ("Customs duty on modules and cells", "Anyone importing equipment",
      ["Budget 2025-26: BCD on modules cut to 20% with a 20% AIDC (about 40% combined); on cells to 20% with 7.5% AIDC",
       "Budget 2026-27 left the headline rates unchanged and removed duty on a solar-glass input",
-      "Anti-dumping duty on Chinese-origin cells recommended in September 2025; we found no notification imposing it by 22 December 2026"],
+      "Anti-dumping duty on Chinese-origin cells recommended in September 2025; we found no notification imposing it by 30 December 2026"],
      "For most C&I and scheme projects the route is now Indian ALMM modules; we compare options and paperwork before you commit.",
      "Energetica India", "https://www.energetica-india.net/news/union-budget-2025-26-solar-cells-and-modules-duty-cut-to-20-percent", "solar-import-duty-india.html", "In force"),
     ("BIS Quality Control Order", "Every plant: modules, inverters, batteries",
      ["Solar Systems, Devices and Components Goods Order, 2025, notified 27 January 2025",
       "Modules, solar inverters and storage batteries must meet Indian Standards and carry the BIS mark",
-      "Inverters above 200 kW: self-certification allowed only until 31 December 2026"],
+      "Inverters above 200 kW: self-certification was allowed until 31 December 2026; a BIS certificate is needed after that"],
      "We check BIS and ALMM documents for every component on site and hand them over with the test reports.",
      "PIB", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097219", "solar-quality-standards-bis-cea.html", "In force"),
     ("Storage with solar", "Utility tenders and large prosumers",
      ["Power Ministry advisory (Feb 2025): two-hour co-located storage equal to 10% of capacity in future solar tenders",
-      "Viability gap funding for battery storage; a second tranche of about Rs 5,400 crore announced in 2025",
+      "Rs 14,500 crore of viability gap funding for 92 GWh of grid storage, approved by the Cabinet on 4 November 2026",
+      "Central Electricity Authority draft (September 2026): storage of at least 10% of capacity, for two hours, at ground-mounted plants commissioned after 1 July 2027; not final",
       "ISTS waiver for co-located BESS commissioned by 30 June 2028",
       "Revised draft consumer rules (November 2026) would ask for storage with rooftop systems above a threshold, 10 kW by default, from 1 April 2028; not final"],
      "We build the solar side and can plan for storage; for most C&I owners a plant sized to daytime load pays back fastest.",
-     "pv magazine India", "https://www.pv-magazine-india.com/2025/02/20/power-ministry-mandates-co-locating-energy-storage-with-solar-projects/", "battery-storage-with-solar.html", "Advisory for tenders; rooftop rule in draft"),
+     "pv magazine India", "https://www.pv-magazine-india.com/2025/02/20/power-ministry-mandates-co-locating-energy-storage-with-solar-projects/", "battery-storage-with-solar.html", "Advisory for tenders; two drafts for new plants"),
     ("Renewable Consumption Obligation", "Large, captive and open-access consumers",
      ["A minimum share of renewable energy for DISCOMs, and for industries with captive plants or open-access supply",
       "35.95% of consumption in 2026-27, rising to 43.33% by 2029-30, under the notification of 27 September 2025",
       "Met by using renewable power, including your own solar, or by other routes the notification allows"],
      "A captive solar plant counts towards the obligation. We design and build it and hand over the generation records you need.",
      "EQ, revised RCO notification", "https://www.eqmagpro.com/revised-gazette-notification-on-rco-under-the-energy-conservation-act-2001-notified-on-27th-september-2025-eq/", "renewable-consumption-obligation-carbon-market.html", "In force"),
+]
+
+# Dates on the home page and the schemes page: (date, after it, title, text, link text, guide). main.js marks the next one, writes the second
+# entry on those that have passed, and hides the home page strip once all have. Facts and sources: the January 2027 guide in articles.py.
+POLICY_DATES = [
+    ("2027-01-04", "Started", "PM Surya Ghar opens again", "Homes and housing societies can apply from 4 pm. Places are limited.", "PM Surya Ghar guide", "pm-surya-ghar-subsidy.html"),
+    ("2027-01-15", "Closed", "Last day to claim a List-II exemption", "For factories whose net-metered or open-access plant is not finished.", "ALMM guide", "almm-list-ii-solar-cells.html"),
+    ("2027-02-28", "Closed", "New home solar loans stop", "PM Surya Ghar takes no more loan applications.", "How the loan works", "pm-surya-ghar-subsidy.html#how-to-apply"),
+    ("2027-03-31", "Closed", "Home and farm plants must be complete", "The last date under PM Surya Ghar and PM-KUSUM.", "PM-KUSUM guide", "pm-kusum-scheme.html"),
+    ("2027-04-01", "In force", "Higher bar for new modules", "To be listed: 20.5% efficiency for rooftops, 21% for large plants.", "What to ask your supplier", "solar-policy-update-january-2027.html#from-1-april-2027-a-higher-bar-for-modules"),
 ]
 
 # ------------------------------------------------------------- timeline ----
@@ -604,6 +625,12 @@ TIMELINE = [
      "Appointed for supply, installation and commissioning of an on-grid project in Assam.", "project-assam-1711kwp-on-grid-solar.html"),
     ("Sep 2026", "2026-09", "Orangajuli and Borpatra",
      "450 kWp at Orangajuli on Janmashtami and 230 kWp at Borpatra: 19 on-grid plants in Assam's tea gardens.", "solar-for-tea-estates.html"),
+    ("1 Oct 2026", "2026-10-01", "The Chief Minister opens Koomber",
+     "Dr Himanta Biswa Sarma, Chief Minister of Assam, inaugurates the 595 kWp plant we installed at Koomber Tea Estate.", "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html"),
+    ("7 Oct 2026", "2026-10-07", "Harmutty, 400 kWp",
+     "Goodricke's plant at Laluk, North Lakhimpur, is inaugurated, and Goodricke issues a certificate of appreciation.", "project-harmutty-tea-estate-400kwp-solar.html"),
+    ("30 Dec 2026", "2026-12-30", "Koilamari, 350 kWp",
+     "A complete EPC contract for M.K. Shah Exports at North Lakhimpur, completed in record time.", "project-koilamari-tea-estate-350kwp-solar.html"),
 ]
 
 # ----------------------------------------------------------- panchamrit ----
@@ -827,9 +854,10 @@ INSIGHTS = [
             "Policy is pushing the same way. The Chief Minister of Assam, Dr Himanta Biswa Sarma, has announced that tea garden owners may use "
             "up to <strong>5% of their land</strong> for solar generation, and the state targets <strong>6,000 MW</strong> of green-energy "
             "capacity by 2030.",
-            "Arrays Ingenieria has built 19 on-grid plants in Assam's tea gardens, including the <a href=\"project-koomber-tea-estate-595kwp-solar-cm-inauguration.html\">595 kWp "
-            "plant at Koomber</a> inaugurated by the Chief Minister on 1 October 2026, <a href=\"project-orangajuli-tea-estate-450kw-solar.html\">450 kWp at Orangajuli</a> "
-            "and <a href=\"project-barpatra-tea-estate-230kw-solar.html\">230 kWp at Borpatra</a>, and plants for Jay Shree Tea. The lessons: "
+            "Arrays Ingenieria has built 20+ on-grid plants in Assam's tea gardens, including the <a href=\"project-koomber-tea-estate-595kwp-solar-cm-inauguration.html\">595 kWp "
+            "plant at Koomber</a> inaugurated by the Chief Minister on 1 October 2026, <a href=\"project-orangajuli-tea-estate-450kw-solar.html\">450 kWp at Orangajuli</a>"
+            ", <a href=\"project-barpatra-tea-estate-230kw-solar.html\">230 kWp at Borpatra</a>, plants for Jay Shree Tea and, in December 2026, "
+            "<a href=\"project-koilamari-tea-estate-350kwp-solar.html\">350 kWp at Koilamari</a> for M.K. Shah Exports. The lessons: "
             "plan for monsoon access and drainage, synchronise the plant with the estate's DG sets, start the APDCL net-metering paperwork "
             "early, and protect the plant from cattle and wildlife with proper fencing. Read the full <a href=\"solar-for-tea-estates.html\">solar for tea estates guide</a>.",
          ],
@@ -957,9 +985,10 @@ FAQ[1:1] = [
      "Cachar, inaugurated by Chief Minister Dr Himanta Biswa Sarma on 1 October 2026. It is part of the 3.11 MW Goodricke Tea Estates "
      "Solar Programme developed by Tata Power Renewable Energy and Sustvest."),
     ("Which tea-estate solar plants did Arrays Ingenieria complete in 2026?",
-     "Under the 3.11 MW Goodricke Tea Estates Solar Programme: Orangajuli Tea Garden, Udalguri (450 kWp, inaugurated 4 September 2026), "
-     "Borpatra Tea Estate, Sivasagar (230 kWp, inaugurated 25 September 2026) and Koomber Tea Estate, Cachar (595 kWp, inaugurated by the "
-     "Chief Minister on 1 October 2026)."),
+     "For Goodricke: Orangajuli Tea Garden, Udalguri (450 kWp, inaugurated 4 September), Borpatra Tea Estate, Sivasagar (230 kWp, 25 September), "
+     "Koomber Tea Estate, Cachar (595 kWp, inaugurated by the Chief Minister on 1 October) and Harmutty Tea Estate, North Lakhimpur (400 kWp, "
+     "7 October). For M.K. Shah Exports: Koilamari Tea Estate, North Lakhimpur (350 kWp, inaugurated 30 December), where we were the EPC "
+     "contractor for the whole plant. The Dewan Group plants for Jay Shree Tea (1,940 kWp) were commissioned on 8 January."),
 ]
 FAQ[-1:-1] = [
     ("What is the GST rate on solar panels in 2026?",
@@ -970,9 +999,9 @@ FAQ[-1:-1] = [
      "use List-I modules made with List-II cells. Private behind-the-meter plants that use all their power on site are outside the lists, "
      "per MNRE's memorandum of 16 December 2026. We specify the listed makes each project needs."),
     ("Is PM Surya Ghar open for new applications?",
-     "Not at the moment. MNRE paused new applications on 18 December 2026, when active applications reached the one-crore target. Fresh "
-     "slots open only when the Ministry announces them on the national portal. We are still taking entries: choose Home in our free quote "
-     "form and we will call you about your roof and your papers. The scheme is for homes and housing societies, not businesses."),
+     "The national portal takes new applications from 4 pm on 4 January 2027, for a limited number of places. It had stopped on 18 December "
+     "2026, when active applications reached the one-crore target. Choose Home in our free quote form and we will call you about your roof and "
+     "your papers. The scheme is for homes and housing societies, not businesses."),
     ("How do I know what size of solar plant my site needs?",
      "Take our solar questionnaire. It asks about your bill, roof or land, load and approvals, then shows an indicative plant size, what limits "
      "it, what is ready and what to fix first. Nothing is sent to us unless you choose to send it."),
@@ -984,7 +1013,7 @@ GLOSSARY += [
     ("ALMM List-II", "MNRE's approved list of solar PV cell manufacturers, in force from 1 June 2026. Net-metering and open-access plants "
                      "commissioned after 31 December 2026 must use List-I modules made with List-II cells."),
     ("Financial closure", "The point at which a project's funding (equity and loans) is fully tied up, so construction can start. PM-KUSUM "
-                          "Component A and C projects must reach it by 31 December 2026."),
+                          "Component A and C projects had to reach it by 31 December 2026."),
     ("Behind-the-meter plant", "A solar plant whose power is used entirely on the site and never sent to the grid. Privately owned captive plants of "
                                "this kind are outside the ALMM lists."),
     ("Captive plant", "A plant owned by the people who use its power. In law, captive users must hold at least 26% of the ownership and use at "
@@ -1244,6 +1273,7 @@ TRACK_RECORD = [
     ("2025", "SECI 300 MW solar project, Koppal", "300 MW", "Karnataka", "Pile foundations; DC installation: tracker modules, string combiner boxes, cable trenching and terminations"),
     ("2025", "YIAPL, Noida International Airport", "14.36 MW", "Uttar Pradesh", "Pile foundations, chain-link fencing"),
     ("2025-26", "Jay Shree Tea, Dewan Group: Dewan, Burtoll, Labac", "1940 kWp (735 + 620 + 585)", "Assam", "BOS supply, installation & commissioning"),
+    ("2026", "Koilamari Tea Estate (M.K. Shah Exports), North Lakhimpur", "350 kWp", "Assam", "Complete EPC; inaugurated 30 Dec 2026"),
     ("2026", "Luhit Tea Estate, Golaghat", "488 kWp", "Assam", "I&C with BOS services"),
     ("2026", "Monokholi and Kadamba Tea Estates", "220 kWp and 234 kWp", "Assam", "I&C with BOS services"),
     ("2026", "Amalgamated project for SolarGridX (Sustvest)", "2862 kWp", "Assam", "BOS works, piling, transport"),
@@ -1287,6 +1317,60 @@ PROJECTS.append(dict(
     docs=[("assets/certs/goodricke-appreciation-harmutty-400kwp-arrays-ingenieria.jpg", "Goodricke certificate of appreciation: installation & commissioning of the 400 kWp ground-mounted on-grid plant at Harmutty Tea Estate")],
     coverage=[],
     services=["solar-installation-commissioning.html", "service-ground-mount.html", "solar-for-tea-estates.html"],
+))
+
+# Koilamari, 30 December 2026. Facts: the inauguration banner, the drone photos of the same day and the company's own dates. The yearly
+# output is an estimate: 350 kWp x 1,329 units (YIELD, Guwahati) x 0.85, as on the state pages. Say "inaugurated", not "commissioned".
+# "In record time" is the owner's wording (30 December 2026). Give no number of weeks and no start date.
+KL = "assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-"
+KOILAMARI_ALBUM = [
+    (KL + "ground-mount-plant-from-the-air.jpg", "The 350 kWp ground-mounted solar plant at Koilamari Tea Estate, North Lakhimpur, Assam, from the air on inauguration day, EPC by Arrays Ingenieria"),
+    (KL + "aerial-view-plant-and-tea-factory.jpg", "Aerial view of the 350 kWp Koilamari Tea Estate solar plant with the tea factory behind it, EPC by Arrays Ingenieria"),
+    (KL + "rows-top-view.jpg", "The eight module rows of the Koilamari Tea Estate solar plant seen from above, with green canopies over the inverters, by Arrays Ingenieria"),
+    (KL + "module-rows.jpg", "Rows of solar modules at the 350 kWp Koilamari Tea Estate plant, Assam, built by Arrays Ingenieria"),
+    (KL + "plan-view.jpg", "The fenced 350 kWp Koilamari Tea Estate solar plant from directly above, with tea bushes on every side, by Arrays Ingenieria"),
+    (KL + "plant-beside-tea-factory.jpg", "Solar modules at Koilamari Tea Estate with the tea factory in the background, 30 December 2026, Arrays Ingenieria"),
+    (KL + "inauguration-banner-and-puja.jpg", "Puja at the AC panel of the 350 kWp Koilamari Tea Estate solar plant, 30 December 2026, beside the banner naming Arrays Ingenieria as EPC contractor"),
+    (KL + "inauguration-gathering.jpg", "The inauguration of the 350 kWp solar plant at Koilamari Tea Estate, North Lakhimpur, 30 December 2026, Arrays Ingenieria"),
+    (KL + "modules-and-inauguration.jpg", "Solar modules at Koilamari Tea Estate with the inauguration ceremony behind them, plant built by Arrays Ingenieria"),
+    (KL + "inauguration-puja.jpg", "The inauguration puja at the 350 kWp Koilamari Tea Estate solar plant, EPC by Arrays Ingenieria"),
+]
+PROJECTS.append(dict(
+    file="project-koilamari-tea-estate-350kwp-solar.html",
+    name="Koilamari Tea Estate: 350 kWp Ground-Mounted Solar Plant",
+    short="Koilamari Tea Estate, Assam · 350 kWp",
+    title="350 kWp Solar, Koilamari Tea Estate | Arrays Ingenieria",
+    desc="Case study: complete EPC of the 350 kWp ground-mounted solar plant at Koilamari Tea Estate, North Lakhimpur, Assam. Inaugurated 30 December 2026.",
+    capacity="350 kWp", kind="Ground-mounted, on-grid", location="Koilamari, North Lakhimpur, Lakhimpur district, Assam 787001",
+    client="Koilamari Tea Estate (M.K. Shah Exports Limited)", partner="",
+    role="EPC contractor for the whole plant", year="2026 (inaugurated 30 December 2026)",
+    cat="ground", tag="Tea Estate · Complete EPC",
+    hero=KL + "ground-mount-plant-from-the-air.jpg",
+    intro="A 350 kWp ground-mounted, on-grid solar plant across the road from the tea factory at Koilamari Tea Estate, North Lakhimpur, "
+          "Assam. We were the EPC contractor for the whole plant, and completed it in record time.",
+    body=["Koilamari Tea Estate belongs to M.K. Shah Exports Limited, one of India's largest producers of orthodox tea. It lies near North "
+          "Lakhimpur, on the north bank of the Brahmaputra, in the same district as the 400 kWp plant we installed at Harmutty.",
+          "On many of our tea-garden plants we have been the installation partner of an EPC major or a developer. Here the estate's owner gave "
+          "us the complete EPC contract: engineering, procurement and construction. The inauguration banner says so in one line, \"EPC by "
+          "Arrays Ingenieria Private Limited\". The plant belongs to the estate, as it does on every project we build on the CAPEX model.",
+          "The modules stand in eight rows on fixed structures, inside a fenced plot with tea on every side. Green canopies keep sun and rain "
+          "off the inverters. The AC panel stands on raised foundations over gravel, and a chain-link fence on a low masonry wall closes the site.",
+          "The plant was inaugurated with a puja on 30 December 2026, three months after the Chief Minister of Assam opened our Koomber plant.",
+          "We plan plants in Assam on about 1,130 units a year for each kWp, which is 85% of the modelled figure for Guwahati. On that basis a plant "
+          "of this size makes about 4 lakh units a year. For scale, a government study of the Jorhat tea cluster put the average factory there at "
+          "4.98 lakh units a year."],
+    scope=["Engineering and layout of the 350 kWp ground-mounted plant",
+           "Supply of modules, mounting structures, inverters, AC panel and cables",
+           "Foundations, equipment bases, gravel, and a chain-link fence on a masonry wall",
+           "Installation of structures and modules, DC and AC cabling, and canopies over the inverters",
+           "Earthing and lightning protection, with the earthing test report handed to the estate"],
+    photos=KOILAMARI_ALBUM[:3],
+    album=KOILAMARI_ALBUM,
+    album_title=("The Plant", "From the Air"),
+    album_lead="%d drone photos taken on inauguration day, 30 December 2026." % len(KOILAMARI_ALBUM),
+    docs=[],
+    coverage=[],
+    services=["capex-solar-epc.html", "service-epc.html", "service-ground-mount.html", "service-civil.html", "solar-for-tea-estates.html"],
 ))
 
 # Case-study order: the Chief Minister's inauguration, then installation & commissioning work, then piling and civil works.
@@ -1336,7 +1420,10 @@ PROJECTS.append(dict(
              "the result, plant by plant.")],
 ))
 
-_ORDER = ["koomber", "jayshree", "dewan-group", "orangajuli", "barpatra", "harmutty", "super-smelters", "amalgamated", "rossell", "balaji", "srmb", "apar",
+# The newest plant: the small "New" link under the buttons in the home hero. Change these two lines when the next one is finished.
+LATEST = ("project-koilamari-tea-estate-350kwp-solar.html", "350 kWp at Koilamari Tea Estate, Assam, inaugurated on 30 December 2026")
+
+_ORDER = ["koomber", "koilamari", "jayshree", "dewan-group", "orangajuli", "barpatra", "harmutty", "super-smelters", "amalgamated", "rossell", "balaji", "srmb", "apar",
           "tcpl", "assam-1711", "tata-motors", "dcm", "yiapl", "seci"]
 PROJECTS.sort(key=lambda p: next(i for i, k in enumerate(_ORDER) if k in p["file"]))
 

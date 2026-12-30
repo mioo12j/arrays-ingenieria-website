@@ -23,6 +23,14 @@ async function sendForm(form, status) {
   }
 }
 
+/* Answers carried by a link to the quote form or the questionnaire, such as segment=home or state=assam.
+   Links on this site put them after "#", which search engines ignore, so each form has one address in Google.
+   Adverts, messages and older links put them after "?"; both work, also together. */
+function linkAnswers() {
+  const hash = location.hash.slice(1);
+  return new URLSearchParams(location.search.slice(1) + (hash.includes("=") ? "&" + hash : ""));
+}
+
 /* ===========================================================
    ARRAYS INGENIERIA, page interactions
    =========================================================== */
@@ -131,6 +139,22 @@ async function sendForm(form, status) {
   window.addEventListener("resize", onScrollFx);
   onScrollFx();
 
+  /* ---------- Solar dates: which one is next, which have passed ---------- */
+  $$("[data-dates]").forEach(list => {
+    const today = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10); // the date in India
+    const label = (li, text) => {
+      const em = document.createElement("em");
+      em.textContent = text;
+      li.prepend(em);
+    };
+    const items = $$("li", list);
+    items.filter(li => li.dataset.date < today).forEach(li => { li.classList.add("is-past"); label(li, li.dataset.after); });
+    const next = items.find(li => li.dataset.date >= today);
+    if (next) { next.classList.add("is-next"); label(next, next.dataset.date === today ? "Today" : "Next"); }
+    const box = list.closest("[data-dates-home]");
+    if (box && !next) box.hidden = true;
+  });
+
   /* ---------- Leaders' quote slider ---------- */
   $$(".lq-slider").forEach(sl => {
     const slides = $$(".lq-slide", sl);
@@ -180,6 +204,58 @@ async function sendForm(form, status) {
     document.documentElement.classList.add("anim");
   } else {
     reveals.forEach(el => el.classList.add("in"));
+  }
+
+  /* ---------- How solar works: the drawing plays once when it is on screen; pointing at a step plays that step again ---------- */
+  /* The drawing above the footer: its sun is a button that turns the morning into night, and back */
+  const foot = $(".foot-scene");
+  if (foot) {
+    const day = $("img", foot), sun = document.createElement("button");
+    let night;
+    sun.type = "button";
+    sun.className = "foot-sun";
+    sun.title = "Day or night?";
+    const paint = on => { foot.classList.toggle("is-night", on); sun.setAttribute("aria-pressed", on); sun.setAttribute("aria-label", on ? "Turn the drawing back to day" : "Turn the drawing to night"); };
+    sun.addEventListener("click", () => {
+      const on = !foot.classList.contains("is-night");
+      if (night) { paint(on); return; }
+      night = new Image();
+      night.className = "foot-night";
+      night.alt = "";
+      night.onload = () => requestAnimationFrame(() => requestAnimationFrame(() => paint(true)));
+      night.src = (day.currentSrc || day.src).replace("footer-day", "footer-night");
+      day.closest("picture").after(night);
+    });
+    paint(false);
+    foot.append(sun);
+  }
+
+  const flow = $(".flow"), flowSteps = $$(".how .step");
+  if (flow && flowSteps.length === 4 && !reduceMotion && "IntersectionObserver" in window) {
+    let timers = [];
+    const play = n => {
+      flow.classList.remove("s" + n);
+      delete flow.dataset.now;
+      void flow.getBoundingClientRect(); // restart the animations of this step
+      flow.classList.add("s" + n);
+      flow.dataset.now = n;
+      flowSteps.forEach((s, i) => s.classList.toggle("is-on", i === n - 1));
+    };
+    const rest = () => { delete flow.dataset.now; flowSteps.forEach(s => s.classList.remove("is-on")); };
+    const stop = () => { timers.forEach(clearTimeout); timers = []; };
+    flow.classList.add("is-armed");
+    const fio = new IntersectionObserver(entries => {
+      if (!entries.some(e => e.isIntersecting)) return;
+      fio.disconnect();
+      [1, 2, 3, 4].forEach(n => timers.push(setTimeout(play, (n - 1) * 1150 + 250, n)));
+      timers.push(setTimeout(rest, 5200));
+    }, { threshold: 0.45 });
+    fio.observe(flow);
+    flowSteps.forEach((s, i) => {
+      const again = () => { stop(); [1, 2, 3, 4].forEach(n => flow.classList.add("s" + n)); play(i + 1); };
+      s.addEventListener("pointerenter", again);
+      s.addEventListener("pointerleave", rest);
+    });
   }
 
   /* ---------- Counters ---------- */

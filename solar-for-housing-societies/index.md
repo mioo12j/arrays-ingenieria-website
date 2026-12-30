@@ -1,8 +1,8 @@
 ---
 title: Solar for Housing Societies & Builders | Arrays Ingenieria
-description: Rooftop solar for apartments, housing societies and builders: common-area loads, virtual net metering, terrace use and the PM Surya Ghar pause of 2026.
+description: Rooftop solar for apartments, housing societies and builders: common-area loads, virtual net metering, terrace use, and the PM Surya Ghar dates for 2027.
 url: https://arraysingenieria.com/solar-for-housing-societies/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -38,7 +38,7 @@ Our team: **All ex-army**
 
 Answer a few questions about your site. You get a plant size and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=housing-societies)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#sector=housing-societies)
 
 On Site
 
@@ -125,13 +125,13 @@ Simple payback: **About 3 years**
 
 The cost is a rough estimate before GST. The final price depends on rooftop or ground mount, location, distance and your site. [See what changes the price](https://arraysingenieria.com/solar-plant-cost-india/).
 
-**What this shows.** These figures leave out any subsidy. With the housing-society support described below, the payback is much shorter, if applications reopen.
+**What this shows.** These figures leave out any subsidy. With the housing-society support described below, the payback is much shorter.
 
 How we worked it out
 
 We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=housing-societies)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#sector=housing-societies)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Rules, December 2026
 
@@ -139,7 +139,7 @@ Rules, December 2026
 
 PM Surya Ghar
 
-Societies can get Rs 18,000 per kW for common facilities, up to 500 kW at 3 kW per house. The government paused new applications on 18 December 2026. We are still taking entries. [Read what to do now](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
+Societies can get Rs 18,000 per kW for common facilities, up to 500 kW at 3 kW per house. New applications open on 4 January 2027, for a limited number of places, and the finished plant must be on the portal by 31 March 2027. [Read the steps and dates](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
 
 Virtual net metering
 
@@ -174,7 +174,7 @@ FAQ
 
 Can our society get the PM Surya Ghar subsidy now?
 
-New applications have been paused since 18 December 2026. If you already have an approved application, finish the installation. Otherwise [leave your details with us](https://arraysingenieria.com/free-solar-quote/?industry=housing-societies&scheme=pm-surya-ghar). We still take entries, and we will call you so that the papers are ready for the next announced window.
+The national portal takes new applications from 4 pm on 4 January 2027, for a limited number of places. The finished plant must be on the portal by 31 March 2027, so a society should pass its resolution now. [Leave your details with us](https://arraysingenieria.com/free-solar-quote/#industry=housing-societies&scheme=pm-surya-ghar) and we will call you about the size and the papers.
 
 What is virtual net metering?
 
@@ -194,7 +194,7 @@ Read Next
 
 ### Guides
 
-- [PM Surya Ghar 2026](https://arraysingenieria.com/pm-surya-ghar-subsidy/)
+- [PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/)
 - [Net metering in India](https://arraysingenieria.com/net-metering-india/)
 - [Choosing a solar EPC](https://arraysingenieria.com/choose-solar-epc-partner/)
 
@@ -217,7 +217,8 @@ Read Next
 
 - [Mercom India: virtual net metering for flats in Raipur](https://mercomindia.com/virtual-net-metering-delivers-power-bill-savings-for-raipur-flats)
 - [Mercom India: 500 kW rooftop plant cuts an apartment complex's costs](https://mercomindia.com/500-kw-rooftop-solar-system-cuts-apartment-power-costs-by-upto-40)
-- [PIB, 18 Dec 2026: PM Surya Ghar, new applications paused as active applications reach one crore](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2)
+- [Energetica India: MNRE to reopen the PM Surya Ghar portal for fresh applications on 4 January](https://www.energetica-india.net/news/mnre-to-reopen-pm-surya-ghar-portal-for-fresh-applications-on-jan-4)
+- [Deccan Chronicle: MNRE fixes timelines for PM Surya Ghar applications](https://deccanchronicle.com/southern-states/andhra-pradesh/mnre-fixes-timelines-for-pm-surya-ghar-applications-2017226)
 - [PIB, 29 Feb 2024: Cabinet approves PM Surya Ghar: Muft Bijli Yojana](https://pib.gov.in/PressReleasePage.aspx?PRID=2010133)
 - [MERC: statement of reasons, second amendment, 2024 (PDF)](https://merc.gov.in/wp-content/uploads/2024/09/SOR_Second-Amendment-1.pdf)
 - [CEEW: virtual and group net metering explained](https://ceew.in/gfc/quick-reads/explains/virtual-net-metering-group-net-metering)

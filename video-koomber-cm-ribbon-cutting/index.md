@@ -2,7 +2,7 @@
 title: Video: CM Opens Koomber 595 kWp Solar Plant, Assam
 description: Video: Assam Chief Minister Dr Himanta Biswa Sarma cuts the ribbon at the 595 kWp Koomber Tea Estate solar plant built by Arrays Ingenieria, 1 Oct 2026.
 url: https://arraysingenieria.com/video-koomber-cm-ribbon-cutting/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -13,6 +13,24 @@ source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 The Chief Minister of Assam cuts the ribbon at the 595 kWp Koomber Tea Estate solar plant installed by Arrays Ingenieria. On 1 October 2026 the Chief Minister of Assam, Dr Himanta Biswa Sarma, inaugurated the 595 kWp ground-mounted, on-grid solar power plant at Koomber Tea Estate in Cachar, Assam. Part of the 3.11 MW Goodricke Tea Estates Solar Programme developed by Tata Power Renewable Energy and Sustvest. Arrays Ingenieria (Ingenieria) is a solar EPC and installation MSME with an all ex-army team.
 
 Filmed at the plant on 1 October 2026. Length: 12 seconds, no sound needed.
+
+## The Plant in This Video
+
+On 1 October 2026 the Chief Minister of Assam, Dr Himanta Biswa Sarma, inaugurated the 595 kWp ground-mounted, on-grid solar power plant at Koomber Tea Estate in Cachar district. Arrays Ingenieria was the installation partner.
+
+Capacity: **595 kWp**
+
+Plant type: **Ground-mounted, on-grid**
+
+Location: **Koomber Tea Garden, Silchar, Cachar district (Barak Valley), Assam**
+
+Client: **Koomber Tea Estate (Goodricke Group)**
+
+Partner / programme: **Tata Power Renewable Energy Ltd. & Sustvest (3.11 MW programme)**
+
+Our role: **Installation partner**
+
+Year: **2026 (inaugurated 1 October 2026)**
 
 [Read the Case Study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Photo & Video Gallery](https://arraysingenieria.com/gallery/)
 

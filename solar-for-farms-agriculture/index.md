@@ -2,7 +2,7 @@
 title: Solar for Farms, Poultry and Livestock | Arrays Ingenieria
 description: Solar for poultry sheds, livestock farms, hatcheries, polyhouses and pumps: ventilation loads, ammonia, PM-KUSUM dates for December 2026 and farm finance.
 url: https://arraysingenieria.com/solar-for-farms-agriculture/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -30,7 +30,7 @@ Best place: **Open land beside the sheds**
 
 Watch for: **Ammonia, light sheds, low voltage**
 
-Our record: **19 plants at Assam tea estates**
+Our record: **20+ plants at Assam tea estates**
 
 Our team: **All ex-army**
 
@@ -38,7 +38,7 @@ Our team: **All ex-army**
 
 Answer a few questions about your site. You get a plant size and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?sector=farms-agriculture)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#sector=farms-agriculture)
 
 On Site
 
@@ -131,7 +131,7 @@ How we worked it out
 
 We used 4.3 sun hours a day at 80% performance, about 1,256 units per kWp a year. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?sector=farms-agriculture)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#sector=farms-agriculture)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Rules, December 2026
 
@@ -153,7 +153,7 @@ Our Work
 
 ## What We Have Built Here
 
-Our farm work is on tea estates: 19 on-grid plants in Assam, most of them ground-mounted on estate land and synchronised with generators. The Chief Minister of Assam inaugurated the 595 kWp plant at Koomber on 1 October 2026.
+Our farm work is on tea estates: 20+ on-grid plants in Assam, most of them ground-mounted on estate land and synchronised with generators. The Chief Minister of Assam inaugurated the 595 kWp plant at Koomber on 1 October 2026.
 
 [Tea Estate · Inaugurated by the CM: **Koomber Tea Estate: 595 kWp Solar Plant, Inaugurated by the Chief Minister of Assam**595 kWp · Koomber Tea Garden, Silchar, Cachar district (Barak Valley), AssamRead the case study](https://arraysingenieria.com/project-koomber-tea-estate-595kwp-solar-cm-inauguration/)[Tea Estate · Ground-Mount: **Orangajuli Tea Estate: 450 kWp Ground-Mount Solar Plant**450 kWp · Orangajuli, Panerihaat, Udalguri district, AssamRead the case study](https://arraysingenieria.com/project-orangajuli-tea-estate-450kw-solar/)[Tea Estate · Ground-Mount I&C: **Harmutty Tea Estate: 400 kWp Ground-Mounted Solar Plant**400 kWp · Harmutty, Laluk, North Lakhimpur district, Assam 784160Read the case study](https://arraysingenieria.com/project-harmutty-tea-estate-400kwp-solar/)
 
@@ -194,7 +194,7 @@ Read Next
 
 ### Guides
 
-- [PM-KUSUM 2026](https://arraysingenieria.com/pm-kusum-scheme/)
+- [PM-KUSUM](https://arraysingenieria.com/pm-kusum-scheme/)
 - [Rooftop vs ground-mount](https://arraysingenieria.com/rooftop-vs-ground-mount-solar/)
 - [Solar for Assam tea estates](https://arraysingenieria.com/solar-for-assam-tea-estates-guide/)
 

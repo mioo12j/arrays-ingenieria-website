@@ -2,7 +2,7 @@
 title: Solar EPC Company in Uttar Pradesh | Arrays Ingenieria
 description: Solar EPC in Uttar Pradesh from our Greater Noida office: our work at Noida International Airport, the unsettled net-metering limit, and a worked example.
 url: https://arraysingenieria.com/solar-epc-uttar-pradesh/
-last_updated: 2026-12-23
+last_updated: 2026-12-30
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -48,7 +48,7 @@ Our team: **All ex-army**
 
 Answer a few questions. You get a plant size, the rules that apply and a list of papers at once.
 
-[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/?state=uttar-pradesh)
+[Start the Questionnaire](https://arraysingenieria.com/solar-questionnaire/#state=uttar-pradesh)
 
 Our Work
 
@@ -77,7 +77,7 @@ It aims at 22,000 MW by 2026-27 and runs to 2027. Ask UPNEDA which benefits are 
 
 Homes
 
-The state adds Rs 15,000 per kW, up to Rs 30,000, to the central subsidy. New applications under the central scheme have been paused since 18 December 2026, but we still take entries. [See PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
+The state adds Rs 15,000 per kW, up to Rs 30,000, to the central subsidy. The central scheme takes new applications from 4 January 2027, for a limited number of places. [See PM Surya Ghar](https://arraysingenieria.com/pm-surya-ghar-subsidy/).
 
 On Site
 
@@ -170,7 +170,7 @@ How we worked it out
 
 The yield model gives Delhi 1,623 units a year for each kWp of a well-tilted plant with no shade. We used 85% of that, 1,380 units, because real roofs lose some to angle, dust and heat. The costs are lump-sum estimates. They leave out the extra cost of modules with listed Indian cells, which a net-metered plant and any plant for a public owner need. Upkeep is 1% of cost a year and output falls 0.7% a year. The plant without export is sized so that its midday output stays within the average daytime load, and only working days are counted. Fixed charges, finance and tax benefits are left out.
 
-[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/?state=uttar-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
+[Check Your Own Site](https://arraysingenieria.com/solar-questionnaire/#state=uttar-pradesh)[Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
 Industries
 
@@ -188,9 +188,9 @@ Who approves net metering in Greater Noida and Noida?
 
 Noida Power Company (NPCL) supplies Greater Noida. Noida and most of the western districts are with PVVNL. Each has its own forms, and the state regulator sets the rules.
 
-Does the pause in PM Surya Ghar affect factories?
+Can a factory use PM Surya Ghar?
 
-No. That scheme is for homes. A factory's plant depends on the metering rules, module rules and tax rules, none of which were paused.
+No. That scheme is for homes and housing societies. A factory's plant depends on the metering rules, the module rules and the tax rules.
 
 Can we meet you before asking for a quote?
 
@@ -227,7 +227,7 @@ Read Next
 - [UPNEDA: Uttar Pradesh Solar Energy Policy, 2022 (PDF)](https://solar.upneda.in/public/uploads/2022/12/Uttar_Pradesh_Solar_Energy_Policy2022_English_.pdf)
 - [Outlook Business: UP to install 8 lakh rooftop solar plants by March 2027](https://www.outlookbusiness.com/industry/up-govt-to-install-8-lakh-solar-rooftop-plants-by-march-2027)
 - [Mercom India: Uttar Pradesh's growing C&I demand opens new renewable energy opportunities](https://mercomindia.com/uttar-pradeshs-growing-ci-demand-opens-new-renewable-energy-opportunities)
-- [PIB, 18 Dec 2026: PM Surya Ghar, new applications paused as active applications reach one crore](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351419&reg=48&lang=2)
+- [Energetica India: MNRE to reopen the PM Surya Ghar portal for fresh applications on 4 January](https://www.energetica-india.net/news/mnre-to-reopen-pm-surya-ghar-portal-for-fresh-applications-on-jan-4)
 - [IS 875 (Part 3): wind loads, with the table of basic wind speeds by city (1987 edition on law.resource.org; revised in 2015)](https://law.resource.org/pub/in/bis/S03/is.875.3.1987.pdf)
 - [MNRE: State-wise installed renewable capacity as on 30 November 2026 (PDF)](https://mnre.gov.in/static/uploads/2026/12/fb5e394bea3603090c0ab0d098e5d670.pdf)
 - [Rayvo: Rooftop solar yield by Indian city (PVGIS model, best fixed tilt, unshaded)](https://rayvo.in/data/rooftop-solar-yield-india)
