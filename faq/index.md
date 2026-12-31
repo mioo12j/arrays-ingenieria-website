@@ -2,7 +2,7 @@
 title: Solar EPC FAQs: CAPEX, I&C & Civil Works | Arrays Ingenieria
 description: Answers on CAPEX solar, installation & commissioning, civil works, DG synchronisation, net-metering and working with Arrays Ingenieria.
 url: https://arraysingenieria.com/faq/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -92,7 +92,7 @@ Which certifications do you hold?
 
 We are ISO 9001:2015 (quality), ISO 14001:2015 (environment) and ISO 45001:2018 (occupational health & safety) certified, and a registered MSME (Udyam UDYAM-DL-03-0023905).
 
-What is the GST rate on solar panels in 2026?
+What is the GST rate on solar panels in 2027?
 
 5%. The 56th GST Council cut GST on solar cells, modules and other renewable-energy devices from 12% to 5% with effect from 22 September 2025. How GST applies to a full EPC contract depends on the contract, so confirm with your tax adviser.
 

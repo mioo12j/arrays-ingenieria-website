@@ -1,14 +1,14 @@
 ---
-title: Net Metering in India 2026: Rules | Arrays Ingenieria
+title: Net Metering in India 2027: Rules | Arrays Ingenieria
 description: Net-metering limits state by state, checked December 2026, with net billing, time-of-day tariffs, what a surplus earns and the November 2026 draft.
 url: https://arraysingenieria.com/net-metering-india/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
 Guide · Grid & Regulation
 
-# Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules
+# Net Metering in India (2027): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules
 
 How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.
 
@@ -158,7 +158,7 @@ What is the difference between net metering and net billing?
 
 Net metering offsets exported units against imported units one for one. Net billing bills imports at your tariff and credits exports at a separate, usually lower, rate.
 
-Are there new net-metering rules in 2026?
+Are there new net-metering rules in 2027?
 
 Not yet. The Ministry of Power published a revised draft on 23 November 2026, with a proposed start of 1 April 2027. From 1 April 2028 it would ask for storage of at least 20% of daily generation above a threshold (10 kW where the state sets none). It also lets state commissions levy net-metering charges on larger systems.
 

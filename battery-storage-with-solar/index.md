@@ -2,7 +2,7 @@
 title: Battery Storage with Solar in India | Arrays Ingenieria
 description: Battery storage with solar in India: the drafts for 2027 and 2028, the Rs 14,500 crore scheme, tender rules, and when a battery pays for a business.
 url: https://arraysingenieria.com/battery-storage-with-solar/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -135,6 +135,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **Solar Policy Update, January 2027: PM Surya Ghar Reopens, and Every Date Until June**PM Surya Ghar takes new applications again from 4 pm on 4 January 2027, with shorter deadlines. Net-metered and open-access plants now need modules with Indian cells. Here is every date until June, who it affects, and what to do.6 min read · Updated 30 Dec 2026](https://arraysingenieria.com/solar-policy-update-january-2027/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)
+[Policy: **Solar Policy Update, January 2027: PM Surya Ghar Reopens, and Every Date Until June**PM Surya Ghar takes new applications again from 4 pm on 4 January 2027, with shorter deadlines. Net-metered and open-access plants now need modules with Indian cells. Here is every date until June, who it affects, and what to do.6 min read · Updated 30 Dec 2026](https://arraysingenieria.com/solar-policy-update-january-2027/)[Grid & Regulation: **Net Metering in India (2027): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)[Grid & Regulation: **Green Energy Open Access in India: Buy Solar Power from Off-Site Plants from 100 kW**Can't fit enough solar on your roof? Green Energy Open Access lets consumers from 100 kW buy power from a solar plant elsewhere. Eligibility, approvals, charges, banking, and the ISTS waiver phase-out.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/green-energy-open-access/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

@@ -1,8 +1,8 @@
 ---
-title: RCO, CCTS and CBAM for Industry 2026 | Arrays Ingenieria
+title: RCO, CCTS and CBAM for Industry 2027 | Arrays Ingenieria
 description: Renewable Consumption Obligation, India's carbon market, the green steel rating and EU CBAM: who each rule binds, and where your own solar plant helps.
 url: https://arraysingenieria.com/renewable-consumption-obligation-carbon-market/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

@@ -97,8 +97,8 @@ PAGES = {
         title="Solar for Every Industry in India | Arrays Ingenieria",
         desc="Solar for 30 industries in India, from steel, textile and food plants to hospitals, schools and mines: plant size, site checks, costs and current rules."),
     "insights.html": dict(path="/insights.html", crumb="Insights",
-        title="Solar Insights India 2026 | Arrays Ingenieria Guides",
-        desc="India's solar in 2026: 180 GW installed, the December policy changes, ALMM List-II, GST at 5%, CAPEX vs OPEX, net metering, RCO and open access."),
+        title="Solar Insights India 2027 | Arrays Ingenieria Guides",
+        desc="Solar in India, January 2027: new PM Surya Ghar deadlines, ALMM List-II, GST at 5%, CAPEX vs OPEX, net metering, open access and 180 GW installed."),
     "services.html": dict(path="/services.html", crumb="Services",
         title="Solar EPC Services Across India | Arrays Ingenieria",
         desc="Eight solar services from one ex-army team: CAPEX EPC, turnkey EPC, installation & commissioning, ground-mount, rooftop, piling, civil works and O&M."),
@@ -2002,9 +2002,9 @@ def render_profile_page():
               "alternateName": ["Lt. Gen. A.R. Prasad", "Lt Gen AR Prasad", "Lieutenant General Ashish Ranjan Prasad"],
               "honorificPrefix": "Lt. Gen. (Retd)", "honorificSuffix": "AVSM, VSM, ADC, Ph.D",
               "jobTitle": "Founder and Chief Executive Officer", "worksFor": {"@id": SITE_URL + "/#organization"},
-              "image": [{"@type": "ImageObject", "contentUrl": f"{SITE_URL}/{src}", "url": f"{SITE_URL}/{src}", "caption": cap}
-                        for src, cap in [P.PORTRAIT] + [b[1:3] for sec in P.SECTIONS for b in sec["blocks"] if b[0] == "fig" and "prasad" in b[1]]
-                        + [(src, profile_alt(cap)) for src, cap in P.GALLERY]],
+              # plain links: an ImageObject needs a copyright line, and the company does not own the official photos and the TV stills
+              "image": [f"{SITE_URL}/{src}" for src, _ in [P.PORTRAIT] + [b[1:3] for sec in P.SECTIONS for b in sec["blocks"] if b[0] == "fig" and "prasad" in b[1]]
+                        + P.GALLERY],
               "url": url, "description": P.DESC,
               "alumniOf": {"@type": "CollegeOrUniversity", "name": "Birla Institute of Technology, Mesra"},
               "award": ["Ati Vishisht Seva Medal (AVSM), 2017", "Vishisht Seva Medal (VSM), 2016"],
@@ -3346,6 +3346,41 @@ def check_map():
     return [f"main.js: the India map does not open {f}" for f in sorted(pages - linked)] + [f"main.js: the India map opens a wrong page, {f}" for f in sorted(linked - pages)]
 
 
+def markup_problems(name, data):
+    """What Search Console has mailed about (October to December 2026): dates without a time zone, events, posts and photos with fields missing,
+    and video markup on a page that is not about that one video."""
+    out, watch_pages = [], {w["file"] for w in WATCH}
+
+    def need(node, what, keys):
+        out.extend(f"{name}: {what} without {k} in the structured data" for k in keys if not node.get(k))
+
+    def walk(node):
+        if isinstance(node, list):
+            for x in node:
+                walk(x)
+        if not isinstance(node, dict):
+            return
+        kind = node.get("@type")
+        for k in ("uploadDate", "datePublished", "dateModified"):
+            if node.get(k) and not re.search(r"(Z|[+-]\d\d:\d\d)$", str(node[k])):
+                out.append(f"{name}: {k} {node[k]} has no time zone")
+        if kind == "VideoObject":
+            need(node, "a video", ("name", "description", "thumbnailUrl", "uploadDate"))
+            if name not in watch_pages:
+                out.append(f"{name}: video markup belongs on the video's own page only (WATCH)")
+        elif kind == "ImageObject" and node.get("contentUrl"):
+            need(node, "a photo", ("creator", "creditText", "copyrightNotice", "license", "acquireLicensePage"))
+        elif isinstance(kind, str) and kind.endswith("Event"):
+            need(node, "an event", ("startDate", "endDate", "location", "organizer", "offers"))
+        elif kind in ("SocialMediaPosting", "DiscussionForumPosting"):
+            need(node, "a post", ("author", "datePublished", "url"))
+        for x in node.values():
+            walk(x)
+
+    walk(data)
+    return out
+
+
 def render_industry_grid():
     """The hub on /industries/: every sector, grouped, each card a link."""
     out = ['<nav class="sc-nav" aria-label="Industry groups">' + "".join(f'<a href="#{k}">{esc(n)}</a>' for k, n in IND.GROUPS) + "</nav>"]
@@ -4377,6 +4412,15 @@ def write_markdown():
 
 
 # ------------------------------------------------- lastmod, feed, IndexNow ----
+def stamp_schemes_date():
+    """The schemes page is written by hand: its "dateModified" follows the page's own last change."""
+    path = page_path("solar-schemes-india.html")
+    text = open(path, encoding="utf8").read()
+    new = re.sub(r'"dateModified": "[^"]*"', f'"dateModified": "{ist(LASTMOD["solar-schemes-india.html"])}"', text)
+    if new != text:
+        open(path, "w", encoding="utf8").write(new)
+
+
 LASTMOD = {}
 LASTMOD_FILE = os.path.join(ROOT, "tools", "lastmod.json")
 
@@ -4540,7 +4584,7 @@ def check_links():
             problems.append(f"{fname}: a link or image uses the full domain; internal links must be root-relative (/about/)")
         for m in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', t, re.S):
             try:
-                json.loads(m)
+                problems += markup_problems(fname, json.loads(m))
             except ValueError as err:
                 problems.append(f"{fname}: invalid JSON-LD ({err})")
     return problems
@@ -4583,6 +4627,7 @@ def main():
     for fname in PAGES:
         process_page(fname)
     compute_lastmod()
+    stamp_schemes_date()
     write_sitemap()
     write_llms()
     write_markdown()

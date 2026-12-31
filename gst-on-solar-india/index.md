@@ -1,14 +1,14 @@
 ---
-title: GST on Solar in India 2026: 5% Rate | Arrays Ingenieria
+title: GST on Solar in India 2027: 5% Rate | Arrays Ingenieria
 description: GST on solar modules is 5% since 22 September 2025. How the 70:30 rule puts EPC contracts near 8.9%, input tax credit and a worked example.
 url: https://arraysingenieria.com/gst-on-solar-india/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
 Guide · Tax
 
-# GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts
+# GST on Solar in India (2027): 5% on Equipment, About 8.9% on EPC Contracts
 
 The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.
 
@@ -95,14 +95,14 @@ Want a quotation with the 5% rate and the 70:30 split shown line by line? Tell u
 
 ## Other taxes that affect a solar project
 
-- **Customs duty** on imported cells and modules (see [solar import duty in 2026](https://arraysingenieria.com/solar-import-duty-india/)).
+- **Customs duty** on imported cells and modules (see [solar import duty in 2027](https://arraysingenieria.com/solar-import-duty-india/)).
 - **Accelerated depreciation** on the plant for a business owner (see [our depreciation guide](https://arraysingenieria.com/accelerated-depreciation-solar/)).
 - **Electricity duty** on self-consumed power, which some states levy or waive for captive solar under their solar policies.
 - **Open-access charges** if the plant is off-site (see [Green Energy Open Access](https://arraysingenieria.com/green-energy-open-access/)).
 
 ## Frequently asked questions
 
-What is the GST rate on solar panels in 2026?
+What is the GST rate on solar panels in 2027?
 
 5%. The GST Council cut the rate on solar cells, modules and other specified renewable-energy devices from 12% to 5% with effect from 22 September 2025.
 
@@ -156,6 +156,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **Solar Import Duty in India (2026): Customs on Modules and Cells, and What Budget 2026-27 Changed**Customs duty on imported solar equipment was restructured in Budget 2025-26 and adjusted again in Budget 2026-27. The rates, the reasoning, and how they shape module prices and your choice of supplier.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-import-duty-india/)[Tax: **Accelerated Depreciation on Solar in India: How a Business Recovers the Cost Faster**Owning your solar plant lets you write it off at 40% a year on the written-down value. How accelerated depreciation works from April 2026 under the new Income-tax Act, the half-year rule, and a worked example.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/accelerated-depreciation-solar/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)
+[Policy: **Solar Import Duty in India (2027): Customs on Modules and Cells, and What Budget 2026-27 Changed**Customs duty on imported solar equipment was restructured in Budget 2025-26 and adjusted again in Budget 2026-27. The rates, the reasoning, and how they shape module prices and your choice of supplier.3 min read · Updated 22 Dec 2026](https://arraysingenieria.com/solar-import-duty-india/)[Tax: **Accelerated Depreciation on Solar in India: How a Business Recovers the Cost Faster**Owning your solar plant lets you write it off at 40% a year on the written-down value. How accelerated depreciation works from April 2026 under the new Income-tax Act, the half-year rule, and a worked example.4 min read · Updated 23 Dec 2026](https://arraysingenieria.com/accelerated-depreciation-solar/)[Business Models: **CAPEX vs OPEX (RESCO) Solar: Which Model Suits Your Business?**Own your solar plant and keep every unit, or pay a developer per unit with no upfront cost? A side-by-side comparison of CAPEX and OPEX solar, with the numbers that decide it.3 min read · Updated 11 Oct 2026](https://arraysingenieria.com/capex-vs-opex-solar/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

@@ -1197,7 +1197,7 @@ dict(
     title="Solar EPC Company for Gujarat Industry | Arrays Ingenieria",
     desc="Solar for factories in Gujarat under the rules of October 2026: five metering options, the 1 MW limit, when storage is needed, coast design and an example.",
     h1="Solar EPC Company for <span class='text-sun'>Gujarat</span>",
-    lead="No state has more solar on its roofs. The rules were rewritten in October 2026, so last year's advice is out of date.",
+    lead="No state has more solar on its roofs. The rules were rewritten in October 2026, so older advice is out of date.",
     discom="UGVCL, DGVCL, MGVCL, PGVCL, Torrent Power", regulator="GERC", agency="GEDA",
     today=[
         f"Gujarat had {tot('Gujarat')} of solar on {on('Gujarat')}, second only to Rajasthan. Its {roof('Gujarat')} of grid-connected rooftop solar is the most of any state.",

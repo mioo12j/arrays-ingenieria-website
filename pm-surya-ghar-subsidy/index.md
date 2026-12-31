@@ -2,7 +2,7 @@
 title: PM Surya Ghar 2027: Subsidy & Dates | Arrays Ingenieria
 description: PM Surya Ghar takes new applications from 4 pm on 4 January 2027. The subsidy of up to Rs 78,000, the new deadlines, the papers and the steps.
 url: https://arraysingenieria.com/pm-surya-ghar-subsidy/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -241,6 +241,6 @@ Keep Reading
 
 ## Related Guides
 
-[Policy: **Solar Policy Update, January 2027: PM Surya Ghar Reopens, and Every Date Until June**PM Surya Ghar takes new applications again from 4 pm on 4 January 2027, with shorter deadlines. Net-metered and open-access plants now need modules with Indian cells. Here is every date until June, who it affects, and what to do.6 min read · Updated 30 Dec 2026](https://arraysingenieria.com/solar-policy-update-january-2027/)[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What applies from 1 January 2027 to net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, the new efficiency limits from April, and how to stay compliant.5 min read · Updated 30 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Grid & Regulation: **Net Metering in India (2026): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)
+[Policy: **Solar Policy Update, January 2027: PM Surya Ghar Reopens, and Every Date Until June**PM Surya Ghar takes new applications again from 4 pm on 4 January 2027, with shorter deadlines. Net-metered and open-access plants now need modules with Indian cells. Here is every date until June, who it affects, and what to do.6 min read · Updated 30 Dec 2026](https://arraysingenieria.com/solar-policy-update-january-2027/)[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What applies from 1 January 2027 to net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, the new efficiency limits from April, and how to stay compliant.5 min read · Updated 30 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)[Grid & Regulation: **Net Metering in India (2027): Limits by State, Net Billing, ToD Tariffs and the New Draft Rules**How your solar plant connects to the DISCOM and how exported units are paid for: net metering, net billing and gross metering, the 500 kW rule, time-of-day tariffs, the revised draft rules of November 2026, and the step-by-step approval process.7 min read · Updated 23 Dec 2026](https://arraysingenieria.com/net-metering-india/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

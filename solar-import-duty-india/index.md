@@ -1,14 +1,14 @@
 ---
-title: Solar Import Duty in India 2026 | Arrays Ingenieria
+title: Solar Import Duty in India 2027 | Arrays Ingenieria
 description: Customs duty on imported solar modules and cells in 2026: BCD at 20% plus AIDC, Budget 2026-27 changes, anti-dumping and what buyers should do.
 url: https://arraysingenieria.com/solar-import-duty-india/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
 Guide · Policy
 
-# Solar Import Duty in India (2026): Customs on Modules and Cells, and What Budget 2026-27 Changed
+# Solar Import Duty in India (2027): Customs on Modules and Cells, and What Budget 2026-27 Changed
 
 Customs duty on imported solar equipment was restructured in Budget 2025-26 and adjusted again in Budget 2026-27. The rates, the reasoning, and how they shape module prices and your choice of supplier.
 
@@ -65,7 +65,7 @@ Beyond customs duty, India can impose anti-dumping duty when imports are sold be
 
 ## What this means for buyers
 
-Imported versus Indian modules for common project types (2026)
+Imported versus Indian modules for common project types, from January 2027
 
 | Project type | Domestic (ALMM / DCR) modules required? | Practical choice |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ Not sure which module route suits your project? We will compare options and pape
 
 ## Frequently asked questions
 
-What is the customs duty on solar panels in India in 2026?
+What is the customs duty on solar panels in India in 2027?
 
 After Budget 2025-26, BCD on modules is 20% with a 20% AIDC added, a combined level of about 40%. Budget 2026-27 did not change these headline rates.
 
@@ -135,6 +135,6 @@ Keep Reading
 
 ## Related Guides
 
-[Market Update: **India's Solar Capacity in 2026: 180 GW and What It Means for Your Business**MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.5 min read · Updated 22 Dec 2026](https://arraysingenieria.com/india-solar-capacity-2026/)[Tax: **GST on Solar in India (2026): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/gst-on-solar-india/)[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What applies from 1 January 2027 to net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, the new efficiency limits from April, and how to stay compliant.5 min read · Updated 30 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)
+[Market Update: **India's Solar Capacity in 2026: 180 GW and What It Means for Your Business**MNRE data put India's solar fleet at 180.54 GW on 30 November 2026. Where the growth is, which states lead, why rooftop and C&I solar are surging, and how to plan a plant in a crowded market.5 min read · Updated 22 Dec 2026](https://arraysingenieria.com/india-solar-capacity-2026/)[Tax: **GST on Solar in India (2027): 5% on Equipment, About 8.9% on EPC Contracts**The GST Council cut GST on solar devices from 12% to 5% from 22 September 2025. How it applies to modules, inverters and full EPC contracts, what the 70:30 rule means, and how much a plant saves.4 min read · Updated 22 Dec 2026](https://arraysingenieria.com/gst-on-solar-india/)[Policy: **ALMM List-I and List-II Explained: The Made-in-India Rule for Solar Modules and Cells**MNRE's Approved List of Models and Manufacturers now covers solar cells as well as modules. What applies from 1 January 2027 to net-metering and open-access plants, why behind-the-meter captive plants are outside the lists, the new efficiency limits from April, and how to stay compliant.5 min read · Updated 30 Dec 2026](https://arraysingenieria.com/almm-list-ii-solar-cells/)
 
 [All Solar Guides](https://arraysingenieria.com/insights/)[Government Solar Schemes](https://arraysingenieria.com/solar-schemes-india/)

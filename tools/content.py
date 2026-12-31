@@ -991,7 +991,7 @@ FAQ[1:1] = [
      "contractor for the whole plant. The Dewan Group plants for Jay Shree Tea (1,940 kWp) were commissioned on 8 January."),
 ]
 FAQ[-1:-1] = [
-    ("What is the GST rate on solar panels in 2026?",
+    ("What is the GST rate on solar panels in 2027?",
      "5%. The 56th GST Council cut GST on solar cells, modules and other renewable-energy devices from 12% to 5% with effect from "
      "22 September 2025. How GST applies to a full EPC contract depends on the contract, so confirm with your tax adviser."),
     ("What is ALMM List-II and does it affect my solar project?",

@@ -1,8 +1,8 @@
 ---
 title: Solar for Data Centres and Telecom Sites | Arrays Ingenieria
-description: Solar for data centres and telecom sites: what a roof can really supply, off-site green power, ISTS charges, safe connection and state rules for 2026.
+description: Solar for data centres and telecom sites: what a roof can really supply, off-site green power, ISTS charges, safe connection and state rules for 2027.
 url: https://arraysingenieria.com/solar-for-data-centres-telecom/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

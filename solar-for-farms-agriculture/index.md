@@ -1,8 +1,8 @@
 ---
 title: Solar for Farms, Poultry and Livestock | Arrays Ingenieria
-description: Solar for poultry sheds, livestock farms, hatcheries, polyhouses and pumps: ventilation loads, ammonia, PM-KUSUM dates for December 2026 and farm finance.
+description: Solar for poultry sheds, livestock farms, hatcheries, polyhouses and pumps: ventilation loads, ammonia, PM-KUSUM dates up to March 2027 and farm finance.
 url: https://arraysingenieria.com/solar-for-farms-agriculture/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 

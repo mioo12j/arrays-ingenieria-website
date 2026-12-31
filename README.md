@@ -31,7 +31,8 @@ Solar capacity by state, city yields and the sizing sums are in `tools/solar_dat
 ## What the build enforces (it fails if any of these break)
 Clean internal links and anchors, one `<h1>` per page, no skipped heading levels, a `<main>` landmark,
 one canonical tag, titles of 50 to 60 characters, descriptions of 135 to 155, alt text on every image
-and valid JSON-LD. It also writes `assets/css/style.min.css` (self-hosted fonts + styles) and
+and valid JSON-LD without the gaps Search Console has mailed about: dates need a time zone, events, posts and
+photos need all their fields, and video markup belongs on a video's own page. It also writes `assets/css/style.min.css` (self-hosted fonts + styles) and
 `assets/js/*.min.js`, makes WebP copies of photos under `assets/opt/` with `srcset`/`sizes`, preloads the
 hero image and main fonts, and defers every script. Edit `style.css` and the `.js` sources, never the
 `.min` files. Minification needs `pip install rcssmin rjsmin` (without them the build still works,

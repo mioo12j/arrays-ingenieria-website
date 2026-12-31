@@ -1,8 +1,8 @@
 ---
 title: Rooftop Solar for MSME Factories, India | Arrays Ingenieria
-description: Rooftop solar for small factories: what 75 kWp costs and saves, rented sheds, sanctioned load, loans, and which 2026 schemes help an MSME and which do not.
+description: Rooftop solar for small factories: what 75 kWp costs and saves, rented sheds, sanctioned load, loans, and which schemes help an MSME and which do not.
 url: https://arraysingenieria.com/solar-for-msme-factories/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
