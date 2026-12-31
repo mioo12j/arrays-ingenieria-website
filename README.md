@@ -63,6 +63,12 @@ It needs only Python 3 and rewrites the pages in place. It:
    that names the place, the capacity and "Arrays Ingenieria".
 3. Run `python3 tools/build.py`.
 
+### Adding a film
+Save it under `assets/video/` as `.mp4` and `.webm` (720p, no sound, well under 10 MB) with a preview picture of the same name as `.jpg` and `.webp`.
+Give it an entry in `WATCH` in `tools/build.py`: that makes its own video page, the only page with the video markup, because Google lists a video only
+from a page about that one video. Show it elsewhere with `render_film()`. A project page shows it through `film`, `film_title` and `film_lead`
+in `tools/content.py`.
+
 ### Adding an insight (essay)
 Add an entry to `INSIGHTS` in `tools/content.py` (title, summary, takeaways, paragraphs, sources with links).
 The build regenerates `insights/` with BlogPosting structured data. Every number needs a source.

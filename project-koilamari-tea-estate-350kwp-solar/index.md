@@ -2,7 +2,7 @@
 title: 350 kWp Solar, Koilamari Tea Estate | Arrays Ingenieria
 description: Case study: complete EPC of the 350 kWp ground-mounted solar plant at Koilamari Tea Estate, North Lakhimpur, Assam. Inaugurated 30 December 2026.
 url: https://arraysingenieria.com/project-koilamari-tea-estate-350kwp-solar/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -56,9 +56,17 @@ Talk to our ex-army team about EPC, installation & commissioning or civil works.
 
 [Get a Free Quote](https://arraysingenieria.com/free-solar-quote/)
 
+Video
+
+## Fly Over the Plant
+
+35 seconds by drone on inauguration day: the tea factory, the eight module rows and the puja at the AC panel.
+
+The 350 kWp solar plant at Koilamari Tea Estate, Assam, filmed by drone on inauguration day, EPC by Arrays Ingenieria [Open the Video Page](https://arraysingenieria.com/video-koilamari-tea-estate-solar-plant-drone/)
+
 Photo Album
 
-## The Plant From the Air
+## The Plant in Pictures
 
 10 drone photos taken on inauguration day, 30 December 2026. Tap any photo to view it full size.
 

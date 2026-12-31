@@ -132,7 +132,7 @@ PAGES = {
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import (PROJECTS, FAQ, GLOSSARY, CLIENTS, LEADER_QUOTES, NATIONAL_FACTS, POLICY_DATES, SCHEMES, TIMELINE,  # noqa: E402
-                     PANCHAMRIT, PANCHAMRIT_URL, KOOMBER_ALBUM, KOILAMARI_ALBUM, BORPATRA_ALBUM, INSIGHTS, TRACK_RECORD, LATEST)
+                     PANCHAMRIT, PANCHAMRIT_URL, KOOMBER_ALBUM, KOILAMARI_ALBUM, KOILAMARI_FILM, BORPATRA_ALBUM, INSIGHTS, TRACK_RECORD, LATEST)
 from articles import ARTICLES, IMG, RETURNS, S as ART_SRC  # noqa: E402  long-form guides, one page each
 import industries as IND  # noqa: E402  one page per industry
 import states as ST  # noqa: E402  one page per state, and the all-India table
@@ -1307,6 +1307,17 @@ def render_koomber_videos():
     return f'<div class="kv-grid">{items}</div>'
 
 
+def render_film(src, autoplay=False):
+    """One of our own films, wide. On its project page it runs by itself without sound (with a Pause button); elsewhere the visitor starts it,
+    and until then only the preview picture is loaded (components.js)."""
+    w = WATCH_BY_SRC[src]
+    dims = image_size(os.path.join(ROOT, w["poster"])) or (16, 9)
+    how = 'muted loop playsinline preload="none" data-autoplay' if autoplay else 'controls muted playsinline preload="none"'
+    return (f'<figure class="kv kv--landscape kv--film reveal"><video data-poster="{w["poster"][:-4]}.webp" width="{dims[0]}" height="{dims[1]}" {how} '
+            f'aria-label="{esc(w["name"])}"><source src="{src[:-4]}.webm" type="video/webm" /><source src="{src}" type="video/mp4" /></video>'
+            f'<figcaption>{esc(w["name"])} <a class="kv-watch" href="{w["file"]}">Open the Video Page</a></figcaption></figure>')
+
+
 VIDEO_DESC = (" Part of the 3.11 MW Goodricke Tea Estates Solar Programme developed by Tata Power Renewable Energy and Sustvest. "
               "Arrays Ingenieria (Ingenieria) is a solar EPC and installation MSME with an all ex-army team.")
 
@@ -1443,6 +1454,7 @@ BLOCKS = {
     "industries": lambda: render_industry_grid(),
     "tea-detail": lambda: render_tea_detail(),
     "tea-scene": lambda: scene_section(IND.TEA, industry_jump(IND.TEA)),
+    "tea-film": lambda: render_film(KOILAMARI_FILM),
     "states": lambda: render_state_grid(),
     "state-table": lambda: render_state_table(),
     "panchamrit": render_panchamrit,
@@ -1687,6 +1699,14 @@ def render_project_page(p):
   <div class="container">
     <div class="section-head center reveal"><span class="eyebrow">Video</span><h2>The Inauguration <span class="text-sun">on Video</span></h2><p>The Chief Minister of Assam inaugurates the plant, 1 October 2026.</p></div>
     {render_koomber_videos()}{yt_block(p["coverage"])}
+  </div>
+</section>"""
+    if p.get("film"):
+        extra += f"""
+<section class="section section--news" id="film">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Video</span><h2>{esc(p["film_title"][0])} <span class="text-sun">{esc(p["film_title"][1])}</span></h2><p>{esc(p["film_lead"])}</p></div>
+    {render_film(p["film"], True)}
   </div>
 </section>"""
     if p.get("album"):
@@ -2757,6 +2777,16 @@ WATCH = [
          title="Video: Koomber 595 kWp Solar Plant Inauguration, Assam",
          desc="Video of the inauguration ceremony at the 595 kWp ground-mounted solar plant at Koomber Tea Estate, Assam, installed by Arrays Ingenieria, 1 Oct 2026.",
          name=_KV2[2], date="2026-10-01"),
+    dict(file="video-koilamari-tea-estate-solar-plant-drone.html", kind="file", src=KOILAMARI_FILM, poster=KOILAMARI_FILM[:-4] + ".jpg", dur="PT35S",
+         orient="landscape", h1="Koilamari Tea Estate Solar Plant From the Air",
+         title="Video: 350 kWp Koilamari Tea Estate Solar Plant, Assam",
+         desc="Drone film of the 350 kWp solar plant at Koilamari Tea Estate, North Lakhimpur, Assam: the tea factory, the module rows and the puja, 30 Dec 2026.",
+         name="The 350 kWp solar plant at Koilamari Tea Estate, Assam, filmed by drone on inauguration day, EPC by Arrays Ingenieria",
+         date="2026-12-30", shown="30 Dec 2026", place="Koilamari Tea Estate, North Lakhimpur, Assam", case="project-koilamari-tea-estate-350kwp-solar.html",
+         about=["The film flies towards the plant with the estate's tea factory behind it, crosses the tea bushes beside the factory, circles the plot and "
+                "rises over the module rows and the green inverter canopies. It ends with the puja at the AC panel and a last look at the whole plant.",
+                "Arrays Ingenieria was the EPC contractor for the whole plant and completed it in record time. It was inaugurated on 30 December 2026.",
+                "Filmed by drone the same day. Length: 35 seconds, no sound."]),
     dict(file="video-prerana-bharati-koomber-solar-report.html", kind="youtube", yt=_PB["youtube"], poster=_PB["img"],
          h1="News Report: 595 kW Solar Plant Inaugurated at Koomber Tea Garden",
          title="Video: Prerana Bharati Report on Koomber Solar Plant",
@@ -2811,7 +2841,7 @@ def video_ld(w):
     if w["kind"] == "file":
         base.update({"contentUrl": f"{SITE_URL}/{w['src']}", "duration": w["dur"], "publisher": {"@id": SITE_URL + "/#organization"},
                      "creator": image_rights()["creator"],
-                     "contentLocation": {"@type": "Place", "name": "Koomber Tea Estate, Cachar, Assam"}})
+                     "contentLocation": {"@type": "Place", "name": w.get("place", "Koomber Tea Estate, Cachar, Assam")}})
     elif w["kind"] == "youtube":
         base.update({"embedUrl": f"https://www.youtube-nocookie.com/embed/{w['yt']}", "sameAs": w["url"],
                      "publisher": {"@type": "Organization", "name": w["outlet"]}})
@@ -2828,7 +2858,7 @@ def fb_player(url):
 
 
 def render_watch_page(w):
-    case = {"ne-reports-orangajuli": "project-orangajuli-tea-estate-450kw-solar.html", "sonari-live": "project-barpatra-tea-estate-230kw-solar.html",
+    case = w.get("case") or {"ne-reports-orangajuli": "project-orangajuli-tea-estate-450kw-solar.html", "sonari-live": "project-barpatra-tea-estate-230kw-solar.html",
             "news-axom": "project-barpatra-tea-estate-230kw-solar.html"}.get(w.get("cid"), "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html")
     plant = next(p for p in PROJECTS if p["file"] == case)
     facts = "".join(f'<div class="spec"><span>{k}</span><b>{esc(plant[f])}</b></div>' for k, f in (
@@ -2842,6 +2872,8 @@ def render_watch_page(w):
         about = (f"<p>{esc(w['name'])}. On 1 October 2026 the Chief Minister of Assam, Dr Himanta Biswa Sarma, inaugurated the 595 kWp "
                  f"ground-mounted, on-grid solar power plant at Koomber Tea Estate in Cachar, Assam.{esc(VIDEO_DESC)}</p>"
                  f"<p>Filmed at the plant on 1 October 2026. Length: {int(w['dur'].strip('PTS'))} seconds, no sound needed.</p>")
+        if w.get("about"):
+            about = "".join(f"<p>{esc(x)}</p>" for x in w["about"])
     elif w["kind"] == "facebook":
         player = (f'<div class="watch-frame watch-frame--fb{" watch-frame--portrait" if "/reel/" in w["fb"] else ""}"><iframe src="{esc(fb_player(w["fb"]))}" title="{esc(w["h1"])}" '
                   f'allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>')
@@ -3604,7 +3636,9 @@ def render_gallery_page():
 
 <section class="section section--soft" id="videos">
   <div class="container">
-    <div class="section-head center reveal"><span class="eyebrow">Videos</span><h2>Our Work <span class="text-grad">on Video</span></h2><p>News video coverage of our solar power plants in Assam.</p></div>
+    <div class="section-head center reveal"><span class="eyebrow">Videos</span><h2>Our Work <span class="text-grad">on Video</span></h2><p>Our plants in Assam from the air, on the day they opened and in the news.</p></div>
+    <h3 class="kv-sub reveal">The new plant at Koilamari, from the air</h3>
+    {render_film(KOILAMARI_FILM)}
     <h3 class="kv-sub reveal">The Chief Minister's inauguration at Koomber</h3>
     {render_koomber_videos()}
     <h3 class="kv-sub reveal">News channel reports</h3>
@@ -4019,8 +4053,12 @@ def process_page(fname):
     alt = html.unescape(og_alt.group(1)) if og_alt else ""
     if not alt or alt.startswith("Ingenieria, veteran-led solar EPC"):
         alt = html.unescape(hero.group(2)) if hero and hero.group(1) in og_image else f"{BRAND}, ex-army solar EPC company in India"
-    # brand share image (1200 x 630) everywhere except guides and case studies, which share their own photo
-    if PAGES[fname].get("kind") != "article" and PAGES[fname].get("parent") != "projects":
+    # brand share image (1200 x 630) everywhere except guides and case studies, which share their own photo, and video pages with a wide
+    # picture, which share that picture (an upright one would be cropped to a strip)
+    watch = next((w for w in WATCH if w["file"] == fname), None)
+    size = image_size(os.path.join(ROOT, watch["poster"])) if watch else None
+    own_picture = bool(size and size[0] >= 600 and size[0] > size[1])
+    if PAGES[fname].get("kind") != "article" and PAGES[fname].get("parent") != "projects" and not own_picture:
         og_image = f"{SITE_URL}/{OG_BRAND}"
         alt = "Arrays Ingenieria Private Limited, ex-servicemen-led solar EPC: Olive Green to Go Green"
     head = HEAD_TAG_RE.sub("", head)
@@ -4120,13 +4158,12 @@ def write_sitemap():
                        f"<video:title>{esc(watch['h1'])}</video:title><video:description>{esc(watch['desc'])}</video:description>"
                        f"<video:player_loc>{esc(fb_player(watch['fb']))}</video:player_loc>"
                        f"<video:publication_date>{ist(watch['date'])}</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>")
-        for vsrc, poster, cap, dur, _ in KOOMBER_VIDEOS:
-            if watch and watch.get("src") == vsrc:
-                secs = int(dur.strip("PTS"))
-                out.append(f"    <video:video><video:thumbnail_loc>{SITE_URL}/{poster}</video:thumbnail_loc>"
-                           f"<video:title>{esc(cap)}</video:title><video:description>{esc(cap + '.' + VIDEO_DESC)}</video:description>"
-                           f"<video:content_loc>{SITE_URL}/{vsrc}</video:content_loc><video:duration>{secs}</video:duration>"
-                           f"<video:publication_date>2026-10-01</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>")
+        if watch and watch["kind"] == "file":
+            about = " ".join(watch["about"]) if watch.get("about") else watch["name"] + "." + VIDEO_DESC
+            out.append(f"    <video:video><video:thumbnail_loc>{SITE_URL}/{watch['poster']}</video:thumbnail_loc>"
+                       f"<video:title>{esc(watch['name'])}</video:title><video:description>{esc(about)}</video:description>"
+                       f"<video:content_loc>{SITE_URL}/{watch['src']}</video:content_loc><video:duration>{int(watch['dur'].strip('PTS'))}</video:duration>"
+                       f"<video:publication_date>{watch['date']}</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>")
         out.append("  </url>")
     out.append("</urlset>\n")
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf8").write("\n".join(out))

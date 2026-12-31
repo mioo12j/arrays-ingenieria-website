@@ -2,7 +2,7 @@
 title: Solar Power for Tea Estates in Assam | Arrays Ingenieria
 description: Solar for tea estates: 20+ plants in Assam for Goodricke, Jay Shree Tea and others, a worked example, garden-land rules, banking and generators.
 url: https://arraysingenieria.com/solar-for-tea-estates/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -26,6 +26,14 @@ A drawing to explain the layout, not a photo of one of our plants.
 - **The factory uses it first**Fans, rollers, sorting machines, pumps and lights take the solar units as they are made.
 - **The bushes keep their shade**Tea needs its shade trees. We map their shadows and leave the sections as they are.
 - **Beside the generator**In a power cut the plant runs with the generator and saves diesel by day.
+
+A Real Plant
+
+## Koilamari From the Air
+
+350 kWp across the road from the tea factory, inaugurated on 30 December 2026. We were the EPC contractor for the whole plant.
+
+The 350 kWp solar plant at Koilamari Tea Estate, Assam, filmed by drone on inauguration day, EPC by Arrays Ingenieria [Open the Video Page](https://arraysingenieria.com/video-koilamari-tea-estate-solar-plant-drone/)
 
 Tea-Estate Solar
 

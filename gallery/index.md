@@ -2,7 +2,7 @@
 title: Photo & Video Gallery | Arrays Ingenieria Solar Projects
 description: Photos and videos of Arrays Ingenieria solar power plants, inaugurations, awards, certifications and news coverage from Assam to Karnataka.
 url: https://arraysingenieria.com/gallery/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -228,7 +228,11 @@ Videos
 
 ## Our Work on Video
 
-News video coverage of our solar power plants in Assam.
+Our plants in Assam from the air, on the day they opened and in the news.
+
+### The new plant at Koilamari, from the air
+
+The 350 kWp solar plant at Koilamari Tea Estate, Assam, filmed by drone on inauguration day, EPC by Arrays Ingenieria [Open the Video Page](https://arraysingenieria.com/video-koilamari-tea-estate-solar-plant-drone/)
 
 ### The Chief Minister's inauguration at Koomber
 

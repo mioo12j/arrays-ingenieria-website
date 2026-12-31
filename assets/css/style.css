@@ -1755,6 +1755,8 @@ html, body { overflow-x: clip; }
 .kv video { display: block; width: 100%; height: auto; }
 .kv--portrait video { aspect-ratio: 478 / 850; object-fit: cover; }
 .kv--landscape video { aspect-ratio: 16 / 9; object-fit: cover; }
+.kv--film { max-width: 980px; margin: 0 auto; }
+.kv-sub ~ .kv--film { margin-bottom: 34px; }
 .kv figcaption { padding: 10px 14px; background: #fff; color: var(--body); font-size: 13px; }
 .kv-sub { text-align: center; font-size: 18px; margin: 10px 0 18px; }
 @media (max-width: 760px) { .kv-grid { grid-template-columns: 1fr; } .kv--portrait { max-width: 340px; margin: 0 auto; } }
@@ -2435,7 +2437,7 @@ main > .section--dark + .section--dark { padding-top: 0; }
 .watch__about p { margin-bottom: 12px; }
 .watch__cta { justify-content: flex-start; margin-top: 18px; }
 .watch__more { font-size: 20px; margin-top: 28px; }
-.kv-watch { display: inline-flex; align-items: center; min-height: 32px; font-weight: 600; color: var(--gold-300, #fcd34d); text-decoration: underline; text-underline-offset: 3px; }
+.kv-watch { display: inline-flex; align-items: center; min-height: 32px; font-weight: 600; color: var(--green-700); text-decoration: underline; text-underline-offset: 3px; }
 .tv-foot .tv-go + .tv-go { margin-left: 12px; }
 .watch__cta .btn { white-space: normal; max-width: 100%; text-align: center; }
 .watch-frame--portrait { aspect-ratio: 9 / 16; max-width: min(100%, 420px); margin-inline: auto; }

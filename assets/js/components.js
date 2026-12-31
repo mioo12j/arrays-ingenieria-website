@@ -295,6 +295,15 @@ window.phoneProblem = function (raw) {
     } else { setPoster(); start(); }
     if (reduce && reduce.addEventListener) reduce.addEventListener("change", (e) => { if (e.matches) v.pause(); });
   });
+  // films the visitor starts: the preview picture is fetched only as the film comes near the screen, the film itself only on Play
+  document.querySelectorAll("video[data-poster]:not([data-autoplay])").forEach((v) => {
+    const show = () => { if (!v.poster) v.poster = v.dataset.poster; };
+    if (!("IntersectionObserver" in window)) { show(); return; }
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { show(); io.disconnect(); }
+    }, { rootMargin: "1200px 0px" });
+    io.observe(v);
+  });
 })();
 
 /* Load a script from /assets/js/ on demand, with the same ?v= version as this file. */

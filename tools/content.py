@@ -1335,6 +1335,8 @@ KOILAMARI_ALBUM = [
     (KL + "modules-and-inauguration.jpg", "Solar modules at Koilamari Tea Estate with the inauguration ceremony behind them, plant built by Arrays Ingenieria"),
     (KL + "inauguration-puja.jpg", "The inauguration puja at the 350 kWp Koilamari Tea Estate solar plant, EPC by Arrays Ingenieria"),
 ]
+# The drone film: seven shots of 30 December 2026, cut to 35 seconds, no sound. Its page is in WATCH in build.py.
+KOILAMARI_FILM = "assets/video/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-assam-drone-film.mp4"
 PROJECTS.append(dict(
     file="project-koilamari-tea-estate-350kwp-solar.html",
     name="Koilamari Tea Estate: 350 kWp Ground-Mounted Solar Plant",
@@ -1366,7 +1368,9 @@ PROJECTS.append(dict(
            "Earthing and lightning protection, with the earthing test report handed to the estate"],
     photos=KOILAMARI_ALBUM[:3],
     album=KOILAMARI_ALBUM,
-    album_title=("The Plant", "From the Air"),
+    film=KOILAMARI_FILM, film_title=("Fly Over", "the Plant"),
+    film_lead="35 seconds by drone on inauguration day: the tea factory, the eight module rows and the puja at the AC panel.",
+    album_title=("The Plant", "in Pictures"),
     album_lead="%d drone photos taken on inauguration day, 30 December 2026." % len(KOILAMARI_ALBUM),
     docs=[],
     coverage=[],

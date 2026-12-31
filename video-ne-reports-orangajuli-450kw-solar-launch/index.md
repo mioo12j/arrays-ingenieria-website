@@ -2,7 +2,7 @@
 title: Video: NE Reports on the Orangajuli 450 kW Solar Plant
 description: NE Reports video of the ribbon-cutting at the 450 kW ground-mount solar plant Arrays Ingenieria built at Orangajuli Tea Estate, Assam, on Janmashtami.
 url: https://arraysingenieria.com/video-ne-reports-orangajuli-450kw-solar-launch/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -36,4 +36,4 @@ Year: **2026 (commissioned 4 September 2026)**
 
 ## More Videos
 
-[The Chief Minister Cuts the Ribbon at Koomber Solar Plant](https://arraysingenieria.com/video-koomber-cm-ribbon-cutting/)[Inauguration of the 595 kWp Koomber Solar Plant](https://arraysingenieria.com/video-koomber-solar-plant-inauguration/)[News Report: 595 kW Solar Plant Inaugurated at Koomber Tea Garden](https://arraysingenieria.com/video-prerana-bharati-koomber-solar-report/)[Sonari Live: Borpatra 230 kW Solar Plant Launched](https://arraysingenieria.com/video-sonari-live-borpatra-230kw-solar-report/)[News Axom: Borpatra 230 kW Solar Project Launch](https://arraysingenieria.com/video-news-axom-borpatra-230kw-solar-report/)[News Axom: Koomber 595 kWp Solar Plant Inauguration](https://arraysingenieria.com/video-news-axom-koomber-595kwp-solar-inauguration/)
+[The Chief Minister Cuts the Ribbon at Koomber Solar Plant](https://arraysingenieria.com/video-koomber-cm-ribbon-cutting/)[Inauguration of the 595 kWp Koomber Solar Plant](https://arraysingenieria.com/video-koomber-solar-plant-inauguration/)[Koilamari Tea Estate Solar Plant From the Air](https://arraysingenieria.com/video-koilamari-tea-estate-solar-plant-drone/)[News Report: 595 kW Solar Plant Inaugurated at Koomber Tea Garden](https://arraysingenieria.com/video-prerana-bharati-koomber-solar-report/)[Sonari Live: Borpatra 230 kW Solar Plant Launched](https://arraysingenieria.com/video-sonari-live-borpatra-230kw-solar-report/)[News Axom: Borpatra 230 kW Solar Project Launch](https://arraysingenieria.com/video-news-axom-borpatra-230kw-solar-report/)[News Axom: Koomber 595 kWp Solar Plant Inauguration](https://arraysingenieria.com/video-news-axom-koomber-595kwp-solar-inauguration/)
