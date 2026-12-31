@@ -41,7 +41,7 @@ So we study your power bills, your roof or land and your grid connection first. 
 
 Want a rough figure first? Our calculator works out a plant size, an investment and the savings from your bill.
 
-[Open the Calculator](https://arraysingenieria.com/#calculator)
+[Open the Calculator](https://arraysingenieria.com/solar-savings-calculator/)
 
 ## What changes the price
 
@@ -143,7 +143,7 @@ Planning solar for your home? Leave your details and we will call you.
 
 How much does a solar plant cost in India?
 
-It depends on rooftop or ground mount, the location, the distance, the soil and the grid connection. The [calculator](https://arraysingenieria.com/#calculator) on our home page gives a rough figure from your bill. For a firm price we study the site first, then quote in writing.
+It depends on rooftop or ground mount, the location, the distance, the soil and the grid connection. Our [savings calculator](https://arraysingenieria.com/solar-savings-calculator/) gives a rough figure from your bill. For a firm price we study the site first, then quote in writing.
 
 Is ground mount dearer than rooftop?
 

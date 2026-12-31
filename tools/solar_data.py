@@ -98,6 +98,14 @@ def inr(v):
     return f"Rs {float(format(x, '.3g')):g} {unit}"
 
 
+def estimate(bill, tariff=8, sun=4.3):
+    """The calculator's sums for one monthly bill, line for line as in SolarModel.estimate() in assets/js/components.js."""
+    units = bill * MODEL["ENERGY_SHARE"] / tariff * 12
+    size = max(MODEL["MIN_KWP"], round(units * MODEL["COVERAGE"] / (sun * 365 * MODEL["PR"]), 1))
+    gen = size * sun * 365 * MODEL["PR"]
+    return dict(size=size, gen=gen, monthly=min(gen, units) * tariff / 12)
+
+
 # ---- how big a plant fits a site: used by the industry pages, the state pages and, line for line, by assets/js/questionnaire.js
 # Two answers, because the rules now differ (MNRE memorandum of 16 December 2026):
 #   nm   net-metered: sized to 90% of the yearly units, but never above the roof or land, the sanctioned load or the state cap

@@ -129,7 +129,7 @@ The same rule plays out differently on each site. Each page has a worked example
 
 [**Developers & Utility Scale**Piling, civil, structures and DC work for developers and EPC companies.](https://arraysingenieria.com/solar-for-developers-utility-scale/)[**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)
 
-[All 30 Industries](https://arraysingenieria.com/industries/)
+[All 30 Industries](https://arraysingenieria.com/industries/)[All States of India](https://arraysingenieria.com/where-we-work/#states)
 
 Keep Reading
 

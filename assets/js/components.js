@@ -168,7 +168,7 @@ document.addEventListener("click", (e) => {
   setTimeout(fit, 2500);
 })();
 
-/* ---------- One solar estimate model, shared by the home calculator and the quote funnel ----------
+/* ---------- One solar estimate model, shared by the savings calculator and the quote funnel ----------
    The assumptions behind the savings are shown to the visitor. The price per watt is not: it only works out a lump sum (see README):
    - 90% of the bill is treated as energy charges (fixed charges, duty and taxes are not reduced by solar);
    - the plant is sized to cover 90% of those units, so output is used on site and nothing is counted for export;

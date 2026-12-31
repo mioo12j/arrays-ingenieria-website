@@ -2,7 +2,7 @@
 title: Awards, Client Certificates & ISO | Arrays Ingenieria
 description: Client appreciation from Jay Shree Tea, Super Smelters & Bharat Petroleum, ISO 9001, 14001 & 45001 certification and other recognition we have earned.
 url: https://arraysingenieria.com/achievements/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -36,11 +36,11 @@ Client Appreciation · New
 
 230 kWp · Borhat, Sivasagar
 
-National Award
+Nomination
 
 #### India 5000 Best MSME Awards
 
-For Quality Excellence · 2024
+Nominated for Quality Excellence · 2024
 
 Jay Shree Tea
 

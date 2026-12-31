@@ -23,6 +23,7 @@ addresses (`/about.html`, `/privacy.html`) 301 to the new ones.
 | `solar-epc-*/`, one page for each of the 28 states, one each for Delhi NCR, for Jammu, Kashmir and Ladakh and for the other territories, an overview of the North-East (`covers`), and the all-India table on `where-we-work/` | `tools/states.py` |
 | The drawing, the four numbered notes and the size table on each industry page | `tools/scenes.py` (drawings), `tools/industry_extra.py` (texts and sizes) |
 | `solar-questionnaire/` | `tools/questionnaire.py`, `assets/js/questionnaire.js` |
+| `solar-savings-calculator/` | `render_calculator_page()` in `tools/build.py`, `CALCULATOR_FAQ` in `tools/content.py`, `assets/js/calculator.js` |
 | `gallery/` | `GALLERY` in `tools/build.py` |
 | Which industry and state pages the services, guides, case studies and home page lead to | `tools/explore.py` |
 
@@ -102,11 +103,17 @@ stays somewhere, raise the number in `_asset_version()` in `tools/build.py`, bui
 
 - PM Surya Ghar: the national portal takes new applications from 4 January 2027, 4 pm, and the scheme's last date is 31 March 2027. The texts are
   written so that they stay true after 4 January. If the places run out, or when the scheme ends, search the repository for `PM Surya Ghar`
-  and change the wording in `index.html`, `solar-schemes-india/index.html`, `assets/js/` (`quote.js`, `calculator.js`, `questionnaire.js`) and
+  and change the wording in `solar-schemes-india/index.html`, `assets/js/` (`quote.js`, `calculator.js`, `questionnaire.js`) and
   `tools/` (`articles.py`, `content.py`, `industries.py`, `states.py`, `questionnaire.py`, `build.py`).
-- The strip of dates on the home page and the schemes page: `POLICY_DATES` in `tools/content.py`. The page itself marks the next date and those
-  that have passed, and the home page strip disappears after the last one.
+- The strip of dates on the schemes page: `POLICY_DATES` in `tools/content.py`. The page itself marks the next date and those that have passed.
 - The first guide in `ARTICLES` leads the Insights page and is the one the date strip links to. A new monthly update goes in front.
+
+### The home page is about the company
+The owner asked for this on 31 December 2026. Keep policy news, subsidy dates, calculators and general advice about solar off the home page: they
+belong in the guides, on `/solar-schemes-india/` and on `/solar-savings-calculator/`, which took over the calculator, "How Solar Works", "Why Go
+Solar" and the questions about cost and subsidy. The home page gives the honour, "Inaugurated by the Hon'ble Chief Minister of Assam", without the
+date; the date stays on the project's page and on News & Media. The questions in the FAQ of `index.html` stand twice, in the page and in the
+structured data in its `<head>`: change both. Old links to `/#calculator` are sent on to the new page by `assets/js/main.js`.
 
 ### The free quote form
 `/free-solar-quote/` is six short steps in `assets/js/quote.js`. It starts itself from the page the visitor came from: an industry

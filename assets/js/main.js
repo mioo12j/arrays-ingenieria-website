@@ -39,6 +39,9 @@ function linkAnswers() {
   const $  = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
 
+  // the savings calculator has moved from the home page to its own: old links to it (/#calculator) still arrive
+  if (document.body.dataset.page === "home" && location.hash === "#calculator") location.replace("/solar-savings-calculator/");
+
   const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* Automatic rotation with a persistent Pause / Play button: hover or keyboard focus pauses it for a moment,
@@ -151,8 +154,6 @@ function linkAnswers() {
     items.filter(li => li.dataset.date < today).forEach(li => { li.classList.add("is-past"); label(li, li.dataset.after); });
     const next = items.find(li => li.dataset.date >= today);
     if (next) { next.classList.add("is-next"); label(next, next.dataset.date === today ? "Today" : "Next"); }
-    const box = list.closest("[data-dates-home]");
-    if (box && !next) box.hidden = true;
   });
 
   /* ---------- Leaders' quote slider ---------- */

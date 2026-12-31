@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Solar Savings Calculator for India | Arrays Ingenieria</title>
+<meta name="description" content="Free solar savings calculator for India. Enter your monthly bill to see the plant size, yearly savings and payback, and download a PDF report." />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<link rel="canonical" href="https://arraysingenieria.com/solar-savings-calculator/" />
+<link rel="alternate" hreflang="en-IN" href="https://arraysingenieria.com/solar-savings-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://arraysingenieria.com/solar-savings-calculator/" />
+<link rel="alternate" type="text/markdown" href="https://arraysingenieria.com/solar-savings-calculator/index.md" title="This page as Markdown (for AI assistants)" />
+<link rel="alternate" type="application/rss+xml" href="https://arraysingenieria.com/feed.xml" title="Arrays Ingenieria: solar guides" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Arrays Ingenieria" />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:url" content="https://arraysingenieria.com/solar-savings-calculator/" />
+<meta property="og:title" content="Solar Savings Calculator for India | Arrays Ingenieria" />
+<meta property="og:description" content="Free solar savings calculator for India. Enter your monthly bill to see the plant size, yearly savings and payback, and download a PDF report." />
+<meta property="og:image" content="https://arraysingenieria.com/assets/img/arrays-ingenieria-olive-green-to-go-green-og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Arrays Ingenieria Private Limited, ex-servicemen-led solar EPC: Olive Green to Go Green" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Solar Savings Calculator for India | Arrays Ingenieria" />
+<meta name="twitter:description" content="Free solar savings calculator for India. Enter your monthly bill to see the plant size, yearly savings and payback, and download a PDF report." />
+<meta name="twitter:image" content="https://arraysingenieria.com/assets/img/arrays-ingenieria-olive-green-to-go-green-og.jpg" />
+<meta name="twitter:image:alt" content="Arrays Ingenieria Private Limited, ex-servicemen-led solar EPC: Olive Green to Go Green" />
+<meta name="theme-color" content="#0f7a57" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/opt/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory-480.webp 480w, /assets/opt/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory-800.webp 800w, /assets/opt/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory-960.webp 960w, /assets/opt/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory-1600.webp 1600w" imagesizes="100vw" fetchpriority="high" />
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/css/style.min.css?v=ecbc5db4" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Solar Savings Calculator",
+  "url": "https://arraysingenieria.com/solar-savings-calculator/",
+  "description": "Free solar savings calculator for India. Enter your monthly bill to see the plant size, yearly savings and payback, and download a PDF report.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en-IN",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "provider": {
+    "@id": "https://arraysingenieria.com/#organization"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the calculator's figure a quotation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is a rough estimate from your bill. The roof or land, the location, the distance and the grid connection all change the price, so we visit the site before we quote."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a solar power system cost in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the site. The calculator gives a rough figure. For a firm price we study your project and visit the site first, then quote in writing. See what changes the price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the payback period and how much can I save?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most of our clients see a payback of 3 to 5 years. After that the plant keeps making power for its working life of 25 years or more, with only the upkeep to pay for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a government subsidy for solar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For homes, yes. PM Surya Ghar: Muft Bijli Yojana pays up to Rs 78,000: Rs 30,000 a kW for the first 2 kW and Rs 18,000 for the third. The national portal takes new applications from 4 pm on 4 January 2027, for a limited number of places. Leave your details and we will call you. Businesses can claim accelerated depreciation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I choose ground-mount or rooftop solar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rooftop solar suits a site with an unused roof that wants to cut its own bill. Ground-mount solar suits larger plants and open land, and makes the most power. We look at your load, your space and your goals in a free site survey and recommend one, or a mix."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use the calculator for a factory?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for a first figure. The solar questionnaire goes further: it also asks about your roof, your sanctioned load and your state."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://arraysingenieria.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Solar Savings Calculator",
+      "item": "https://arraysingenieria.com/solar-savings-calculator/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="calculator">
+<!--email_off-->
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- build:header -->
+<header class="header scrolled solid" id="header">
+    <div class="container nav">
+      <a href="/" class="brand" aria-label="Arrays Ingenieria, home">
+        <img src="/assets/img/logo-wordmark.svg" alt="INGENIERIA, Arrays Ingenieria Pvt. Ltd." class="brand-logo" width="690" height="72" />
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary"><a class="nav-home" href="/">Home</a><div class="nav-item has-sub"><a href="/about/" class="nav-top">About</a><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-0" aria-label="Show About menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub sub--wide" id="sub-0"><a href="/about/">About Us</a><a href="/leadership/">Message from the Leadership</a><a href="/lt-gen-ashish-ranjan-prasad/">Our Founder &amp; CEO</a><a href="/ex-servicemen-led-msme/">Our Ex-Army Team</a><a href="/quality-safety/">Quality &amp; Safety</a><a href="/clients/">Clients &amp; Partners</a><a href="/achievements/">Achievements</a></div></div><div class="nav-item has-sub"><a href="/services/" class="nav-top">Services</a><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-1" aria-label="Show Services menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub sub--wide" id="sub-1"><a href="/services/">All Services</a><a href="/capex-solar-epc/">CAPEX Solar EPC</a><a href="/solar-installation-commissioning/">Installation &amp; Commissioning</a><a href="/service-epc/">EPC Turnkey</a><a href="/service-ground-mount/">Ground-Mount Solar</a><a href="/service-rooftop/">Rooftop Solar</a><a href="/service-piling/">Pile Foundations</a><a href="/service-civil/">Civil Works &amp; Fencing</a><a href="/service-om/">O&amp;M &amp; Support</a><a href="/how-it-works/">How It Works</a></div></div><div class="nav-item has-sub"><a href="/industries/" class="nav-top">Industries</a><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-2" aria-label="Show Industries menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub sub--wide" id="sub-2"><a href="/solar-for-steel-plants/">Steel &amp; Foundries</a><a href="/solar-for-textile-mills/">Textile Mills</a><a href="/solar-for-automotive-tyre-plants/">Automotive &amp; Tyres</a><a href="/solar-for-pharma-chemicals/">Pharma &amp; Chemicals</a><a href="/solar-for-food-beverage-fmcg/">Food, Drinks &amp; FMCG</a><a href="/solar-for-cold-storage/">Cold Storage</a><a href="/solar-for-tea-estates/">Tea Estates</a><a href="/solar-for-warehouses-logistics/">Warehouses &amp; Logistics</a><a href="/solar-for-hospitals/">Hospitals</a><a href="/solar-for-schools-universities/">Schools &amp; Universities</a><a href="/solar-for-government-psu-defence/">Government, PSU &amp; Defence</a><a href="/industries/">All Industries</a></div></div><div class="nav-item has-sub"><a href="/projects/" class="nav-top">Projects</a><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-3" aria-label="Show Projects menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub" id="sub-3"><a href="/projects/">All Projects</a><a href="/projects/#case-studies">Case Studies</a><a href="/where-we-work/">Where We Work</a><a href="/gallery/">Photo &amp; Video Gallery</a></div></div><a href="/recognition/">News &amp; Media</a><div class="nav-item has-sub active"><a href="/insights/" class="nav-top active">Resources</a><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-5" aria-label="Show Resources menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub sub--wide" id="sub-5"><a href="/solar-savings-calculator/" aria-current="page">Solar Savings Calculator</a><a href="/solar-questionnaire/">Solar Questionnaire</a><a href="/solar-plant-cost-india/">Solar Plant Cost</a><a href="/insights/">Solar Insights</a><a href="/solar-schemes-india/">Government Solar Schemes</a><a href="/solar-glossary/">Solar Glossary</a><a href="/faq/">FAQ</a></div></div><a href="/contact/">Contact</a><a class="nav-quote" href="/free-solar-quote/">Get a Free Quote</a></nav>
+      <div class="nav-cta">
+        <a href="/projects/" class="btn btn--outline">Our Work</a>
+        <a href="/free-solar-quote/" class="btn btn--sun">Get a Quote</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+<!-- /build:header -->
+<main id="main">
+<section class="page-hero">
+  <div class="page-hero__bg"><picture class="rp"><source type="image/webp" srcset="/assets/opt/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory-480.webp 480w, /assets/opt/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory-800.webp 800w, /assets/opt/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory-960.webp 960w, /assets/opt/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory-1600.webp 1600w" sizes="100vw" /><img src="/assets/koilamari/arrays-ingenieria-ex-servicemen-led-koilamari-tea-estate-350kwp-solar-plant-beside-tea-factory.jpg" alt="Solar modules at Koilamari Tea Estate with the tea factory in the background, 30 December 2026, Arrays Ingenieria" width="1600" height="900" decoding="async" loading="eager" fetchpriority="high" /></picture></div>
+  <div class="container">
+    <span class="eyebrow">Free Tool · No Sign-Up</span>
+    <h1>Solar Savings <span class="text-sun">Calculator</span></h1>
+    <p>Enter your monthly bill. In seconds you see the plant size, the savings and the payback, and you can keep it all as a PDF.</p>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span>Solar Savings Calculator</nav>
+  </div>
+</section>
+
+<section class="section" id="calculator">
+  <div class="container">
+    <div class="calc-wrap reveal">
+      <div class="calc-grid">
+        <div>
+          <span class="eyebrow" style="color:#fff;">Start Here</span>
+          <h2>Work Out Your Savings</h2>
+          <p>Type in your average monthly bill and press the button. Change the tariff if your bill shows a different one.</p>
+          <ul class="calc-feats">
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Plant size &amp; rough investment</li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Monthly, yearly &amp; 25-year savings</li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>CO₂ avoided, payback &amp; PDF report</li>
+          </ul>
+          <p class="calc-more">For a factory, hospital, school or farm, the <a href="/solar-questionnaire/">solar questionnaire</a> also looks at your roof, your sanctioned load and the rules in your state.</p>
+        </div>
+        <div class="calc-tool" id="solar-calculator">
+          <div class="calc-form" id="calcForm">
+            <div class="cf-row">
+              <label for="calcBill">Average monthly electricity bill</label>
+              <div class="cf-input"><span class="pfx">₹</span><input type="number" id="calcBill" value="25000" min="500" step="500" inputmode="numeric" /></div>
+            </div>
+            <div class="cf-2">
+              <div class="cf-row">
+                <label for="calcTariff">Tariff (₹/unit)</label>
+                <div class="cf-input"><span class="pfx">₹</span><input type="number" id="calcTariff" value="8" min="1" step="0.5" /></div>
+              </div>
+              <div class="cf-row">
+                <label for="calcSun">Sunlight in your region</label>
+                <select id="calcSun">
+                  <option value="4.0">Moderate (~4.0)</option>
+                  <option value="4.3" selected>Average India (~4.3)</option>
+                  <option value="4.6">High, RJ/GJ (~4.6)</option>
+                </select>
+              </div>
+            </div>
+            <div class="cf-row">
+              <label for="calcType">Property type</label>
+              <select id="calcType">
+                <option value="home" data-res="1">Residential rooftop</option>
+                <option value="commercial" selected>Commercial / Institutional</option>
+                <option value="industrial">Industrial</option>
+                <option value="ground">Utility ground-mount</option>
+              </select>
+            </div>
+            <label class="cf-toggle" for="calcSubsidy">
+              <input type="checkbox" id="calcSubsidy" />
+              <span class="tg"></span>
+              <em>Show the Govt. subsidy <b>(PM Surya Ghar, for homes)</b></em>
+            </label>
+            <button type="button" class="btn btn--sun" id="calcBtn" style="width:100%;">Calculate My Savings
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+
+          <div class="calc-results" id="calcResults" hidden>
+            <div class="cr-head">
+              <div><span>Recommended system</span><b id="rSize">-</b></div>
+              <span class="cr-tag">Personalised estimate</span>
+            </div>
+            <div class="cr-grid">
+              <div class="cr"><span>Est. Investment</span><b id="rCost">-</b></div>
+              <div class="cr"><span>Monthly Savings</span><b id="rSave">-</b></div>
+              <div class="cr"><span>Payback Period</span><b id="rPayback">-</b></div>
+              <div class="cr"><span>Annual Generation</span><b id="rGen">-</b></div>
+              <div class="cr accent"><span>25-Year Savings</span><b id="r25">-</b></div>
+              <div class="cr green"><span>CO₂ Offset / yr</span><b id="rCo2">-</b></div>
+            </div>
+            <p class="cr-note" id="rPrice"></p>
+            <p class="cr-subsidy" id="rSubsidy" hidden></p>
+            <p class="cr-eco" id="rEco">-</p>
+            <p class="cr-assume" id="rAssume"></p>
+            <div class="cr-actions">
+              <button type="button" class="btn btn--primary" id="calcPdf">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+                Download PDF Report
+              </button>
+              <a href="/free-solar-quote/" class="btn btn--outline" id="calcQuote">Get an Exact Quote</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="art-cta entry-band reveal"><p><b>Solar for your home?</b> PM Surya Ghar takes new applications from 4 January 2027, with a subsidy of up to Rs&nbsp;78,000. <a href="/pm-surya-ghar-subsidy/">See the steps and dates</a></p><a class="btn btn--sun" href="/free-solar-quote/#segment=home&amp;scheme=pm-surya-ghar">Leave Your Details</a></div>
+  </div>
+</section>
+
+<section class="section section--soft qz-static" id="examples">
+  <div class="container narrow">
+    <div class="section-head center reveal"><span class="eyebrow">Examples</span><h2>What Size of Plant <span class="text-grad">Fits Your Bill?</span></h2><p>The same sums as the calculator, worked out for five bills.</p></div>
+    
+        <div class="art-table stack" tabindex="0" role="region" aria-label="Five bills, at Rs 8 a unit and average sunlight"><table><caption>Five bills, at Rs 8 a unit and average sunlight</caption><thead><tr><th scope="col">Monthly bill</th><th scope="col">Plant size</th><th scope="col">Power a year</th><th scope="col">Saving a month</th><th scope="col">Flat roof it needs</th></tr></thead><tbody><tr><th scope="row">Rs 2,500</th><td data-l="Plant size">2.4 kWp</td><td data-l="Power a year">3,000 units</td><td data-l="Saving a month">About Rs 2,000</td><td data-l="Flat roof it needs">20 sq m</td></tr><tr><th scope="row">Rs 10,000</th><td data-l="Plant size">9.7 kWp</td><td data-l="Power a year">12,000 units</td><td data-l="Saving a month">About Rs 8,000</td><td data-l="Flat roof it needs">100 sq m</td></tr><tr><th scope="row">Rs 25,000</th><td data-l="Plant size">24.2 kWp</td><td data-l="Power a year">30,000 units</td><td data-l="Saving a month">About Rs 20,000</td><td data-l="Flat roof it needs">240 sq m</td></tr><tr><th scope="row">Rs 1 lakh</th><td data-l="Plant size">96.8 kWp</td><td data-l="Power a year">1.2 lakh units</td><td data-l="Saving a month">About Rs 81,000</td><td data-l="Flat roof it needs">970 sq m</td></tr><tr><th scope="row">Rs 5 lakh</th><td data-l="Plant size">483.8 kWp</td><td data-l="Power a year">6.1 lakh units</td><td data-l="Saving a month">About Rs 4 lakh</td><td data-l="Flat roof it needs">4,840 sq m</td></tr></tbody></table></div>
+    <h3 class="calc-sums">How the Sums Work</h3>
+    <dl class="rule-list reveal"><div><dt>Your bill</dt><dd>90% of it counts as energy charges. Fixed charges stay as they are.</dd></div><div><dt>Plant size</dt><dd>Big enough to make 90% of the units you buy.</dd></div><div><dt>Losses</dt><dd>20% is taken off for wiring, inverter, heat and dust.</dd></div><div><dt>Ageing</dt><dd>The plant makes 0.7% less each year, over 25 years.</dd></div><div><dt>Upkeep</dt><dd>1% of the cost of the plant each year.</dd></div><div><dt>Tariff</dt><dd>Kept the same for all 25 years. If your tariff goes up, you save more.</dd></div><div><dt>Power sent to the grid</dt><dd>Not counted. Only units you would otherwise buy count as savings.</dd></div><div><dt>Investment</dt><dd>A rough figure before GST. The final price depends on rooftop or ground mount, location, distance and your site.</dd></div></dl>
+  </div>
+</section>
+
+<section class="section how" id="how">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">How Solar Works</span><h2>How Solar <span class="text-grad">Cuts Your Bill</span></h2></div>
+    <div class="how__grid">
+      <div class="how__media reveal">
+<svg class="flow" viewBox="0 0 560 480" role="img" aria-label="How solar works: sunlight falls on the panels, the inverter turns their DC power into AC, the factory uses it, the surplus goes to the grid, and the grid bill falls" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fl-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset=".5" stop-color="#eefaf4"/><stop offset="1" stop-color="#dff3ea"/></linearGradient>
+    <linearGradient id="fl-sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde047"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="fl-pv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d5f86"/><stop offset="1" stop-color="#0c3550"/></linearGradient>
+    <linearGradient id="fl-shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="fl-face"><path d="M36 338 84 246h176l-48 92z"/></clipPath>
+    <clipPath id="fl-card"><rect width="560" height="480" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#fl-card)">
+    <rect width="560" height="480" fill="url(#fl-sky)"/>
+    <path d="M0 330c70-34 150-40 236-14s176 18 324-22v90H0z" fill="#cdebdd"/>
+    <path d="M0 360c110-26 214-20 300-6s170 8 260-12v46H0z" fill="#b5e0cb"/>
+    <rect y="384" width="560" height="96" fill="#0f5a41"/>
+    <rect y="384" width="560" height="7" fill="#2f9e74"/>
+  </g>
+
+  <!-- 1. sunlight -->
+  <g class="flow-sun">
+    <circle cx="96" cy="92" r="58" fill="#fbbf24" opacity=".2"/>
+    <g class="flow-rays" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"><path d="M96 26v-10M96 168v-10M30 92H20M172 92h-10M49.3 45.3l-7-7M149.7 145.7l-7-7M49.3 138.7l-7 7M142.7 45.3l7-7"/></g>
+    <circle cx="96" cy="92" r="36" fill="url(#fl-sun)"/>
+  </g>
+  <g class="flow-beams" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 15"><path d="M116 170l10 82"/><path d="M152 164l26 86"/><path d="M168 130l58 118"/></g>
+
+  <!-- the panels -->
+  <g stroke="#7b8f86" stroke-width="7" stroke-linecap="round"><path d="M72 336v48M188 336v48M112 268l-14 116M228 268l-14 116"/></g>
+  <path d="M36 338 84 246h176l-48 92z" fill="url(#fl-pv)" stroke="#e8f4ee" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#8fc1dc" stroke-width="1.6" opacity=".8"><path d="M60 292h176M65.3 338l48-92M94.7 338l48-92M124 338l48-92M153.3 338l48-92M182.7 338l48-92"/></g>
+  <g clip-path="url(#fl-face)"><path class="flow-shine" d="M-60 340l60-100h50l-60 100z" fill="url(#fl-shine)"/></g>
+
+  <!-- cables in the ground -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#0a3f2e" stroke-width="11"><path d="M188 390v32h96v-32M308 390v32h104v-32M434 390v32h78v-32"/></g>
+  <path class="flow-dc" d="M188 388v34h96v-34" fill="none" stroke="#fbbf24" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14"/>
+  <path class="flow-ac" d="M308 388v34h104v-34" fill="none" stroke="#6ee7b7" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14"/>
+  <path class="flow-ac" d="M434 388v34h78v-34" fill="none" stroke="#6ee7b7" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14"/>
+  <g class="flow-labels" fill="#dff3ea" text-anchor="middle"><text x="236" y="454">DC</text><text x="360" y="454">AC</text><text x="473" y="454">Surplus</text></g>
+
+  <!-- 2. inverter -->
+  <g>
+    <rect x="266" y="288" width="60" height="98" rx="10" fill="#fff" stroke="#9db5aa" stroke-width="3"/>
+    <rect x="276" y="300" width="40" height="26" rx="5" fill="#0c3550"/>
+    <path class="flow-wave" d="M280 313c4-11 8-11 12 0s8 11 12 0 6-8 8-6" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round"/>
+    <circle class="flow-led" cx="296" cy="342" r="5.5" fill="#10b981"/>
+    <path d="M280 360h32M280 369h32" stroke="#c3d4cb" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 3. factory and grid -->
+  <g>
+    <path d="M364 386V262l38-26v26l38-26v26l38-26v150z" fill="#fff" stroke="#9db5aa" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="364" y="372" width="114" height="14" fill="#d5e5dd"/>
+    <g class="flow-win" fill="#fbbf24"><rect x="376" y="282" width="22" height="22" rx="4"/><rect x="410" y="282" width="22" height="22" rx="4"/><rect x="444" y="282" width="22" height="22" rx="4"/><rect x="376" y="318" width="22" height="22" rx="4"/><rect x="444" y="318" width="22" height="22" rx="4"/></g>
+    <rect x="409" y="318" width="24" height="68" rx="4" fill="#0f7a57"/>
+  </g>
+  <g fill="none" stroke="#5d7a6d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M496 386l16-170 16 170M488 246h48M492 276h40M501 330l25 26M523 330l-25 26M504 290l17 22M520 290l-17 22"/></g>
+  <g class="flow-line" fill="none" stroke="#5d7a6d" stroke-width="2.5"><path d="M488 247c-14 8-24 8-34 4M536 247c10 6 18 6 24 4"/></g>
+
+  <!-- 4. the bill -->
+  <g>
+    <rect x="322" y="30" width="208" height="128" rx="16" fill="#fff"/>
+    <rect x="322" y="30" width="208" height="128" rx="16" fill="none" stroke="#cfe3d9" stroke-width="2"/>
+    <text class="flow-bill" x="342" y="64" fill="#0c1f17">Your grid bill</text>
+    <rect x="342" y="80" width="168" height="18" rx="9" fill="#d9e4de"/>
+    <rect x="342" y="112" width="168" height="18" rx="9" fill="#eef5f1"/>
+    <rect class="flow-bar" x="342" y="112" width="168" height="18" rx="9" fill="#10b981"/>
+    <g class="flow-down"><circle cx="496" cy="58" r="14" fill="#10b981"/><path d="M496 50v15M489.5 59.5l6.5 6.5 6.5-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>
+      </div>
+      <div class="steps"><div class="step reveal" data-d="1"><span class="n">1</span><div><h3 class="hs">Sunlight Captured</h3><p>The solar panels turn sunlight into DC power.</p></div></div><div class="step reveal" data-d="2"><span class="n">2</span><div><h3 class="hs">Converted to Power</h3><p>The inverter turns DC into the AC power your home or plant uses.</p></div></div><div class="step reveal" data-d="3"><span class="n">3</span><div><h3 class="hs">Grid-Connected</h3><p>Surplus power goes to the grid and is set against your bill through net metering.</p></div></div><div class="step reveal" data-d="4"><span class="n">4</span><div><h3 class="hs">Savings Delivered</h3><p>You buy fewer units, so the bill drops. We keep the plant running at its best.</p></div></div></div>
+    </div>
+    <div class="section-cta reveal"><a class="btn btn--outline" href="/how-it-works/">Every Step, From Enquiry to Switch-On <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<section class="section section--soft" id="why-solar">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Why Go Solar</span><h2>What Solar Does <span class="text-grad">for a Business or Home</span></h2></div>
+    <div class="prose reveal">
+      <p>Electricity is one of the largest running costs for Indian factories, institutions and homes. A well-built <strong>solar power plant</strong> cuts that bill from its first month, protects you when tariffs rise, and usually pays for itself in <strong>3 to 5 years</strong>. It then keeps working for 25 years or more.</p>
+      <p>Solar equipment carries 5% GST, a business that owns its plant can claim accelerated depreciation, and <strong>PM Surya Ghar</strong> supports home rooftops. <a href="/solar-schemes-india/">See every government scheme</a>.</p>
+    </div>
+    <div class="content-cols reveal" data-d="1" style="margin-top:40px;">
+      <div>
+        <h3>Built for Indian Conditions</h3>
+        <p>From the deserts of Rajasthan to the tea gardens of Assam, we build ground-mount and rooftop plants that stand up to heat, monsoon and dust.</p>
+        <ul class="benefit-list" style="margin-top:16px;"><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Cut electricity bills by up to 90%</li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>3 to 5 year payback, 25+ year working life</li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Home subsidy &amp; accelerated depreciation</li></ul>
+      </div>
+      <div>
+        <h3>One Accountable Partner</h3>
+        <p>No juggling of vendors. Our <span class="nobr">ex-army</span> team delivers the whole plant under one roof, and is trusted by Tata Power Solar, Tata Steel, Tata Motors and more.</p>
+        <ul class="benefit-list" style="margin-top:16px;"><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Tier-1 modules &amp; ISO-grade workmanship</li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Approvals &amp; net metering, start to finish</li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>O&amp;M &amp; performance monitoring</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section faq-section" id="faq">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>Cost, Savings <span class="text-grad">and Subsidy</span></h2></div>
+    <div class="faq-list reveal"><details class="faq"><summary>Is the calculator&#x27;s figure a quotation?</summary><div class="faq-a">No. It is a rough estimate from your bill. The roof or land, the location, the distance and the grid connection all change the price, so we visit the site before we quote.</div></details><details class="faq"><summary>How much does a solar power system cost in India?</summary><div class="faq-a">It depends on the site. The calculator gives a rough figure. For a firm price we study your project and visit the site first, then quote in writing. <a href="/solar-plant-cost-india/">See what changes the price</a>.</div></details><details class="faq"><summary>What is the payback period and how much can I save?</summary><div class="faq-a">Most of our clients see a <strong>payback of 3 to 5 years</strong>. After that the plant keeps making power for its working life of 25 years or more, with only the upkeep to pay for.</div></details><details class="faq"><summary>Is there a government subsidy for solar?</summary><div class="faq-a">For homes, yes. <strong>PM Surya Ghar: Muft Bijli Yojana</strong> pays up to <strong>Rs 78,000</strong>: Rs 30,000 a kW for the first 2 kW and Rs 18,000 for the third. The national portal takes new applications from 4 pm on 4 January 2027, for a limited number of places. <a href="/free-solar-quote/#segment=home&amp;scheme=pm-surya-ghar">Leave your details</a> and we will call you. Businesses can claim <strong>accelerated depreciation</strong>.</div></details><details class="faq"><summary>Should I choose ground-mount or rooftop solar?</summary><div class="faq-a"><strong>Rooftop solar</strong> suits a site with an unused roof that wants to cut its own bill. <strong>Ground-mount solar</strong> suits larger plants and open land, and makes the most power. We look at your load, your space and your goals in a free site survey and recommend one, or a mix.</div></details><details class="faq"><summary>Can I use the calculator for a factory?</summary><div class="faq-a">Yes, for a first figure. The <a href="/solar-questionnaire/">solar questionnaire</a> goes further: it also asks about your roof, your sanctioned load and your state.</div></details></div>
+    <div class="section-cta reveal"><a class="btn btn--sun" href="/free-solar-quote/">Get a Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--outline" href="/solar-plant-cost-india/">What Changes the Price</a></div>
+  </div>
+</section>
+</main>
+<!-- build:footer -->
+<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
+    <div class="container cta-strip__in">
+      <div class="cta-strip__txt"><span class="eyebrow">Talk to an engineer</span><h2>Planning a solar plant? <span class="text-sun">Let's build it together.</span></h2>
+        <p>CAPEX solar EPC, installation &amp; commissioning and civil works across India, by an all <span class="nobr">ex-army</span> team that works with military discipline. Tell us about your site and an engineer will get back to you.</p></div>
+      <div class="cta-strip__btns">
+        <a class="btn btn--sun" href="/free-solar-quote/">Get a Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="mailto:arraysingenieria@gmail.com?subject=Solar%20project%20enquiry">Email arraysingenieria@gmail.com</a>
+      </div>
+    </div>
+  </section>
+  <div class="foot-scene">
+    <picture><source media="(prefers-reduced-motion: reduce)" srcset="/assets/scenes/footer-day.svg#still" /><img src="/assets/scenes/footer-day.svg" alt="" width="1600" height="220" loading="lazy" decoding="async" /></picture>
+  </div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="logo">
+            <img src="/assets/img/logo-wordmark.svg" alt="INGENIERIA, Arrays Ingenieria Pvt. Ltd." class="brand-logo" width="690" height="72" />
+          </div>
+          <p>Developing Green Energy for the Nation. Our entire team is <span class="nobr">ex-army</span>. We are an ISO-certified MSME delivering solar installation, EPC and civil works across India.</p>
+          <a href="mailto:arraysingenieria@gmail.com" class="footer-email">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:8px;" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>arraysingenieria@gmail.com
+          </a>
+        </div>
+        <div>
+          <h2 class="footer__h">Company</h2>
+          <ul>
+            <li><a href="/about/">About Us</a></li>
+            <li><a href="/leadership/">Message from the Leadership</a></li>
+            <li><a href="/lt-gen-ashish-ranjan-prasad/">Our Founder &amp; CEO</a></li>
+            <li><a href="/ex-servicemen-led-msme/">Our Ex-Army Team</a></li>
+            <li><a href="/quality-safety/">Quality &amp; Safety</a></li>
+            <li><a href="/clients/">Clients &amp; Partners</a></li>
+            <li><a href="/achievements/">Achievements</a></li>
+            <li><a href="/recognition/">News &amp; Media</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__h">Services</h2>
+          <ul>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/capex-solar-epc/">CAPEX Solar EPC</a></li>
+            <li><a href="/solar-installation-commissioning/">Installation &amp; Commissioning</a></li>
+            <li><a href="/service-epc/">EPC Turnkey</a></li>
+            <li><a href="/service-ground-mount/">Ground-Mount Solar</a></li>
+            <li><a href="/service-rooftop/">Rooftop Solar</a></li>
+            <li><a href="/service-piling/">Pile Foundations</a></li>
+            <li><a href="/service-civil/">Civil Works &amp; Fencing</a></li>
+            <li><a href="/service-om/">O&amp;M &amp; Support</a></li>
+            <li><a href="/how-it-works/">How It Works</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__h">Explore</h2>
+          <ul>
+            <li><a href="/projects/">Projects &amp; Case Studies</a></li>
+            <li><a href="/gallery/">Photo &amp; Video Gallery</a></li>
+            <li><a href="/industries/">Solar by Industry</a></li>
+            <li><a href="/where-we-work/">Where We Work</a></li>
+            <li><a href="/solar-plant-cost-india/">Solar Plant Cost</a></li>
+            <li><a href="/solar-schemes-india/">Government Solar Schemes</a></li>
+            <li><a href="/insights/">Solar Insights</a></li>
+            <li><a href="/solar-savings-calculator/">Solar Savings Calculator</a></li>
+            <li><a href="/solar-questionnaire/">Solar Questionnaire</a></li>
+            <li><a href="/solar-glossary/">Solar Glossary</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer__reg">
+          <h2 class="footer__h">Registrations</h2>
+          <p>
+            <b>CIN:</b> U45309DL2018PTC340544<br/>
+            <b>PAN:</b> AARCA4610L<br/>
+            <b>GST (UP):</b> 09AARCA4610L1ZC<br/>
+            <b>GST (Bihar):</b> 10AARCA4610L1ZT<br/>
+            <b>Udyam:</b> UDYAM-DL-03-0023905
+          </p>
+        </div>
+      </div>
+      <div class="footer__more"><div><h2 class="footer__h">Solar by State</h2><ul><li><a href="/solar-epc-andhra-pradesh/">Andhra Pradesh</a></li><li><a href="/solar-epc-arunachal-pradesh/">Arunachal Pradesh</a></li><li><a href="/solar-epc-assam/">Assam</a></li><li><a href="/solar-epc-bihar/">Bihar</a></li><li><a href="/solar-epc-chhattisgarh/">Chhattisgarh</a></li><li><a href="/solar-epc-delhi-ncr/">Delhi NCR</a></li><li><a href="/solar-epc-goa/">Goa</a></li><li><a href="/solar-epc-gujarat/">Gujarat</a></li><li><a href="/solar-epc-haryana/">Haryana</a></li><li><a href="/solar-epc-himachal-pradesh/">Himachal Pradesh</a></li><li><a href="/solar-epc-jammu-kashmir-and-ladakh/">Jammu, Kashmir and Ladakh</a></li><li><a href="/solar-epc-jharkhand/">Jharkhand</a></li><li><a href="/solar-epc-karnataka/">Karnataka</a></li><li><a href="/solar-epc-kerala/">Kerala</a></li><li><a href="/solar-epc-madhya-pradesh/">Madhya Pradesh</a></li><li><a href="/solar-epc-maharashtra/">Maharashtra</a></li><li><a href="/solar-epc-manipur/">Manipur</a></li><li><a href="/solar-epc-meghalaya/">Meghalaya</a></li><li><a href="/solar-epc-mizoram/">Mizoram</a></li><li><a href="/solar-epc-nagaland/">Nagaland</a></li><li><a href="/solar-epc-north-east-india/">North-East India</a></li><li><a href="/solar-epc-odisha/">Odisha</a></li><li><a href="/solar-epc-punjab/">Punjab</a></li><li><a href="/solar-epc-rajasthan/">Rajasthan</a></li><li><a href="/solar-epc-sikkim/">Sikkim</a></li><li><a href="/solar-epc-tamil-nadu/">Tamil Nadu</a></li><li><a href="/solar-epc-telangana/">Telangana</a></li><li><a href="/solar-epc-tripura/">Tripura</a></li><li><a href="/solar-epc-union-territories/">Union Territories</a></li><li><a href="/solar-epc-uttar-pradesh/">Uttar Pradesh</a></li><li><a href="/solar-epc-uttarakhand/">Uttarakhand</a></li><li><a href="/solar-epc-west-bengal/">West Bengal</a></li><li><a href="/where-we-work/#states">Every state, side by side</a></li></ul></div></div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> Arrays Ingenieria Pvt. Ltd. All rights reserved.</span>
+        <span class="footer-legal"><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/gallery/">Gallery</a></span>
+        <span class="made">Developing Green Energy for the Nation 🌱</span>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="contact-dock" aria-label="Quick contact">
+    <a class="cd-mail" href="mailto:arraysingenieria@gmail.com?subject=Solar%20project%20enquiry" aria-label="Email Us at arraysingenieria@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Email Us</span></a>
+    <a class="cd-quote" href="/free-solar-quote/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Free Solar Quote</span></a>
+  </nav>
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+<!-- /build:footer -->
+<script src="/assets/js/components.min.js?v=ecbc5db4" defer></script>
+<script src="/assets/js/main.min.js?v=ecbc5db4" defer></script>
+<script src="/assets/js/calculator.min.js?v=ecbc5db4" defer></script>
+<!--/email_off-->
+</body>
+</html>

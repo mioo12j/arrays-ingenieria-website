@@ -150,7 +150,7 @@ The same rule plays out differently on each site. Each page has a worked example
 
 [**MSME Factories**Plants of 20 to 200 kWp: the roof, the loan and the paperwork come first.](https://arraysingenieria.com/solar-for-msme-factories/)[**Plastics & Rubber**Moulding and extrusion lines where power is a cost in every part you sell.](https://arraysingenieria.com/solar-for-plastics-rubber/)[**Engineering & Cables**Machine shops, appliance and cable makers that work mostly in daylight.](https://arraysingenieria.com/solar-for-engineering-electronics/)[**Hotels & Resorts**Steady loads day and night, little roof, and guests who should not notice.](https://arraysingenieria.com/solar-for-hotels-resorts/)[**Schools & Universities**Long holidays decide the design, and the net meter makes them pay.](https://arraysingenieria.com/solar-for-schools-universities/)[**Temples & Trusts**Kitchens, guest houses and many meters, often paid for by a donor.](https://arraysingenieria.com/solar-for-temples-trusts/)
 
-[All 30 Industries](https://arraysingenieria.com/industries/)
+[All 30 Industries](https://arraysingenieria.com/industries/)[All States of India](https://arraysingenieria.com/where-we-work/#states)
 
 Keep Reading
 

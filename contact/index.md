@@ -2,7 +2,7 @@
 title: Contact Arrays Ingenieria | Solar EPC, Greater Noida
 description: Contact Arrays Ingenieria for solar EPC, installation & commissioning or civil works. Corporate office Greater Noida, branch office Madhubani, Bihar.
 url: https://arraysingenieria.com/contact/
-last_updated: 2026-12-30
+last_updated: 2026-12-31
 source: Arrays Ingenieria (Arrays Ingenieria Pvt. Ltd.)
 ---
 
@@ -26,7 +26,7 @@ Branch Office
 Madhubani,
 Bihar, India
 
-[**Email Us**arraysingenieria@gmail.com](mailto:arraysingenieria@gmail.com) [**Solar Calculator**Estimate your savings](https://arraysingenieria.com/#calculator)
+[**Email Us**arraysingenieria@gmail.com](mailto:arraysingenieria@gmail.com) [**Solar Calculator**Estimate your savings](https://arraysingenieria.com/solar-savings-calculator/)
 
 Before You Write
 

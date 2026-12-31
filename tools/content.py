@@ -590,8 +590,8 @@ SCHEMES = [
      "EQ, revised RCO notification", "https://www.eqmagpro.com/revised-gazette-notification-on-rco-under-the-energy-conservation-act-2001-notified-on-27th-september-2025-eq/", "renewable-consumption-obligation-carbon-market.html", "In force"),
 ]
 
-# Dates on the home page and the schemes page: (date, after it, title, text, link text, guide). main.js marks the next one, writes the second
-# entry on those that have passed, and hides the home page strip once all have. Facts and sources: the January 2027 guide in articles.py.
+# Dates on the schemes page: (date, after it, title, text, link text, guide). main.js marks the next one and writes the second entry on
+# those that have passed. Facts and sources: the January 2027 guide in articles.py.
 POLICY_DATES = [
     ("2027-01-04", "Started", "PM Surya Ghar opens again", "Homes and housing societies can apply from 4 pm. Places are limited.", "PM Surya Ghar guide", "pm-surya-ghar-subsidy.html"),
     ("2027-01-15", "Closed", "Last day to claim a List-II exemption", "For factories whose net-metered or open-access plant is not finished.", "ALMM guide", "almm-list-ii-solar-cells.html"),
@@ -979,7 +979,7 @@ FAQ[1:1] = [
     ("How much does a solar plant cost?",
      "Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. "
      "Send us a recent power bill: we study your project, visit the site and then send a written quotation. For a rough figure first, use the "
-     "<a href=\"index.html#calculator\">savings calculator</a> on our home page."),
+     "<a href=\"solar-savings-calculator.html\">savings calculator</a>."),
     ("Did Arrays Ingenieria build the Koomber Tea Estate solar plant inaugurated by the Chief Minister of Assam?",
      "Yes. Arrays Ingenieria was the installation partner for the 595 kWp ground-mounted, on-grid solar plant at Koomber Tea Estate, "
      "Cachar, inaugurated by Chief Minister Dr Himanta Biswa Sarma on 1 October 2026. It is part of the 3.11 MW Goodricke Tea Estates "
@@ -1008,6 +1008,25 @@ FAQ[-1:-1] = [
     ("How do I contact Arrays Ingenieria?",
      "Email arraysingenieria@gmail.com or use the form on the contact page. Tell us the site location, roof or land area and your "
      "monthly electricity use, and an engineer will get back to you."),
+]
+# The general questions, on the calculator page: the home page is about the company only.
+CALCULATOR_FAQ = [
+    ("Is the calculator's figure a quotation?",
+     "No. It is a rough estimate from your bill. The roof or land, the location, the distance and the grid connection all change the price, so we visit the site before we quote."),
+    ("How much does a solar power system cost in India?",
+     "It depends on the site. The calculator gives a rough figure. For a firm price we study your project and visit the site first, then quote in writing. "
+     "<a href=\"solar-plant-cost-india.html\">See what changes the price</a>."),
+    ("What is the payback period and how much can I save?",
+     "Most of our clients see a <strong>payback of 3 to 5 years</strong>. After that the plant keeps making power for its working life of 25 years or more, with only the upkeep to pay for."),
+    ("Is there a government subsidy for solar?",
+     "For homes, yes. <strong>PM Surya Ghar: Muft Bijli Yojana</strong> pays up to <strong>Rs 78,000</strong>: Rs 30,000 a kW for the first 2 kW and Rs 18,000 for the third. "
+     "The national portal takes new applications from 4 pm on 4 January 2027, for a limited number of places. "
+     "<a href=\"/free-solar-quote/#segment=home&amp;scheme=pm-surya-ghar\">Leave your details</a> and we will call you. Businesses can claim <strong>accelerated depreciation</strong>."),
+    ("Should I choose ground-mount or rooftop solar?",
+     "<strong>Rooftop solar</strong> suits a site with an unused roof that wants to cut its own bill. <strong>Ground-mount solar</strong> suits larger plants and open land, and makes the most power. "
+     "We look at your load, your space and your goals in a free site survey and recommend one, or a mix."),
+    ("Can I use the calculator for a factory?",
+     "Yes, for a first figure. The <a href=\"solar-questionnaire.html\">solar questionnaire</a> goes further: it also asks about your roof, your sanctioned load and your state."),
 ]
 GLOSSARY += [
     ("ALMM List-II", "MNRE's approved list of solar PV cell manufacturers, in force from 1 June 2026. Net-metering and open-access plants "
@@ -1425,7 +1444,7 @@ PROJECTS.append(dict(
 ))
 
 # The newest plant: the small "New" link under the buttons in the home hero. Change these two lines when the next one is finished.
-LATEST = ("project-koilamari-tea-estate-350kwp-solar.html", "350 kWp at Koilamari Tea Estate, Assam, inaugurated on 30 December 2026")
+LATEST = ("project-koilamari-tea-estate-350kwp-solar.html", "350 kWp at Koilamari Tea Estate, Assam, completed in record time")
 
 _ORDER = ["koomber", "koilamari", "jayshree", "dewan-group", "orangajuli", "barpatra", "harmutty", "super-smelters", "amalgamated", "rossell", "balaji", "srmb", "apar",
           "tcpl", "assam-1711", "tata-motors", "dcm", "yiapl", "seci"]

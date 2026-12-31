@@ -426,7 +426,7 @@ A(dict(
             "Two plants of the same size rarely cost the same. One stands on a strong metal roof next to the main panel. Another needs piling, a long cable and a fence. "
             "A price given without seeing the site is only a guess.",
             "So we study your power bills, your roof or land and your grid connection first. Then we send one written price for the whole job.",
-            ("cta", "Want a rough figure first? Our calculator works out a plant size, an investment and the savings from your bill.", "Open the Calculator", "index.html#calculator"),
+            ("cta", "Want a rough figure first? Our calculator works out a plant size, an investment and the savings from your bill.", "Open the Calculator", "solar-savings-calculator.html"),
         ]),
         dict(h="What changes the price", blocks=[
             "These are the things we look at before we give a firm price.",
@@ -481,7 +481,7 @@ A(dict(
         ]),
     ],
     faq=[("How much does a solar plant cost in India?",
-          "It depends on rooftop or ground mount, the location, the distance, the soil and the grid connection. The <a href=\"index.html#calculator\">calculator</a> on our home page gives a rough "
+          "It depends on rooftop or ground mount, the location, the distance, the soil and the grid connection. Our <a href=\"solar-savings-calculator.html\">savings calculator</a> gives a rough "
           "figure from your bill. For a firm price we study the site first, then quote in writing."),
          ("Is ground mount dearer than rooftop?",
           "Usually, at the same size, because you also pay for levelling, foundations, roads, drains and fencing. On large plants the scale can close the gap."),

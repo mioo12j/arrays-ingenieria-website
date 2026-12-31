@@ -26,7 +26,7 @@ You deal with one named site lead, who has direct access to our leadership. Work
 
 How much does a solar plant cost?
 
-Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. Send us a recent power bill: we study your project, visit the site and then send a written quotation. For a rough figure first, use the <a href="index.html#calculator">savings calculator</a> on our home page.
+Every site is different, so we do not work from a price list. The price depends on rooftop or ground mount, location, distance and your site. Send us a recent power bill: we study your project, visit the site and then send a written quotation. For a rough figure first, use the <a href="solar-savings-calculator.html">savings calculator</a>.
 
 Did Arrays Ingenieria build the Koomber Tea Estate solar plant inaugurated by the Chief Minister of Assam?
 

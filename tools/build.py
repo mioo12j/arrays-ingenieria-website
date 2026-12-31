@@ -132,7 +132,7 @@ PAGES = {
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import (PROJECTS, FAQ, GLOSSARY, CLIENTS, LEADER_QUOTES, NATIONAL_FACTS, POLICY_DATES, SCHEMES, TIMELINE,  # noqa: E402
-                     PANCHAMRIT, PANCHAMRIT_URL, KOOMBER_ALBUM, KOILAMARI_ALBUM, KOILAMARI_FILM, BORPATRA_ALBUM, INSIGHTS, TRACK_RECORD, LATEST)
+                     PANCHAMRIT, PANCHAMRIT_URL, KOOMBER_ALBUM, KOILAMARI_ALBUM, KOILAMARI_FILM, BORPATRA_ALBUM, INSIGHTS, TRACK_RECORD, LATEST, CALCULATOR_FAQ)
 from articles import ARTICLES, IMG, RETURNS, S as ART_SRC  # noqa: E402  long-form guides, one page each
 import industries as IND  # noqa: E402  one page per industry
 import states as ST  # noqa: E402  one page per state, and the all-India table
@@ -187,6 +187,9 @@ PAGES.update({
     "solar-questionnaire.html": dict(path="/solar-questionnaire.html", crumb="Solar Questionnaire",
         title="Solar Questionnaire: Is Your Site Ready? | Arrays Ingenieria",
         desc="Answer six short steps and see the solar plant your factory, farm or building could take, what limits it, which rules apply and what to fix first."),
+    "solar-savings-calculator.html": dict(path="/solar-savings-calculator.html", crumb="Solar Savings Calculator",
+        title="Solar Savings Calculator for India | Arrays Ingenieria",
+        desc="Free solar savings calculator for India. Enter your monthly bill to see the plant size, yearly savings and payback, and download a PDF report."),
     "contact.html": dict(path="/contact.html", crumb="Contact",
         title="Contact Arrays Ingenieria | Solar EPC, Greater Noida",
         desc="Contact Arrays Ingenieria for solar EPC, installation & commissioning or civil works. Corporate office Greater Noida, branch office Madhubani, Bihar."),
@@ -725,8 +728,8 @@ NAV = [
         ("All Projects", "projects.html"), ("Case Studies", "projects.html#case-studies"),
         ("Where We Work", "where-we-work.html"), ("Photo & Video Gallery", "gallery.html")]),
     ("News & Media", "recognition.html", {"recognition"}, None),
-    ("Resources", "insights.html", {"insights", "faq", "questionnaire"}, [
-        ("Solar Questionnaire", "solar-questionnaire.html"), ("Solar Plant Cost", "solar-plant-cost-india.html"), ("Solar Insights", "insights.html"), ("Government Solar Schemes", "solar-schemes-india.html"),
+    ("Resources", "insights.html", {"insights", "faq", "questionnaire", "calculator"}, [
+        ("Solar Savings Calculator", "solar-savings-calculator.html"), ("Solar Questionnaire", "solar-questionnaire.html"), ("Solar Plant Cost", "solar-plant-cost-india.html"), ("Solar Insights", "insights.html"), ("Government Solar Schemes", "solar-schemes-india.html"),
         ("Solar Glossary", "solar-glossary.html"), ("FAQ", "faq.html")]),
     ("Contact", "contact.html", {"contact"}, None),
 ]
@@ -839,6 +842,7 @@ FOOTER = f"""<section class="cta-strip" aria-label="Contact Arrays Ingenieria">
             <li><a href="solar-plant-cost-india.html">Solar Plant Cost</a></li>
             <li><a href="solar-schemes-india.html">Government Solar Schemes</a></li>
             <li><a href="insights.html">Solar Insights</a></li>
+            <li><a href="solar-savings-calculator.html">Solar Savings Calculator</a></li>
             <li><a href="solar-questionnaire.html">Solar Questionnaire</a></li>
             <li><a href="solar-glossary.html">Solar Glossary</a></li>
             <li><a href="faq.html">FAQ</a></li>
@@ -904,7 +908,7 @@ def by_date(items):
     return sorted(newest, key=news_rank)
 
 
-def yt_card(c, lead=False, with_id=True):
+def yt_card(c, lead=False, with_id=True, dated=True):
     """A YouTube report as a lightweight facade: a local thumbnail and a play button. YouTube's player (and its cookies)
     loads only when the visitor presses play, from the privacy-enhanced youtube-nocookie.com domain."""
     ident = f' id="{c["id"]}"' if with_id else ""
@@ -920,7 +924,7 @@ def yt_card(c, lead=False, with_id=True):
           <span class="tv-outlet"><span class="tv-mono">PB</span><span><b>{esc(c['outlet'])}</b><small>{esc(c['place'])} · on {c['platform']}</small></span></span>
           <h3 class="tv-title">{esc(c['headline'])}</h3>{orig}
           <span class="tv-sum">{esc(c['summary'])}</span>
-          <span class="tv-foot">{time_tag(c['date'])}<a class="tv-go" href="{c['url']}" target="_blank" rel="noopener">Watch on YouTube {EXT_SVG}</a>{f'<a class="tv-go" href="{WATCH_BY_SRC[c["youtube"]]["file"]}">Video Page</a>' if c.get("youtube") in WATCH_BY_SRC else ""}</span>
+          <span class="tv-foot">{time_tag(c['date']) if dated else ''}<a class="tv-go" href="{c['url']}" target="_blank" rel="noopener">Watch on YouTube {EXT_SVG}</a>{f'<a class="tv-go" href="{WATCH_BY_SRC[c["youtube"]]["file"]}">Video Page</a>' if c.get("youtube") in WATCH_BY_SRC else ""}</span>
           <span class="tv-more">{links}</span>
         </span>
       </article>"""
@@ -934,9 +938,9 @@ def yt_block(ids):
             + "".join(yt_card(c, with_id=False) for c in vids) + "</div>")
 
 
-def tv_card(c, lead=False, with_id=True, eager=False):
+def tv_card(c, lead=False, with_id=True, eager=False, dated=True):
     if c.get("youtube"):
-        return yt_card(c, lead, with_id)
+        return yt_card(c, lead, with_id, dated)
     img = c.get("img") or c["bg"]
     tile = "" if c.get("img") else f'<span class="tv-tile"><b>{esc(c["outlet"])}</b><small>News report · {esc(c["place"])}</small></span>'
     cls = "tv-card reveal" + (" tv-card--lead" if lead else "") + ("" if c.get("img") else " tv-card--tile")
@@ -949,7 +953,7 @@ def tv_card(c, lead=False, with_id=True, eager=False):
           <span class="tv-outlet"><span class="tv-mono">{initials(c['outlet'])}</span><span><b>{esc(c['outlet'])}</b><small>{esc(c['place'])} · on {c['platform']}</small></span></span>
           <h3 class="tv-title">{esc(c['headline'])}</h3>
           <span class="tv-sum">{esc(c['summary'])}</span>
-          <span class="tv-foot">{time_tag(c['date'])}<span class="tv-go">{"Watch the Report" if w else "Watch the report " + EXT_SVG}</span></span>
+          <span class="tv-foot">{time_tag(c['date']) if dated else ''}<span class="tv-go">{"Watch the Report" if w else "Watch the report " + EXT_SVG}</span></span>
         </span>
       </a>"""
 
@@ -1100,27 +1104,27 @@ def home_clips():
     """Newspaper clippings for the home page: the Chief Minister's inauguration first, then the other inaugurations."""
     prints = [c for c in cov("print") if c.get("img")]
     rank = lambda c: 0 if "koomber" in c["id"] else 1 if ("borpatra" in c["id"] or "barpatra" in c["id"] or "orangajuli" in c["id"]) else 2
-    return sorted(prints, key=rank)[:8]
+    return sorted(prints, key=rank)[:4]
 
 
 def clip_card(c):
     return (f'<a class="hc-clip" href="recognition.html#{c["id"]}"><span class="hc-img"><img src="{c["img"]}" alt="{esc(c["outlet"])} newspaper clipping: {esc(c["headline"])}" /></span>'
-            f'<span class="hc-cap"><b>{esc(c["outlet"])}</b>{time_tag(c["date"])}</span></a>')
+            f'<span class="hc-cap"><b>{esc(c["outlet"])}</b></span></a>')
 
 
 def render_home_news():
-    """Video reports first (each with its thumbnail), then what the press and clients wrote, then the outlet lists."""
+    """Video reports first (each with its thumbnail), then what the press and clients wrote, then the outlets. The dates are on the News & Media page."""
     videos = [c for c in cov("tv") if c.get("img")]
     videos = sorted(videos, key=lambda c: (not c.get("youtube"), "koomber" not in c["id"]))[:3]
     sentinel = next(c for c in COVERAGE if c["kind"] == "online")
     client = min(cov("client"), key=lambda c: c["date"] or "9999")
     def quote_card(c, label, d):
         return (f'<a class="quote-card reveal" data-d="{d}" href="recognition.html#{c["id"]}">'
-                f'<span class="qc-src"><span class="press-kind">{label}</span><b>{esc(c["outlet"])}</b>{time_tag(c["date"])}</span>'
+                f'<span class="qc-src"><span class="press-kind">{label}</span><b>{esc(c["outlet"])}</b></span>'
                 f'<span class="qc-head">{esc(c["headline"])}</span>'
                 f'<blockquote><p>“{esc(c["quote"])}”</p></blockquote><span class="qc-go">Read the coverage {ARROW_SVG}</span></a>')
     return f"""<div class="home-videos">
-      {"".join(tv_card(c, lead=False, with_id=False, eager=True) for c in videos)}
+      {"".join(tv_card(c, lead=False, with_id=False, eager=True, dated=False) for c in videos)}
     </div>
     <div class="home-clips">
       <p class="hc-title">From the newspapers</p>
@@ -1130,7 +1134,9 @@ def render_home_news():
       {quote_card(sentinel, KIND_LABEL['online'], 1)}
       {quote_card(client, KIND_LABEL['client'], 2)}
     </div>
-    {render_featured_inner()}"""
+    <div class="featured-in reveal">
+      <div class="fi-row"><span class="fi-label">Our work in the news</span><ul class="fi-list">{featured_list()}</ul></div>
+    </div>"""
 
 
 def ist(d):
@@ -1255,15 +1261,13 @@ def render_schemes():
             f'<div class="scheme-grid">' + "".join(cards) + "</div>")
 
 
-def render_policy_dates(home=False):
+def render_policy_dates():
     """The next solar dates, as a line with dots (POLICY_DATES in content.py)."""
     items = "".join(f'<li data-date="{iso}" data-after="{esc(after)}"><time datetime="{iso}">{int(iso[8:])} {MONTHS[int(iso[5:7]) - 1]}</time><b>{esc(title)}</b>'
                     f'<span>{esc(text)}</span><a href="{guide}">{esc(link)} {ARROW_SVG}</a></li>'
                     for iso, after, title, text, link, guide in POLICY_DATES)
-    more = f'<a href="{ARTICLES[0]["file"]}">Read the full update {ARROW_SVG}</a>'
-    head = (f'<div class="pdates-head"><h3>Solar Dates to Know in Early 2027</h3>{more}</div>' if home else "")
-    return (f'<div class="pdates-box reveal"{" data-dates-home" if home else ""}>{head}<ol class="pdates" data-dates>{items}</ol></div>'
-            + ("" if home else f'<div class="section-cta reveal"><a class="btn btn--sun" href="{ARTICLES[0]["file"]}">Read the January 2027 Update {ARROW_SVG}</a></div>'))
+    return (f'<div class="pdates-box reveal"><ol class="pdates" data-dates>{items}</ol></div>'
+            f'<div class="section-cta reveal"><a class="btn btn--sun" href="{ARTICLES[0]["file"]}">Read the January 2027 Update {ARROW_SVG}</a></div>')
 
 
 def render_scheme_guides():
@@ -1334,12 +1338,12 @@ KOOMBER_CASE = "project-koomber-tea-estate-595kwp-solar-cm-inauguration.html"
 
 
 def render_hero_cm():
-    """Home hero, right side (below the buttons on phones): the plant the Chief Minister inaugurated."""
+    """Home hero, right side (below the buttons on phones): the plant the Chief Minister inaugurated.
+    The home page gives the honour, not the date (owner, 31 December 2026); the date is on the project's own page."""
     src, alt = KOOMBER_ALBUM[0]
     return f"""<a class="hero-cm" href="{KOOMBER_CASE}">
-      <span class="hero-cm__pic"><img src="{src}" alt="{esc(alt)}" data-eager="hero" /><span class="cm-badge"><b>1 Oct 2026</b>Koomber Tea Estate, Assam</span></span>
+      <span class="hero-cm__pic"><img src="{src}" alt="{esc(alt)}" data-eager="hero" /><span class="cm-badge">Inaugurated by the<b>Hon'ble Chief Minister of Assam</b></span></span>
       <span class="hero-cm__txt">
-        <span class="hero-cm__k">Inaugurated by the Chief Minister of Assam</span>
         <span class="hero-cm__t">595 kWp solar plant at Koomber Tea Estate</span>
         <span class="hero-cm__s">Dr Himanta Biswa Sarma cuts the ribbon on the plant our <span class="nobr">ex-army</span> team installed.</span>
         <span class="hero-cm__go">See the Inauguration {ARROW_SVG}</span>
@@ -1352,10 +1356,11 @@ def render_hero_new():
     return f'<a class="hero__new" href="{LATEST[0]}"><b>New</b><span>{esc(LATEST[1])}</span>{ARROW_SVG}</a>'
 
 
-def render_cm_showcase(videos=True):
+def render_cm_showcase(home=False):
+    """The inauguration block. home: no date, no videos and no second headline, because the section's own heading says it already."""
     case = KOOMBER_CASE
     pics = KOOMBER_ALBUM[:4]
-    badge = '<span class="cm-badge"><b>1 Oct 2026</b>Koomber Tea Estate, Assam</span>'
+    badge = f'<span class="cm-badge"><b>{"595 kWp" if home else "1 Oct 2026"}</b>Koomber Tea Estate, Assam</span>'
     mosaic = "".join(f'<div class="cm-pic cm-pic--{i}" data-full="{src}" data-gallery="cm-show" data-caption="{esc(alt)}"><img src="{src}" alt="{esc(alt)}" data-eager="1" />{badge if i == 0 else ""}</div>'
                      for i, (src, alt) in enumerate(pics))
     chips = "".join(f'<a class="cm-chip" href="{u}" target="_blank" rel="noopener">{PLATFORM_ICON.get(n, "")}<span>{esc(lbl)}</span></a>' for lbl, n, u in [
@@ -1371,13 +1376,15 @@ def render_cm_showcase(videos=True):
         ("The Sentinel on Facebook", "Facebook", "https://www.facebook.com/100066523279937/posts/pfbid05Ug3kevPqUdUBp7ZyFbD8Eix3hYRzu78MVR8yNixHt17o5B3cShMNFXW1o4Mw1Y8l/")])
     rai = next(c for c in COVERAGE if c["id"] == "kaushik-rai-koomber")
     goala = next(c for c in COVERAGE if c["id"] == "rajdeep-goala-koomber")
+    head = ("<h3>The 595 kWp solar plant at Koomber Tea Estate, Cachar</h3>" if home else
+            """<span class="cm-kicker">Inaugurated by the Hon'ble Chief Minister of Assam</span>
+        <h3>Dr Himanta Biswa Sarma opens the 595 kWp solar plant we installed at Koomber Tea Estate</h3>""")
     # without the videos on the page, a button leads to the video's own page
-    watch = "" if videos else f'<a class="btn btn--sun" href="video-koomber-cm-ribbon-cutting.html">{PLAY_SVG} Watch the Ribbon-Cutting</a>'
+    watch = "" if not home else f'<a class="btn btn--sun" href="video-koomber-cm-ribbon-cutting.html">{PLAY_SVG} Watch the Ribbon-Cutting</a>'
     return f"""<div class="cm-show">
       <div class="cm-mosaic reveal">{mosaic}</div>
       <div class="cm-text reveal" data-d="1">
-        <span class="cm-kicker">Inaugurated by the Hon'ble Chief Minister of Assam</span>
-        <h3>Dr Himanta Biswa Sarma opens the 595 kWp solar plant we installed at Koomber Tea Estate</h3>
+        {head}
         <p>Part of the 3.11 MW Goodricke Tea Estates Solar Programme with Tata Power Renewable Energy and Sustvest, with Arrays Ingenieria as installation partner.</p>
         <blockquote class="cm-quote"><p>“{esc(rai['quote'])}”</p><cite>{esc(rai['outlet'])}, on X and Facebook</cite></blockquote>
         <blockquote class="cm-quote"><p>“{esc(goala['quote'])}”</p><cite>{esc(goala['outlet'])}, on X and Facebook</cite></blockquote>
@@ -1386,7 +1393,7 @@ def render_cm_showcase(videos=True):
       <div class="cm-chips reveal"><span>Shared and reported by</span>{chips}</div>
     </div>""" + (f"""
     <div class="kv-head reveal"><span class="cm-kicker">Watch</span><b>The inauguration on video</b></div>
-    {render_koomber_videos()}""" if videos else "")
+    {render_koomber_videos()}""" if not home else "")
 
 
 def render_track_record():
@@ -1422,7 +1429,6 @@ def render_partners():
 BLOCKS = {
     "hero-cm": render_hero_cm,
     "hero-new": render_hero_new,
-    "solar-flow": lambda: open(os.path.join(ROOT, "tools", "solar-flow.svg"), encoding="utf8").read().strip(),
     "team": lambda: render_team(),
     "quality-detail": lambda: render_quality_detail(),
     "certificate-table": lambda: render_certificate_table(),
@@ -1443,12 +1449,11 @@ BLOCKS = {
     "national-facts": render_national_facts,
     "schemes": render_schemes,
     "policy-dates": render_policy_dates,
-    "policy-dates-home": lambda: render_policy_dates(home=True),
     "scheme-guides": render_scheme_guides,
     "guides-home": lambda: '<div class="art-grid-cards">' + "".join(art_card(a, i) for i, a in enumerate(ARTICLES[:6])) + "</div>",
     "timeline": render_timeline,
     "cm-showcase": render_cm_showcase,
-    "cm-showcase-home": lambda: render_cm_showcase(videos=False),
+    "cm-showcase-home": lambda: render_cm_showcase(home=True),
     "koomber-videos": render_koomber_videos,
     "press-official": render_official,
     "industries": lambda: render_industry_grid(),
@@ -2761,6 +2766,183 @@ def render_questionnaire_page():
     return page_shell("questionnaire", body, hero, alt, ld, script="questionnaire.js")
 
 
+CALC_TICK = '<span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>'
+
+
+def render_calculator_page():
+    """The savings calculator (assets/js/calculator.js), how solar works, why go solar and the questions about cost and subsidy.
+    All of it was on the home page until 31 December 2026, when the owner asked for a home page about the company only."""
+    hero, alt = next((src, a) for src, a in KOILAMARI_ALBUM if "plant-beside-tea-factory" in src)
+    m = SD.MODEL
+    ticks = lambda items: '<ul class="benefit-list" style="margin-top:16px;">' + "".join(f"<li>{CALC_TICK}{x}</li>" for x in items) + "</ul>"
+    rows = []
+    for bill in (2500, 10000, 25000, 100000, 500000):
+        r = SD.estimate(bill)
+        rows.append([SD.inr(bill), f'{r["size"]:,.1f} kWp', lakh(r["gen"]), f'About {rs(r["monthly"])}', f'{round(r["size"] * SD.M2_PER_KWP["rcc"], -1):,.0f} sq m'])
+    table = art_block(("table", "Five bills, at Rs 8 a unit and average sunlight", ["Monthly bill", "Plant size", "Power a year", "Saving a month", "Flat roof it needs"], rows))
+    sums = rule_list([
+        ("Your bill", f'{m["ENERGY_SHARE"]:.0%} of it counts as energy charges. Fixed charges stay as they are.'),
+        ("Plant size", f'Big enough to make {m["COVERAGE"]:.0%} of the units you buy.'),
+        ("Losses", f'{1 - m["PR"]:.0%} is taken off for wiring, inverter, heat and dust.'),
+        ("Ageing", f'The plant makes {m["DEGRADATION"]:.1%} less each year, over {m["YEARS"]} years.'),
+        ("Upkeep", f'{m["OM_RATE"]:.0%} of the cost of the plant each year.'),
+        ("Tariff", f'Kept the same for all {m["YEARS"]} years. If your tariff goes up, you save more.'),
+        ("Power sent to the grid", "Not counted. Only units you would otherwise buy count as savings."),
+        ("Investment", "A rough figure before GST. The final price depends on rooftop or ground mount, location, distance and your site.")])
+    flow = open(os.path.join(ROOT, "tools", "solar-flow.svg"), encoding="utf8").read().strip()
+    steps = "".join(f'<div class="step reveal" data-d="{i}"><span class="n">{i}</span><div><h3 class="hs">{h}</h3><p>{p}</p></div></div>' for i, (h, p) in enumerate([
+        ("Sunlight Captured", "The solar panels turn sunlight into DC power."),
+        ("Converted to Power", "The inverter turns DC into the AC power your home or plant uses."),
+        ("Grid-Connected", "Surplus power goes to the grid and is set against your bill through net metering."),
+        ("Savings Delivered", "You buy fewer units, so the bill drops. We keep the plant running at its best.")], 1))
+    body = page_hero(hero, alt, "Free Tool · No Sign-Up", 'Solar Savings <span class="text-sun">Calculator</span>',
+                     "Enter your monthly bill. In seconds you see the plant size, the savings and the payback, and you can keep it all as a PDF.", [("Solar Savings Calculator", None)]) + f"""
+
+<section class="section" id="calculator">
+  <div class="container">
+    <div class="calc-wrap reveal">
+      <div class="calc-grid">
+        <div>
+          <span class="eyebrow" style="color:#fff;">Start Here</span>
+          <h2>Work Out Your Savings</h2>
+          <p>Type in your average monthly bill and press the button. Change the tariff if your bill shows a different one.</p>
+          <ul class="calc-feats">
+            <li>{CALC_TICK}Plant size &amp; rough investment</li>
+            <li>{CALC_TICK}Monthly, yearly &amp; 25-year savings</li>
+            <li>{CALC_TICK}CO₂ avoided, payback &amp; PDF report</li>
+          </ul>
+          <p class="calc-more">For a factory, hospital, school or farm, the <a href="solar-questionnaire.html">solar questionnaire</a> also looks at your roof, your sanctioned load and the rules in your state.</p>
+        </div>
+        <div class="calc-tool" id="solar-calculator">
+          <div class="calc-form" id="calcForm">
+            <div class="cf-row">
+              <label for="calcBill">Average monthly electricity bill</label>
+              <div class="cf-input"><span class="pfx">₹</span><input type="number" id="calcBill" value="25000" min="500" step="500" inputmode="numeric" /></div>
+            </div>
+            <div class="cf-2">
+              <div class="cf-row">
+                <label for="calcTariff">Tariff (₹/unit)</label>
+                <div class="cf-input"><span class="pfx">₹</span><input type="number" id="calcTariff" value="8" min="1" step="0.5" /></div>
+              </div>
+              <div class="cf-row">
+                <label for="calcSun">Sunlight in your region</label>
+                <select id="calcSun">
+                  <option value="4.0">Moderate (~4.0)</option>
+                  <option value="4.3" selected>Average India (~4.3)</option>
+                  <option value="4.6">High, RJ/GJ (~4.6)</option>
+                </select>
+              </div>
+            </div>
+            <div class="cf-row">
+              <label for="calcType">Property type</label>
+              <select id="calcType">
+                <option value="home" data-res="1">Residential rooftop</option>
+                <option value="commercial" selected>Commercial / Institutional</option>
+                <option value="industrial">Industrial</option>
+                <option value="ground">Utility ground-mount</option>
+              </select>
+            </div>
+            <label class="cf-toggle" for="calcSubsidy">
+              <input type="checkbox" id="calcSubsidy" />
+              <span class="tg"></span>
+              <em>Show the Govt. subsidy <b>(PM Surya Ghar, for homes)</b></em>
+            </label>
+            <button type="button" class="btn btn--sun" id="calcBtn" style="width:100%;">Calculate My Savings
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+
+          <div class="calc-results" id="calcResults" hidden>
+            <div class="cr-head">
+              <div><span>Recommended system</span><b id="rSize">-</b></div>
+              <span class="cr-tag">Personalised estimate</span>
+            </div>
+            <div class="cr-grid">
+              <div class="cr"><span>Est. Investment</span><b id="rCost">-</b></div>
+              <div class="cr"><span>Monthly Savings</span><b id="rSave">-</b></div>
+              <div class="cr"><span>Payback Period</span><b id="rPayback">-</b></div>
+              <div class="cr"><span>Annual Generation</span><b id="rGen">-</b></div>
+              <div class="cr accent"><span>25-Year Savings</span><b id="r25">-</b></div>
+              <div class="cr green"><span>CO₂ Offset / yr</span><b id="rCo2">-</b></div>
+            </div>
+            <p class="cr-note" id="rPrice"></p>
+            <p class="cr-subsidy" id="rSubsidy" hidden></p>
+            <p class="cr-eco" id="rEco">-</p>
+            <p class="cr-assume" id="rAssume"></p>
+            <div class="cr-actions">
+              <button type="button" class="btn btn--primary" id="calcPdf">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+                Download PDF Report
+              </button>
+              <a href="/free-solar-quote/" class="btn btn--outline" id="calcQuote">Get an Exact Quote</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="art-cta entry-band reveal"><p><b>Solar for your home?</b> PM Surya Ghar takes new applications from 4 January 2027, with a subsidy of up to Rs&nbsp;78,000. <a href="pm-surya-ghar-subsidy.html">See the steps and dates</a></p><a class="btn btn--sun" href="/free-solar-quote/#segment=home&amp;scheme=pm-surya-ghar">Leave Your Details</a></div>
+  </div>
+</section>
+
+<section class="section section--soft qz-static" id="examples">
+  <div class="container narrow">
+    <div class="section-head center reveal"><span class="eyebrow">Examples</span><h2>What Size of Plant <span class="text-grad">Fits Your Bill?</span></h2><p>The same sums as the calculator, worked out for five bills.</p></div>
+    {table}
+    <h3 class="calc-sums">How the Sums Work</h3>
+    {sums}
+  </div>
+</section>
+
+<section class="section how" id="how">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">How Solar Works</span><h2>How Solar <span class="text-grad">Cuts Your Bill</span></h2></div>
+    <div class="how__grid">
+      <div class="how__media reveal">
+{flow}
+      </div>
+      <div class="steps">{steps}</div>
+    </div>
+    <div class="section-cta reveal"><a class="btn btn--outline" href="how-it-works.html">Every Step, From Enquiry to Switch-On {ARROW_SVG}</a></div>
+  </div>
+</section>
+
+<section class="section section--soft" id="why-solar">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">Why Go Solar</span><h2>What Solar Does <span class="text-grad">for a Business or Home</span></h2></div>
+    <div class="prose reveal">
+      <p>Electricity is one of the largest running costs for Indian factories, institutions and homes. A well-built <strong>solar power plant</strong> cuts that bill from its first month, protects you when tariffs rise, and usually pays for itself in <strong>3 to 5 years</strong>. It then keeps working for 25 years or more.</p>
+      <p>Solar equipment carries 5% GST, a business that owns its plant can claim accelerated depreciation, and <strong>PM Surya Ghar</strong> supports home rooftops. <a href="solar-schemes-india.html">See every government scheme</a>.</p>
+    </div>
+    <div class="content-cols reveal" data-d="1" style="margin-top:40px;">
+      <div>
+        <h3>Built for Indian Conditions</h3>
+        <p>From the deserts of Rajasthan to the tea gardens of Assam, we build ground-mount and rooftop plants that stand up to heat, monsoon and dust.</p>
+        {ticks(["Cut electricity bills by up to 90%", "3 to 5 year payback, 25+ year working life", "Home subsidy &amp; accelerated depreciation"])}
+      </div>
+      <div>
+        <h3>One Accountable Partner</h3>
+        <p>No juggling of vendors. Our ex-army team delivers the whole plant under one roof, and is trusted by Tata Power Solar, Tata Steel, Tata Motors and more.</p>
+        {ticks(["Tier-1 modules &amp; ISO-grade workmanship", "Approvals &amp; net metering, start to finish", "O&amp;M &amp; performance monitoring"])}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section faq-section" id="faq">
+  <div class="container">
+    <div class="section-head center reveal"><span class="eyebrow">FAQ</span><h2>Cost, Savings <span class="text-grad">and Subsidy</span></h2></div>
+    {faq_list(CALCULATOR_FAQ)}
+    <div class="section-cta reveal"><a class="btn btn--sun" href="free-solar-quote.html">Get a Free Quote {ARROW_SVG}</a><a class="btn btn--outline" href="solar-plant-cost-india.html">What Changes the Price</a></div>
+  </div>
+</section>"""
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Solar Savings Calculator", "url": SITE_URL + page_url("solar-savings-calculator.html"),
+           "description": PAGES["solar-savings-calculator.html"]["desc"], "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
+           "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "inLanguage": "en-IN",
+           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "provider": {"@id": SITE_URL + "/#organization"}},
+          faq_ld(CALCULATOR_FAQ)]
+    return page_shell("calculator", body, hero, alt, ld, script="calculator.js")
+
+
 # ------------------------------------------------------- watch pages ----
 # Google indexes a video only on a "watch page": a page whose main content is that one video.
 # Each video gets one; everywhere else the video still plays, but only the watch page carries VideoObject markup.
@@ -3287,8 +3469,8 @@ def explore_body(inds, states, more="All States"):
     by_key = {industry_key(e): e for e in [IND.TEA] + IND.INDUSTRIES}
     cards = "".join(ind_card(by_key[k]) for k in inds)
     chips = "".join(f'<a href="{state_page(s)}">{esc(s)}</a>' for s in states)
-    row = f'<nav class="sc-nav state-links reveal" aria-label="Solar by state"><b>Solar by State</b>{chips}<a class="all" href="where-we-work.html#states">{more}</a></nav>'
-    return f'<div class="ind-grid reveal">{cards}</div>\n    {row}'
+    row = f'\n    <nav class="sc-nav state-links reveal" aria-label="Solar by state"><b>Solar by State</b>{chips}<a class="all" href="where-we-work.html#states">{more}</a></nav>' if states else ""
+    return f'<div class="ind-grid reveal">{cards}</div>{row}'
 
 
 def explore_section(head, text, inds, states, cls="section section--soft", eyebrow="Who We Serve"):
@@ -3296,7 +3478,7 @@ def explore_section(head, text, inds, states, cls="section section--soft", eyebr
   <div class="container">
     <div class="section-head center reveal"><span class="eyebrow">{eyebrow}</span><h2>{head}</h2><p>{text}</p></div>
     {explore_body(inds, states)}
-    <div class="section-cta reveal"><a class="btn btn--outline" href="industries.html">All {len(IND.INDUSTRIES) + 1} Industries {ARROW_SVG}</a></div>
+    <div class="section-cta reveal"><a class="btn btn--outline" href="industries.html">All {len(IND.INDUSTRIES) + 1} Industries {ARROW_SVG}</a>{"" if states else '<a class="btn btn--outline" href="where-we-work.html#states">All States of India</a>'}</div>
   </div>
 </section>"""
 
@@ -3307,9 +3489,8 @@ PAGE_TEXT = "Each page has a worked example and the rules as they stand in Decem
 def render_explore(fname):
     """The block on the service pages and on the general pages (home, FAQ, how it works, about)."""
     if fname == "index.html":
-        return explore_section('Solar for Your Industry, <span class="text-grad nobr">in Your State</span>',
-                               "A steel mill, a cold store and a school need three different solar plants. Pick your page. " + PAGE_TEXT,
-                               EX.HOME, [e["name"] for e in ST.STATES], "section explore--many", "Find Your Page")
+        return explore_section('Industries <span class="text-grad">We Serve</span>', "We build solar plants for factories, tea estates, institutions and developers, anywhere in India. Pick your industry to see how.",
+                               EX.HOME, [], "section explore--many", "Who We Build For")
     if fname in EX.SERVICES:
         name, inds, states = EX.SERVICES[fname]
         return explore_section(f'{name}, <span class="text-grad">by Industry</span>', PAGE_TEXT, inds, states)
@@ -3564,7 +3745,7 @@ def write_generated_pages():
     for e in ST.STATES:
         write_page(state_page(e["name"]), render_state_page(e))
     write_page(PROFILE.FILE, render_profile_page())
-    for fname, render in (("free-solar-quote.html", render_quote_page), ("solar-questionnaire.html", render_questionnaire_page), ("faq.html", render_faq_page), ("solar-glossary.html", render_glossary_page), ("insights.html", render_insights_page),
+    for fname, render in (("free-solar-quote.html", render_quote_page), ("solar-questionnaire.html", render_questionnaire_page), ("solar-savings-calculator.html", render_calculator_page), ("faq.html", render_faq_page), ("solar-glossary.html", render_glossary_page), ("insights.html", render_insights_page),
                           ("clients.html", render_clients_page), ("services.html", render_services_page)):
         write_page(fname, render())
 
@@ -4241,7 +4422,7 @@ def write_llms():
         ("Solar by state", ["where-we-work.html"] + [state_page(e["name"]) for e in ST.STATES]),
         ("Projects and case studies", ["projects.html"] + [p["file"] for p in PROJECTS] + ["gallery.html"]),
         ("Solar guides for India (updated " + max(a["updated"] for a in ARTICLES) + ")", ["insights.html"] + [a["file"] for a in ARTICLES]),
-        ("Tools and reference", ["solar-questionnaire.html", "solar-schemes-india.html", "solar-glossary.html", "faq.html"]),
+        ("Tools and reference", ["solar-savings-calculator.html", "solar-questionnaire.html", "solar-schemes-india.html", "solar-glossary.html", "faq.html"]),
     ]
     out = ["# Arrays Ingenieria Pvt. Ltd. (INGENIERIA)", "",
            "> ISO-certified Indian MSME with an all ex-army (ex-servicemen) team that delivers solar installation & commissioning (I&C), CAPEX solar EPC "
@@ -4255,7 +4436,7 @@ def write_llms():
            "(pile foundations, RCC, roads, drainage, boundary walls and fencing), for ground-mount and rooftop plants.",
            "- Our team: the entire team is ex-army. The company was founded in 2018 and is led by Lt. Gen. Ashish Ranjan Prasad (Retd), former Signal "
            "Officer-in-Chief of the Indian Army. Every job has a named site lead, a written programme and a site safety plan.",
-           "- Price: every project is quoted separately after a site study. It depends on rooftop or ground mount, location, distance and the site. The calculator on the home page gives a rough estimate.",
+           "- Price: every project is quoted separately after a site study. It depends on rooftop or ground mount, location, distance and the site. The calculator at " + SITE_URL + page_url("solar-savings-calculator.html") + " gives a rough estimate.",
            "- What we do not do: we do not manufacture solar modules or inverters, and we do not run OPEX/RESCO or PPA models. "
            "We build plants the client owns (CAPEX) and work as installation partner to developers and EPC companies such as "
            "Tata Power Renewable Energy and Sustvest.",
